@@ -1,0 +1,29 @@
+# Optional: run the full pipeline on a GitHub-hosted runner and publish a Release.
+# Manual only (Actions tab -> "Build USAID project master" -> Run workflow).
+name: Build USAID project master
+on:
+  workflow_dispatch:
+    inputs:
+      download_pdfs:
+        description: "none | linked | all"
+        default: "none"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc || true
+      - name: Build (self-validating)
+        run: ./run.sh --download-pdfs "${{ inputs.download_pdfs }}"
+      - name: Publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          ./publish.sh
