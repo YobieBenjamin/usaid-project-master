@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below, and also cite the underlying sources listed in the README."
+type: dataset
+title: "USAID Project Master Database"
+abstract: >-
+  An open, merged and deduplicated database of U.S. Agency for International Development (USAID)
+  projects from 1947 to 2025, rebuilt from ForeignAssistance.gov, AidData Core Research Release 3.1
+  (OECD CRS), USAspending.gov, USAID IATI data, the USAID Development Experience Clearinghouse (DEC)
+  metadata and AidData's DEC evaluation archive, with archived PDF locations from the Internet Archive.
+authors:
+  - family-names: Benjamin
+    given-names: Yobie
+repository-code: "https://github.com/YobieBenjamin/usaid-project-master"
+url: "https://yobiebenjamin.github.io/usaid-project-master/"
+license: MIT
+keywords:
+  - USAID
+  - foreign aid
+  - development finance
+  - international development
+  - open data
+  - ForeignAssistance.gov
+  - Development Experience Clearinghouse

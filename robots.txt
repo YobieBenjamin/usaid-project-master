@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yobiebenjamin.github.io/usaid-project-master/sitemap.xml
