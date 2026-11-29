@@ -1,0 +1,35 @@
+# Asks the Internet Archive (Wayback Machine) to save the public site and every published
+# data file, and Software Heritage to archive the repository — independent copies outside GitHub.
+name: Save copies to public archives
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Request saves
+        run: |
+          SITE=https://yobiebenjamin.github.io/usaid-project-master
+          REPO=https://github.com/YobieBenjamin/usaid-project-master
+          urls="$SITE/ $SITE/site/app.js $SITE/README.md $REPO $REPO/releases/tag/v1.0"
+          for f in results/*; do urls="$urls $SITE/$f"; done
+          : > archive-log.txt
+          for u in $urls; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -m 300 -A "usaid-project-master archiver" \
+                   "https://web.archive.org/save/$u" || echo ERR)
+            echo "$(date -u +%FT%TZ) wayback $code $u" | tee -a archive-log.txt
+            sleep 20
+          done
+          code=$(curl -s -o /dev/null -w "%{http_code}" -X POST \
+                 "https://archive.softwareheritage.org/api/1/origin/save/git/url/$REPO/" || echo ERR)
+          echo "$(date -u +%FT%TZ) softwareheritage $code $REPO" | tee -a archive-log.txt
+      - name: Push archive log to ci-logs branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp archive-log.txt /tmp/ 2>/dev/null || echo none > /tmp/archive-log.txt
+          git fetch origin ci-logs && git switch -C ci-logs-tmp origin/ci-logs || git switch --orphan ci-logs-tmp
+          cp /tmp/archive-log.txt . && git add archive-log.txt
+          git commit -qm "archive log ${{ github.run_id }}" && git push -f origin ci-logs-tmp:ci-logs
