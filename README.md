@@ -438,7 +438,7 @@ run.sh                      one-command entry point (venv + dependencies + pipel
 usaid_pipeline.py           every stage: download → normalize → match → dedupe → validate → export → PDFs
 publish.sh                  pushes results/ and creates a GitHub Release
 index.html, site/           the search website (static; DuckDB-WASM; site/ext holds the vendored extensions)
-site/src/app.js             website source (bundled to site/app.js with `cd site && npm install && npm run build`)
+site/src/app.js             website source (rebuild with `site/build.sh`, which also cache-busts index.html)
 site/test_site.py           end-to-end browser test of the website
 .github/workflows/          build (full pipeline on GitHub) and vendor-site-assets workflows
 results/                    published data

@@ -2,7 +2,7 @@
   "name": "usaid-project-explorer",
   "private": true,
   "description": "Static search UI for the USAID project master database (DuckDB-WASM over Parquet).",
-  "scripts": { "build": "esbuild src/app.js --bundle --minify --format=iife --target=es2020 --outfile=app.js" },
+  "scripts": { "build": "./build.sh" },
   "dependencies": { "@duckdb/duckdb-wasm": "1.32.0" },
   "devDependencies": { "esbuild": "^0.28.2" }
 }
