@@ -53,11 +53,16 @@ async function boot() {
     if (head.ok) await conn.query(`SET custom_extension_repository = '${ext}'`);
   } catch { /* use the default repository */ }
 
-  for (const f of ["usaid_projects_search", "usaid_documents_search", "usaid_by_country", "usaid_projects", "usaid_documents",
-                   "usaid_historical_country_totals"]) {
-    await db.registerFileURL(`${f}.parquet`, DATA + f + ".parquet", duckdb.DuckDBDataProtocol.HTTP, false);
-  }
+  // One request per file (many small range reads are slow over the internet).
   setStatus("Downloading the search index…");
+  const progress = {};
+  const tick = () => {
+    const got = Object.values(progress).reduce((a, p) => a + p.got, 0);
+    const tot = Object.values(progress).reduce((a, p) => a + (p.total || 0), 0);
+    setStatus(`Downloading the search index… ${(got / 1e6).toFixed(1)}${tot ? " of " + (tot / 1e6).toFixed(1) : ""} MB`);
+  };
+  await Promise.all(["usaid_projects_search", "usaid_documents_search", "usaid_by_country"]
+    .map((f) => loadFile(f, progress, tick)));
   await conn.query(`CREATE TABLE projects AS SELECT *,
       lower(concat_ws(' ', project_uid, project_title, description, countries, country_iso3, implementing_partners,
                       sectors, legacy_project_numbers, award_and_activity_numbers, beneficiary_groups_extracted)) AS _q
@@ -66,11 +71,6 @@ async function boot() {
       lower(concat_ws(' ', doc_id, title, country, institution, doc_type, legacy_project_numbers, contract_grant_numbers)) AS _q
     FROM read_parquet('usaid_documents_search.parquet')`);
   await conn.query(`CREATE TABLE countries AS SELECT * FROM read_parquet('usaid_by_country.parquet')`);
-  await conn.query(`CREATE VIEW projects_full AS SELECT * FROM read_parquet('usaid_projects.parquet')`);
-  await conn.query(`CREATE VIEW documents_full AS SELECT * FROM read_parquet('usaid_documents.parquet')`);
-  try {
-    await conn.query(`CREATE VIEW historical AS SELECT * FROM read_parquet('usaid_historical_country_totals.parquet')`);
-  } catch { /* older data releases have no historical table */ }
 
   await fillFilters();
   await loadStats();
@@ -78,6 +78,44 @@ async function boot() {
   setStatus("");
   $("#app").classList.remove("loading");
   show(state.tab);
+}
+
+async function loadFile(name, progress = {}, tick = () => {}) {
+  const r = await fetch(DATA + name + ".parquet");
+  if (!r.ok) throw new Error(`${name}.parquet: HTTP ${r.status}`);
+  const total = +r.headers.get("content-length") || 0;
+  progress[name] = { got: 0, total };
+  const reader = r.body.getReader(), parts = [];
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    parts.push(value);
+    progress[name].got += value.length;
+    tick();
+  }
+  const buf = new Uint8Array(progress[name].got);
+  let o = 0;
+  for (const p of parts) { buf.set(p, o); o += p.length; }
+  await db.registerFileBuffer(name + ".parquet", buf);
+}
+
+// Full tables are fetched the first time they are needed (detail view, full CSV, SQL).
+const FULL = {
+  projects_full: "usaid_projects", documents_full: "usaid_documents", historical: "usaid_historical_country_totals",
+};
+const loaded = {};
+async function ensure(view) {
+  if (!loaded[view]) {
+    loaded[view] = (async () => {
+      const prev = $("#status").textContent;
+      const progress = {};
+      await loadFile(FULL[view], progress, () =>
+        setStatus(`Loading ${view.replace("_", " ")}… ${(progress[FULL[view]].got / 1e6).toFixed(1)} MB`));
+      await conn.query(`CREATE OR REPLACE VIEW ${view} AS SELECT * FROM read_parquet('${FULL[view]}.parquet')`);
+      setStatus(prev && !$("#app").classList.contains("loading") ? "" : prev);
+    })().catch((e) => { delete loaded[view]; throw e; });
+  }
+  return loaded[view];
 }
 
 function setStatus(msg, err = false) {
@@ -192,8 +230,10 @@ function years(r) {
 
 async function openProject(uid) {
   const dlg = $("#detail");
-  $("#detail-body").innerHTML = `<p class="muted">Loading…</p>`;
+  $("#detail-body").innerHTML = `<p class="muted">Loading project details…</p>`;
   dlg.showModal();
+  await ensure("projects_full");
+  setStatus("");
   const [p] = await q(`SELECT * FROM projects_full WHERE project_uid = ?`, [uid]);
   const docs = await q(`SELECT doc_id, title, year, doc_type, pdf_best_url FROM documents
                         WHERE list_contains(string_split(project_uids, '|'), ?) ORDER BY year NULLS LAST, doc_id`, [uid]);
@@ -293,6 +333,8 @@ async function runSQL() {
   if (!sql) return;
   $("#sql-out").innerHTML = `<p class="muted">Running…</p>`;
   try {
+    for (const v of Object.keys(FULL)) if (new RegExp(`\\b${v}\\b`, "i").test(sql)) await ensure(v);
+    setStatus("");
     const t0 = performance.now();
     const rows = await q(sql);
     state.sqlRows = rows;
@@ -334,6 +376,7 @@ async function exportProjects(full) {
   const label = btn.textContent;
   btn.textContent = "Preparing…";
   try {
+    if (full) await ensure("projects_full");
     const rows = full
       ? await q(`SELECT f.* FROM projects_full f SEMI JOIN (SELECT project_uid FROM projects ${where}) s USING (project_uid)
                  ORDER BY f.project_amount_usd DESC NULLS LAST`, args)

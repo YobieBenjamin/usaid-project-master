@@ -637,7 +637,8 @@ def stage_usaspending(s, fy_from: int):
     d = RAW / "usaspending"
     d.mkdir(parents=True, exist_ok=True)
     done = d / "DONE"
-    if done.exists():
+    miss_f = d / "MISSING.txt"
+    if done.exists() and miss_f.exists() and not miss_f.read_text().strip():
         log("usaspending: cached")
         return d
     try:
@@ -748,10 +749,10 @@ def stage_iati(s):
     f = RAW / "iati" / "usaid_iati.csv"
     if f.exists() and f.stat().st_size > 100_000:
         log("iati: cached")
-        return f
-    log("iati: downloading USAID activities from d-portal")
-    if not download(IATI_DPORTAL, f, s, min_bytes=100_000, timeout=900):
-        return None
+    else:
+        log("iati: downloading USAID activities from d-portal")
+        if not download(IATI_DPORTAL, f, s, min_bytes=100_000, timeout=900):
+            return None
     if download(IATI_DPORTAL_COUNTRY, f.with_name("usaid_iati_country.csv"), s, min_bytes=1000, timeout=900):
         log("iati: recipient-country list downloaded")
     return f
