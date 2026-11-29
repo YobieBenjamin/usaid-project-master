@@ -53,7 +53,8 @@ async function boot() {
     if (head.ok) await conn.query(`SET custom_extension_repository = '${ext}'`);
   } catch { /* use the default repository */ }
 
-  for (const f of ["usaid_projects_search", "usaid_documents_search", "usaid_by_country", "usaid_projects", "usaid_documents"]) {
+  for (const f of ["usaid_projects_search", "usaid_documents_search", "usaid_by_country", "usaid_projects", "usaid_documents",
+                   "usaid_historical_country_totals"]) {
     await db.registerFileURL(`${f}.parquet`, DATA + f + ".parquet", duckdb.DuckDBDataProtocol.HTTP, false);
   }
   setStatus("Downloading the search index…");
@@ -67,6 +68,9 @@ async function boot() {
   await conn.query(`CREATE TABLE countries AS SELECT * FROM read_parquet('usaid_by_country.parquet')`);
   await conn.query(`CREATE VIEW projects_full AS SELECT * FROM read_parquet('usaid_projects.parquet')`);
   await conn.query(`CREATE VIEW documents_full AS SELECT * FROM read_parquet('usaid_documents.parquet')`);
+  try {
+    await conn.query(`CREATE VIEW historical AS SELECT * FROM read_parquet('usaid_historical_country_totals.parquet')`);
+  } catch { /* older data releases have no historical table */ }
 
   await fillFilters();
   await loadStats();
@@ -266,11 +270,16 @@ async function runDocs() {
 async function runCountries() {
   const rows = await q(`SELECT * FROM countries ORDER BY amount_usd_single_country_projects DESC NULLS LAST`);
   $("#c-results").innerHTML = `<table><thead><tr><th>Country / region</th><th>ISO3</th><th class="r">Projects</th>
-    <th class="r">Funding (single-country projects)</th><th class="r">Multi-country</th><th class="r">Documents</th><th>Years</th></tr></thead><tbody>
+    <th class="r">Funding (single-country projects)</th><th class="r">Multi-country</th><th class="r">Documents</th><th>Years</th>
+    <th class="r" title="ForeignAssistance.gov historical summary rows, mostly 1949–1998; not included in project totals">Historical totals*</th></tr></thead><tbody>
     ${rows.map((r) => `<tr data-c="${esc(r.iso3 || r.country)}" tabindex="0"><td class="t">${esc(r.country)}</td><td>${esc(r.iso3)}</td>
       <td class="r">${num(r.n_projects).toLocaleString()}</td><td class="r">${usd(r.amount_usd_single_country_projects)}</td>
       <td class="r">${num(r.n_multi_country_projects).toLocaleString()}</td><td class="r">${num(r.n_dec_documents).toLocaleString()}</td>
-      <td class="nw">${esc(num(r.first_year) || "")}–${esc(num(r.last_year) || "")}</td></tr>`).join("")}</tbody></table>`;
+      <td class="nw">${esc(num(r.first_year) || "")}–${esc(num(r.last_year) || "")}</td>
+      <td class="r">${usd(r.historical_summary_obligations_usd)}</td></tr>`).join("")}</tbody></table>
+    <p class="note">* Historical totals: country-level obligations from ForeignAssistance.gov's summary rows ("USAID Grants", "USAID Loans",
+    "ESF", "Title II…"), mostly 1949–1998. They overlap the project amounts for those years, so they are shown separately and never added to them.
+    Year-by-year detail is in the <code>historical</code> table (SQL tab) and <code>usaid_historical_country_totals.csv</code>.</p>`;
   $$("#c-results tr[data-c]").forEach((tr) => (tr.onclick = () => {
     $("#p-country").value = tr.dataset.c;
     state.ppage = 0;

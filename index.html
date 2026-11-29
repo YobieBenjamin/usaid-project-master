@@ -73,7 +73,8 @@
   <section data-tab="sql" hidden>
     <p class="muted">Run any read-only SQL (DuckDB dialect) against the data in your browser. Tables:
       <code>projects</code> (search index), <code>projects_full</code> (every column), <code>documents</code>,
-      <code>documents_full</code> (with abstracts and all PDF links), <code>countries</code>. Ctrl/⌘+Enter runs the query.</p>
+      <code>documents_full</code> (with abstracts and all PDF links), <code>countries</code>, <code>historical</code>
+      (country × year totals, 1949–1998). Ctrl/⌘+Enter runs the query.</p>
     <p class="examples">Examples:
       <a href="#" class="example" data-sql="SELECT first_fiscal_year // 10 * 10 AS decade, count(*) AS projects, round(sum(project_amount_usd)/1e9, 2) AS billions_usd FROM projects GROUP BY 1 ORDER BY 1">funding by decade</a> ·
       <a href="#" class="example" data-sql="SELECT project_title, countries, project_amount_usd, first_fiscal_year, last_fiscal_year FROM projects WHERE _q LIKE '%malaria%' ORDER BY project_amount_usd DESC LIMIT 100">largest malaria projects</a> ·
@@ -104,7 +105,8 @@ LIMIT 50</textarea>
     </ul>
     <h2>Read before using the numbers</h2>
     <ul>
-      <li><b>Amount</b> is one source per project, in this order: ForeignAssistance.gov obligations → USAspending obligations → AidData/CRS commitments → IATI → disbursements. Sources are never added together, so the same dollars are not counted twice. Every source’s figure is kept in its own column (“All columns” download). All amounts are nominal US dollars.</li>
+      <li><b>Amount</b> comes from one source per project: ForeignAssistance.gov obligations (mainly 2001 on), else AidData/OECD commitments (up to 2000), else ForeignAssistance.gov disbursements. Sources are never added together. USAspending and IATI figures are shown for reference in their own columns (“All columns” download) but are <b>not</b> counted in totals, because they repeat money already in ForeignAssistance.gov. All amounts are nominal US dollars, not adjusted for inflation.</li>
+      <li><b>Historical country totals</b> (1949–1998) are kept in a separate table and shown on the Countries tab; they are not projects.</li>
       <li><b>Beneficiary</b> fields are text-mined from titles, descriptions and document abstracts. Treat them as leads to check, not official statistics.</li>
       <li><b>Gaps:</b> DEC document metadata for the 1990s, and non-evaluation documents after 1999, has no surviving bulk source.</li>
     </ul>
@@ -112,7 +114,7 @@ LIMIT 50</textarea>
     <ul>
       <li><a class="dl" data-file="usaid_projects.parquet">usaid_projects.parquet</a> · <a class="dl" data-file="usaid_projects.csv.gz">usaid_projects.csv.gz</a></li>
       <li><a class="dl" data-file="usaid_documents.parquet">usaid_documents.parquet</a> · <a class="dl" data-file="usaid_documents.csv.gz">usaid_documents.csv.gz</a></li>
-      <li><a class="dl" data-file="usaid_by_country.csv">usaid_by_country.csv</a> · <a class="dl" data-file="REPORT.md">build report</a></li>
+      <li><a class="dl" data-file="usaid_by_country.csv">usaid_by_country.csv</a> · <a class="dl" data-file="usaid_historical_country_totals.csv">usaid_historical_country_totals.csv</a> · <a class="dl" data-file="REPORT.md">build report</a></li>
       <li>Every build, including a ready-to-query DuckDB database file: <a href="https://github.com/YobieBenjamin/usaid-project-master/releases">GitHub Releases</a></li>
     </ul>
     <h2>Reproduce it</h2>

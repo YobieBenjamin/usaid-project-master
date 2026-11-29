@@ -1,122 +1,448 @@
 # USAID Project Master Database
 
-**Search it online: https://yobiebenjamin.github.io/usaid-project-master/**. It's free, needs no sign-up, runs in your browser, and lets you download any result as CSV.
+**A free, public database of U.S. foreign aid projects run by USAID from 1947 to 2025.**
 
-An open, merged and deduplicated database of **USAID projects from 1947 to 2025**. For each project it gives the country, project name, dollar amounts, dates, implementing partners, sectors and beneficiary groups (text-mined), plus every linked document and archived PDF. It also records which sources each fact came from.
+👉 **Search it in your browser: https://yobiebenjamin.github.io/usaid-project-master/**
+No account, no software, and no cost. Anything you find can be downloaded as a spreadsheet.
 
-USAID never published a complete list of its projects. Its document archive, the Development Experience Clearinghouse (DEC), went offline in early 2025 when the agency was shut down. This repository rebuilds the closest thing to a complete list from every public source that survived. It does that with **one reproducible command**, and that command checks its own results.
+---
 
+## Contents
+
+1. [What is this?](#1-what-is-this)
+2. [What can I find here?](#2-what-can-i-find-here)
+3. [Quick start: using the website](#3-quick-start-using-the-website)
+4. [Common tasks, step by step](#4-common-tasks-step-by-step)
+5. [What each column means](#5-what-each-column-means)
+6. [How to read the numbers (important)](#6-how-to-read-the-numbers-important)
+7. [Downloading the whole database](#7-downloading-the-whole-database)
+8. [Where the data comes from](#8-where-the-data-comes-from)
+9. [What's missing (known gaps)](#9-whats-missing-known-gaps)
+10. [Frequently asked questions](#10-frequently-asked-questions)
+11. [Glossary](#11-glossary)
+12. [How to cite](#12-how-to-cite)
+13. [For developers and data specialists](#13-for-developers-and-data-specialists)
+
+---
+
+## 1. What is this?
+
+The **United States Agency for International Development (USAID)** ran American foreign aid programs in more than 170 countries for over sixty years. Those programs covered health, agriculture, education, disaster relief, economic growth, democracy and more.
+
+USAID **never published one complete list of all its projects.** Its information was spread across several government websites and databases. When the agency was shut down in 2025, its main document library, the *Development Experience Clearinghouse* ("DEC"), went offline too.
+
+This project **brings back together everything that survived** in public archives and data releases. It:
+
+- **combines** six separate sources into one table, with one row per project;
+- **removes duplicates**, so a project that appears in several sources is listed once;
+- **standardizes country names** and adds three-letter country codes;
+- **links each project to its documents** (plans, evaluations, reports) and, where one survives, to an archived PDF copy;
+- **checks its own work** every time it is rebuilt, and refuses to publish if a check fails.
+
+Everything is open: the data, the code that builds it, and a record of exactly where every figure came from.
+
+---
+
+## 2. What can I find here?
+
+For each **project**, where the information exists:
+
+| You can find… | Example |
+|---|---|
+| Project name | "Rural Water Supply" |
+| Country or region | Bangladesh (BGD) |
+| Dollar amount | $25,000,000 |
+| Dates and fiscal years | 1979–1987 |
+| Who carried it out | CARE, Chemonics, a university, a ministry… |
+| Sector | Health, agriculture, education… |
+| **Who it was meant to help** | smallholder farmers, women, children… (see the [warning in section 6](#beneficiaries-are-text-mined)) |
+| Official project and award numbers | 388-0018, AID-OAA-A-12-00001 |
+| Documents and PDFs | project designs, evaluations, final reports |
+| Which source each fact came from | ForeignAssistance.gov, USAspending.gov… |
+
+There are also three companion tables:
+
+- **Documents:** every known USAID document, with its title, year, country, type and a PDF link where one exists.
+- **Countries:** one row per country, with its number of projects, total funding, number of documents and the years covered.
+- **Historical country totals:** how much USAID and its predecessor agencies committed to each country, year by year, mostly from 1949 to 1998. These are country totals, not individual projects.
+
+---
+
+## 3. Quick start: using the website
+
+Open **https://yobiebenjamin.github.io/usaid-project-master/**. The first visit takes a few seconds while the search index downloads into your browser. After that, searches are instant.
+
+The site has five tabs:
+
+| Tab | What it does |
+|---|---|
+| **Projects** | Search and filter all projects. Click any row to see its full details and documents. |
+| **Documents & PDFs** | Search USAID documents directly by title, year, country or type. |
+| **Countries** | A table of every country, with project counts, funding and historical totals. Click one to see its projects. |
+| **SQL** | For advanced users: write your own database queries (see [section 13](#13-for-developers-and-data-specialists)). |
+| **About & download** | Methodology, caveats and links to download everything. |
+
+### Searching
+
+- **Type words** in the search box, for example `malaria` or `girls education Afghanistan`. A project matches only if it contains *all* the words you type. The search looks through titles, descriptions, partner names, countries, sectors and project or award numbers.
+- **Filters** narrow the results further:
+  - **Country**: one country or region
+  - **From / to**: a range of years (a project matches if it was active at any point in that range)
+  - **Source**: only projects found in a particular source
+  - **Beneficiary group**: for example "women" or "refugees & displaced"
+  - **Min $**: only projects of at least this amount
+  - **has amount / has documents**: hide projects with no dollar figure or no documents
+- **Sort** by largest amount, oldest, newest, title, or number of documents.
+- The line above the table shows **how many projects match and their combined dollar total.**
+
+### Seeing one project
+
+Click a row. A panel opens showing everything known about that project: every source's dollar figure, dates, partners, sectors, beneficiaries, official numbers, how it was matched, and a list of its documents. Document titles with links open the PDF. **Copy link** gives you a web address that opens straight to that project, which is handy for sharing or for citing in a footnote.
+
+### Downloading what you found
+
+- **Download results (CSV)** saves every project that matches your current search, not just the 50 shown on screen. The file opens in Excel, Google Sheets or Numbers.
+- **All columns** saves the same projects with every field, including full descriptions and each source's dollar figure.
+- Your search is saved in the page's web address, so you can bookmark it or send it to someone.
+
+---
+
+## 4. Common tasks, step by step
+
+### "I want every USAID project in Kenya."
+1. Go to the **Projects** tab.
+2. In **All countries & regions**, choose **Kenya**.
+3. Click **Download results (CSV)**.
+
+### "How much did USAID commit in Haiti after the 2010 earthquake?"
+1. **Projects** tab → country **Haiti**, **From** `2010`, **to** `2015`.
+2. Tick **has amount**.
+3. The total appears above the table. Download the CSV to see the breakdown.
+
+> Read [section 6](#6-how-to-read-the-numbers-important) before quoting totals.
+
+### "How much went to Egypt each year in the 1960s and 1970s?"
+Open the **SQL** tab and run:
+```sql
+SELECT fiscal_year, program, obligations_usd
+FROM historical WHERE iso3 = 'EGY' AND fiscal_year BETWEEN 1960 AND 1979
+ORDER BY fiscal_year;
+```
+Then click **download CSV**. You can also download `usaid_historical_country_totals.csv` from the **About & download** tab and filter it in a spreadsheet.
+
+### "Show me agriculture projects that helped women farmers."
+1. Type `agriculture` in the search box.
+2. Set **Beneficiary group** to **women** (and try **smallholder farmers** too).
+
+### "Which countries received the most?"
+Open the **Countries** tab. It's sorted by funding. Click any country to drill into its projects.
+
+### "I need the original project documents or evaluations."
+1. Open a project and look under **Documents**, or
+2. Use the **Documents & PDFs** tab, search by topic or country, and tick **PDF available**.
+
+### "I have an old project number from a report, like 263-0153."
+Type it into the Projects search box. Both `263-0153` and `2630153` work. Award numbers such as `AID-OAA-A-12-00001` work too.
+
+### "I want to analyze everything in Excel or R or Python."
+See [section 7](#7-downloading-the-whole-database).
+
+---
+
+## 5. What each column means
+
+### Projects table (`usaid_projects`)
+
+| Column | Plain-English meaning |
+|---|---|
+| `project_uid` | This database's own permanent ID for the project. Use it to cite a row. |
+| `project_title` | The project's name, taken from the best available source. |
+| `countries` / `country_iso3` | Country or region names, and their standard three-letter codes (e.g. KEN). Regional programs have a name but no code. |
+| `n_countries` | How many countries or regions the project is linked to. |
+| **`project_amount_usd`** | **The headline dollar figure, safe to add up.** It comes from *one* source, chosen as explained in [section 6](#6-how-to-read-the-numbers-important). |
+| `amount_basis` | Which source and which kind of amount the headline figure is (for example "ForeignAssistance.gov obligations"). "Reference only" means the project has only USAspending or IATI figures, which aren't counted in totals. |
+| `fa_obligations_usd`, `fa_disbursements_usd` | Money committed and money actually paid out, according to ForeignAssistance.gov. |
+| `aiddata31_commitments_usd` | Money committed, according to OECD records compiled by AidData (up to 2000). |
+| `usaspending_obligations_usd`, `usaspending_outlays_usd` | *Reference only.* Contract and grant amounts from USAspending.gov. |
+| `iati_commitments_usd`, `iati_spend_usd` | *Reference only.* Figures USAID reported to the International Aid Transparency Initiative. |
+| `coverage_start` / `coverage_end` | The earliest and latest dates found for the project in any source. |
+| `first_fiscal_year` / `last_fiscal_year` | The first and last U.S. government fiscal years with recorded money. |
+| `activity_start` / `activity_end` | The official start and end dates, where a source gives them. |
+| `dec_doc_years` | The range of years covered by the project's documents. |
+| `beneficiary_groups_extracted` | Groups the project mentions helping (see the warning in section 6). |
+| `beneficiary_counts_extracted` | Numbers of people mentioned, quoted from the text, e.g. "12,000 households". |
+| `implementing_partners` | Organizations that carried out the work or received the money. |
+| `sectors` | The kind of work (health, agriculture, governance…). |
+| `legacy_project_numbers` | USAID's own project numbers, used mainly before 2000 (format `###-####`). |
+| `award_and_activity_numbers` | Contract, grant and activity numbers from all sources. |
+| `sources` | Every source in which this project was found. |
+| `match_method` | How records from different sources were linked together (see [section 13](#13-for-developers-and-data-specialists)). |
+| `n_source_records`, `source_record_ids` | How many raw records were merged into this row, and their IDs in each source. |
+| `n_dec_documents`, `n_pdfs_located`, `dec_document_ids` | How many documents are linked, how many have a PDF, and their IDs. |
+| `description` | The project description, from the best available source. |
+
+### Documents table (`usaid_documents`)
+
+| Column | Meaning |
+|---|---|
+| `doc_id` | The document's ID in USAID's library, e.g. `PN-AAD-291` or `PA00ZVP7`. |
+| `title`, `title_english` | The title, and an English translation if the original wasn't in English. |
+| `year`, `doc_type`, `country` | When it was published, what kind of document it is, and where it's about. |
+| `project_uids` | The project(s) in this database it belongs to. |
+| `abstract` | A summary of the document, where one exists. |
+| `pdf_best_url` | **The link to use to open the PDF.** |
+| `pdf_wayback_url`, `pdf_aiddata_url` | The individual archived copies (Internet Archive, AidData). |
+| `pdf_official_url` | The old USAID address. It no longer works and is kept only for reference. |
+
+### Countries table (`usaid_by_country`)
+
+| Column | Meaning |
+|---|---|
+| `n_projects` | Projects linked to the country. |
+| `amount_usd_single_country_projects` | Total funding of projects that are in **this country only**. |
+| `n_multi_country_projects` | Projects that also cover other countries. Their money isn't included in the total above, because it can't be divided fairly between countries. |
+| `first_year`, `last_year` | The years covered. |
+| `historical_summary_obligations_usd` | The country's total from the historical table (mostly 1949–1998). **Don't add it to the project total**: the two overlap for the years both cover. |
+
+### Historical country totals (`usaid_historical_country_totals`)
+
+| Column | Meaning |
+|---|---|
+| `country`, `iso3` | Country |
+| `fiscal_year` | U.S. fiscal year |
+| `program` | Type of aid as recorded, e.g. "USAID Grants", "USAID Loans", "ESF" (Economic Support Fund), "Title II" (food aid) |
+| `obligations_usd`, `disbursements_usd` | Money committed and paid out that year |
+
+---
+
+## 6. How to read the numbers (important)
+
+### Dollar amounts
+- **Safe to add up.** The headline amount (`project_amount_usd`) uses **one** source per project, and only the sources designed to be summed:
+  1. ForeignAssistance.gov **obligations** (mainly from 2001)
+  2. AidData / OECD **commitments** (up to 2000)
+  3. ForeignAssistance.gov **disbursements**, when there's no obligation figure
+- **USAspending and IATI figures are for reference only.** They're kept in their own columns, but they're never counted in totals. Both repeat money that ForeignAssistance.gov already records, in a form that can't be matched one-to-one.
+- **"Obligated" vs. "disbursed":** *obligated* or *committed* money was legally promised. *Disbursed* or *spent* money was actually paid out. They often differ.
+- **Nominal dollars:** amounts are in the dollars of their own year and are **not adjusted for inflation.** $1 million in 1975 was worth far more than $1 million in 2020.
+- **Missing amounts don't mean zero.** Many older projects are known only from their documents, which carry no dollar figure. For country totals in early years, use the historical table instead.
+- **Totals for a country** in the Countries tab count only projects in that one country. Regional and multi-country programs are counted separately.
+- **Historical totals and project totals overlap** for 1973–1998. Use one or the other for a given year, never both.
+
+### Beneficiaries are text-mined
+No public dataset records who USAID projects helped in a structured way. The beneficiary columns are produced **automatically by scanning project titles, descriptions and document summaries** for phrases such as "smallholder farmers", "refugees" or "12,000 households". So:
+- they show what a project *says* it targeted, not verified results;
+- some mentions will be missed, and a few will be misread;
+- always check the original description or document before relying on a figure.
+
+### Dates
+U.S. government **fiscal years** run from October 1 to September 30. Fiscal year 2010 began on October 1, 2009.
+
+---
+
+## 7. Downloading the whole database
+
+| What | Where | Best for |
+|---|---|---|
+| Spreadsheet files (`.csv.gz`, `.csv`) | [`results/`](results/) folder | Excel, Google Sheets, R, Stata. To unzip a `.gz` file, double-click it on Mac or Windows. |
+| Parquet files (`.parquet`) | [`results/`](results/) folder | Python (pandas), R (arrow), DuckDB. Smaller and faster than CSV. |
+| Everything in one zip, including a ready-to-query DuckDB database file | [Releases](../../releases) | Researchers who want a fixed, dated version to cite |
+| The build report: counts, totals by decade and country, checks | [`results/REPORT.md`](results/REPORT.md) | A quick overview |
+
+**Tip for Excel users:** the full projects and documents files have more than 100,000 rows, and very old versions of Excel can't open them. If that happens, filter on the website first and download just what you need, or open the file in Google Sheets.
+
+---
+
+## 8. Where the data comes from
+
+| Source | What it contributes | Years |
+|---|---|---|
+| **[ForeignAssistance.gov](https://foreignassistance.gov/data)**, the U.S. government's official foreign aid data site (with a [February 2025 public mirror](https://foreignassistance.andrewheiss.com/) as backup) | Activities, dollar amounts, partners, award numbers, and historical country totals | Projects mainly from 2001; country totals from 1949 |
+| **[AidData Core Research Release 3.1](https://www.aiddata.org/data/aiddata-core-research-release-level-1-3-1)** (William & Mary), built from OECD reporting | Older projects with titles, descriptions and committed amounts | 1973–2000 (used up to 2000) |
+| **[USAspending.gov](https://www.usaspending.gov/)** | USAID contracts and grants, with recipients and place of performance | 2008 onward |
+| **USAID's [IATI](https://iatistandard.org/) data**, through [d-portal](http://d-portal.org/) | Activity identifiers, descriptions and budgets | Mostly 2010s |
+| **USAID's DEC library metadata**, from a [2014 public extract](https://github.com/USAID/USAID-DEC) | ~70,000 documents with project numbers and contracts | 1947–1989 |
+| **[AidData's archive of USAID evaluations](https://usaid-archive.aiddata.org/)** | ~5,000 evaluation reports, with PDFs | 2000–2023 |
+| **[Internet Archive Wayback Machine](https://web.archive.org/)** | Archived copies of USAID PDFs | All years |
+
+The underlying records are U.S. government works in the public domain. The AidData datasets are published by AidData for research use. Please credit them as well (see [section 12](#12-how-to-cite)).
+
+---
+
+## 9. What's missing (known gaps)
+
+- **1990s documents.** No public bulk copy survives of the DEC library's catalog for 1990–1999, or of documents after 1999 other than evaluations. Projects from those years are still covered through ForeignAssistance.gov and AidData, but their documents may not be linked. Larger rescue efforts such as [DECfinder](https://decfinder.devme.ai/dec/) and the USAID Knowledge Rescue project hold more documents but don't yet offer bulk downloads.
+- **Project detail before 1973** survives only as documents (with no dollar figures) and as country-by-year totals in the historical table.
+- **After 2024**, there are no new official data releases.
+- **Not every PDF survives.** A document can be listed without a working PDF.
+- **Classified or restricted programs** were never published.
+- The [build report](results/REPORT.md) lists any source that couldn't be fully downloaded in the latest run.
+
+If you know of another public source, please [open an issue](../../issues).
+
+---
+
+## 10. Frequently asked questions
+
+**Is this official?**
+No. It's an independent, open reconstruction from official and academic public data. Every row says which sources it came from, so you can check the original.
+
+**Why do two sources give different amounts for the same project?**
+They measure different things (promised money vs. paid money), at different times, under different rules. We keep each figure in its own column and use only one for the headline.
+
+**Why does a project show "reference only" instead of an amount?**
+It's known only from USAspending or IATI. Those figures are shown, but they aren't added into totals, to avoid counting the same money twice.
+
+**Why can't I find a project I know existed?**
+Try searching for its project or award number, another spelling, or the country alone. Very old projects may only be listed under the title of their main document. Some projects aren't in any surviving source.
+
+**Why does one project row have several countries?**
+Regional programs work across several countries, and sources sometimes record them differently.
+
+**Is my search private?**
+Yes. The search runs entirely inside your own browser. Your searches aren't sent to any server.
+
+**How often is it updated?**
+Whenever the build is re-run. Each run is published as a dated [Release](../../releases), so research can cite a fixed version.
+
+**Can I reuse the data?**
+Yes, freely. Please cite it (below) and the original sources.
+
+**I found a mistake.**
+Please [open an issue](../../issues) with the `project_uid` and what's wrong.
+
+---
+
+## 11. Glossary
+
+| Term | Meaning |
+|---|---|
+| **USAID** | U.S. Agency for International Development, the main U.S. foreign aid agency from 1961 until 2025. Earlier figures come from its predecessor agencies. |
+| **DEC** | Development Experience Clearinghouse, USAID's online library of project documents, taken offline in 2025. |
+| **Obligation / commitment** | Money formally promised to a project. |
+| **Disbursement / outlay / spend** | Money actually paid out. |
+| **Fiscal year (FY)** | The U.S. government's budget year, October 1 to September 30. It's named after the year it ends in. |
+| **ESF** | Economic Support Fund, U.S. economic aid for countries of strategic importance. |
+| **Title II** | U.S. food aid under the Food for Peace law (P.L. 480). |
+| **Implementing partner** | The organization that carried out the work: an NGO, company, university, UN agency or government. |
+| **Award number** | The ID of a contract, grant or cooperative agreement. |
+| **Legacy project number** | USAID's older project numbering, `###-####`. The first three digits usually indicate the country or office. |
+| **ISO3** | Standard three-letter country code (KEN = Kenya). |
+| **OECD CRS** | The Creditor Reporting System, where donor countries report their aid to the OECD. |
+| **IATI** | International Aid Transparency Initiative, an international standard for publishing aid data. |
+| **Parquet / CSV** | File formats for tables. CSV opens in any spreadsheet program; Parquet is compressed and faster for analysis software. |
+| **Nominal dollars** | Dollars as recorded at the time, not adjusted for inflation. |
+
+---
+
+## 12. How to cite
+
+> Benjamin, Y. (2026). *USAID Project Master Database* [Data set and software]. https://github.com/YobieBenjamin/usaid-project-master (Release `data-YYYY-MM-DD-HHMM`).
+
+Please also credit the underlying sources, especially:
+- AidData (2017). *AidDataCore_ResearchRelease_Level1_v3.1*. Williamsburg, VA: AidData at William & Mary.
+- U.S. Department of State / USAID, *ForeignAssistance.gov*; U.S. Department of the Treasury, *USAspending.gov*.
+
+---
+
+## 13. For developers and data specialists
+
+### Rebuild everything with one command
 ```bash
 git clone https://github.com/YobieBenjamin/usaid-project-master
 cd usaid-project-master
-./run.sh                 # full build → output/   (one command, self-validating)
-./run.sh --publish       # full build, then push results/ + a GitHub Release
+./run.sh                 # downloads every source, builds output/, validates (≈ 5–10 GB, 40–120 min)
+./run.sh --publish       # same, then pushes results/ and a GitHub Release (needs the gh CLI for the Release)
+./run.sh --selftest      # offline check of the matching rules, a few seconds
 ```
+You need Python 3.9+. `run.sh` creates its own virtual environment. You can also run the build on GitHub's servers: **Actions → Build USAID project master → Run workflow**. Downloads are cached between runs, interrupted downloads resume, and each run's log is written to the `ci-logs` branch.
 
-Requirements: Python 3.9+ and an internet connection. `run.sh` creates its own virtual environment and installs its dependencies. A full build downloads about 4–8 GB and takes roughly 30–90 minutes, depending on your connection.
-
-## Results
-
-| File | What it is |
-|---|---|
-| `results/usaid_projects.csv.gz` / `.parquet` | **One row per project** (deduplicated) |
-| `results/usaid_by_country.csv` / `.parquet` | Projects, funding, document counts and years for each country |
-| `results/*_search.parquet` | Slimmed-down copies that the search site loads into the browser |
-| `results/usaid_documents.csv.gz` / `.parquet` | One row per DEC document, with the project(s) it belongs to and its PDF links |
-| `results/REPORT.md` | Counts, coverage by decade, how projects were matched, and whether validation passed |
-| `results/hub_identifiers_not_merged.csv` | Shared or umbrella contract numbers that were deliberately **not** used to merge projects |
-| [Releases](../../releases) | The full build as one zip: CSVs, Parquet files and a queryable DuckDB database |
-
-> Results are rebuilt by the **Build USAID project master** workflow (Actions tab). Each build also publishes a dated [Release](../../releases) with the full database.
-
-### `usaid_projects` columns
-`project_uid` (stable ID) · `project_title` · `countries` · `country_iso3` · `n_countries` · **`project_amount_usd`** with its `amount_basis` · each source's own amount: `fa_obligations_usd`, `fa_disbursements_usd`, `usaspending_obligations_usd`, `usaspending_outlays_usd`, `aiddata31_commitments_usd`, `iati_commitments_usd`, `iati_spend_usd` · `coverage_start` / `coverage_end` (the widest date range found across all sources) · `first_fiscal_year` / `last_fiscal_year` · `activity_start` / `activity_end` · `dec_doc_years` · **`beneficiary_groups_extracted`** · **`beneficiary_counts_extracted`** · `implementing_partners` · `sectors` · `legacy_project_numbers` (USAID's 7-character project numbers, e.g. `388-0018`) · `award_and_activity_numbers` · `sources` · `match_method` · `n_source_records` · `source_record_ids` · `n_dec_documents` · `n_pdfs_located` · `dec_document_ids` · `description`
-
-**Amounts:** `project_amount_usd` takes its figure from one source per project, in this order: ForeignAssistance.gov obligations, then USAspending obligations, then AidData/OECD CRS commitments, then IATI commitments, then disbursements. Figures from different sources are never added together, so the same dollars aren't counted twice. Every source's figure is still kept in its own column. All amounts are nominal US dollars.
-
-**Beneficiaries:** no public dataset records USAID beneficiaries in a structured way. These two fields are pulled out of titles, descriptions and DEC abstracts by text matching. They name the beneficiary groups (for example smallholder farmers, women, children, refugees) and counts as written (for example "12,000 households"). Treat them as leads to check, not official statistics.
-
-### `usaid_documents` columns
-`doc_id` (DEC ID, e.g. `PN-AAD-291` or `PA00ZVP7`) · `title` · `title_english` · `year` · `doc_type` · `country` · `legacy_project_numbers` · `contract_grant_numbers` · `project_uids` · `institution` · `language` · `sources` · `pdf_official_url` (the dead pdf.usaid.gov address, kept for reference) · `pdf_archived` · `pdf_wayback_url` · `pdf_aiddata_url` · `pdf_best_url`
-
-## Sources
-
-| Source | Coverage | Used for |
-|---|---|---|
-| [ForeignAssistance.gov](https://foreignassistance.gov/data) complete dataset (last official update 2024-09; [Heiss mirror](https://foreignassistance.andrewheiss.com/) 2025-02-03 snapshot as a fallback) | 3.7M transactions; activity-level detail mostly from the 2000s on | Activities, award numbers, dates, money |
-| [AidData Core Research Release 3.1](https://www.aiddata.org/data/aiddata-core-research-release-level-1-3-1) (USAID = financing agency "AID") | OECD CRS-based project records, 1973–2013; used up to 2000 by default (`--aiddata31-until`) | Pre-2001 projects, titles, descriptions, commitments |
-| [USAspending.gov](https://www.usaspending.gov/download_center/award_data_archive) award data archive | USAID contracts and assistance, FY2008 on | Award amounts, recipients, place of performance |
-| USAID [IATI](https://iatistandard.org/) activities via [d-portal](http://d-portal.org/) (reporting org `US-GOV-1`) | Activities with IATI identifiers | Descriptions, budgets, award matching |
-| [USAID/USAID-DEC](https://github.com/USAID/USAID-DEC) (DEC metadata extract made at the 2014 PDF Liberation Hackathon) | ~70k documents, 1947–1989 | Legacy project numbers, contracts, document metadata |
-| [AidData archive of USAID DEC evaluations](https://usaid-archive.aiddata.org/) (2026) | ~4.5k evaluations, 2000–2023, with PDFs | Recent evaluations, contract numbers, PDFs |
-| Wayback Machine [CDX index](https://web.archive.org/) of `pdf.usaid.gov/pdf_docs/` | Every DEC PDF the Internet Archive saved | Finding PDFs for any DEC document ID |
-
-## How matching and deduplication work
-
-1. **Documents** from different sources are merged on their normalized DEC document ID, so `PN-AAD-291` and `PNAAD291` count as the same document.
-2. **ForeignAssistance.gov transactions** are combined into one row per Activity ID, keeping dates, fiscal years, obligations and disbursements.
-3. **Identifier matching.** Activities and documents that share a legacy project number (`388-0018` = `3880018`) or a normalized award number are joined into one project. A document that names exactly one project number links its contract numbers to that project.
-4. **Guards against wrong merges.** A contract number seen with two or more different project numbers is treated as shared and never used to merge. The same goes for an identifier attached to many unrelated activity titles. A document that cites several projects links to all of them, but doesn't merge them into one.
-5. **Same-name duplicates.** ForeignAssistance.gov activities with no identifier are merged when they have the same name, country and start date.
-6. **Cautious fuzzy matching.** A DEC-only project can be linked to an activity that has no identifier, but only when they share a country, their years overlap within ±3 years, and the title similarity scores at least 92. These links are marked `fuzzy_title_country_years` (turn this off with `--no-fuzzy`).
-7. **Coverage dates** are the earliest and latest dates found in activity start/end dates, fiscal years (October 1 to September 30) and document publication years.
-
-## Validation
-
-Every run starts with an offline self-test on synthetic data that checks the matching rules (`./run.sh --selftest`). After the build, the pipeline checks that:
-- every project ID is unique,
-- every document ID is unique,
-- every ForeignAssistance.gov activity lands in exactly one project, and the activity counts add up,
-- no document points to a project that doesn't exist.
-
-If any of these checks fails, the run exits with an error and `publish.sh` refuses to publish.
-
-## PDFs
-
-The PDF links for every document are in `usaid_documents`. To download the PDFs themselves:
-
-```bash
-./run.sh --download-pdfs linked   # PDFs of documents tied to a project
-./run.sh --download-pdfs all      # every PDF that can be found (large, and slow from the Wayback Machine)
+Options:
 ```
-
-The PDFs are saved in `data/pdfs/<year>/<DOCID>.pdf`. Each one comes from AidData if it has a copy, and from the Wayback Machine otherwise.
-
-## Search site
-
-`index.html` and `site/` make up a static site served by GitHub Pages. It loads [DuckDB-WASM](https://duckdb.org/docs/api/wasm/overview) and queries the Parquet files in `results/` over HTTP, so there's no server to run and nothing to pay for. It offers:
-- keyword search, with filters for country, year range, minimum amount, source, beneficiary group and whether a project has documents
-- a detail view for each project, with every linked document and PDF
-- browsable documents and countries views
-- a SQL console with read access to every table
-- CSV export of any result, and shareable URLs
-
-The DuckDB Parquet extension is served from `site/ext/`, so the site doesn't rely on extensions.duckdb.org (`.github/workflows/vendor-site-assets.yml` refreshes it). To rebuild the JavaScript bundle: `cd site && npm install && npm run build`. To run the end-to-end browser test: `python3 site/test_site.py`.
-
-## Options
-
-```
---fa-file PATH        use a local us_foreign_aid_complete.csv or zip instead of downloading
---skip-fa / --skip-aiddata31 / --skip-usaspending / --skip-iati / --skip-aiddata-dec / --skip-wayback
---aiddata31-until YEAR   use AidData/CRS records up to YEAR (default 2000)
---usaspending-from FY    first USAspending fiscal year (default 2008)
---no-fuzzy            match on identifiers only
---all-agencies        keep non-USAID ForeignAssistance.gov activities too
+--fa-file PATH              use a local ForeignAssistance.gov CSV or zip
+--skip-fa | --skip-aiddata31 | --skip-usaspending | --skip-iati | --skip-aiddata-dec | --skip-wayback
+--aiddata31-until YEAR      AidData/CRS records up to this year (default 2000)
+--usaspending-from FY       first USAspending fiscal year (default 2008)
+--no-fuzzy                  match on identifiers only
+--all-agencies              keep non-USAID ForeignAssistance.gov activities too
 --download-pdfs none|linked|all   --max-pdfs N   --workers N
 ```
+Set `USAID_DATA_DIR` and `USAID_OUTPUT_DIR` to put downloads and outputs somewhere else, such as an external drive.
 
-## Known gaps
+### How records are matched and deduplicated
+1. **Documents** are merged across sources on their normalized DEC ID, so `PN-AAD-291` and `PNAAD291` count as the same document.
+2. Each source is **combined into one record per activity or award** (ForeignAssistance.gov Activity ID, USAspending award key, AidData donor project ID or title + recipient, IATI identifier).
+3. **ForeignAssistance.gov summary rows**, meaning activities with no identifier spread over 15 or more countries (e.g. "USAID Grants 1949–1998"), are moved into `usaid_historical_country_totals`, one row per country, year and program.
+4. **Shared identifiers join records into one project.** That means a legacy project number (`388-0018` = `3880018`) or a normalized award number shared across any of the sources. IATI's `US-GOV-1-` prefix is removed before matching. A DEC document that names exactly one project number also links its contract numbers to that project.
+5. **Guards against wrong merges:**
+   - An identifier attached to more than 25 differently-titled activities is treated as an umbrella number and never used to merge (these are listed in `hub_identifiers_not_merged.csv`).
+   - A contract seen with more than one project number is never used to merge either.
+   - A document that cites several projects links to each of them, but doesn't merge them.
+   - USAspending task orders join their parent award only when that award is itself a matched, non-umbrella project.
+6. **Duplicates within one source** that have no identifier are merged when they share a name, country and start date.
+7. **Cautious fuzzy matching.** A project known only from documents can be linked to an activity that has no identifier, but only when they have the same country code, years within ±3 of each other, and a title similarity score of at least 92. These are marked `fuzzy_title_country_years`; turn them off with `--no-fuzzy`.
+8. **Beneficiaries** are found by matching phrases against the titles, descriptions and abstracts. The patterns are listed in `BENEFICIARY_GROUPS` in `usaid_pipeline.py`.
 
-- **1990–1999, and DEC documents other than evaluations after 1999:** no bulk metadata source survives. Those years depend on ForeignAssistance.gov and the Wayback PDF index. [DECfinder](https://decfinder.devme.ai/dec/) (I4DI, ~110k documents) and the USAID Knowledge Rescue effort hold more of the DEC, but neither offers a bulk export yet.
-- ForeignAssistance.gov has little activity-level detail before the 2000s, and its data stops at its last update.
-- "Project" means a distinct USAID project number, award, or ForeignAssistance.gov activity. Before 1990 that's the 7-character project number; from the 2000s on it's mostly the award or activity.
+### Validation (every run)
+- An offline self-test on synthetic data checks every matching rule, the amount rule and the separation of historical summary rows.
+- After the build, the pipeline checks that:
+  - each `project_uid` is unique, and so is each `doc_id`;
+  - every source record lands in exactly one project, and the counts add up;
+  - no document points to a project that doesn't exist;
+  - the dollar totals add up.
+- If any check fails, the run exits with an error and nothing is published.
 
-## Repository layout
+### Querying with SQL
+The website's **SQL** tab runs [DuckDB](https://duckdb.org/) in your browser. It has these tables:
 
+| Table | What it holds |
+|---|---|
+| `projects` | The search index |
+| `projects_full` | Every project column |
+| `documents` | The document search index |
+| `documents_full` | Every document column, including abstracts and all PDF links |
+| `countries` | The country summary |
+| `historical` | Historical country totals by year |
+
+Examples:
+```sql
+-- Funding by decade (headline amounts only)
+SELECT first_fiscal_year // 10 * 10 AS decade, count(*) AS projects,
+       round(sum(project_amount_usd) / 1e9, 2) AS billions_usd
+FROM projects GROUP BY 1 ORDER BY 1;
+
+-- Every project mentioning malaria, largest first
+SELECT project_title, countries, project_amount_usd, first_fiscal_year
+FROM projects WHERE _q LIKE '%malaria%' ORDER BY project_amount_usd DESC;
+
+-- Projects in a country, by ISO3 code
+SELECT * FROM projects_full WHERE list_contains(string_split(country_iso3, '|'), 'ETH');
+
+-- Historical totals for one country by decade
+SELECT fiscal_year // 10 * 10 AS decade, round(sum(obligations_usd) / 1e9, 2) AS billions
+FROM historical WHERE iso3 = 'IND' GROUP BY 1 ORDER BY 1;
 ```
-run.sh               one-command entry point (venv + deps + pipeline)
-usaid_pipeline.py    all stages: download → normalize → match → dedupe → validate → export → PDFs
-publish.sh           pushes results/ and creates a GitHub Release (needs the gh CLI for the Release)
-.github/workflows/   optional manual workflow to run the build on a GitHub runner
-results/             published outputs
+The same queries work on your own computer with DuckDB, after replacing the table names:
+```sql
+SELECT * FROM 'results/usaid_projects.parquet' LIMIT 10;
 ```
+In Python:
+```python
+import pandas as pd
+projects = pd.read_parquet("https://yobiebenjamin.github.io/usaid-project-master/results/usaid_projects.parquet")
+```
+
+### Repository layout
+```
+run.sh                      one-command entry point (venv + dependencies + pipeline)
+usaid_pipeline.py           every stage: download → normalize → match → dedupe → validate → export → PDFs
+publish.sh                  pushes results/ and creates a GitHub Release
+index.html, site/           the search website (static; DuckDB-WASM; site/ext holds the vendored extensions)
+site/src/app.js             website source (bundled to site/app.js with `cd site && npm install && npm run build`)
+site/test_site.py           end-to-end browser test of the website
+.github/workflows/          build (full pipeline on GitHub) and vendor-site-assets workflows
+results/                    published data
+```
+
+### License
+The code is under the MIT License (see [LICENSE](LICENSE)). The data comes from U.S. government works (public domain) and the cited research datasets.

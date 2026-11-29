@@ -8,14 +8,15 @@ grep -q "^PASSED" "$OUT/REPORT.md" || { echo "Validation did not pass; not publi
 
 TAG="data-$(date -u +%Y-%m-%d-%H%M)"
 mkdir -p results && rm -f results/*
-cp "$OUT"/REPORT.md "$OUT"/stats.json "$OUT"/hub_identifiers_not_merged.csv "$OUT"/usaid_by_country.csv results/
+cp "$OUT"/REPORT.md "$OUT"/stats.json "$OUT"/hub_identifiers_not_merged.csv "$OUT"/usaid_by_country.csv \
+   "$OUT"/usaid_historical_country_totals.csv results/
 cp "$OUT"/*.parquet results/ 2>/dev/null || true
 gzip -9 -c "$OUT/usaid_projects.csv"  > results/usaid_projects.csv.gz
 gzip -9 -c "$OUT/usaid_documents.csv" > results/usaid_documents.csv.gz
 find results -type f -size +95M -print -delete | sed 's/^/over 100 MB, Release only: /'
 
 ZIP="usaid_project_master_${TAG}.zip"
-(cd "$OUT" && zip -q -9 "$OLDPWD/$ZIP" usaid_projects.csv usaid_documents.csv usaid_by_country.csv \
+(cd "$OUT" && zip -q -9 "$OLDPWD/$ZIP" usaid_projects.csv usaid_documents.csv usaid_by_country.csv usaid_historical_country_totals.csv \
    *.parquet usaid.duckdb REPORT.md stats.json hub_identifiers_not_merged.csv)
 
 git config user.name >/dev/null || git config user.name "github-actions[bot]"
