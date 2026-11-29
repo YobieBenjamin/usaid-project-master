@@ -1610,6 +1610,19 @@ def main():
         for t in ("usaid_projects", "usaid_documents", "usaid_by_country"):
             con.execute(f"CREATE OR REPLACE TABLE db.{t} AS SELECT * FROM read_csv('{OUT / (t + '.csv')}', header=true, sample_size=-1)")
             con.execute(f"COPY db.{t} TO '{OUT / (t + '.parquet')}' (FORMAT parquet, COMPRESSION zstd)")
+        # Slim tables the public search site loads into the browser (full rows are fetched on demand)
+        con.execute(f"""COPY (SELECT project_uid, project_title, countries, country_iso3, first_fiscal_year,
+              last_fiscal_year, coverage_start, coverage_end, project_amount_usd, amount_basis, sources,
+              n_dec_documents, n_pdfs_located, beneficiary_groups_extracted,
+              left(implementing_partners, 300) AS implementing_partners, left(sectors, 200) AS sectors,
+              legacy_project_numbers, left(award_and_activity_numbers, 300) AS award_and_activity_numbers,
+              left(description, 400) AS description
+            FROM db.usaid_projects) TO '{OUT / 'usaid_projects_search.parquet'}'
+            (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 100000)""")
+        con.execute(f"""COPY (SELECT doc_id, title, year, doc_type, country, country_iso3, project_uids,
+              institution, legacy_project_numbers, contract_grant_numbers, pdf_best_url
+            FROM db.usaid_documents) TO '{OUT / 'usaid_documents_search.parquet'}'
+            (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 100000)""")
         con.close()
     except Exception as e:  # noqa: BLE001
         log(f"duckdb/parquet export skipped: {e}")

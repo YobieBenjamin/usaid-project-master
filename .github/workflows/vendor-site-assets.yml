@@ -1,0 +1,29 @@
+# Copies the official, signed DuckDB-WASM parquet extension into site/ext so the public
+# explorer does not depend on extensions.duckdb.org at runtime.
+name: Vendor site assets
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download extensions
+        run: |
+          set -e
+          V=v1.4.3   # DuckDB core version inside @duckdb/duckdb-wasm 1.32.0
+          for plat in wasm_eh wasm_mvp; do
+            for ext in parquet json; do
+              mkdir -p site/ext/$V/$plat
+              curl -fsSL -o site/ext/$V/$plat/$ext.duckdb_extension.wasm \
+                https://extensions.duckdb.org/$V/$plat/$ext.duckdb_extension.wasm
+            done
+          done
+          ls -laR site/ext
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/ext
+          git commit -m "Vendor DuckDB-WASM extensions for the explorer" || exit 0
+          git pull --rebase origin main && git push origin HEAD:main

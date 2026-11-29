@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USAID Project Explorer — every USAID project, 1947–2025</title>
+<meta name="description" content="Free, open, searchable database of USAID projects since 1947: countries, project names, dollar amounts, partners, beneficiaries, and archived documents. Download any result as CSV.">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>USAID Project Explorer</h1>
+    <p class="lede">An open, searchable record of United States Agency for International Development projects from 1947 to 2025, rebuilt from every public source that survived the agency’s 2025 shutdown.</p>
+    <div id="stats" class="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="app" class="wrap loading">
+  <p id="status" class="status">Starting…</p>
+
+  <nav role="tablist" aria-label="Views">
+    <button role="tab" data-tab="projects" aria-selected="true">Projects</button>
+    <button role="tab" data-tab="documents">Documents &amp; PDFs</button>
+    <button role="tab" data-tab="countries">Countries</button>
+    <button role="tab" data-tab="sql">SQL</button>
+    <button role="tab" data-tab="about">About &amp; download</button>
+  </nav>
+
+  <section data-tab="projects">
+    <div class="filters">
+      <input class="grow" type="search" data-f="p.q" placeholder="Search titles, descriptions, partners, award numbers… (e.g. maternal health Kenya)" aria-label="Search projects">
+      <select data-f="p.country" id="p-country" aria-label="Country"></select>
+      <label class="yr">From <input type="number" data-f="p.y0" min="1946" max="2030" placeholder="1946"></label>
+      <label class="yr">to <input type="number" data-f="p.y1" min="1946" max="2030" placeholder="2025"></label>
+      <select data-f="p.source" id="p-source" aria-label="Source"></select>
+      <select data-f="p.benef" id="p-benef" aria-label="Beneficiary group"></select>
+      <label class="amt">Min $ <input type="number" data-f="p.min" min="0" step="1000" placeholder="0"></label>
+      <label class="chk"><input type="checkbox" data-f="p.money"> has amount</label>
+      <label class="chk"><input type="checkbox" data-f="p.docs"> has documents</label>
+      <select data-f="p.sort" data-default="amount" aria-label="Sort">
+        <option value="amount">Largest first</option><option value="year">Oldest first</option>
+        <option value="recent">Newest first</option><option value="title">Title A–Z</option>
+        <option value="docs">Most documents</option>
+      </select>
+      <button id="p-reset" class="link">Reset</button>
+    </div>
+    <div class="bar"><span id="p-summary" class="summary"></span>
+      <span><button id="p-csv">Download results (CSV)</button> <button id="p-csv-full" title="All columns, including descriptions and per-source amounts">All columns</button></span></div>
+    <div id="p-results" class="results"></div>
+    <div id="p-pager" class="pager"></div>
+  </section>
+
+  <section data-tab="documents" hidden>
+    <div class="filters">
+      <input class="grow" type="search" data-f="d.q" placeholder="Search document titles, IDs, institutions, contract numbers…" aria-label="Search documents">
+      <select data-f="d.country" id="d-country" aria-label="Country"></select>
+      <label class="yr">From <input type="number" data-f="d.y0" min="1946" max="2030" placeholder="1946"></label>
+      <label class="yr">to <input type="number" data-f="d.y1" min="1946" max="2030" placeholder="2025"></label>
+      <select data-f="d.type" id="d-type" aria-label="Document type"></select>
+      <label class="chk"><input type="checkbox" data-f="d.pdf"> PDF available</label>
+    </div>
+    <div class="bar"><span id="d-summary" class="summary"></span><button id="d-csv">Download results (CSV)</button></div>
+    <div id="d-results" class="results"></div>
+    <div id="d-pager" class="pager"></div>
+  </section>
+
+  <section data-tab="countries" hidden>
+    <p class="muted">Click a country to see its projects. Funding totals count only projects in a single country; multi-country and regional projects are counted separately so no dollar is assigned twice.</p>
+    <div id="c-results" class="results"></div>
+  </section>
+
+  <section data-tab="sql" hidden>
+    <p class="muted">Run any read-only SQL (DuckDB dialect) against the data in your browser. Tables:
+      <code>projects</code> (search index), <code>projects_full</code> (every column), <code>documents</code>,
+      <code>documents_full</code> (with abstracts and all PDF links), <code>countries</code>. Ctrl/⌘+Enter runs the query.</p>
+    <p class="examples">Examples:
+      <a href="#" class="example" data-sql="SELECT first_fiscal_year // 10 * 10 AS decade, count(*) AS projects, round(sum(project_amount_usd)/1e9, 2) AS billions_usd FROM projects GROUP BY 1 ORDER BY 1">funding by decade</a> ·
+      <a href="#" class="example" data-sql="SELECT project_title, countries, project_amount_usd, first_fiscal_year, last_fiscal_year FROM projects WHERE _q LIKE '%malaria%' ORDER BY project_amount_usd DESC LIMIT 100">largest malaria projects</a> ·
+      <a href="#" class="example" data-sql="SELECT unnest(string_split(beneficiary_groups_extracted, '|')) AS group_name, count(*) AS projects FROM projects GROUP BY 1 ORDER BY 2 DESC">beneficiary groups</a> ·
+      <a href="#" class="example" data-sql="SELECT doc_type, count(*) AS docs, count(*) FILTER (WHERE pdf_best_url <> '') AS with_pdf FROM documents GROUP BY 1 ORDER BY 2 DESC">documents by type</a> ·
+      <a href="#" class="example" data-sql="SELECT country, n_projects, amount_usd_single_country_projects FROM countries ORDER BY 3 DESC LIMIT 25">top 25 countries</a>
+    </p>
+    <textarea id="sql" rows="6" spellcheck="false" aria-label="SQL query">SELECT project_title, countries, project_amount_usd, amount_basis
+FROM projects
+WHERE country_iso3 LIKE '%KEN%'
+ORDER BY project_amount_usd DESC
+LIMIT 50</textarea>
+    <button id="sql-run">Run query</button>
+    <div id="sql-out" class="results"></div>
+  </section>
+
+  <section data-tab="about" hidden class="prose">
+    <h2>What this is</h2>
+    <p>USAID never published one complete list of its projects, and its document archive (the Development Experience Clearinghouse, “DEC”) went offline in early 2025. This site rebuilds the closest thing to that list by merging every public source that survived, removing duplicates, and recording where each fact came from.</p>
+    <h2>Sources</h2>
+    <ul>
+      <li><b>ForeignAssistance.gov</b> complete dataset — activities, award numbers, obligations and disbursements (activity detail mainly from the 2000s on).</li>
+      <li><b>AidData Core Research Release 3.1</b> — OECD CRS-based USAID project records 1973–2000.</li>
+      <li><b>USAspending.gov</b> — USAID contracts and grants from FY2008, with recipients and place of performance.</li>
+      <li><b>USAID IATI</b> activity files (via d-portal).</li>
+      <li><b>DEC metadata</b> 1947–1989 (GitHub USAID/USAID-DEC extract) and AidData’s archive of DEC evaluations 2000–2023.</li>
+      <li><b>Wayback Machine</b> index of archived DEC PDFs.</li>
+    </ul>
+    <h2>Read before using the numbers</h2>
+    <ul>
+      <li><b>Amount</b> is one source per project, in this order: ForeignAssistance.gov obligations → USAspending obligations → AidData/CRS commitments → IATI → disbursements. Sources are never added together, so the same dollars are not counted twice. Every source’s figure is kept in its own column (“All columns” download). All amounts are nominal US dollars.</li>
+      <li><b>Beneficiary</b> fields are text-mined from titles, descriptions and document abstracts. Treat them as leads to check, not official statistics.</li>
+      <li><b>Gaps:</b> DEC document metadata for the 1990s, and non-evaluation documents after 1999, has no surviving bulk source.</li>
+    </ul>
+    <h2>Download everything</h2>
+    <ul>
+      <li><a class="dl" data-file="usaid_projects.parquet">usaid_projects.parquet</a> · <a class="dl" data-file="usaid_projects.csv.gz">usaid_projects.csv.gz</a></li>
+      <li><a class="dl" data-file="usaid_documents.parquet">usaid_documents.parquet</a> · <a class="dl" data-file="usaid_documents.csv.gz">usaid_documents.csv.gz</a></li>
+      <li><a class="dl" data-file="usaid_by_country.csv">usaid_by_country.csv</a> · <a class="dl" data-file="REPORT.md">build report</a></li>
+      <li>Every build, including a ready-to-query DuckDB database file: <a href="https://github.com/YobieBenjamin/usaid-project-master/releases">GitHub Releases</a></li>
+    </ul>
+    <h2>Reproduce it</h2>
+    <p>Everything here is produced by one open-source command: <code>./run.sh</code> — <a href="https://github.com/YobieBenjamin/usaid-project-master">github.com/YobieBenjamin/usaid-project-master</a>. Code under the MIT license; the underlying records are U.S. Government works.</p>
+    <h2>Cite</h2>
+    <p class="cite">Benjamin, Y. (2026). <i>USAID Project Master Database</i> [Data set]. https://github.com/YobieBenjamin/usaid-project-master. Built <span id="built"></span>.</p>
+  </section>
+</main>
+
+<dialog id="detail" aria-label="Project details">
+  <button id="detail-close" class="close" aria-label="Close">×</button>
+  <div id="detail-body"></div>
+</dialog>
+
+<footer class="wrap muted small">Open data · runs entirely in your browser with <a href="https://duckdb.org/docs/api/wasm/overview">DuckDB-WASM</a> · <a href="https://github.com/YobieBenjamin/usaid-project-master">source &amp; methodology</a></footer>
+<script src="site/app.js"></script>
+</body>
+</html>
