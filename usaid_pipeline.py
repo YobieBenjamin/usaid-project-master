@@ -652,9 +652,12 @@ def stage_usaspending(s, fy_from: int):
         log(f"usaspending: WARNING could not resolve agency ({e}); skipping")
         return None
     this_fy = dt.date.today().year + (1 if dt.date.today().month >= 10 else 0)
-    ok, missing = 0, []
+    ok, missing, streak = 0, [], 0
     for fy in range(fy_from, this_fy + 1):
         for typ in ("contracts", "assistance"):
+            if streak >= 3:  # server refusing: stop for this run, resume next time
+                missing.append(f"FY{fy} {typ}")
+                continue
             try:
                 r = s.post(f"{USAS_API}/bulk_download/list_monthly_files/",
                            json={"agency": agency_id, "fiscal_year": fy, "type": typ}, timeout=60)
@@ -667,11 +670,15 @@ def stage_usaspending(s, fy_from: int):
                 continue
             f = sorted(files, key=lambda x: x.get("updated_date", ""))[-1]
             z = d / f["file_name"]
-            if download(f["url"], z, s, min_bytes=1000, timeout=900, attempts=8):
+            if download(f["url"], z, s, min_bytes=1000, timeout=900, attempts=4):
                 ok += 1
+                streak = 0
                 log(f"usaspending: FY{fy} {typ} {z.stat().st_size / 1e6:,.0f} MB")
             else:
                 missing.append(f"FY{fy} {typ}")
+                streak += 1
+                if streak == 3:
+                    log("usaspending: 3 files in a row failed; skipping the rest this run (re-run resumes)")
             time.sleep(5)  # be gentle with files.usaspending.gov
     (d / "MISSING.txt").write_text("\n".join(missing))
     if ok and not missing:
