@@ -26,7 +26,8 @@ with sync_playwright() as p:
     pg = b.new_page(viewport={"width": 1300, "height": 900}, accept_downloads=True)
     pg.on("pageerror", lambda e: errors.append(str(e)))
     pg.on("console", lambda m: m.type == "error" and errors.append(m.text))
-    pg.route("https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.32.0/dist/*", cdn)
+    outside = []
+    pg.on("request", lambda r: not r.url.startswith(("http://127.0.0.1", "blob:", "data:")) and outside.append(r.url))
     data_reqs = []
     pg.on("request", lambda r: "/results/" in r.url and data_reqs.append(r.url))
     pg.goto(URL)
@@ -115,6 +116,9 @@ with sync_playwright() as p:
     check("shareable URL restores search", pg.input_value('[data-f="p.q"]') == "family planning")
     b.close()
 
+check(f"no requests leave the site ({len(outside)})", not outside)
+for u in outside[:5]:
+    print("  outside:", u[:120])
 real_errors = [e for e in errors if "favicon" not in e]
 check("no console/page errors", not real_errors)
 for e in real_errors[:10]:

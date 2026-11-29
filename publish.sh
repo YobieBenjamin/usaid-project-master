@@ -14,6 +14,8 @@ cp "$OUT"/*.parquet results/ 2>/dev/null || true
 gzip -9 -c "$OUT/usaid_projects.csv"  > results/usaid_projects.csv.gz
 gzip -9 -c "$OUT/usaid_documents.csv" > results/usaid_documents.csv.gz
 find results -type f -size +95M -print -delete | sed 's/^/over 100 MB, Release only: /'
+# Integrity: anyone can verify the files with `sha256sum -c SHA256SUMS` (Mac: `shasum -a 256 -c SHA256SUMS`)
+(cd results && rm -f SHA256SUMS && sha256sum -- * > SHA256SUMS)
 
 ZIP="usaid_project_master_${TAG}.zip"
 (cd "$OUT" && zip -q -9 "$OLDPWD/$ZIP" usaid_projects.csv usaid_documents.csv usaid_by_country.csv usaid_historical_country_totals.csv \

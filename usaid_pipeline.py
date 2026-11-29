@@ -665,7 +665,9 @@ def stage_usaspending(s, fy_from: int):
                 r.raise_for_status()
                 files = [f for f in r.json().get("monthly_files", []) if "_Full_" in f.get("file_name", "")]
             except Exception as e:  # noqa: BLE001
-                log(f"usaspending: FY{fy} {typ}: list failed ({e})")
+                log(f"usaspending: FY{fy} {typ}: list failed ({e})"[:200])
+                missing.append(f"FY{fy} {typ}")
+                streak += 1
                 continue
             if not files:
                 continue

@@ -249,6 +249,8 @@ U.S. government **fiscal years** run from October 1 to September 30. Fiscal year
 | Everything in one zip, including a ready-to-query DuckDB database file | [Releases](../../releases) | Researchers who want a fixed, dated version to cite |
 | The build report: counts, totals by decade and country, checks | [`results/REPORT.md`](results/REPORT.md) | A quick overview |
 
+**Check that a file hasn't been altered:** every data file in `results/` is listed with its SHA-256 fingerprint in [`results/SHA256SUMS`](results/SHA256SUMS). After downloading, open a terminal in the folder and run `shasum -a 256 -c SHA256SUMS` (Mac) or `sha256sum -c SHA256SUMS` (Linux). Every line should say `OK`.
+
 **Tip for Excel users:** the full projects and documents files have more than 100,000 rows, and very old versions of Excel can't open them. If that happens, filter on the website first and download just what you need, or open the file in Google Sheets.
 
 ---
@@ -274,6 +276,7 @@ The underlying records are U.S. government works in the public domain. The AidDa
 - **1990s documents.** No public bulk copy survives of the DEC library's catalog for 1990–1999, or of documents after 1999 other than evaluations. Projects from those years are still covered through ForeignAssistance.gov and AidData, but their documents may not be linked. Larger rescue efforts such as [DECfinder](https://decfinder.devme.ai/dec/) and the USAID Knowledge Rescue project hold more documents but don't yet offer bulk downloads.
 - **Project detail before 1973** survives only as documents (with no dollar figures) and as country-by-year totals in the historical table.
 - **After 2024**, there are no new official data releases.
+- **USAspending.gov** award files are included for fiscal years 2008–2012 and part of later years; its download service refused automated requests for most later years. These figures are for reference only and are never counted in the headline totals, so the totals are not affected. Running `./run.sh` again (from any computer) retries the missing years.
 - **Not every PDF survives.** A document can be listed without a working PDF.
 - **Classified or restricted programs** were never published.
 - The [build report](results/REPORT.md) lists any source that couldn't be fully downloaded in the latest run.
@@ -298,6 +301,9 @@ Try searching for its project or award number, another spelling, or the country 
 
 **Why does one project row have several countries?**
 Regional programs work across several countries, and sources sometimes record them differently.
+
+**Can someone tamper with or delete this archive?**
+Only the owner can change this repository. The public can read, download and copy it, but can't change it. The main branch and the release tags are protected so they can't be rewritten or deleted. The website runs entirely from files in this repository, with no outside servers. Independent copies are kept in [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/YobieBenjamin/usaid-project-master) and the [Internet Archive](https://web.archive.org/web/*/yobiebenjamin.github.io/usaid-project-master*), so the archive survives even if this site doesn't.
 
 **Is my search private?**
 Yes. The search runs entirely inside your own browser. Your searches aren't sent to any server.
@@ -355,7 +361,7 @@ cd usaid-project-master
 ./run.sh --publish       # same, then pushes results/ and a GitHub Release (needs the gh CLI for the Release)
 ./run.sh --selftest      # offline check of the matching rules, a few seconds
 ```
-You need Python 3.9+. `run.sh` creates its own virtual environment. You can also run the build on GitHub's servers: **Actions → Build USAID project master → Run workflow**. Downloads are cached between runs, interrupted downloads resume, and each run's log is written to the `ci-logs` branch.
+You need Python 3.9+. Pinned releases are tagged (e.g. `v1.0`); check one out with `git checkout v1.0` to reproduce a specific version. `run.sh` creates its own virtual environment. You can also run the build on GitHub's servers: **Actions → Build USAID project master → Run workflow**. Downloads are cached between runs, interrupted downloads resume, and each run's log is written to the `ci-logs` branch.
 
 Options:
 ```
@@ -437,7 +443,7 @@ projects = pd.read_parquet("https://yobiebenjamin.github.io/usaid-project-master
 run.sh                      one-command entry point (venv + dependencies + pipeline)
 usaid_pipeline.py           every stage: download → normalize → match → dedupe → validate → export → PDFs
 publish.sh                  pushes results/ and creates a GitHub Release
-index.html, site/           the search website (static; DuckDB-WASM; site/ext holds the vendored extensions)
+index.html, site/           the search website (static; DuckDB-WASM served from site/duckdb and site/ext, no third-party servers)
 site/src/app.js             website source (rebuild with `site/build.sh`, which also cache-busts index.html)
 site/test_site.py           end-to-end browser test of the website
 .github/workflows/          build (full pipeline on GitHub) and vendor-site-assets workflows

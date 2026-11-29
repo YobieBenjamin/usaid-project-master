@@ -2,7 +2,9 @@
 import * as duckdb from "@duckdb/duckdb-wasm";
 
 const DUCKDB_VERSION = "1.32.0";
-const CDN = `https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@${DUCKDB_VERSION}/dist/`;
+// The engine is served from this site (site/duckdb), not a third-party CDN, so nothing outside
+// this repository can change what runs in visitors' browsers.
+const CDN = new URL("site/duckdb/", location.href).href;
 const params = new URLSearchParams(location.search);
 const DATA = new URL(params.get("data") || "./results/", location.href).href;
 const PAGE = 50;
