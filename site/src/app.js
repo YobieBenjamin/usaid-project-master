@@ -197,12 +197,17 @@ async function runProjects() {
   writeHash();
   const { where, args } = projectWhere();
   const order = ORDERS[state.p.sort] || ORDERS.amount;
-  const [tot] = await q(`SELECT count(*) n, sum(project_amount_usd) amt FROM projects ${where}`, args);
+  const [tot] = await q(`SELECT count(*) n, sum(project_amount_usd) amt,
+      count(*) FILTER (WHERE countries LIKE '%|%') multi,
+      sum(project_amount_usd) FILTER (WHERE countries NOT LIKE '%|%') single_amt FROM projects ${where}`, args);
   const rows = await q(`SELECT project_uid, project_title, countries, first_fiscal_year, last_fiscal_year, coverage_start,
       coverage_end, project_amount_usd, amount_basis, sources, n_dec_documents, n_pdfs_located, implementing_partners,
       beneficiary_groups_extracted FROM projects ${where} ORDER BY ${order} LIMIT ${PAGE} OFFSET ${state.ppage * PAGE}`, args);
   const n = num(tot.n);
-  $("#p-summary").textContent = `${n.toLocaleString()} projects · ${usd(tot.amt)} total`;
+  const multi = num(tot.multi);
+  $("#p-summary").innerHTML = `${n.toLocaleString()} projects · ${usd(tot.amt)} total` +
+    (state.p.country && multi ? ` <span class="muted small" title="Projects that span several countries are counted at their full value">` +
+      `(${usd(tot.single_amt)} in single-country projects; ${multi.toLocaleString()} multi-country projects counted at full value)</span>` : "");
   $("#p-results").innerHTML = rows.length ? `
     <table><thead><tr><th>Project</th><th>Country</th><th>Years</th><th class="r">Amount</th><th class="r">Docs</th></tr></thead>
     <tbody>${rows.map((r) => `
