@@ -2,3 +2,4 @@ duckdb>=1.1
 rapidfuzz>=3.0
 requests>=2.31
 openpyxl>=3.1
+country_converter>=1.2

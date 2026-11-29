@@ -15,7 +15,7 @@ if [[ ! -x .venv/bin/python ]]; then
   if command -v uv >/dev/null 2>&1; then uv venv -q .venv
   else python3 -m venv .venv; fi
 fi
-if ! .venv/bin/python -c "import duckdb, rapidfuzz, requests, openpyxl" 2>/dev/null; then
+if ! .venv/bin/python -c "import duckdb, rapidfuzz, requests, openpyxl, country_converter" 2>/dev/null; then
   if command -v uv >/dev/null 2>&1; then uv pip install -q --python .venv/bin/python -r requirements.txt
   else .venv/bin/python -m pip install -q --upgrade pip && .venv/bin/python -m pip install -q -r requirements.txt; fi
 fi

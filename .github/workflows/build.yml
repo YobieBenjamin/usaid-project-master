@@ -1,29 +1,67 @@
-# Optional: run the full pipeline on a GitHub-hosted runner and publish a Release.
-# Manual only (Actions tab -> "Build USAID project master" -> Run workflow).
+# Full build of the USAID project master database on a GitHub-hosted runner.
+# Start: Actions tab -> "Build USAID project master" -> Run workflow (or the API).
 name: Build USAID project master
 on:
   workflow_dispatch:
     inputs:
-      download_pdfs:
-        description: "none | linked | all"
-        default: "none"
+      args:
+        description: "Extra pipeline flags, e.g. --skip-wayback or --download-pdfs linked"
+        default: ""
+      publish:
+        description: "Publish results/ and a Release if validation passes"
+        type: boolean
+        default: true
 permissions:
   contents: write
+concurrency: { group: build, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
+    env:
+      USAID_DATA_DIR: /mnt/usaid-data
+      USAID_OUTPUT_DIR: ${{ github.workspace }}/output
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Free disk space
-        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc || true
-      - name: Build (self-validating)
-        run: ./run.sh --download-pdfs "${{ inputs.download_pdfs }}"
-      - name: Publish
-        env: { GH_TOKEN: "${{ github.token }}" }
+      - name: Prepare data disk
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
-          ./publish.sh
+          sudo mkdir -p /mnt/usaid-data && sudo chown -R "$USER" /mnt/usaid-data
+          df -h / /mnt
+      - name: Restore downloaded sources
+        uses: actions/cache/restore@v4
+        with:
+          path: /mnt/usaid-data/raw
+          key: usaid-raw-v1-${{ github.run_id }}
+          restore-keys: usaid-raw-v1-
+      - name: Build (self-validating)
+        run: |
+          set -o pipefail
+          ./run.sh ${{ inputs.args }} 2>&1 | tee build.log
+      - name: Save downloaded sources
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: /mnt/usaid-data/raw
+          key: usaid-raw-v1-${{ github.run_id }}
+      - name: Push run log to ci-logs branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/logs && cp build.log /tmp/logs/build.log 2>/dev/null || echo "no log" > /tmp/logs/build.log
+          cp output/REPORT.md /tmp/logs/ 2>/dev/null || true
+          echo "run ${{ github.run_id }} ${{ job.status }} $(date -u)" > /tmp/logs/RUN.txt
+          git fetch origin ci-logs || true
+          git switch --orphan ci-logs-tmp
+          git rm -rq --cached . || true
+          cp /tmp/logs/* .
+          git add build.log RUN.txt REPORT.md 2>/dev/null || git add build.log RUN.txt
+          git commit -qm "log for run ${{ github.run_id }}"
+          git push -f origin ci-logs-tmp:ci-logs
+          git switch -f ${{ github.ref_name }}
+      - name: Publish
+        if: success() && inputs.publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: ./publish.sh
