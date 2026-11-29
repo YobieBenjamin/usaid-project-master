@@ -20,6 +20,13 @@ const usd = (v) => {
   return "$" + Math.round(v);
 };
 const split = (s) => String(s || "").split("|").filter(Boolean);
+// DATE columns arrive from Arrow as epoch milliseconds (or Date objects); show them as YYYY-MM-DD.
+const day = (v) => {
+  if (v === null || v === undefined || v === "") return "";
+  if (v instanceof Date) return v.toISOString().slice(0, 10);
+  if (typeof v === "number" || typeof v === "bigint") return new Date(Number(v)).toISOString().slice(0, 10);
+  return String(v).slice(0, 10);
+};
 
 let db, conn;
 const state = { tab: "projects", p: {}, d: {}, ppage: 0, dpage: 0 };
@@ -174,8 +181,8 @@ async function runProjects() {
 }
 
 function years(r) {
-  const a = num(r.first_fiscal_year) || (r.coverage_start || "").slice(0, 4);
-  const b = num(r.last_fiscal_year) || (r.coverage_end || "").slice(0, 4);
+  const a = num(r.first_fiscal_year) || day(r.coverage_start).slice(0, 4);
+  const b = num(r.last_fiscal_year) || day(r.coverage_end).slice(0, 4);
   return a && b && a !== b ? `${a}–${b}` : a || b || "—";
 }
 
@@ -197,7 +204,8 @@ async function openProject(uid) {
     ${amounts ? `<table class="mini">${amounts}</table>` : ""}
     <dl>
       ${field("Countries", esc(split(p.countries).join(", ")))}
-      ${field("Coverage", esc([p.coverage_start, p.coverage_end].filter(Boolean).join(" → ")))}
+      ${field("Coverage", esc([day(p.coverage_start), day(p.coverage_end)].filter(Boolean).join(" → ")))}
+      ${field("Activity dates", esc([day(p.activity_start), day(p.activity_end)].filter(Boolean).join(" → ")))}
       ${field("Fiscal years", esc([p.first_fiscal_year, p.last_fiscal_year].filter(Boolean).join("–")))}
       ${field("Beneficiary groups*", esc(split(p.beneficiary_groups_extracted).join(", ")))}
       ${field("Beneficiary counts*", esc(split(p.beneficiary_counts_extracted).join("; ")))}
@@ -283,7 +291,7 @@ async function runSQL() {
     $("#sql-out").innerHTML = `<p class="muted">${rows.length.toLocaleString()} rows · ${Math.round(performance.now() - t0)} ms
       ${rows.length ? `· <a href="#" id="sql-csv">download CSV</a>` : ""}</p>
       <div class="scroll"><table><thead><tr>${cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>
-      ${rows.slice(0, 500).map((r) => `<tr>${cols.map((c) => `<td>${esc(fmtCell(r[c]))}</td>`).join("")}</tr>`).join("")}
+      ${rows.slice(0, 500).map((r) => `<tr>${cols.map((c) => `<td>${esc(DATE_COLS.test(c) && typeof r[c] === "number" ? day(r[c]) : fmtCell(r[c]))}</td>`).join("")}</tr>`).join("")}
       </tbody></table></div>${rows.length > 500 ? `<p class="muted">Showing the first 500 rows; the CSV has all of them.</p>` : ""}`;
     $("#sql-csv")?.addEventListener("click", (e) => { e.preventDefault(); saveCSV(rows, "usaid_query.csv"); });
   } catch (e) {
@@ -291,17 +299,18 @@ async function runSQL() {
   }
 }
 const fmtCell = (v) => (typeof v === "bigint" ? v.toString() : v instanceof Date ? v.toISOString().slice(0, 10) : v);
+const DATE_COLS = /(_start|_end|_date)$/;
 
 // ------------------------------------------------------------------ CSV export
 function saveCSV(rows, name) {
   const cols = rows.length ? Object.keys(rows[0]).filter((c) => c !== "_q") : [];
-  const cell = (v) => {
-    v = fmtCell(v);
+  const cell = (v, c) => {
+    v = DATE_COLS.test(c) && typeof v === "number" ? day(v) : fmtCell(v);
     if (v === null || v === undefined) return "";
     v = String(v);
     return /[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
   };
-  const csv = [cols.join(","), ...rows.map((r) => cols.map((c) => cell(r[c])).join(","))].join("\r\n");
+  const csv = [cols.join(","), ...rows.map((r) => cols.map((c) => cell(r[c], c)).join(","))].join("\r\n");
   const a = Object.assign(document.createElement("a"), {
     href: URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" })), download: name,
   });
