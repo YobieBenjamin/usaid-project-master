@@ -9,6 +9,9 @@ body { margin: 0; }
 .wrap { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
 header { background: #0d2238; color: #fff; padding: 28px 0 22px; }
 header h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.01em; }
+.byline { margin: 0 0 10px; font-size: 14px; color: #9fb3c8; }
+.byline a { color: #c8d4e1; text-decoration: underline; text-underline-offset: 2px; }
+.byline a:hover { color: #fff; }
 .lede { margin: 0 0 18px; max-width: 760px; color: #c8d4e1; }
 .stats { display: flex; flex-wrap: wrap; gap: 10px 32px; min-height: 48px; }
 .stats div { display: flex; flex-direction: column; }
