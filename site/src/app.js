@@ -6,7 +6,9 @@ const DUCKDB_VERSION = "1.32.0";
 // this repository can change what runs in visitors' browsers.
 const CDN = new URL("site/duckdb/", location.href).href;
 const params = new URLSearchParams(location.search);
-const DATA = new URL(params.get("data") || "./results/", location.href).href;
+// Data always comes from this site's own results/ folder. (An earlier "?data=" link option was
+// removed: it let anyone craft a link on this domain that displayed someone else's files.)
+const DATA = new URL("./results/", location.href).href;
 const PAGE = 50;
 
 const $ = (s, el = document) => el.querySelector(s);

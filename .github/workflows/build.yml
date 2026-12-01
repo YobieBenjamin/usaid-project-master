@@ -13,6 +13,8 @@ on:
         default: true
 permissions:
   contents: write
+  id-token: write       # signed build attestations for the published files
+  attestations: write
 concurrency: { group: build, cancel-in-progress: false }
 jobs:
   build:
@@ -65,3 +67,8 @@ jobs:
         if: success() && inputs.publish
         env: { GH_TOKEN: "${{ github.token }}" }
         run: ./publish.sh
+      - name: Attest the published files (verifiable provenance)
+        if: success() && inputs.publish
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: "results/*"
