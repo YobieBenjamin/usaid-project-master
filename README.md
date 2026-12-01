@@ -17,7 +17,7 @@ No account, no software, and no cost. Anything you find can be downloaded as a s
 6. [How to read the numbers (important)](#6-how-to-read-the-numbers-important)
 7. [Downloading the whole database](#7-downloading-the-whole-database)
 8. [Where the data comes from](#8-where-the-data-comes-from)
-9. [What's missing (known gaps)](#9-whats-missing-known-gaps)
+9. [Known problems, limitations and risks](#9-known-problems-limitations-and-risks)
 10. [Frequently asked questions](#10-frequently-asked-questions)
 11. [Glossary](#11-glossary)
 12. [How to cite](#12-how-to-cite)
@@ -271,17 +271,71 @@ The underlying records are U.S. government works in the public domain. The AidDa
 
 ---
 
-## 9. What's missing (known gaps)
+## 9. Known problems, limitations and risks
 
-- **1990s documents.** No public bulk copy survives of the DEC library's catalog for 1990–1999, or of documents after 1999 other than evaluations. Projects from those years are still covered through ForeignAssistance.gov and AidData, but their documents may not be linked. Larger rescue efforts such as [DECfinder](https://decfinder.devme.ai/dec/) and the USAID Knowledge Rescue project hold more documents but don't yet offer bulk downloads.
-- **Project detail before 1973** survives only as documents (with no dollar figures) and as country-by-year totals in the historical table.
-- **After 2024**, there are no new official data releases.
-- **USAspending.gov** award files are included for fiscal years 2008–2012 and part of later years; its download service refused automated requests for most later years. These figures are for reference only and are never counted in the headline totals, so the totals are not affected. Running `./run.sh` again (from any computer) retries the missing years.
-- **Not every PDF survives.** A document can be listed without a working PDF.
-- **Classified or restricted programs** were never published.
-- The [build report](results/REPORT.md) lists any source that couldn't be fully downloaded in the latest run.
+Read this before publishing anything based on these numbers. Figures quoted below are from the latest
+build report ([`results/REPORT.md`](results/REPORT.md)) and change slightly from build to build.
 
-If you know of another public source, please [open an issue](../../issues).
+### 9.1 Coverage gaps
+- **11% of projects have no dollar amount** (about 14,400 of 135,601). Most are older projects known only from
+  their documents. A missing amount is *unknown*, not zero, and these projects are absent from every dollar total.
+- **About 46,000 projects carry only reference amounts** (from USAspending or IATI). Those amounts are shown in
+  their own columns but are **not** in `project_amount_usd` or in any total, because they repeat money already
+  recorded by ForeignAssistance.gov in a form that cannot be matched line by line. Consequence: the headline total
+  (about $583 billion) is a **floor**, not a complete sum of everything USAID spent.
+- **About 20% of projects have no known year** (about 27,400). They are missing from year and decade filters and
+  from the "by decade" table.
+- **About 6,500 projects have no country**, and about $43 billion sits in "World" or regional programs that cannot
+  be assigned to a single country. Country totals therefore understate what reached each country.
+- **Project detail before 1973** survives only as documents (no dollar figures) and as country-by-year totals in
+  the historical table.
+- **1990s documents**: no public bulk copy survives of the DEC catalog for 1990–1999, or of non-evaluation
+  documents after 1999. Projects from those years are covered through ForeignAssistance.gov and AidData, but their
+  documents are often not linked. Larger rescue efforts such as [DECfinder](https://decfinder.devme.ai/dec/) hold
+  more documents but offer no bulk download.
+- **After September 2024 there is no official data release.** ForeignAssistance.gov's last update was
+  2024-09-26, so FY2025 activity — including the 2025 terminations — is incomplete or missing, and amounts for
+  projects active in 2025 are obligations as last reported, not final figures.
+- **USAspending downloads are incomplete**: its download service refuses many automated requests; the latest
+  build was missing at least one file. These are reference-only figures, so totals are unaffected, but recipient
+  and place-of-performance detail is thinner for later years.
+- **Classified or restricted programs** were never published and are absent.
+
+### 9.2 Matching and deduplication risks
+- Records from different sources are joined on shared identifiers (legacy project numbers, award numbers,
+  activity IDs). About **1,700 links were made by fuzzy matching** of titles and countries; a small share of
+  these will be wrong (two different projects joined, or one project's documents attached to another).
+- **363 identifiers were deliberately not merged** because they are shared by too many unrelated records (for
+  example umbrella contracts used across countries). Projects under such umbrellas may appear as several rows.
+- The same real-world project can still appear as **two rows** when its sources share no identifier. Because each
+  row takes its amount from one source, and AidData records are used only up to 2000 while ForeignAssistance.gov
+  covers 2001 onward, double counting in totals is limited but not impossible.
+- Country names are standardized to ISO codes automatically; historical names (e.g. Zaire, Yugoslavia) and
+  regional labels are mapped as well as the converter allows, and a few may be wrong.
+
+### 9.3 Interpretation risks
+- **Obligations are not spending.** Most amounts are obligations or commitments (money promised), not
+  disbursements (money paid). Terminated awards may have been paid far less than obligated.
+- **Nominal dollars.** Nothing is adjusted for inflation; comparing decades needs a deflator.
+- **Beneficiary fields are text-mined** with pattern matching (about 34,500 projects have them). They record what
+  a description *says*, not verified results; some are missed and a few misread.
+- **Historical country totals and project amounts overlap for 1973–1998.** Use one or the other for a given year.
+- The build's validation checks plausibility (record counts, totals in expected ranges, file integrity). It does
+  **not** verify each record against the original.
+
+### 9.4 Reproducibility and maintenance risks
+- Counts change between builds when a source is temporarily unavailable (e.g. 131,571 projects in one build,
+  135,601 in a later one). For a citable fixed version, use a dated file from [Releases](../../releases).
+- Some sources are third-party mirrors (the February 2025 ForeignAssistance.gov mirror, AidData's servers, the
+  Internet Archive). If they disappear, a rebuild will lose that material; the published files keep it.
+- **PDF links** point to archived copies (Internet Archive, AidData). They can be slow, and a document can be
+  listed without a working PDF.
+- **The website is heavy**: it loads a ~34 MB database engine plus ~20 MB of data into the browser. On a phone
+  or slow connection the first load can take a minute; downloads are the better route for large analyses.
+- This is an **independent project, not an official U.S. government product**, provided without warranty. Errors
+  are possible; check important figures against the original source linked from each record.
+
+If you find an error or know of another public source, please [open an issue](../../issues).
 
 ---
 
