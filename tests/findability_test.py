@@ -23,7 +23,7 @@ import findability_pages as FP  # noqa: E402
 # what this site's generator must produce
 EXPECT_TYPES = ("country", "sector", "year", "partner", "methodology")
 SAMPLE_JSON = "api/country/kenya.json"
-SAMPLE_OK = lambda d: d.get("projects", 0) > 0 and d.get("historical_obligations_usd")  # noqa: E731
+SAMPLE_OK = lambda d: d.get("projects", 0) > 0 and d.get("single_country_amount_by_first_fy_usd")  # noqa: E731
 LLMS_PATTERN = "api/country/<country>.json"
 FIXTURE = None
 
@@ -104,6 +104,23 @@ ok("app home: canonical, Open Graph, Dataset JSON-LD", '<link rel="canonical"' i
 old = man1
 new = old.replace(old.splitlines()[5][:64], "0" * 64)
 ok("IndexNow: changed pages are listed", len(F.changed_urls(old, new, base)) <= 1 and F.changed_urls(old, old, base) == [])
+# figures on a page add up: a year's total is the sum of its table, a country's amount the sum of its yearly rows
+bad = []
+for f in sorted((tmp / "api" / "year").glob("*.json")):
+    y = json.loads(f.read_text())
+    parts = sum(y["amount_by_country_usd"].values()) + (y["amount_multi_country_usd"] or 0) + (y["amount_no_country_usd"] or 0)
+    if abs(parts - y["amount_usd"]) > 1:
+        bad.append(f"{f.name}: total {y['amount_usd']} vs table {parts}")
+ok(f"year pages: total = sum of the country table ({len(list((tmp / 'api' / 'year').glob('*.json')))} years)", not bad, bad[:5])
+bad = []
+for f in sorted((tmp / "api" / "country").glob("*.json")):
+    cdat = json.loads(f.read_text())
+    parts = sum(cdat["single_country_amount_by_first_fy_usd"].values())
+    if abs(parts - (cdat["amount_single_country_usd"] or 0)) > 1:
+        bad.append(f"{f.name}: amount {cdat['amount_single_country_usd']} vs yearly rows {parts}")
+ok(f"country pages: amount = sum of its yearly rows ({len(list((tmp / 'api' / 'country').glob('*.json')))} countries)", not bad, bad[:5])
+ok("no page quotes the historical-summary residual as a country or year total",
+   not any("historical country summary records" in (tmp / f).read_text() for f in man if f.endswith("index.html")))
 size = sum((tmp / f).stat().st_size for f in man)
 print(f"  generated: {len(pages)} pages, {len(api)} JSON files, {len(man)} files, {size / 1e6:.1f} MB")
 ok("generated files well under GitHub Pages' 1 GB", size < 300e6)
