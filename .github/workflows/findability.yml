@@ -19,8 +19,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Install duckdb (reads the parquet files)
-        run: python -m pip install -q "duckdb>=1.1"
+      - name: Install duckdb (reads the parquet files) and country_converter (ISO 3166 names for places.py)
+        run: python -m pip install -q "duckdb>=1.1" "country_converter>=1.2" "pandas<3"
       - name: Structural tests on a scratch copy (block on any problem)
         run: |
           python tests/findability_test.py

@@ -108,7 +108,7 @@ ok("IndexNow: changed pages are listed", len(F.changed_urls(old, new, base)) <= 
 bad = []
 for f in sorted((tmp / "api" / "year").glob("*.json")):
     y = json.loads(f.read_text())
-    parts = sum(y["amount_by_country_usd"].values()) + (y["amount_multi_country_usd"] or 0) + (y["amount_no_country_usd"] or 0)
+    parts = sum(y["amount_by_country_usd"].values()) + (y["amount_multi_country_usd"] or 0) + (y["amount_no_country_usd"] or 0) + (y.get("amount_unrecognized_location_usd") or 0)
     if abs(parts - y["amount_usd"]) > 1:
         bad.append(f"{f.name}: total {y['amount_usd']} vs table {parts}")
 ok(f"year pages: total = sum of the country table ({len(list((tmp / 'api' / 'year').glob('*.json')))} years)", not bad, bad[:5])
@@ -158,6 +158,30 @@ idx_now = (ROOT / "index.html").read_text()
 stale = [f for f in ("site/app.js", "site/style.css")
          if f'{f}?v={hashlib.sha1((ROOT / f).read_bytes()).hexdigest()[:10]}"' not in idx_now]
 ok("index.html carries the current hash of site/app.js and site/style.css (run site/build.sh)", not stale, stale)
+
+# location, partner and sector pages: no junk (numeric codes, fragments, placeholders), no $0 pages without amounts
+import places  # noqa: E402
+cj = [json.loads(f.read_text()) for f in sorted((tmp / "api" / "country").glob("*.json"))]
+bad = [j["country"] for j in cj if not places.classify(j["country"], j.get("iso3"))]
+ok(f"country pages only for countries, former countries and named regions ({len(cj)} pages)", cj and not bad, bad[:10])
+bad = [j["country"] for j in cj if not (j["amount_single_country_usd"] or 0) > 0]
+ok("no country page whose own total is $0", not bad, bad[:10])
+meth = json.loads((tmp / "api" / "methodology.json").read_text())["locations_without_a_page"]
+mhtml = (tmp / "usaid" / "methodology" / "index.html").read_text()
+ok("unrecognized location values are counted on the methodology page",
+   "unrecognized or unassigned" in mhtml and all(not places.classify(x) for x in meth["unrecognized"]["examples"]), meth["unrecognized"])
+pj = [json.loads(f.read_text())["partner"] for f in (tmp / "api" / "partner").glob("*.json")]
+ok("no placeholder partner pages (numbers, N/A, unknown, redacted, '<category> - Other')", not [x for x in pj if FP.NOISE.search(x)],
+   [x for x in pj if FP.NOISE.search(x)][:10])
+sj = [json.loads(f.read_text())["sector"] for f in (tmp / "api" / "sector").glob("*.json")]
+ok("no sector page for a name fragment (lower-case start, e.g. 'and Systems', 'purpose')", not [x for x in sj if x[:1].islower()],
+   [x for x in sj if x[:1].islower()][:10])
+ok("a sector name split at its commas is one page again", not ({"policies", "regulations"} & {x.lower() for x in sj}))
+for name, want in [("1000", None), ("STATE OF", None), ("Republic of", None), ("Fed. Sts.", None), ("N/A", None),
+                   ("Kenya", "Kenya"), ("CENTRAL AFRICAN REPUBLIC", "Central African Republic"), ("Burma", "Myanmar"),
+                   ("World", "World"), ("Yugoslavia", "Yugoslavia")]:
+    got = places.classify(name)
+    ok(f"places.classify({name!r}) -> {want}", (got and got[1]) == want if want else got is None, got)
 
 if not keep:
     shutil.rmtree(tmp)
