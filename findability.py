@@ -71,10 +71,82 @@ ul.links{padding-left:18px}
 ul.links li{margin:2px 0}
 .cite{font-size:14px;border-left:3px solid var(--rule);padding-left:10px}
 footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:8px;padding-bottom:20px;color:var(--mute);font-size:13px}
+img.hits{display:block;width:80px;height:14px;object-fit:contain;object-position:left center;margin-top:6px}
 @media print{header nav,.app{display:none}}
 """
 PAGE_CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; "
             "connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
+
+
+# ------------------------------------------------------------------------------------------- page-load count (hits.sh)
+# One image per page, at the very bottom, from hits.sh (open source, https://github.com/silentsoft/hits): each load of
+# the image adds one to the site's count and the image shows the running total. "hits" in site.config.json is the
+# counter's key (e.g. "yobiebenjamin.github.io/federal-budget-explorer", one key per site, so every page shows the
+# site total); empty turns it off. Static pages stay script-free; the policy allows images from https://hits.sh only.
+HITS_ORIGIN = "https://hits.sh"
+# label=%20: no label text (an empty "label=" falls back to the service's default label "hits"); a gray that reads on
+# light and dark backgrounds, with white digits (4.5:1)
+HITS_QUERY = "view=total&style=flat-square&label=%20&color=%23767676"
+HITS_START, HITS_END = "<!-- GENERATED: hits (findability_pages.py) -->", "<!-- END GENERATED: hits -->"
+
+
+def hits_key(site):
+    k = (site.get("hits") or "").strip().strip("/")
+    if k and not re.fullmatch(r"[a-z0-9.-]+(/[A-Za-z0-9._-]+)*", k):
+        raise SystemExit(f"site.config.json: hits key {k!r} must look like 'example.github.io/repo'")
+    return k
+
+
+def hits_img(site, cls="hits"):
+    k = hits_key(site)
+    if not k:
+        return ""
+    return (f'<img class="{cls}" src="{HITS_ORIGIN}/{k}.svg?{esc(HITS_QUERY)}" alt="" width="80" height="14" '
+            'loading="eager" decoding="async" referrerpolicy="no-referrer">')
+
+
+def page_csp(site):
+    return PAGE_CSP.replace("img-src 'self' data:", f"img-src 'self' data: {HITS_ORIGIN}") if hits_key(site) else PAGE_CSP
+
+
+def update_hits(index: Path, site):
+    """index.html: the hits image at the bottom of the footer and https://hits.sh in the policy's img-src (nothing else)."""
+    t = index.read_text(encoding="utf-8")
+
+    def csp(m):
+        c = re.sub(r"\s*" + re.escape(HITS_ORIGIN) + r"(?=[\s;])", "", m.group(2))
+        if hits_key(site):
+            c = re.sub(r"img-src ([^;]*)", lambda x: f"img-src {x.group(1).strip()} {HITS_ORIGIN}", c, count=1)
+        return m.group(1) + c + m.group(3)
+    t = re.sub(r'(<meta http-equiv="Content-Security-Policy" content=")([^"]*)(")', csp, t, count=1)
+    i, j = t.find(HITS_START), t.find(HITS_END)
+    if i < 0 or j < i:
+        raise SystemExit(f"{index.name}: no hits block ({HITS_START} … {HITS_END}) at the bottom of the footer")
+    blk = [HITS_START]
+    if hits_key(site):
+        blk += ["<style>img.hits{display:block;width:80px;height:14px;object-fit:contain;object-position:left center;margin:6px 0 0}</style>",
+                hits_img(site)]
+    t = t[:i] + "\n".join(blk + [HITS_END]) + t[j + len(HITS_END):]
+    index.write_text(t, encoding="utf-8")
+
+
+def hits_problems(root: Path, site, pages=()):
+    """The policy and the images match site.config.json; every static page carries the image and no script."""
+    probs, k = [], hits_key(site)
+    t = (root / "index.html").read_text(encoding="utf-8")
+    csp = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]*)"', t).group(1)
+    if bool(k) != bool(re.search(r"img-src [^;]*" + re.escape(HITS_ORIGIN) + r"(?=[\s;])", csp)) or csp.count(HITS_ORIGIN) > (1 if k else 0):
+        probs.append("index.html: https://hits.sh in the policy does not match site.config.json (img-src only)")
+    blk = t[t.find(HITS_START):t.find(HITS_END)]
+    if (hits_img(site) in blk) != bool(k):
+        probs.append("index.html: the hits image does not match site.config.json")
+    for f in pages:
+        h = (root / f).read_text(encoding="utf-8")
+        if k and (hits_img(site) not in h or f"img-src 'self' data: {HITS_ORIGIN};" not in h):
+            probs.append(f"{f}: hits image or its image origin missing")
+        if not k and "hits.sh" in h:
+            probs.append(f"{f}: the hits image is off but the page refers to it")
+    return probs
 
 
 # ------------------------------------------------------------------------------------------- config
@@ -199,7 +271,7 @@ def render(site, p, all_paths=None):
     meta = [f'<meta name="google-site-verification" content="{esc(site["google_site_verification"])}">' if site.get("google_site_verification") else "",
             f'<meta name="msvalidate.01" content="{esc(site["bing_msvalidate"])}">' if site.get("bing_msvalidate") else ""]
     h = ['<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">',
-         f'<meta http-equiv="Content-Security-Policy" content="{PAGE_CSP}">',
+         f'<meta http-equiv="Content-Security-Policy" content="{page_csp(site)}">',
          '<meta name="viewport" content="width=device-width, initial-scale=1">',
          f'<title>{esc(p["title"])}</title>', f'<meta name="description" content="{esc(p["description"])}">',
          f'<link rel="canonical" href="{esc(url)}">', '<meta name="robots" content="index,follow">',
@@ -240,7 +312,7 @@ def render(site, p, all_paths=None):
     data_links += [f'<a href="{r(t)}">{esc(n)}</a>' for n, t in site.get("downloads", [])]
     h += [f'<p class="meta">Last updated {esc(p["updated"])} (date of the data). Data: {" · ".join(data_links)}.</p>',
           '</main>', f'<footer class="wrap"><p>{esc(site["byline"])} · <a href="{esc(site["repo_url"])}" rel="noopener">source and method</a>'
-          f' · {esc(site["disclaimer"])}</p></footer>', '</body>', '</html>', '']
+          f' · {esc(site["disclaimer"])}</p>{hits_img(site)}</footer>', '</body>', '</html>', '']
     return "\n".join(x for x in h if x)
 
 

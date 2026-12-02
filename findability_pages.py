@@ -494,6 +494,9 @@ Cite the underlying sources as well (see {base}usaid/methodology/).
 - Amounts are nominal U.S. dollars from one basis per project (obligations or commitments, shown with it).
 - Projects in several countries are counted at their full value in each country; do not add country totals.
 - The historical country summary (obligations by fiscal year) and project amounts are different measures.
+- Page-load count: each page loads one image from hits.sh (open source) that counts page loads (not people;
+  bots included) and shows the site total; the image request sends hits.sh the visitor's IP address. The site sets
+  no cookies. Per-day counts: https://hits.sh/yobiebenjamin.github.io/usaid-project-master/
 
 ## Pages and JSON (static, no JavaScript needed)
 
@@ -522,6 +525,7 @@ def main():
                     F.home_head(site, f"USAID Project Explorer: {F.count(st.get('projects', 0))} USAID project records since 1947 from public sources, searchable and free",
                                 "Free, open, searchable database of USAID projects since 1947: countries, project names, dollar amounts, partners, "
                                 "beneficiaries and archived documents. Download any result as CSV.", {**hub, "path": ""}))
+    F.update_hits(root / "index.html", site)     # the page-load counter image at the bottom of the footer
     sums = F.write_site(root, site, pages, head, full)
     kinds = {}
     for p in pages:

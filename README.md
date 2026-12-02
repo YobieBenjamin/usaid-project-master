@@ -271,6 +271,16 @@ The underlying records are U.S. government works in the public domain. The AidDa
 
 ---
 
+### Page-load count
+
+Each page, the app and every static page, loads one small image from [hits.sh](https://hits.sh/), an open-source hit
+counter ([github.com/silentsoft/hits](https://github.com/silentsoft/hits)), at the very bottom of the page. Each
+load of the image adds one to this site's count, and the image shows the site's running total. It counts page loads,
+not people, and bots are included; it loads with the page, so every page load is counted. Like any image request, it sends hits.sh the visitor's IP address and browser details; the image is
+requested without a referrer. The site sets no cookies and runs no analytics script. The per-day counts are public
+at https://hits.sh/yobiebenjamin.github.io/usaid-project-master/. The counter is set in `site.config.json` (`hits`);
+an empty value removes the image and `https://hits.sh` from the Content-Security-Policy.
+
 ## 9. Known problems, limitations and risks
 
 Read this before publishing anything based on these numbers. Figures quoted below are from the latest
@@ -360,7 +370,7 @@ Regional programs work across several countries, and sources sometimes record th
 Only the owner can change this repository. The public can read, download and copy it, but can't change it. The main branch and the release tags are protected so they can't be rewritten or deleted. The website runs entirely from files in this repository, with no outside servers. Independent copies are kept in [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/YobieBenjamin/usaid-project-master) and the [Internet Archive](https://web.archive.org/web/*/yobiebenjamin.github.io/usaid-project-master*), so the archive survives even if this site doesn't.
 
 **Is my search private?**
-Yes. The search runs entirely inside your own browser. Your searches aren't sent to any server.
+Yes. The search runs entirely inside your own browser. Your searches aren't sent to any server. Each page does load one page-load counter image from hits.sh, which receives your IP address like any image request (see “Page-load count” above).
 
 **How often is it updated?**
 Whenever the build is re-run. Each run is published as a dated [Release](../../releases), so research can cite a fixed version.
