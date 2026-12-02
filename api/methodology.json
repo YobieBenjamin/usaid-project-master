@@ -1,5 +1,47 @@
 {
  "data_date": "2026-11-29",
+ "locations_without_a_page": {
+  "no_amount": {
+   "examples": [
+    "United States",
+    "Africa",
+    "Asia",
+    "Africa Regional",
+    "Micronesia, Fed. Sts.",
+    "Latin American Regional",
+    "West Indies",
+    "Caribbean Regional",
+    "Sahel Regional",
+    "Near East Regional"
+   ],
+   "project_records": 9966,
+   "values": 77
+  },
+  "unrecognized": {
+   "examples": [
+    "Regional Programs",
+    "Bilateral",
+    "unspecified",
+    "Technical Assistance",
+    "1000",
+    "South of Sahara",
+    "Development Support",
+    "Population and Humanitarian Assistance",
+    "Fed. Sts.",
+    "Democratic Republic of"
+   ],
+   "project_records": 8151,
+   "values": 445
+  },
+  "variant": {
+   "examples": [
+    "CENTRAL AFRICAN REPUBLIC",
+    "China, Republic of (Taiwan)"
+   ],
+   "project_records": 73,
+   "values": 2
+  }
+ },
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/",
  "stats": {
   "dec_documents": 74350,

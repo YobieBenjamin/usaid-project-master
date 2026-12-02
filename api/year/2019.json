@@ -117,6 +117,7 @@
  },
  "amount_multi_country_usd": 4419435632.0,
  "amount_no_country_usd": 0.0,
+ "amount_unrecognized_location_usd": 0,
  "amount_usd": 15793657454.0,
  "data_date": "2026-11-29",
  "fiscal_year": 2019,

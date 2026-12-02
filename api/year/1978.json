@@ -24,6 +24,7 @@
  },
  "amount_multi_country_usd": 27500000.0,
  "amount_no_country_usd": 0.0,
+ "amount_unrecognized_location_usd": 0,
  "amount_usd": 1554140000.0,
  "data_date": "2026-11-29",
  "fiscal_year": 1978,

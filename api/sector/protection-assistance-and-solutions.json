@@ -1,0 +1,134 @@
+{
+ "amount_usd": 137490542116.0,
+ "countries": {
+  "Bolivia": 1015,
+  "DR Congo": 793,
+  "Ethiopia": 1957,
+  "Guatemala": 1003,
+  "Haiti": 1543,
+  "Honduras": 532,
+  "India": 623,
+  "Kenya": 782,
+  "Liberia": 536,
+  "Peru": 1088,
+  "Rwanda": 542,
+  "Sierra Leone": 538,
+  "Somalia": 631,
+  "Sudan": 1256,
+  "World": 1207
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1992,
+ "largest_projects": [
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 1185115794.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 850000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2026,
+   "title": "Private Sponsor Entities Pilot"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Emergency Assistance to Jordan"
+  },
+  {
+   "amount_usd": 695555953.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 693392799.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2017,
+   "title": "Title II -  Syrian Regional Response"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/protection-assistance-and-solutions/",
+ "projects": 24393,
+ "projects_by_first_fy": {
+  "1992": 1383,
+  "1993": 1679,
+  "1994": 1661,
+  "1995": 1606,
+  "1996": 1349,
+  "1997": 1297,
+  "1998": 1520,
+  "1999": 1724,
+  "2000": 1629,
+  "2001": 464,
+  "2002": 377,
+  "2003": 417,
+  "2004": 318,
+  "2005": 406,
+  "2006": 308,
+  "2007": 409,
+  "2008": 349,
+  "2009": 286,
+  "2010": 420,
+  "2011": 426,
+  "2012": 522,
+  "2013": 400,
+  "2014": 373,
+  "2015": 441,
+  "2016": 510,
+  "2017": 336,
+  "2018": 455,
+  "2019": 562,
+  "2020": 546,
+  "2021": 582,
+  "2022": 542,
+  "2023": 468,
+  "2024": 574,
+  "2025": 54
+ },
+ "sector": "Protection, Assistance and Solutions"
+}

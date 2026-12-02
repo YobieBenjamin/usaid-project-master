@@ -9,7 +9,7 @@
 - Projects: 135,601; with a dollar amount: 74,934
 - Sum of project amounts (nominal U.S. dollars): $583B
 - Projects with a country: 129,090; documents: 74,350
-- Pages: 355 countries and regions, 137 sectors, 54 fiscal years, 488 implementing partners
+- Pages: 186 countries and regions, 132 sectors, 54 fiscal years, 448 implementing partners
 
 ## How to cite
 

@@ -1,9 +1,5 @@
 {
  "amount_by_country_usd": {
-  "111": 0.0,
-  "386": 0.0,
-  "611": 0.0,
-  "615": 0.0,
   "Afghanistan": 1672775277.0,
   "Albania": 1387965.0,
   "Algeria": 4618300.0,
@@ -160,6 +156,7 @@
  },
  "amount_multi_country_usd": 7537060588.0,
  "amount_no_country_usd": 0.0,
+ "amount_unrecognized_location_usd": 0.0,
  "amount_usd": 17342548308.0,
  "data_date": "2026-11-29",
  "fiscal_year": 2008,
