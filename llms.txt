@@ -21,6 +21,9 @@ Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-p
 - Amounts are nominal U.S. dollars from one basis per project (obligations or commitments, shown with it).
 - Projects in several countries are counted at their full value in each country; do not add country totals.
 - The historical country summary (obligations by fiscal year) and project amounts are different measures.
+- Page-load count: each page loads one image from hits.sh (open source) that counts page loads (not people;
+  bots included) and shows the site total; the image request sends hits.sh the visitor's IP address. The site sets
+  no cookies. Per-day counts: https://hits.sh/yobiebenjamin.github.io/usaid-project-master/
 
 ## Pages and JSON (static, no JavaScript needed)
 
