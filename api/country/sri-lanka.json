@@ -1,0 +1,136 @@
+{
+ "amount_single_country_usd": 1240994862.0,
+ "country": "Sri Lanka",
+ "data_date": "2026-11-29",
+ "documents": 9369,
+ "first_year": 1960,
+ "iso3": "LKA",
+ "largest_projects": [
+  {
+   "amount_usd": 78685647.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Tsunami Reconstruction"
+  },
+  {
+   "amount_usd": 43800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "MAHAWELI BASIN DEVELOP."
+  },
+  {
+   "amount_usd": 36230000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1984,
+   "title": "MAHAWELI BASIN DEV."
+  },
+  {
+   "amount_usd": 29098000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1977,
+   "last_fy": 1985,
+   "title": "MALARIA CONTROL"
+  },
+  {
+   "amount_usd": 27710000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1984,
+   "title": "MAHAWELI BASIN"
+  },
+  {
+   "amount_usd": 26300090.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2023,
+   "title": "Biz +"
+  },
+  {
+   "amount_usd": 26000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1978,
+   "last_fy": 1978,
+   "title": "AGRICULTURE INPUTS"
+  },
+  {
+   "amount_usd": 25500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "MAHAWELI BASIN II"
+  },
+  {
+   "amount_usd": 25010000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1990,
+   "title": "HUMANITARIAN AID"
+  },
+  {
+   "amount_usd": 22965235.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "PFM+T Sri Lanka Award"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 811,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sri-lanka/",
+ "projects": 1480,
+ "single_country_amount_by_first_fy_usd": {
+  "1975": 13000000.0,
+  "1976": 9600000.0,
+  "1977": 44198000.0,
+  "1978": 26000000.0,
+  "1980": 53065000.0,
+  "1981": 43800000.0,
+  "1982": 62825000.0,
+  "1983": 51650000.0,
+  "1984": 22053000.0,
+  "1985": 12850000.0,
+  "1986": 26929000.0,
+  "1987": 24059000.0,
+  "1988": 45340000.0,
+  "1989": 15594000.0,
+  "1990": 5750000.0,
+  "1991": 15250000.0,
+  "1992": 30773000.0,
+  "1993": 5985000.0,
+  "1994": 12633500.0,
+  "1995": 12504600.0,
+  "1996": 11705000.0,
+  "1997": 9778000.0,
+  "1999": 6110045.0,
+  "2000": 3950000.0,
+  "2001": 5095649.0,
+  "2002": 25466027.0,
+  "2003": 11254227.0,
+  "2004": 18358135.0,
+  "2005": 101367405.0,
+  "2006": 4310090.0,
+  "2007": 15821058.0,
+  "2008": 48118523.0,
+  "2009": 32217046.0,
+  "2010": 24013542.0,
+  "2011": 50245114.0,
+  "2012": 8432413.0,
+  "2013": 46023091.0,
+  "2014": 3803279.0,
+  "2015": 9040488.0,
+  "2016": 18560989.0,
+  "2017": 41339439.0,
+  "2018": 16148652.0,
+  "2019": 23011899.0,
+  "2020": 21050203.0,
+  "2021": 46667889.0,
+  "2022": 57993279.0,
+  "2023": 32800352.0,
+  "2024": 14325851.0,
+  "2025": 128077.0,
+  "unknown": 0.0
+ }
+}

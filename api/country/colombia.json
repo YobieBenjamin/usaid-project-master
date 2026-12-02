@@ -1,0 +1,128 @@
+{
+ "amount_single_country_usd": 3386587309.0,
+ "country": "Colombia",
+ "data_date": "2026-11-29",
+ "documents": 8852,
+ "first_year": 1960,
+ "iso3": "COL",
+ "largest_projects": [
+  {
+   "amount_usd": 115781849.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Strengthening Tenure and Resource Rights (STARR ) II"
+  },
+  {
+   "amount_usd": 113397240.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2024,
+   "title": "Consolidation and Enhanced Livelihood Initiative (CELI) Central Region"
+  },
+  {
+   "amount_usd": 102193389.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2023,
+   "title": "Conflict Victims Program: Institutional Strengthening Activity"
+  },
+  {
+   "amount_usd": 98500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "Colombia Emergency Food Assistance"
+  },
+  {
+   "amount_usd": 93568058.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Consolidation and Enhanced Livelihood Initiative (CELI) Northern and Southern Regions"
+  },
+  {
+   "amount_usd": 92025193.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Emergency multipurpose cash and nutrition activities in Colombia."
+  },
+  {
+   "amount_usd": 76257704.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2021,
+   "title": "Land & Rural Development Activity"
+  },
+  {
+   "amount_usd": 74900000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Reconciliation Activity"
+  },
+  {
+   "amount_usd": 70112214.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "Producers to Market Alliance Activity (PMA)"
+  },
+  {
+   "amount_usd": 70048084.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "USAID/Colombia Community Development and Licit Opportunities Activity (CDLO)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1128,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/colombia/",
+ "projects": 2133,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 75400000.0,
+  "1974": 12500000.0,
+  "1975": 15600000.0,
+  "1976": 10000000.0,
+  "1986": 15000.0,
+  "1988": 300000.0,
+  "1989": 2867000.0,
+  "1990": 2257000.0,
+  "1991": 24250000.0,
+  "1992": 89970000.0,
+  "1993": 762700.0,
+  "1994": 172000.0,
+  "1995": 880000.0,
+  "1998": 3300000.0,
+  "1999": 16202000.0,
+  "2000": 133000900.0,
+  "2001": 5687919.0,
+  "2002": 1397544.0,
+  "2003": 2905475.0,
+  "2004": 1276025.0,
+  "2005": 6486246.0,
+  "2006": 2495703.0,
+  "2007": 6748419.0,
+  "2008": 13722934.0,
+  "2009": 51089003.0,
+  "2010": 52681320.0,
+  "2011": 219760325.0,
+  "2012": 258370835.0,
+  "2013": 126376046.0,
+  "2014": 47447709.0,
+  "2015": 200744986.0,
+  "2016": 122245628.0,
+  "2017": 240088294.0,
+  "2018": 114322671.0,
+  "2019": 404720633.0,
+  "2020": 219476849.0,
+  "2021": 368029723.0,
+  "2022": 250661286.0,
+  "2023": 171292661.0,
+  "2024": 107312037.0,
+  "2025": 3770438.0,
+  "unknown": 0.0
+ }
+}

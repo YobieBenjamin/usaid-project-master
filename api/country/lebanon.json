@@ -1,0 +1,130 @@
+{
+ "amount_single_country_usd": 2828462001.0,
+ "country": "Lebanon",
+ "data_date": "2026-11-29",
+ "documents": 402,
+ "first_year": 1970,
+ "iso3": "LBN",
+ "largest_projects": [
+  {
+   "amount_usd": 202420000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 190520000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 175000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "Fiscal policy"
+  },
+  {
+   "amount_usd": 121000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2022,
+   "title": "New award for WFP in Lebanon"
+  },
+  {
+   "amount_usd": 93599994.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Quality Instruction Towards Access and Basic Education Improvement (QITABI) 2"
+  },
+  {
+   "amount_usd": 90991399.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "RECONSTRUCTION AND EXPANDED ECONOMIC OPPORTUNITY"
+  },
+  {
+   "amount_usd": 80500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "Food Assistance"
+  },
+  {
+   "amount_usd": 75074354.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2022,
+   "title": "Lebanon Water Project (LWP)"
+  },
+  {
+   "amount_usd": 58895517.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Quality Instruction Towards Access and Basic Education Improvement (QITABI) 3"
+  },
+  {
+   "amount_usd": 52660000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "Water, Sanitation and Conservation (WSC) Project"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 554,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lebanon/",
+ "projects": 1040,
+ "single_country_amount_by_first_fy_usd": {
+  "1981": 5949000.0,
+  "1982": 14097000.0,
+  "1983": 78576000.0,
+  "1984": 30152000.0,
+  "1985": 27953000.0,
+  "1986": 1000000.0,
+  "1987": 1621000.0,
+  "1988": 2250000.0,
+  "1990": 500000.0,
+  "1991": 2174000.0,
+  "1992": 26041800.0,
+  "1993": 16830200.0,
+  "1994": 1660000.0,
+  "1995": 13307000.0,
+  "1996": 11464000.0,
+  "1998": 14429000.0,
+  "1999": 13050000.0,
+  "2000": 15094000.0,
+  "2001": 124217348.0,
+  "2002": 13670132.0,
+  "2003": 30379760.0,
+  "2004": 4142173.0,
+  "2005": 17142031.0,
+  "2006": 37434078.0,
+  "2007": 69509014.0,
+  "2008": 193993906.0,
+  "2009": 18842451.0,
+  "2010": 54803882.0,
+  "2011": 27937001.0,
+  "2012": 124455638.0,
+  "2013": 68213022.0,
+  "2014": 114063338.0,
+  "2015": 124244131.0,
+  "2016": 46469782.0,
+  "2017": 60755566.0,
+  "2018": 135298435.0,
+  "2019": 304527836.0,
+  "2020": 162164498.0,
+  "2021": 221899494.0,
+  "2022": 318684968.0,
+  "2023": 58895517.0,
+  "2024": 217570000.0,
+  "2025": 3000000.0,
+  "unknown": 0.0
+ }
+}

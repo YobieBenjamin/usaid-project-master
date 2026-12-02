@@ -1,0 +1,24 @@
+{
+ "amount_single_country_usd": 40391.0,
+ "country": "Serbia and Montenegro (former)",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 40391.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2002,
+   "title": "OFDA/Disaster Response"
+  }
+ ],
+ "last_year": 2019,
+ "multi_country_projects": 20,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/serbia-and-montenegro-former/",
+ "projects": 21,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 40391.0
+ }
+}

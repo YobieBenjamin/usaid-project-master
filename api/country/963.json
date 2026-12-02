@@ -1,0 +1,45 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "963",
+ "data_date": "2026-11-29",
+ "documents": 68,
+ "first_year": 1987,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Alleviating the effects of poverty on women and children : an expansion of Project Hope's village health bank approach -- final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Building civil society in times of turmoil : final evaluation report -- Mercy Corps-PVC program, September 1999-January 2003"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final report : evaluation of the Synergos Institute program : 'enhancing the resource base for development in Brazil, Mexico and Mozambique"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation : breaking through barriers to growth -- expanding the scope and scale of credit with education in two regions"
+  }
+ ],
+ "last_year": 2003,
+ "multi_country_projects": 2,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/963/",
+ "projects": 6,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

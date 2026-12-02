@@ -1,0 +1,76 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "CENTRAL AFRICAN REPUBLIC",
+ "data_date": "2026-11-29",
+ "documents": 4,
+ "first_year": 2004,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "GRANT AWARD TO INTL PARTNERSHIP FOR HUMAN DVLPMNT FOR FOOD DISTRIBUTION"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "HUMANITARIAN ASSISTANCE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS AWARD IS TO OBLIGATED $1 053 603 IN SUPPORT OF MERLIN'S PROGRAM TO IMPROVE THE HEALTH STATUS OF THE POPULATION IN NANA GRIBIZI PR"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE ACF/F FUNDING IN THE AMOUNT OF $622 594.00 OVER A 10 MONTH PERIOD EFFECT UPON THE AGREEMENT OFFICER'S SIGNATU"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE ESTIMATED COMPLETION DATE AND TO PROVIDE ADDITIONAL FUNDING TO REDUCE THE MORBIDITY AND MORTALITY D"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "TO PROVIDE INCREMENTAL FUNDING."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2011,
+   "title": "USAID ASSISTANCE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Water Supply and Sanitation - Safe Water Access"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 32,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-african-republic/",
+ "projects": 40,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0
+ }
+}

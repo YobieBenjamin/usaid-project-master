@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 2763103966.0,
+ "country": "Türkiye",
+ "data_date": "2026-11-29",
+ "documents": 5102,
+ "first_year": 1963,
+ "iso3": "TUR",
+ "largest_projects": [
+  {
+   "amount_usd": 894888000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1991,
+   "title": "CASH TRANSFER"
+  },
+  {
+   "amount_usd": 334000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1983,
+   "title": "BALANCE-OF-PAYMENT SUPP."
+  },
+  {
+   "amount_usd": 273000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1984,
+   "title": "BALANCE OF PAYMENTS"
+  },
+  {
+   "amount_usd": 199908328.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2003,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 165709000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "POLITICAL/SECURITY ASSISTANCE"
+  },
+  {
+   "amount_usd": 160000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1989,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 148500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "ESF CASH TRANSFER"
+  },
+  {
+   "amount_usd": 125000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "CASH TRANSFER FY93 APPROPRIATED"
+  },
+  {
+   "amount_usd": 100000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "GENERAL PURPOSE"
+  },
+  {
+   "amount_usd": 85000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "CASH LOAN"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 300,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/t-rkiye/",
+ "projects": 420,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 14000000.0,
+  "1979": 894888000.0,
+  "1980": 273000000.0,
+  "1981": 434000000.0,
+  "1983": 148500000.0,
+  "1984": 85000000.0,
+  "1987": 160000000.0,
+  "1992": 1000000.0,
+  "1993": 200000000.0,
+  "1995": 165709000.0,
+  "1996": 33494000.0,
+  "1997": 22316000.0,
+  "1999": 2000000.0,
+  "2001": 253908.0,
+  "2002": 200358106.0,
+  "2003": 650000.0,
+  "2005": 9983533.0,
+  "2006": 995193.0,
+  "2007": 5231.0,
+  "2008": 676626.0,
+  "2009": 0.0,
+  "2010": 3160512.0,
+  "2012": 199283.0,
+  "2014": 208977.0,
+  "2015": 249000.0,
+  "2016": 995000.0,
+  "2017": 350000.0,
+  "2018": 13000000.0,
+  "2019": 13160000.0,
+  "2020": 8000000.0,
+  "2021": 10760000.0,
+  "2022": 36111069.0,
+  "2023": 30080528.0,
+  "unknown": 0.0
+ }
+}

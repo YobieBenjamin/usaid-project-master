@@ -1,0 +1,105 @@
+{
+ "amount_usd": 1799473.0,
+ "countries": {
+  "Congo Republic": 1,
+  "DEMOCRATIC REPUBLIC OF THE": 1,
+  "DR Congo": 2,
+  "Ethiopia": 1,
+  "Haiti": 4,
+  "Kazakhstan": 6,
+  "Kenya": 4,
+  "Morocco": 2,
+  "Pakistan": 2,
+  "Peru": 2,
+  "Tanzania": 5,
+  "UNITED REPUBLIC OF": 2,
+  "Uganda": 3,
+  "United States": 14,
+  "Zimbabwe": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 1521391.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "Pharmaceuticals and Supplies for USAID/Uganda's Male Circumcision Program"
+  },
+  {
+   "amount_usd": 278082.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2013,
+   "title": "Pharmaceuticals and Supplies for USAID/Uganda's Male Circumcision Program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "00001"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "3 DAYS WORKSHOP TO DISCUSS AND FINALIZE THE STANDARD OPERATING PROCEDURES (SOPS) TO BE SUBMITTED ALONG WITH THE PROTOCOL FOR THE IRB APPROVAL."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "50TH ANNIVERSARY PROMOTIONAL ITEMS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "ASSIST USAID/EAST AFRICA MISSION ARRANGE A STAKEHOLDERS MEETING AT SPORTMAN ARMS HOTEL NANYUKI SHEDULED FOR MAY 14 - 15 2012."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "AUTHORIZED AGENT IS REQUESTED TO INITIATE A PURCHASE ORDER TO PROCURE THE SERVICES OF A LOCAL ORGANIZATION TO ORGANIZE A TRIP TO THE US TO ATTEND AN OPEN GOVERNEMNT CONFERENCE, PER THE SCOPE OF WORK A"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Administration and Oversight"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "BPA FOR COLLAPSIBLE WATER CONTAINERS WITH MULTIPLE HOLDERS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "CLEARANCE AND DELIVERY CHARGES FOR FURNITURE, APPLIANCES AND CARPETS BOUGHT UNDER PO AID-613-0-11-00005, 613-O-11-00063, 613-O-11-00064 AND 613-O-12-00003"
+  }
+ ],
+ "last_fy": 2021,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-logistics-support/",
+ "projects": 56,
+ "projects_by_first_fy": {
+  "2008": 2,
+  "2009": 4,
+  "2010": 4,
+  "2011": 3,
+  "2012": 43
+ },
+ "sector": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT"
+}

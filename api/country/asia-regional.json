@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Asia Regional",
+ "data_date": "2026-11-29",
+ "documents": 3806,
+ "first_year": 1967,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AAG/NE MEMORANDUM AUDIT REPORT NO. 5-388-79-17, CHOLERA RESEARCH LABORATORY, DACCA, BANGLADESH"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. 498-13-822-245 to the International Committee of the Red Cross for financial assistance to refugees, displaced persons and war victims in the Republic of Vietnam, Laos, and the Khmer Republic"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. AID/ASIA-G-1461 to the Asian - American Free Labor Institute (AAFLI) to provide support for an AAFLI program directed toward strengthening free and democratic trade unions in the Near East and Asia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ASIA FREE LABOR UNION DEVELOPMENT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Action memorandum for the Assistant Administrator for Private Enterprise : amendment to contract PDC-0249-C-00-3124-00, International [Technology] Investment, Ltd. (ITI)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Action memorandum for the Assistant Administrator, Bureau for Asia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Asean regional (ASEAN)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Asean regional (ASEAN)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Asia regional project - regional private sector support activities (498-0278)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Asian Teaching Fellows Programs"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 25,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/asia-regional/",
+ "projects": 65,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "amount_single_country_usd": 57870986.0,
+ "country": "Guinea-Bissau",
+ "data_date": "2026-11-29",
+ "documents": 697,
+ "first_year": 1960,
+ "iso3": "GNB",
+ "largest_projects": [
+  {
+   "amount_usd": 7590000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1997,
+   "title": "T AND I PROMOTION SUPPORT (PA)"
+  },
+  {
+   "amount_usd": 6500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "T AND I PROMOTION SUPPORT (PA)"
+  },
+  {
+   "amount_usd": 4980000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1986,
+   "title": "RICE PRODUCTION"
+  },
+  {
+   "amount_usd": 4500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "AGRICULTURE"
+  },
+  {
+   "amount_usd": 4153000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASE SUSTAINABLE PRIVATE SECTOR TRADE THROUGH"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6570021  T AND I PROMOTION SUPPORT (PA)"
+  },
+  {
+   "amount_usd": 2540000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1985,
+   "title": "RICE PROD."
+  },
+  {
+   "amount_usd": 2050000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "RICE PROD. RESEARCH"
+  },
+  {
+   "amount_usd": 1850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1988,
+   "title": "FOOD CROP PROTECTION"
+  },
+  {
+   "amount_usd": 1676329.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2004,
+   "title": "SO1: PRIV. SEC. TRADE & INVEST. INCREASED IN CRIT. GROWTH SU"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 46,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guinea-bissau/",
+ "projects": 149,
+ "single_country_amount_by_first_fy_usd": {
+  "1981": 4980000.0,
+  "1982": 3900000.0,
+  "1984": 3540000.0,
+  "1985": 2760000.0,
+  "1988": 760000.0,
+  "1989": 5000000.0,
+  "1990": 1105000.0,
+  "1991": 50000.0,
+  "1992": 8275100.0,
+  "1993": 1887500.0,
+  "1994": 4671200.0,
+  "1995": 5012200.0,
+  "1996": 9523200.0,
+  "1997": 1965300.0,
+  "1998": 197700.0,
+  "1999": 202600.0,
+  "2001": 331093.0,
+  "2002": 1817329.0,
+  "2003": 1455684.0,
+  "2004": 400.0,
+  "2006": 29563.0,
+  "2007": 0.0,
+  "2009": 0.0,
+  "2015": 407117.0,
+  "unknown": 0.0
+ }
+}

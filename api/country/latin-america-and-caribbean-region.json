@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 950279697.0,
+ "country": "Latin America and Caribbean Region",
+ "data_date": "2026-11-29",
+ "documents": 349,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 69189600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2020,
+   "title": "Reduction of Illicit Coca Crop"
+  },
+  {
+   "amount_usd": 52055705.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2013,
+   "title": "Successful Reintegration of Internally Displaced Persons &"
+  },
+  {
+   "amount_usd": 49839504.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2010,
+   "title": "Illegal and Excess Coca Eliminated from Bolivia"
+  },
+  {
+   "amount_usd": 42879683.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2013,
+   "title": "Prov Econ/Soc Altern To Illic"
+  },
+  {
+   "amount_usd": 41184347.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Alternative Development Program"
+  },
+  {
+   "amount_usd": 25409412.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2013,
+   "title": "REGIONAL INITIATIVES TO IMPROVE EDUCATION AND TRAINING"
+  },
+  {
+   "amount_usd": 23656000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Latin America and Caribbean (DA)"
+  },
+  {
+   "amount_usd": 22926659.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2012,
+   "title": "PHN Policies and Programs Developed and Advanced"
+  },
+  {
+   "amount_usd": 22265000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: LAC Regional (DA)"
+  },
+  {
+   "amount_usd": 21471959.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2008,
+   "title": "IMPROVED CONSERVATION OF THE REGION'S BIOLOGICAL RESOURCES"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 565,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latin-america-and-caribbean-region/",
+ "projects": 908,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 61289500.0,
+  "2000": 44572000.0,
+  "2001": 121489281.0,
+  "2002": 120374916.0,
+  "2003": 139456789.0,
+  "2004": 139807370.0,
+  "2005": 89076258.0,
+  "2006": 34175059.0,
+  "2007": 42630241.0,
+  "2008": 21604004.0,
+  "2009": 841616.0,
+  "2010": 1536674.0,
+  "2011": 931634.0,
+  "2012": 5744372.0,
+  "2013": 27517961.0,
+  "2014": 8120007.0,
+  "2015": 2173619.0,
+  "2016": 20435437.0,
+  "2017": 1572491.0,
+  "2018": 3328368.0,
+  "2019": 26630267.0,
+  "2020": 9770820.0,
+  "2021": 8805658.0,
+  "2022": 7450000.0,
+  "2023": 3766654.0,
+  "2024": 5443466.0,
+  "2025": 1735235.0
+ }
+}

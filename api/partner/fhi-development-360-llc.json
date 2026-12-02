@@ -1,0 +1,45 @@
+{
+ "amount_by_first_fy": {
+  "2003": 14401283.0,
+  "2004": 30939508.0,
+  "2005": 64122966.0,
+  "2007": 208538806.0,
+  "2008": 168368277.0,
+  "2009": 141416986.0,
+  "2010": 178525370.0,
+  "2011": 119732172.0,
+  "2012": 24335829.0
+ },
+ "amount_usd": 950381197.0,
+ "countries": {
+  "517": 2,
+  "Asia Region": 3,
+  "Bangladesh": 2,
+  "Ethiopia": 6,
+  "Kenya": 6,
+  "Malawi": 3,
+  "Mozambique": 3,
+  "Nicaragua": 6,
+  "Nigeria": 5,
+  "South Africa": 4,
+  "Sub-Saharan Africa Region": 4,
+  "Sudan": 3,
+  "Uganda": 7,
+  "United States": 27,
+  "World": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-development-360-llc/",
+ "partner": "FHI DEVELOPMENT 360 LLC",
+ "projects": 67,
+ "see_also": [
+  {
+   "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-360/",
+   "partner": "FHI 360",
+   "relation": "a separately registered organization; both carry the FHI 360 name"
+  }
+ ]
+}

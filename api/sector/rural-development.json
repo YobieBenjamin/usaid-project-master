@@ -1,0 +1,128 @@
+{
+ "amount_usd": 1615661000.0,
+ "countries": {
+  "Africa": 16,
+  "Bolivia": 13,
+  "Congo Republic": 6,
+  "Democratic Republic of": 6,
+  "Ecuador": 7,
+  "El Salvador": 14,
+  "Honduras": 12,
+  "Indonesia": 13,
+  "Mozambique": 9,
+  "Nepal": 9,
+  "Peru": 8,
+  "Philippines": 7,
+  "Regional Programs": 31,
+  "South of Sahara": 11,
+  "Sri Lanka": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 81190000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1992,
+   "title": "RURAL INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 70000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "BASIC VILLAGE SERVICES II"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 55900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "LAND SETTLE./COMPENSATION"
+  },
+  {
+   "amount_usd": 53190000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1978,
+   "last_fy": 1989,
+   "title": "RURAL ROADS"
+  },
+  {
+   "amount_usd": 32150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1977,
+   "last_fy": 1983,
+   "title": "PROVINCIAL AREA DEV."
+  },
+  {
+   "amount_usd": 31338000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "COCHABAMBA REGIONAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 31006000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1997,
+   "title": "PVO SUPPORT II PROJECT"
+  },
+  {
+   "amount_usd": 26400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1979,
+   "title": "RURAL ROADS"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1980,
+   "title": "RURAL WORKS II"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/rural-development/",
+ "projects": 235,
+ "projects_by_first_fy": {
+  "1973": 1,
+  "1974": 4,
+  "1975": 5,
+  "1976": 1,
+  "1977": 9,
+  "1978": 6,
+  "1979": 7,
+  "1980": 23,
+  "1981": 21,
+  "1982": 21,
+  "1983": 14,
+  "1984": 17,
+  "1985": 8,
+  "1986": 4,
+  "1987": 8,
+  "1988": 7,
+  "1989": 7,
+  "1990": 6,
+  "1991": 3,
+  "1992": 7,
+  "1993": 5,
+  "1994": 5,
+  "1995": 4,
+  "1996": 26,
+  "1997": 2,
+  "1998": 8,
+  "1999": 1,
+  "2000": 5
+ },
+ "sector": "Rural development"
+}

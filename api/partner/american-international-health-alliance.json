@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 372817041.0,
+  "2002": 159900966.0,
+  "2003": 23353688.0,
+  "2004": 39598574.0,
+  "2005": 311026.0,
+  "2006": 28548004.0,
+  "2007": 3989951.0,
+  "2008": 5799991.0,
+  "2009": 2871770.0,
+  "2010": 300000.0,
+  "2011": 112741.0,
+  "2012": 45759.0,
+  "2014": 0.0
+ },
+ "amount_usd": 637649511.0,
+ "countries": {
+  "Albania": 5,
+  "Armenia": 3,
+  "Azerbaijan": 3,
+  "Croatia": 2,
+  "Eastern Europe Region": 11,
+  "Eritrea": 3,
+  "Eurasia Region": 7,
+  "Georgia": 6,
+  "Kazakhstan": 5,
+  "Kyrgyzstan": 3,
+  "Moldova": 3,
+  "Romania": 7,
+  "Russia": 17,
+  "Turkmenistan": 3,
+  "Ukraine": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2019,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-international-health-alliance/",
+ "partner": "American International Health Alliance",
+ "projects": 82,
+ "see_also": []
+}

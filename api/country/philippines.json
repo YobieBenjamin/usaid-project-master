@@ -1,0 +1,140 @@
+{
+ "amount_single_country_usd": 4629115520.0,
+ "country": "Philippines",
+ "data_date": "2026-11-29",
+ "documents": 14861,
+ "first_year": 1960,
+ "iso3": "PHL",
+ "largest_projects": [
+  {
+   "amount_usd": 450000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1987,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 218000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1990,
+   "title": "GENERAL PURPOSE"
+  },
+  {
+   "amount_usd": 160070000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 150069525.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "REBUILD following Typhoon Yolanda"
+  },
+  {
+   "amount_usd": 133500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "COMMUNITY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 82478951.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "Growth with Equity in Mindanao 2 (GEM-2)"
+  },
+  {
+   "amount_usd": 81190000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1992,
+   "title": "RURAL INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 74900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1991,
+   "title": "NATURAL RESOURCES MANAGEMENT"
+  },
+  {
+   "amount_usd": 65000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1991,
+   "title": "RURAL ROAD INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 60516000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1992,
+   "title": "MINDANAO AREA DEVELOPMENT"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1339,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/philippines/",
+ "projects": 2773,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 26200000.0,
+  "1974": 80000000.0,
+  "1975": 25000000.0,
+  "1976": 20000000.0,
+  "1977": 10250000.0,
+  "1978": 92440000.0,
+  "1979": 44720000.0,
+  "1980": 47937000.0,
+  "1981": 52009000.0,
+  "1982": 101828000.0,
+  "1983": 119008000.0,
+  "1984": 137520000.0,
+  "1985": 242011000.0,
+  "1986": 481519000.0,
+  "1987": 93455000.0,
+  "1988": 24663000.0,
+  "1989": 505589000.0,
+  "1990": 70754000.0,
+  "1991": 89360000.0,
+  "1992": 209846000.0,
+  "1993": 54056300.0,
+  "1994": 60921300.0,
+  "1995": 50369400.0,
+  "1996": 55048100.0,
+  "1997": 50000.0,
+  "1998": 500000.0,
+  "1999": 28871000.0,
+  "2000": 31601000.0,
+  "2001": 86914110.0,
+  "2002": 226574459.0,
+  "2003": 57929526.0,
+  "2004": 67585428.0,
+  "2005": 23016097.0,
+  "2006": 4659534.0,
+  "2007": 99878668.0,
+  "2008": 167765987.0,
+  "2009": 11057814.0,
+  "2010": 19679558.0,
+  "2011": 19982482.0,
+  "2012": 109876410.0,
+  "2013": 277582689.0,
+  "2014": 50747443.0,
+  "2015": 55467963.0,
+  "2016": 9333839.0,
+  "2017": 32645393.0,
+  "2018": 151968798.0,
+  "2019": 75372088.0,
+  "2020": 114806253.0,
+  "2021": 96464153.0,
+  "2022": 51114312.0,
+  "2023": 38200003.0,
+  "2024": 19224333.0,
+  "2025": 5742080.0,
+  "unknown": 0.0
+ }
+}

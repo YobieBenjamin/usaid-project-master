@@ -1,0 +1,113 @@
+{
+ "amount_usd": 318315000.0,
+ "countries": {
+  "Africa": 2,
+  "Asia": 2,
+  "Belize": 4,
+  "Bilateral": 4,
+  "Bolivia": 2,
+  "Cambodia": 2,
+  "Ecuador": 4,
+  "El Salvador": 2,
+  "Far East Asia": 2,
+  "Haiti": 3,
+  "Jamaica": 2,
+  "Mozambique": 2,
+  "Peru": 4,
+  "Regional Programs": 10,
+  "unspecified": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1986,
+ "largest_projects": [
+  {
+   "amount_usd": 69337000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 48775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 39056000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "AFRICAN DISEASE CONTROL"
+  },
+  {
+   "amount_usd": 37000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 25047000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "DELIVERY OF IMPROVED SERVICES FOR HEALTH(DISH)"
+  },
+  {
+   "amount_usd": 15177000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "4420112  PVO CO-FINANCING"
+  },
+  {
+   "amount_usd": 8150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "DELIVERY IMPROVED SERVICES FOR HLTH"
+  },
+  {
+   "amount_usd": 8000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "COMBATING END. & EMERGING DISEASES"
+  },
+  {
+   "amount_usd": 6500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1993,
+   "title": "DRUG AWARENESS AND PREVENTION"
+  },
+  {
+   "amount_usd": 5736000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1997,
+   "title": "DECENTRALIZED HEALTH SERVICES"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/medical-services/",
+ "projects": 54,
+ "projects_by_first_fy": {
+  "1986": 1,
+  "1987": 1,
+  "1988": 7,
+  "1989": 3,
+  "1990": 6,
+  "1991": 3,
+  "1992": 4,
+  "1993": 7,
+  "1994": 4,
+  "1996": 7,
+  "1997": 2,
+  "1998": 1,
+  "1999": 8
+ },
+ "sector": "Medical services"
+}

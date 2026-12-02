@@ -1,0 +1,122 @@
+{
+ "amount_usd": 1246719000.0,
+ "countries": {
+  "Africa": 24,
+  "Bangladesh": 8,
+  "Bilateral": 12,
+  "Cameroon": 13,
+  "Egypt": 8,
+  "India": 7,
+  "Kenya": 12,
+  "Mali": 7,
+  "Morocco": 8,
+  "Nepal": 7,
+  "Panama": 8,
+  "Regional Programs": 30,
+  "Senegal": 7,
+  "South of Sahara": 11,
+  "unspecified": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1974,
+ "largest_projects": [
+  {
+   "amount_usd": 127000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL RESEARCH"
+  },
+  {
+   "amount_usd": 56169000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1990,
+   "title": "AGRICULTURAL RESEARCH"
+  },
+  {
+   "amount_usd": 54800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "INT AGRICULTURAL RESEARCH CENTERS"
+  },
+  {
+   "amount_usd": 54069000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL RESEARCH"
+  },
+  {
+   "amount_usd": 52000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "NATIONAL AG RESEARCH PROGRAM"
+  },
+  {
+   "amount_usd": 47700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1989,
+   "title": "AGRICULTURAL RESEARCH"
+  },
+  {
+   "amount_usd": 28800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1990,
+   "title": "AGRICULTURAL RESEARCH"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "93641118 CGIAR"
+  },
+  {
+   "amount_usd": 24040000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "CONSULTATIVE GROUP ON INTERNATIONAL AGRICULTURAL RESEARCH (CGIAR)"
+  },
+  {
+   "amount_usd": 22554000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL RESEARCH"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-research/",
+ "projects": 206,
+ "projects_by_first_fy": {
+  "1974": 1,
+  "1975": 3,
+  "1976": 1,
+  "1977": 1,
+  "1979": 2,
+  "1980": 12,
+  "1981": 13,
+  "1982": 27,
+  "1983": 9,
+  "1984": 24,
+  "1985": 19,
+  "1986": 21,
+  "1987": 12,
+  "1988": 5,
+  "1989": 7,
+  "1990": 8,
+  "1992": 9,
+  "1993": 7,
+  "1994": 15,
+  "1996": 7,
+  "1998": 2,
+  "1999": 1
+ },
+ "sector": "Agricultural research"
+}

@@ -1,0 +1,125 @@
+{
+ "amount_usd": 23846782415.0,
+ "countries": {
+  "Afghanistan": 61,
+  "Asia Region": 60,
+  "Bangladesh": 73,
+  "Caribbean Region": 71,
+  "DR Congo": 64,
+  "Ethiopia": 114,
+  "Haiti": 151,
+  "Indonesia": 86,
+  "Latin America and Caribbean Region": 90,
+  "Mozambique": 63,
+  "Nepal": 70,
+  "Philippines": 85,
+  "Sudan": 72,
+  "West Africa Region": 75,
+  "World": 465
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 630146266.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 348138339.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 315215361.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Humanitarian assistance"
+  },
+  {
+   "amount_usd": 240449467.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Global Health Fellows Program II (GHFP-II)"
+  },
+  {
+   "amount_usd": 240176359.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "Local Health Systems Sustainability (LHSS)"
+  },
+  {
+   "amount_usd": 207577705.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "TPSNP 4"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/disaster-readiness/",
+ "projects": 1361,
+ "projects_by_first_fy": {
+  "2001": 8,
+  "2002": 2,
+  "2003": 1,
+  "2004": 6,
+  "2005": 9,
+  "2006": 6,
+  "2007": 50,
+  "2008": 48,
+  "2009": 38,
+  "2010": 30,
+  "2011": 56,
+  "2012": 57,
+  "2013": 72,
+  "2014": 90,
+  "2015": 69,
+  "2016": 84,
+  "2017": 69,
+  "2018": 87,
+  "2019": 81,
+  "2020": 74,
+  "2021": 92,
+  "2022": 97,
+  "2023": 126,
+  "2024": 99,
+  "2025": 10
+ },
+ "sector": "Disaster Readiness"
+}

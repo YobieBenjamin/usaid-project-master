@@ -1,0 +1,129 @@
+{
+ "amount_single_country_usd": 764789545.0,
+ "country": "Panama",
+ "data_date": "2026-11-29",
+ "documents": 8949,
+ "first_year": 1960,
+ "iso3": "PAN",
+ "largest_projects": [
+  {
+   "amount_usd": 246950000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 111367000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1990,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 55742000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1986,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 32380000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "EMERGENCY/DISTRESS RELIEF"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1993,
+   "title": "NATURAL RESOURCES MANAGEMENT"
+  },
+  {
+   "amount_usd": 13700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "POLICE SERVICES IMPROVEMENT"
+  },
+  {
+   "amount_usd": 12000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "IMPROVING POLICE SERVICES"
+  },
+  {
+   "amount_usd": 11410000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "GENERAL GOVMNT SERVICES"
+  },
+  {
+   "amount_usd": 11000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "EDUCATION"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1978,
+   "last_fy": 1978,
+   "title": "RURAL DEV. ADMIN. CENTRE"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 186,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/panama/",
+ "projects": 607,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 8814000.0,
+  "1975": 21200000.0,
+  "1976": 9500000.0,
+  "1977": 16623000.0,
+  "1978": 10000000.0,
+  "1979": 16000000.0,
+  "1980": 150000.0,
+  "1981": 7380000.0,
+  "1982": 14157000.0,
+  "1983": 116320000.0,
+  "1984": 13230000.0,
+  "1985": 77402000.0,
+  "1986": 13492000.0,
+  "1987": 6800000.0,
+  "1990": 294225000.0,
+  "1991": 21910000.0,
+  "1992": 28103200.0,
+  "1993": 277500.0,
+  "1994": 4484800.0,
+  "1995": 7857000.0,
+  "1996": 9882800.0,
+  "1997": 1858000.0,
+  "1998": 251000.0,
+  "1999": 5022905.0,
+  "2000": 4500000.0,
+  "2001": 7633605.0,
+  "2002": 11585533.0,
+  "2003": 6259426.0,
+  "2004": 234941.0,
+  "2005": 14663446.0,
+  "2006": 1442992.0,
+  "2007": 8386718.0,
+  "2008": 231310.0,
+  "2009": 242721.0,
+  "2010": 250904.0,
+  "2011": 1728755.0,
+  "2012": 2201135.0,
+  "2013": 56456.0,
+  "2014": 151736.0,
+  "2015": 0.0,
+  "2016": 279662.0,
+  "2022": 0.0,
+  "unknown": 0.0
+ }
+}

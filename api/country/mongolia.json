@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 247106277.0,
+ "country": "Mongolia",
+ "data_date": "2026-11-29",
+ "documents": 47,
+ "first_year": 1991,
+ "iso3": "MNG",
+ "largest_projects": [
+  {
+   "amount_usd": 26700971.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "Mongolia Economic Policy"
+  },
+  {
+   "amount_usd": 20100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "ENERGY SECTOR"
+  },
+  {
+   "amount_usd": 17488832.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2008,
+   "title": "Mongolia Economic Policy"
+  },
+  {
+   "amount_usd": 14587904.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Business Excellence for Sustainability and Transparency (BEST) Activity"
+  },
+  {
+   "amount_usd": 13395572.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "Business Plus Initiative"
+  },
+  {
+   "amount_usd": 12508000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ENERGY SECTOR"
+  },
+  {
+   "amount_usd": 11066316.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "Mongolia Democracy"
+  },
+  {
+   "amount_usd": 10469000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "EMERGENCY ENERGY SUPPORT"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Financial Crisis Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 301,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mongolia/",
+ "projects": 506,
+ "single_country_amount_by_first_fy_usd": {
+  "1991": 11986000.0,
+  "1992": 23030000.0,
+  "1994": 7000000.0,
+  "1995": 11319000.0,
+  "1996": 17237000.0,
+  "1999": 9999000.0,
+  "2000": 12000000.0,
+  "2001": 30981424.0,
+  "2002": 18098351.0,
+  "2003": 20686812.0,
+  "2004": 351416.0,
+  "2005": 518796.0,
+  "2006": 1208887.0,
+  "2007": 160803.0,
+  "2008": 3488278.0,
+  "2009": 641985.0,
+  "2010": 11110383.0,
+  "2011": 15428027.0,
+  "2012": 7406509.0,
+  "2013": 569633.0,
+  "2014": 514674.0,
+  "2015": 2057706.0,
+  "2016": 7994109.0,
+  "2020": 18975444.0,
+  "2022": 7750000.0,
+  "2023": 6592040.0,
+  "unknown": 0.0
+ }
+}

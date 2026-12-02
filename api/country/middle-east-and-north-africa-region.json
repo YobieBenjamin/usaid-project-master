@@ -1,0 +1,110 @@
+{
+ "amount_single_country_usd": 141299663.0,
+ "country": "Middle East and North Africa Region",
+ "data_date": "2026-11-29",
+ "documents": 159,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 6700000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Scientific Cooperation in Middle East and North Africa (MENA)"
+  },
+  {
+   "amount_usd": 6351434.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Genocide Prevention and Recovery Activity"
+  },
+  {
+   "amount_usd": 4406971.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2017,
+   "title": "MERC STATE/TEL AVIV Inter-Agency Agreement"
+  },
+  {
+   "amount_usd": 4390000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Arab-Israeli Research Grants"
+  },
+  {
+   "amount_usd": 4343542.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "Middle East Regional Cooperation (MERC) Program"
+  },
+  {
+   "amount_usd": 4115794.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2017,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 4015000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Joint Arab-Israeli research grants"
+  },
+  {
+   "amount_usd": 4007896.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2020,
+   "title": "MENA Regional Drought Management System"
+  },
+  {
+   "amount_usd": 3916244.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2022,
+   "title": "Middle East Regional Cooperation (MERC) Inter-Agency Agreement (IAA) with the U.S. Department of State to fund grants"
+  },
+  {
+   "amount_usd": 3902231.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "USAID-MERC joint Arab-Israeli Research Grants"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 466,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/middle-east-and-north-africa-region/",
+ "projects": 548,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 1264950.0,
+  "2002": 161340.0,
+  "2003": 440260.0,
+  "2005": 1488646.0,
+  "2006": 0.0,
+  "2007": 3454116.0,
+  "2008": 4406971.0,
+  "2009": 3783224.0,
+  "2010": 7771626.0,
+  "2011": 6125938.0,
+  "2012": 12778911.0,
+  "2013": 18510964.0,
+  "2014": 10396418.0,
+  "2015": 13483064.0,
+  "2016": 8517254.0,
+  "2017": 3682450.0,
+  "2018": 10827407.0,
+  "2019": 9766758.0,
+  "2020": 3785000.0,
+  "2021": 4765000.0,
+  "2022": 6000366.0,
+  "2023": 400000.0,
+  "2024": 7366500.0,
+  "2025": 2122500.0
+ }
+}

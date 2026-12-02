@@ -1,0 +1,36 @@
+{
+ "amount_by_first_fy": {
+  "2004": 15534.0,
+  "2010": 76116.0,
+  "2011": 0.0,
+  "2012": 4530471.0,
+  "2013": 108954451.0,
+  "2014": 9209307.0
+ },
+ "amount_usd": 122785879.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Albania": 2,
+  "Egypt": 2,
+  "Georgia": 2,
+  "Ghana": 2,
+  "Guinea": 2,
+  "Honduras": 4,
+  "India": 2,
+  "Indonesia": 4,
+  "Kazakhstan": 3,
+  "Malawi": 3,
+  "Mali": 3,
+  "Pakistan": 3,
+  "United States": 18,
+  "World": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/apple-inc/",
+ "partner": "APPLE INC",
+ "projects": 47,
+ "see_also": []
+}

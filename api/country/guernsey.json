@@ -1,0 +1,60 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Guernsey",
+ "data_date": "2026-11-29",
+ "documents": 1,
+ "first_year": 2006,
+ "iso3": "GGY",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "EMERGENCY ASSISTANCE PROGRAM TO MITIGATE ECONOMIC IMPACT AND ALLEVIATE HUMAN SUFFERING."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF AWARD IS TO SUPPORT UNICEFS GEORGIA CRISIS FLASH APPEAL TO PROVIDE HUMANITARIAN ASSISTANCE INITIALLY TO AN ESTIMATED 128,700 PERSONS I"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE FINANCIAL SUPPORT TOWARD UNITED NATIONS WORLD FOOD PROGRAM'S (WFP'S) PROGRAM ENTITLED  LOGISTICS AUGMENTATION"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THIS GRANT  WILL INITIATE A PHASED EMERGENCY RELIEF PROGRAM FOR FARMERS IN THE AREAS DIRECTLY-AFFECTED BY THE RECENT MILITARY CONFLICT IN GEORGIA.  W"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "TO IMPROVE THE HEALTH AND WELLBEING OF CONFLICT-AFFECTED POPULATIONS THROUGH THE PROVISION OF WATER AND SANITATION FACILITIES AND PROTECTION."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "TO PROVIDE ASSISTANCE TO IDP'S IN SOUTH OSSETIA, GEORGIA WHICH WILL BE USED TO PURCHASE FOOD COMMODITIES."
+  }
+ ],
+ "last_year": 2014,
+ "multi_country_projects": 1,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guernsey/",
+ "projects": 7,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0
+ }
+}

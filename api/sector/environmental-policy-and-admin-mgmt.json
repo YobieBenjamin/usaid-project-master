@@ -1,0 +1,113 @@
+{
+ "amount_usd": 705484675.11,
+ "countries": {
+  "Africa": 8,
+  "Asia": 9,
+  "Bilateral": 7,
+  "Ecuador": 3,
+  "El Salvador": 4,
+  "Guatemala": 3,
+  "Indonesia": 3,
+  "Jamaica": 5,
+  "Madagascar": 6,
+  "North & Central America": 3,
+  "Peru": 5,
+  "Philippines": 5,
+  "Regional Programs": 28,
+  "South of Sahara": 5,
+  "unspecified": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1984,
+ "largest_projects": [
+  {
+   "amount_usd": 74900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1991,
+   "title": "NATURAL RESOURCES MANAGEMENT"
+  },
+  {
+   "amount_usd": 51995000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "NATURAL RESOURCES MANAGEMENT PROGRAM"
+  },
+  {
+   "amount_usd": 44132000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "US-ASIA ENVIRONMENTAL PARTNERSHIP"
+  },
+  {
+   "amount_usd": 35385000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "U.S.-ASIA ENVIRONMENTAL PARTNERSHIP"
+  },
+  {
+   "amount_usd": 31000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "KNOWLEDGE/EFF APPL/POL FOR ENV MGT"
+  },
+  {
+   "amount_usd": 28785000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "POLICY ANALYSIS RESEARCH & TECH SUPPORT"
+  },
+  {
+   "amount_usd": 25044000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ENVIRONMENTAL HEALTH"
+  },
+  {
+   "amount_usd": 22336000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "CLEAN TECHNOLOGIES: US-AEP (W/ SPEC OBJ--BIOD. CON"
+  },
+  {
+   "amount_usd": 20063000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "ENVIRONMENT/GLOBAL CLIMATE CHANGE"
+  },
+  {
+   "amount_usd": 17900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "NATURAL RESOURCES MANAGEMENT"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/environmental-policy-and-admin-mgmt/",
+ "projects": 91,
+ "projects_by_first_fy": {
+  "1984": 1,
+  "1988": 1,
+  "1989": 4,
+  "1990": 10,
+  "1991": 6,
+  "1992": 10,
+  "1993": 4,
+  "1995": 14,
+  "1996": 23,
+  "1997": 1,
+  "1998": 3,
+  "1999": 13,
+  "2000": 1
+ },
+ "sector": "ENVIRONMENTAL POLICY AND ADMIN. MGMT"
+}

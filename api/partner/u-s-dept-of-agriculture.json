@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "1975": 17000000.0,
+  "1979": 13400000.0,
+  "1980": 70000000.0,
+  "1985": 13321000.0,
+  "1996": 5368000.0
+ },
+ "amount_usd": 119089000.0,
+ "countries": {
+  "Africa Regional": 4,
+  "Brazil": 3,
+  "Cameroon": 2,
+  "Colombia": 2,
+  "Development Support": 6,
+  "Ecuador": 2,
+  "Ethiopia": 2,
+  "Guyana": 2,
+  "Morocco": 3,
+  "Philippines": 3,
+  "Senegal": 3,
+  "Sri Lanka": 3,
+  "Sudan": 5,
+  "Technical Assistance": 10,
+  "Thailand": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1975,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-dept-of-agriculture/",
+ "partner": "U.S. Dept. of Agriculture",
+ "projects": 28,
+ "see_also": []
+}

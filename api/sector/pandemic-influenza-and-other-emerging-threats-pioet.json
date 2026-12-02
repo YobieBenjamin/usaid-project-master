@@ -1,0 +1,124 @@
+{
+ "amount_usd": 50565374147.0,
+ "countries": {
+  "Bangladesh": 102,
+  "DR Congo": 103,
+  "Ethiopia": 120,
+  "Ghana": 97,
+  "Indonesia": 127,
+  "Kenya": 130,
+  "Mozambique": 96,
+  "Nigeria": 109,
+  "Senegal": 98,
+  "Sub-Saharan Africa Region": 107,
+  "Tanzania": 106,
+  "Uganda": 125,
+  "Vietnam": 103,
+  "West Africa Region": 101,
+  "World": 293
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "largest_projects": [
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2523863593.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Malaria Task Order"
+  },
+  {
+   "amount_usd": 1500488982.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Procurement and delivery of 500 million Pfizer vaccine doses"
+  },
+  {
+   "amount_usd": 816088161.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Family Planning/Reproductive Health (PRH) Task Order"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 509539555.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "KEMSA Medical Commodities Project (MCP)"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/pandemic-influenza-and-other-emerging-threats-pioet/",
+ "projects": 879,
+ "projects_by_first_fy": {
+  "2002": 1,
+  "2003": 3,
+  "2004": 2,
+  "2005": 8,
+  "2006": 10,
+  "2007": 37,
+  "2008": 32,
+  "2009": 22,
+  "2010": 17,
+  "2011": 25,
+  "2012": 26,
+  "2013": 87,
+  "2014": 49,
+  "2015": 33,
+  "2016": 52,
+  "2017": 29,
+  "2018": 59,
+  "2019": 51,
+  "2020": 105,
+  "2021": 72,
+  "2022": 71,
+  "2023": 49,
+  "2024": 24,
+  "2025": 15
+ },
+ "sector": "Pandemic Influenza and Other Emerging Threats (PIOET)"
+}

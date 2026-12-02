@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2001": 28063987.0,
+  "2002": 2911773.0,
+  "2006": 406672.0,
+  "2007": 94720.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 1527.0,
+  "2012": 0.0,
+  "2013": 89090563.0,
+  "2014": 46819345.0,
+  "2022": 366203.0
+ },
+ "amount_usd": 167754790.0,
+ "countries": {
+  "Albania": 1,
+  "Ethiopia": 1,
+  "Guinea": 1,
+  "Haiti": 2,
+  "Honduras": 1,
+  "Indonesia": 2,
+  "Iraq": 2,
+  "Montenegro": 1,
+  "Morocco": 1,
+  "Timor-Leste": 1,
+  "United States": 20,
+  "World": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dlt-solutions/",
+ "partner": "DLT SOLUTIONS",
+ "projects": 34,
+ "see_also": []
+}

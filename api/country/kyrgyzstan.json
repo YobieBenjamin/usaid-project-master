@@ -1,0 +1,114 @@
+{
+ "amount_single_country_usd": 651949371.0,
+ "country": "Kyrgyzstan",
+ "data_date": "2026-11-29",
+ "documents": 239,
+ "first_year": 1994,
+ "iso3": "KGZ",
+ "largest_projects": [
+  {
+   "amount_usd": 33848450.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2015,
+   "title": "KYR SO 1.31 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 32654396.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Kyrgyz Republic Transition Initiative"
+  },
+  {
+   "amount_usd": 29893785.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2014,
+   "title": "KYR SO 2.11 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 24047194.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "USAID Agro Horizon Project"
+  },
+  {
+   "amount_usd": 23187676.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "Kyrgyz Agro-Input Enterprise Development Project (KAED) Follow-on"
+  },
+  {
+   "amount_usd": 23010653.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2026,
+   "title": "Enterprise Competitiveness Program (ECP)"
+  },
+  {
+   "amount_usd": 20225066.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "End DR-TB in the Kyrgyz Republic"
+  },
+  {
+   "amount_usd": 20171035.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2021,
+   "title": "Business Growth Initiative (BGI)"
+  },
+  {
+   "amount_usd": 18997874.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Improved Basic Education in the Kyrgyz Republic (IBE-KR)."
+  },
+  {
+   "amount_usd": 16188400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Deepening Linkages in Civic Participation Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 953,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kyrgyzstan/",
+ "projects": 1330,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 37101000.0,
+  "1995": 23297000.0,
+  "1999": 32012499.0,
+  "2000": 28896000.0,
+  "2001": 40798370.0,
+  "2002": 77162809.0,
+  "2003": 10491705.0,
+  "2004": 3043177.0,
+  "2005": 259574.0,
+  "2007": 9043428.0,
+  "2008": 35713072.0,
+  "2009": 998913.0,
+  "2010": 32321488.0,
+  "2011": 10990953.0,
+  "2012": 21697748.0,
+  "2013": 29009768.0,
+  "2014": 58937165.0,
+  "2015": 1139584.0,
+  "2016": 38429025.0,
+  "2017": 13955000.0,
+  "2018": 27694084.0,
+  "2019": 55411340.0,
+  "2020": 19385896.0,
+  "2021": 14745762.0,
+  "2022": 16249830.0,
+  "2023": 2307740.0,
+  "2024": 10856441.0,
+  "unknown": 0.0
+ }
+}

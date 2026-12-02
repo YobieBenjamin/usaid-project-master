@@ -1,0 +1,47 @@
+{
+ "amount_single_country_usd": 1000000.0,
+ "country": "Trinidad and Tobago",
+ "data_date": "2026-11-29",
+ "documents": 95,
+ "first_year": 1967,
+ "iso3": "TTO",
+ "largest_projects": [
+  {
+   "amount_usd": 1000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2023,
+   "title": "Disaster Risk Reduction (DRR) program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "AWARD THE SUM OF $ 3,000,000.00 TO PROVIDE SUPPORT FOR A PROGRAM ENTITLED  SUPPORT FOR LOCAL GOVERNANCE, ELECTIONS AND CIVIL SOCIETY   TIMOR-LESTE  ."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Risk Reduction (DRR) program"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 12,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/trinidad-and-tobago/",
+ "projects": 16,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2019": 1000000.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 148175253.0,
+  "2002": 3716153.0,
+  "2003": 72562598.0,
+  "2004": 14655457.0,
+  "2005": 38193750.0,
+  "2006": 61030512.0,
+  "2007": 16374077.0,
+  "2008": 67483020.0,
+  "2009": 4306816.0,
+  "2010": 2922375.0,
+  "2013": 260863.0,
+  "2014": 3678368.0
+ },
+ "amount_usd": 433359242.0,
+ "countries": {
+  "Armenia": 3,
+  "Bolivia": 6,
+  "Dominican Republic": 4,
+  "El Salvador": 6,
+  "Guatemala": 4,
+  "Honduras": 3,
+  "Latin America and Caribbean Region": 9,
+  "Madagascar": 3,
+  "Mexico": 10,
+  "Mozambique": 5,
+  "Nicaragua": 3,
+  "Paraguay": 3,
+  "Uganda": 5,
+  "World": 6,
+  "Zimbabwe": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2021,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/casals-and-associates/",
+ "partner": "Casals and Associates",
+ "projects": 73,
+ "see_also": []
+}

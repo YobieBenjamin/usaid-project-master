@@ -1,0 +1,139 @@
+{
+ "amount_single_country_usd": 7900310820.0,
+ "country": "Kenya",
+ "data_date": "2026-11-29",
+ "documents": 11664,
+ "first_year": 1963,
+ "iso3": "KEN",
+ "largest_projects": [
+  {
+   "amount_usd": 509539555.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "KEMSA Medical Commodities Project (MCP)"
+  },
+  {
+   "amount_usd": 422465621.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2018,
+   "title": "Kenya Pharmaceutical Program"
+  },
+  {
+   "amount_usd": 180500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 152701765.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2023,
+   "title": "Academic Model Providing Access to Healthcare - People-centered, Leadership, Universal Access, Sustainability (AMPATH plus)"
+  },
+  {
+   "amount_usd": 129493200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID Title II Program"
+  },
+  {
+   "amount_usd": 118889710.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "APHIA Plus Central/Eastern"
+  },
+  {
+   "amount_usd": 110600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 107069318.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2012,
+   "title": "Procurement, Warehousing and Distribution of ART in Kenya"
+  },
+  {
+   "amount_usd": 102065146.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "APHIA Plus Rift Valley"
+  },
+  {
+   "amount_usd": 96151922.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2025,
+   "title": "Tusome Early Grade Reading Program in Kenya"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1987,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kenya/",
+ "projects": 4508,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 10000000.0,
+  "1974": 12850000.0,
+  "1975": 27224000.0,
+  "1977": 20700000.0,
+  "1978": 20200000.0,
+  "1979": 3400000.0,
+  "1980": 29800000.0,
+  "1981": 25731000.0,
+  "1982": 66815000.0,
+  "1983": 43794000.0,
+  "1984": 34099000.0,
+  "1985": 41728000.0,
+  "1986": 37837000.0,
+  "1987": 18034000.0,
+  "1988": 5566000.0,
+  "1989": 36756000.0,
+  "1990": 20695000.0,
+  "1991": 14355000.0,
+  "1992": 39658500.0,
+  "1993": 25888100.0,
+  "1994": 37509400.0,
+  "1995": 21021700.0,
+  "1996": 43486000.0,
+  "1997": 15195700.0,
+  "1998": 24899100.0,
+  "1999": 83118500.0,
+  "2000": 72426500.0,
+  "2001": 165755276.0,
+  "2002": 65367246.0,
+  "2003": 61860938.0,
+  "2004": 64796798.0,
+  "2005": 197096113.0,
+  "2006": 314296362.0,
+  "2007": 203672191.0,
+  "2008": 184331579.0,
+  "2009": 693907657.0,
+  "2010": 139957964.0,
+  "2011": 533015483.0,
+  "2012": 461895712.0,
+  "2013": 183793687.0,
+  "2014": 256996951.0,
+  "2015": 848670359.0,
+  "2016": 286463520.0,
+  "2017": 364198857.0,
+  "2018": 230886593.0,
+  "2019": 145352006.0,
+  "2020": 95484981.0,
+  "2021": 602585053.0,
+  "2022": 437068465.0,
+  "2023": 260995741.0,
+  "2024": 248785567.0,
+  "2025": 20288221.0,
+  "unknown": 0.0
+ }
+}

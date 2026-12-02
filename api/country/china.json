@@ -1,0 +1,107 @@
+{
+ "amount_single_country_usd": 109272482.0,
+ "country": "China",
+ "data_date": "2026-11-29",
+ "documents": 3643,
+ "first_year": 1970,
+ "iso3": "CHN",
+ "largest_projects": [
+  {
+   "amount_usd": 11800734.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Support to Ethnic Tibetan (SET) activity"
+  },
+  {
+   "amount_usd": 10799920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2014,
+   "title": "Sustainable Development and Livelihoods Program for Urban and Rural Ethnic Tibetans"
+  },
+  {
+   "amount_usd": 10788052.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2018,
+   "title": "Tibetan Sustainable Environmental Resources for Increased Economic Growth (TSERING) Program"
+  },
+  {
+   "amount_usd": 10452230.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2019,
+   "title": "Justice Under Rule of Law In Society (JURIS)"
+  },
+  {
+   "amount_usd": 10200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2009,
+   "title": "Economic Support Fund"
+  },
+  {
+   "amount_usd": 5490503.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2017,
+   "title": "Sustainable Livelihoods Improvement, Environmental Protection and Cultural Preservation - TPAF"
+  },
+  {
+   "amount_usd": 5280500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2005,
+   "title": "Economic Support Fund"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2021,
+   "title": "Low Emissions Cities Alliance"
+  },
+  {
+   "amount_usd": 4073356.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2014,
+   "title": "Economic Support Fund"
+  },
+  {
+   "amount_usd": 3144436.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2010,
+   "title": "Development Assistance - Development Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 505,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/china/",
+ "projects": 606,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 1750000.0,
+  "2002": 7030500.0,
+  "2003": 10200000.0,
+  "2004": 4073356.0,
+  "2005": 235965.0,
+  "2006": 4160579.0,
+  "2007": 4886352.0,
+  "2008": 10681667.0,
+  "2009": 649219.0,
+  "2010": 27239822.0,
+  "2011": 161351.0,
+  "2012": 11313437.0,
+  "2014": 1513642.0,
+  "2015": 12750734.0,
+  "2016": 3484664.0,
+  "2017": 5516737.0,
+  "2019": 6875.0,
+  "2023": 1115824.0,
+  "2024": 2350000.0,
+  "2025": 151758.0,
+  "unknown": 0.0
+ }
+}

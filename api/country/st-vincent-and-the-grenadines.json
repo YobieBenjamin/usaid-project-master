@@ -1,0 +1,91 @@
+{
+ "amount_single_country_usd": 12148304.0,
+ "country": "St. Vincent and the Grenadines",
+ "data_date": "2026-11-29",
+ "documents": 56,
+ "first_year": 1982,
+ "iso3": "VCT",
+ "largest_projects": [
+  {
+   "amount_usd": 7500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "CUMBERLAND HYDRO-ELEC PROJECT"
+  },
+  {
+   "amount_usd": 2476174.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "Caribbean Volcano Activity"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "MULTI-SECTOR AID"
+  },
+  {
+   "amount_usd": 172130.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "CONTRACT FOR THE AIR TRANSPORT OF HUMANITARIAN RELIEF COMMODITIES FROM THE OFDA MIAMI WAREHOUSE TO ST VINCENT AND THE GRENADINES."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 16,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/st-vincent-and-the-grenadines/",
+ "projects": 28,
+ "single_country_amount_by_first_fy_usd": {
+  "1984": 7500000.0,
+  "1987": 2000000.0,
+  "2011": 0.0,
+  "2021": 2648304.0,
+  "unknown": 0.0
+ }
+}

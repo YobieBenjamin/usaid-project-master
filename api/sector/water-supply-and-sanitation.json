@@ -1,0 +1,129 @@
+{
+ "amount_usd": 35518239789.0,
+ "countries": {
+  "DR Congo": 81,
+  "Egypt": 90,
+  "Ethiopia": 121,
+  "Ghana": 100,
+  "India": 85,
+  "Jordan": 189,
+  "Kenya": 103,
+  "Liberia": 85,
+  "Palestine": 112,
+  "Senegal": 81,
+  "Sub-Saharan Africa Region": 90,
+  "Tanzania": 77,
+  "Uganda": 89,
+  "West Africa Region": 78,
+  "World": 215
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1987,
+ "largest_projects": [
+  {
+   "amount_usd": 2523863593.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Malaria Task Order"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 398914054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "One Acquisition Solution for Integrated Services (OASIS)"
+  },
+  {
+   "amount_usd": 369870740.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "BRDG Task Order 2: SO4 Governance"
+  },
+  {
+   "amount_usd": 360730352.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Prosper Africa Trade and Investment (PATI) Activity"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/water-supply-and-sanitation/",
+ "projects": 1294,
+ "projects_by_first_fy": {
+  "1987": 1,
+  "1988": 1,
+  "1989": 1,
+  "2001": 15,
+  "2002": 26,
+  "2003": 26,
+  "2004": 42,
+  "2005": 46,
+  "2006": 28,
+  "2007": 53,
+  "2008": 69,
+  "2009": 65,
+  "2010": 55,
+  "2011": 52,
+  "2012": 49,
+  "2013": 92,
+  "2014": 53,
+  "2015": 80,
+  "2016": 91,
+  "2017": 65,
+  "2018": 70,
+  "2019": 53,
+  "2020": 52,
+  "2021": 46,
+  "2022": 63,
+  "2023": 50,
+  "2024": 36,
+  "2025": 13,
+  "2026": 1
+ },
+ "sector": "Water Supply and Sanitation"
+}

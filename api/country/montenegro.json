@@ -1,0 +1,97 @@
+{
+ "amount_single_country_usd": 225969172.0,
+ "country": "Montenegro",
+ "data_date": "2026-11-29",
+ "documents": 27,
+ "first_year": 1996,
+ "iso3": "MNE",
+ "largest_projects": [
+  {
+   "amount_usd": 71826840.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "MON SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 57543450.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2013,
+   "title": "MON SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 29900000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2004,
+   "title": "Assistance for Eastern Europe and the Baltic States"
+  },
+  {
+   "amount_usd": 12583501.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2013,
+   "title": "MON SO 2.0 DEMOCRATIC TRANSITION"
+  },
+  {
+   "amount_usd": 9406454.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2019,
+   "title": "Assistance for Eastern Europe and the Baltic States"
+  },
+  {
+   "amount_usd": 5846503.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2010,
+   "title": "Economic Policy Reform Project"
+  },
+  {
+   "amount_usd": 5580117.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2016,
+   "title": "Anti-Corruption Reforms"
+  },
+  {
+   "amount_usd": 3899761.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2002,
+   "title": "Fiscal Reform"
+  },
+  {
+   "amount_usd": 3459969.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2015,
+   "title": "Private Sector Productivity"
+  },
+  {
+   "amount_usd": 3283200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2009,
+   "title": "Democracy and Economic Security"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 155,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/montenegro/",
+ "projects": 258,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 152925970.0,
+  "2002": 32334975.0,
+  "2003": 12583501.0,
+  "2005": 6164223.0,
+  "2006": 7963211.0,
+  "2007": 1238542.0,
+  "2008": 1037664.0,
+  "2009": 0.0,
+  "2010": 11721086.0,
+  "2011": 0.0,
+  "unknown": 0.0
+ }
+}

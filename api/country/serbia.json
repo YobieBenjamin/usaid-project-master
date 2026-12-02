@@ -1,0 +1,114 @@
+{
+ "amount_single_country_usd": 1203667609.0,
+ "country": "Serbia",
+ "data_date": "2026-11-29",
+ "documents": 812,
+ "first_year": 1997,
+ "iso3": "SRB",
+ "largest_projects": [
+  {
+   "amount_usd": 218741036.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2017,
+   "title": "SRB SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 102428000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 69444797.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2013,
+   "title": "SRB SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 34864464.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2014,
+   "title": "More Effective, Responsive, and Accountable Democratic Institutions"
+  },
+  {
+   "amount_usd": 34189000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - COMMODITY"
+  },
+  {
+   "amount_usd": 25508070.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2013,
+   "title": "Local Economic Growth"
+  },
+  {
+   "amount_usd": 22897000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - FREIGHT"
+  },
+  {
+   "amount_usd": 22100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ACCELERATED DEVELOPMENT AND GROWTH OF PRIVATE ENTERPRISES"
+  },
+  {
+   "amount_usd": 21071000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - FREIGHT - EMERGENCY - CDO/PVO"
+  },
+  {
+   "amount_usd": 19855259.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2018,
+   "title": "Judicial Reform and Government Accountability Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 779,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/serbia/",
+ "projects": 1318,
+ "single_country_amount_by_first_fy_usd": {
+  "1998": 9853600.0,
+  "1999": 140168200.0,
+  "2000": 338380300.0,
+  "2001": 367208676.0,
+  "2002": 6794142.0,
+  "2003": 34864464.0,
+  "2005": 213708.0,
+  "2006": 40831884.0,
+  "2007": 19365827.0,
+  "2008": 12849744.0,
+  "2009": 1422032.0,
+  "2010": 9654115.0,
+  "2011": 26779104.0,
+  "2012": 7861024.0,
+  "2013": 4299087.0,
+  "2014": 2218038.0,
+  "2015": 1950973.0,
+  "2016": 2676149.0,
+  "2017": 32238363.0,
+  "2018": 24830401.0,
+  "2019": 25853927.0,
+  "2020": 506260.0,
+  "2021": 13025689.0,
+  "2022": 59000887.0,
+  "2023": 16840400.0,
+  "2024": 978720.0,
+  "2025": 3001895.0,
+  "unknown": 0.0
+ }
+}

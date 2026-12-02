@@ -1,0 +1,93 @@
+{
+ "amount_single_country_usd": 39288000.0,
+ "country": "Uruguay",
+ "data_date": "2026-11-29",
+ "documents": 3288,
+ "first_year": 1966,
+ "iso3": "URY",
+ "largest_projects": [
+  {
+   "amount_usd": 25522000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1987,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "AGRO-INDUSTRIAL DEVE"
+  },
+  {
+   "amount_usd": 4850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "AGR. RESEARCH/TECH.A"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "FOOD & NUTRITION"
+  },
+  {
+   "amount_usd": 600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "JUSTICE ADMIN./ECO. PROG. SUPP."
+  },
+  {
+   "amount_usd": 485000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - EAI Interest to Environmental Fund"
+  },
+  {
+   "amount_usd": 396000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID EAI INTEREST TO ENVIRONMENTAL FUND"
+  },
+  {
+   "amount_usd": 355000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "PUBLIC ADMINISTRATION"
+  },
+  {
+   "amount_usd": 50000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2016,
+   "title": "OFDA Uruguay Flood Assistance"
+  },
+  {
+   "amount_usd": 30000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "MULTI-SECTOR AID"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 9,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uruguay/",
+ "projects": 38,
+ "single_country_amount_by_first_fy_usd": {
+  "1975": 11850000.0,
+  "1986": 25877000.0,
+  "1987": 630000.0,
+  "1999": 485000.0,
+  "2000": 396000.0,
+  "2016": 50000.0,
+  "unknown": 0.0
+ }
+}

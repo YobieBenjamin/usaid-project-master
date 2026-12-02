@@ -1,0 +1,104 @@
+{
+ "amount_usd": 78000.0,
+ "countries": {
+  "Bangladesh": 2,
+  "Benin": 1,
+  "Brazil": 1,
+  "Chad": 1,
+  "Chile": 4,
+  "Côte d'Ivoire": 1,
+  "Denmark": 1,
+  "Dominican Republic": 1,
+  "Haiti": 22,
+  "Malta": 3,
+  "Pakistan": 2,
+  "South Africa": 5,
+  "Sudan": 8,
+  "Tunisia": 2,
+  "United States": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 78000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Feed the Future Senegal Nutrition Activity"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "\"24,000 HYGIENE KITS 18,000 WATER CONTAINERS,  200 ROLLS OF PLASTIC SHEETING,  8 LMS WATER TREATMENT SYSTEMS,  4 WATER BLADDERS (146,000 LBS)\" FOR HAITI RESPONSETAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "1,500 ROLLS OF PLASTIC SHEETING                                                                  TAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "1,500 ROLLS PLASTIC SHEETING FOR THE HAITI RESPONSETAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "10,167  HYGIENE KITS; 18,000 WATER KITS (70,304 LBS) FOR THE HAITI RESPONSETAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "2 LMS WATER TREATMENT SYSTEMS (9,020 LBS) FOR HAITI RESPONSETAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2010-11-10-001 - 65% HTH 10,000KG GA TO MIA TO PAP"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2010-11-16-001 AQUATABS,15 MILLION, 67 MG TO HAITI"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2010-11-23-001 TRANSPORT OF DECON EQUIPMENT #2 GA TO PAP"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "300 ROLLS OF PLASTIC SHEETINGTAS::72 1000::TAS"
+  }
+ ],
+ "last_fy": 2012,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/air-freight/",
+ "projects": 67,
+ "projects_by_first_fy": {
+  "2008": 17,
+  "2009": 3,
+  "2010": 24,
+  "2011": 23
+ },
+ "sector": "AIR FREIGHT"
+}

@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Singapore",
+ "data_date": "2026-11-29",
+ "documents": 161,
+ "first_year": 1970,
+ "iso3": "SGP",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Demand and supply potentials for south Viet-Nam's fishery industry"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2010,
+   "title": "EMERGENCY RESPONSE TO FLOOD AFFECTED AREAS OF PIKINE EAST WHICH WILL BE CONDUCTED OVER A TWO-MONTH PERIOD AND FOCUS ON FLOODWATER REMOVAL AND RESTORA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THE GRANT OBLIGATES $1,206,792.00 FOR A ONE YEAR PROGRAM IN SENEGAL CONCERNING THE FOOD CRISIS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS AMENDMENT IS FOR FUNDING ACTION ONLY, TO LEASE OF 3 (THREE) BEDROOMS PREMIER APARTMENT UNIT FOR DALE GREDLER & FAMILY DUE TO MEDEVAX TRAVEL FOR THE PERIOD OF AUGUST 14, 2008 THRU O"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS AMENDMENT IS TO CHANGE THE LEASING PERIOD OF ONE UNIT APARTMENT FOR EG STAFF FROM MARCH 27 THRU JUNE 13, 2008. THIS SERVICE PERIOD HAS COMPLETED."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "THE PURPOSE OF THIS GRANT IS TO PROVIDE EMERGENCY FUNDING TO CONTRIBUTE TO THE RESTORATION OF LIVING CONDITIONS AMONG FLOOD-AFFECTED BENEFICIARIES IN"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "THE PURPOSE OF THIS GRANT IS TO PROVIDE FINANCIAL SUPPORT TOWARD A PROGRAM ENTITLED  EMERGENCY ASSISTANCE FOR FLOODS IN SAINT LOUIS, SENEGAL ."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS GRANT IS TO PROVIDE FINANCIAL SUPPORT TOWARD A PROGRAM ENTITLED \"RESPONDING TO THE FOOD CRISIS BY ACCELERATING  VITAMIN AND MINER"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS MODIFICATION IS TO: (1) EXPAND THE SCOPE OF THE PROGRAM DESCRIPTION TO INCLUDE NEW ACTIVITIES; (2) INCREASE THE TOTAL ESTIMATED A"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS PURCHASE ORDER IS TO PROCURE COMPUTER TRAINING SERVICES FOR USAID/ARRO BANDA ACEH OFFICE STAFF WHO WILL PERFORMED ON MID-NOVEMBER 2008."
+  }
+ ],
+ "last_year": 2020,
+ "multi_country_projects": 14,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/singapore/",
+ "projects": 29,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "unknown": 0.0
+ }
+}

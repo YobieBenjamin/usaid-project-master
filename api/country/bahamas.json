@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 19224120.0,
+ "country": "Bahamas",
+ "data_date": "2026-11-29",
+ "documents": 28,
+ "first_year": 1974,
+ "iso3": "BHS",
+ "largest_projects": [
+  {
+   "amount_usd": 7398992.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2023,
+   "title": "Emergency field hospital, shelter, and community WASH activities"
+  },
+  {
+   "amount_usd": 2613104.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Emergency Health Bahamas Activities"
+  },
+  {
+   "amount_usd": 2600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2021,
+   "title": "Emergency health and WASH support to hurricane-affected populations"
+  },
+  {
+   "amount_usd": 2336509.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "Multi-sector humanitarian assistance"
+  },
+  {
+   "amount_usd": 2064186.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2021,
+   "title": "Agreement for immediate response to Hurricane Dorian"
+  },
+  {
+   "amount_usd": 1500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2021,
+   "title": "HCIM and Shelter assistance for the Bahamas"
+  },
+  {
+   "amount_usd": 661079.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2020,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 50250.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2016,
+   "title": "Transport of Relief Supplies"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "D20114175 JOHN S CONNOR FLIGHT TO NASSAU FOR HURRICANE IRENE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 45,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bahamas/",
+ "projects": 67,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 0.0,
+  "2016": 50250.0,
+  "2019": 19173870.0,
+  "unknown": 0.0
+ }
+}

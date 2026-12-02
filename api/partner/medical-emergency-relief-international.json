@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "2001": 139157509.0,
+  "2005": 1342585.0,
+  "2008": 1286799.0,
+  "2009": 1468949.0,
+  "2010": 0.0,
+  "2011": 722613.0,
+  "2012": 3171462.0
+ },
+ "amount_usd": 147149917.0,
+ "countries": {
+  "CENTRAL AFRICAN REPUBLIC": 2,
+  "Central African Republic": 1,
+  "Congo Republic": 1,
+  "Côte d'Ivoire": 1,
+  "DR Congo": 6,
+  "Ethiopia": 3,
+  "Kazakhstan": 2,
+  "Kenya": 3,
+  "Kyrgyzstan": 2,
+  "Liberia": 2,
+  "Libya": 1,
+  "Myanmar": 2,
+  "Pakistan": 1,
+  "Sudan": 4,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2017,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/medical-emergency-relief-international/",
+ "partner": "MEDICAL EMERGENCY RELIEF INTERNATIONAL",
+ "projects": 30,
+ "see_also": []
+}

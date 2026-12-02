@@ -1,0 +1,100 @@
+{
+ "amount_single_country_usd": 8562046.0,
+ "country": "Sao Tome and Principe",
+ "data_date": "2026-11-29",
+ "documents": 2818,
+ "first_year": 1977,
+ "iso3": "STP",
+ "largest_projects": [
+  {
+   "amount_usd": 1580000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "CROP PROD. & DIVERSIFICATION"
+  },
+  {
+   "amount_usd": 600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "AGR. TRAINING"
+  },
+  {
+   "amount_usd": 600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL SERVICES"
+  },
+  {
+   "amount_usd": 500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6580005  SAO TOME ECONOMIC SUPPORT PROGRAM"
+  },
+  {
+   "amount_usd": 500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1988,
+   "title": "AGR.-RELATED EDUCATION"
+  },
+  {
+   "amount_usd": 424100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1996,
+   "last_fy": 1996,
+   "title": "Commodity Value for  Rice, bagged / Metric Tons: 1280."
+  },
+  {
+   "amount_usd": 350000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "SAO TOME - ECONOMIC SUPPORT GRANT I/"
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6580003  FOOD CROP PRODUCTION / MARKETING"
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "FOOD CROP PRODUCTION / MARKETING"
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "PROMOTE GRASSROOTS EMPOWERMENT"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 8,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sao-tome-and-principe/",
+ "projects": 94,
+ "single_country_amount_by_first_fy_usd": {
+  "1981": 1580000.0,
+  "1986": 600000.0,
+  "1987": 500000.0,
+  "1989": 300000.0,
+  "1990": 600000.0,
+  "1992": 1295900.0,
+  "1993": 1311000.0,
+  "1994": 1004000.0,
+  "1995": 300000.0,
+  "1996": 732500.0,
+  "2001": 320000.0,
+  "2004": 3646.0,
+  "2006": 15000.0,
+  "unknown": 0.0
+ }
+}

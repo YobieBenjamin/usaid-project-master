@@ -1,0 +1,116 @@
+{
+ "amount_single_country_usd": 1164042145.0,
+ "country": "Vietnam",
+ "data_date": "2026-11-29",
+ "documents": 339,
+ "first_year": 1992,
+ "iso3": "VNM",
+ "largest_projects": [
+  {
+   "amount_usd": 72569843.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "USAID Dioxin Remediation Treatment"
+  },
+  {
+   "amount_usd": 46679100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2024,
+   "title": "Environmental Remediation at Da Nang Airport: In-Pile Thermal Desorption Implementation"
+  },
+  {
+   "amount_usd": 41761133.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "Sustainable Management of the HIV/AIDS Response and Transition to Technical"
+  },
+  {
+   "amount_usd": 41666743.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2024,
+   "title": "Governance for Inclusive Growth"
+  },
+  {
+   "amount_usd": 37405491.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2015,
+   "title": "HIV/AIDS Prevention, Care, and Treatment Project in Vietnam"
+  },
+  {
+   "amount_usd": 31587732.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Strengthening Tenure and Resources Rights (STARR II IDIQ)"
+  },
+  {
+   "amount_usd": 31365199.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Vietnam Forest and Deltas (VFD) Program"
+  },
+  {
+   "amount_usd": 31322095.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "USAID Biodiversity Conservation Activity"
+  },
+  {
+   "amount_usd": 30728585.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "V-LEEP II"
+  },
+  {
+   "amount_usd": 30135703.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2020,
+   "title": "Environmental Remediation at Da Nang Airport: Excavation and Construction"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 914,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/vietnam/",
+ "projects": 1408,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 625000.0,
+  "1994": 688000.0,
+  "1999": 1500000.0,
+  "2000": 760000.0,
+  "2001": 26373388.0,
+  "2002": 7014988.0,
+  "2003": 5865307.0,
+  "2004": 1476948.0,
+  "2005": 15631570.0,
+  "2006": 44619113.0,
+  "2007": 2298424.0,
+  "2008": 6409199.0,
+  "2009": 3690399.0,
+  "2010": 3833886.0,
+  "2011": 58337660.0,
+  "2012": 91609470.0,
+  "2013": 58544719.0,
+  "2014": 60717861.0,
+  "2015": 69229721.0,
+  "2016": 76311575.0,
+  "2017": 16319924.0,
+  "2018": 54723921.0,
+  "2019": 56599259.0,
+  "2020": 181303991.0,
+  "2021": 100328377.0,
+  "2022": 58579968.0,
+  "2023": 140419057.0,
+  "2024": 19967090.0,
+  "2025": 263330.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2001": 51431545.0,
+  "2002": 4583329.0,
+  "2003": 13063100.0,
+  "2004": 75505900.0,
+  "2005": 147768898.0,
+  "2006": 21601000.0,
+  "2007": 6926100.0,
+  "2008": 240700908.0,
+  "2009": 186881600.0,
+  "2010": 58143300.0,
+  "2012": 402780.0,
+  "2013": 5675132.0,
+  "2016": 4301456.0,
+  "2017": 3825606.0
+ },
+ "amount_usd": 820810654.0,
+ "countries": {
+  "Angola": 1,
+  "Ethiopia": 1,
+  "Somalia": 1,
+  "South Sudan": 1,
+  "Sudan": 38,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2020,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norwegian-people-s-aid/",
+ "partner": "Norwegian People's Aid",
+ "projects": 43,
+ "see_also": []
+}

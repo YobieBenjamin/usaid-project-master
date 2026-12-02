@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 425769986.0,
+ "country": "Côte d'Ivoire",
+ "data_date": "2026-11-29",
+ "documents": 814,
+ "first_year": 1970,
+ "iso3": "CIV",
+ "largest_projects": [
+  {
+   "amount_usd": 85460531.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Resources towards Elimination of Child Vulnerability (REVE for Vulnerable Children)"
+  },
+  {
+   "amount_usd": 28798826.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Stop Djekoidjo"
+  },
+  {
+   "amount_usd": 25430394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain-Technical Assistance IDIQ, Task Order to Strengthen Cote d'Ivoire Health Commodity Supply Chain System."
+  },
+  {
+   "amount_usd": 20491656.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Local Program for Health Commodities Procurement, Management and Distribution Activity"
+  },
+  {
+   "amount_usd": 19297074.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2019,
+   "title": "Pro-Justice"
+  },
+  {
+   "amount_usd": 19189317.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Resilience For Peace (R4P)"
+  },
+  {
+   "amount_usd": 14226173.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Political Transition and Inclusion"
+  },
+  {
+   "amount_usd": 13386000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2023,
+   "title": "SWIFT IV Task Order for Cote d'Ivoire"
+  },
+  {
+   "amount_usd": 13000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 11410500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2013,
+   "title": "USAID Title II Emergency Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 798,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/c-te-d-ivoire/",
+ "projects": 1045,
+ "single_country_amount_by_first_fy_usd": {
+  "1989": 70000.0,
+  "1990": 15520000.0,
+  "1991": 6320000.0,
+  "1992": 16957000.0,
+  "1993": 360000.0,
+  "1997": 119300.0,
+  "1998": 45600.0,
+  "1999": 201000.0,
+  "2001": 409464.0,
+  "2002": 49839.0,
+  "2003": 4705400.0,
+  "2004": 5038800.0,
+  "2005": 4228000.0,
+  "2006": 2040361.0,
+  "2007": 3934586.0,
+  "2008": 11577829.0,
+  "2009": 4754600.0,
+  "2010": 294324.0,
+  "2011": 12029634.0,
+  "2012": 16914776.0,
+  "2013": 40790547.0,
+  "2014": 27659021.0,
+  "2015": 94960231.0,
+  "2016": 10712490.0,
+  "2017": 25632993.0,
+  "2018": 35610049.0,
+  "2019": 300000.0,
+  "2020": 6955328.0,
+  "2021": 55826439.0,
+  "2022": 937857.0,
+  "2023": 9369157.0,
+  "2024": 6284217.0,
+  "2025": 5161144.0,
+  "unknown": 0.0
+ }
+}

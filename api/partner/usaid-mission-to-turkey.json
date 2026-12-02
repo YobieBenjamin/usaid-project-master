@@ -1,0 +1,32 @@
+{
+ "amount_by_first_fy": {
+  "1979": 894888000.0,
+  "1989": 10000000.0
+ },
+ "amount_usd": 904888000.0,
+ "countries": {
+  "Botswana": 1,
+  "Burkina Faso": 1,
+  "Burundi": 1,
+  "Chad": 1,
+  "DR Congo": 1,
+  "Development Support": 1,
+  "Egypt": 1,
+  "Gambia": 1,
+  "Ghana": 1,
+  "India": 1,
+  "Kenya": 1,
+  "Liberia": 2,
+  "Mali": 1,
+  "Near East Regional": 2,
+  "Türkiye": 26
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1979,
+ "last_fy": 1991,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-turkey/",
+ "partner": "USAID. Mission to Turkey",
+ "projects": 29,
+ "see_also": []
+}

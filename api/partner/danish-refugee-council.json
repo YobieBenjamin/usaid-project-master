@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2011": 18112026.0,
+  "2014": 7593029.0,
+  "2015": 15900943.0,
+  "2016": 19293278.0,
+  "2017": 6193449.0,
+  "2018": 57419432.0,
+  "2019": 32606085.0,
+  "2020": 13623884.0,
+  "2021": 16214314.0,
+  "2022": 22898787.0,
+  "2023": 8910000.0,
+  "2024": 7460000.0,
+  "2025": 8000000.0
+ },
+ "amount_usd": 234225227.0,
+ "countries": {
+  "Burkina Faso": 4,
+  "Cameroon": 1,
+  "Central African Republic": 7,
+  "DR Congo": 3,
+  "Iraq": 5,
+  "Liberia": 2,
+  "Libya": 2,
+  "Myanmar": 4,
+  "Niger": 2,
+  "Nigeria": 3,
+  "Somalia": 7,
+  "South Sudan": 6,
+  "Syria": 4,
+  "Ukraine": 2,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2011,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/danish-refugee-council/",
+ "partner": "Danish Refugee Council",
+ "projects": 53,
+ "see_also": []
+}

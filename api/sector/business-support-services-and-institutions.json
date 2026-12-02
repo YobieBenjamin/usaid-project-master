@@ -1,0 +1,105 @@
+{
+ "amount_usd": 2663102842.3,
+ "countries": {
+  "Albania": 6,
+  "Armenia": 9,
+  "Azerbaijan": 7,
+  "Belarus": 10,
+  "Bilateral": 10,
+  "Bulgaria": 6,
+  "Georgia": 10,
+  "Kazakhstan": 9,
+  "Kyrgyzstan": 12,
+  "Moldova": 9,
+  "Romania": 6,
+  "Russia": 11,
+  "Ukraine": 13,
+  "Uzbekistan": 7,
+  "unspecified": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1994,
+ "largest_projects": [
+  {
+   "amount_usd": 258906000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 244466000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100005  PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 180979000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100008  HOUSING SECTOR REFORM"
+  },
+  {
+   "amount_usd": 180000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 134109000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 119000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100011  ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 97170000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 82856000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 66603000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "MICROENTERPRISE INNOVATION PROJECT"
+  },
+  {
+   "amount_usd": 63396000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100012  NIS EXCHANGES AND TRAINING PROJECT"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/business-support-services-and-institutions/",
+ "projects": 159,
+ "projects_by_first_fy": {
+  "1994": 69,
+  "1995": 33,
+  "1996": 13,
+  "1998": 3,
+  "1999": 41
+ },
+ "sector": "BUSINESS SUPPORT SERVICES & INSTITUTIONS"
+}

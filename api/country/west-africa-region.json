@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 589215926.0,
+ "country": "West Africa Region",
+ "data_date": "2026-11-29",
+ "documents": 362,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 40134636.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2021,
+   "title": "USAID/WA Trade Hub and African Partners Network Project II"
+  },
+  {
+   "amount_usd": 38661256.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "West Africa Biodiversity and Low Emissions Development (WABiLED)"
+  },
+  {
+   "amount_usd": 30365639.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2014,
+   "title": "West Africa Region Reproductive Health and Child Survival Project (AWARE-RH)"
+  },
+  {
+   "amount_usd": 25267982.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2008,
+   "title": "REG.REPROD.HEALTH STI/HIV/AIDS"
+  },
+  {
+   "amount_usd": 21730500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2016,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 20641979.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2017,
+   "title": "Agribusiness and Trade Promotion Program in West Africa (ATP)"
+  },
+  {
+   "amount_usd": 18313000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "GDA cooperative Agreement to Ghana Institute of Management and Public Administration-GIMPA to establish the YALI Regional Leadership  Traning Centre in Accra"
+  },
+  {
+   "amount_usd": 17939921.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2020,
+   "title": "West Africa Fertilizer Program"
+  },
+  {
+   "amount_usd": 15808878.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Support to the Permanent Interstate Committee for Drought Control in the Sahel (CILSS)"
+  },
+  {
+   "amount_usd": 14999999.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "West Africa Municipal Water, Sanitation, and Hygiene (MuniWASH) Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 664,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/west-africa-region/",
+ "projects": 985,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 15909244.0,
+  "2000": 16621000.0,
+  "2001": 43135279.0,
+  "2002": 5395898.0,
+  "2003": 36818214.0,
+  "2004": 5716491.0,
+  "2005": 4590046.0,
+  "2006": 10711390.0,
+  "2007": 4069695.0,
+  "2008": 55739490.0,
+  "2009": 4260735.0,
+  "2010": 11792143.0,
+  "2011": 2063122.0,
+  "2012": 43467714.0,
+  "2013": 53397329.0,
+  "2014": 38437351.0,
+  "2015": 33289291.0,
+  "2016": 39621908.0,
+  "2017": 5065932.0,
+  "2018": 15519377.0,
+  "2019": 19795284.0,
+  "2020": 18764625.0,
+  "2021": 45952188.0,
+  "2022": 22694616.0,
+  "2023": 22434526.0,
+  "2024": 13952137.0,
+  "2025": 901.0
+ }
+}

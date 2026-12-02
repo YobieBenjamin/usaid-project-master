@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 300941445.0,
+  "2002": 2299369.0,
+  "2005": 3458245.0,
+  "2009": 199309.0,
+  "2010": 612171.0,
+  "2011": 169174.0,
+  "2012": 25000.0,
+  "2013": 1778027.0,
+  "2015": 80000.0,
+  "2018": 1367485.0,
+  "2022": 6140288.0,
+  "2023": 20014000.0
+ },
+ "amount_usd": 337084513.0,
+ "countries": {
+  "Albania": 1,
+  "Bosnia and Herzegovina": 1,
+  "Bulgaria": 1,
+  "Central and Eastern Europe Region": 3,
+  "Colombia": 7,
+  "Croatia": 1,
+  "Eastern Europe Region": 7,
+  "Eurasia Region": 1,
+  "Hungary": 3,
+  "Kosovo": 2,
+  "Latin America and Caribbean Region": 1,
+  "Mexico": 2,
+  "Senegal": 2,
+  "Serbia": 3,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/partners-for-democratic-change-international/",
+ "partner": "Partners for Democratic Change International",
+ "projects": 29,
+ "see_also": []
+}

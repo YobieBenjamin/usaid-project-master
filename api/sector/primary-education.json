@@ -1,0 +1,122 @@
+{
+ "amount_usd": 1580329445.0,
+ "countries": {
+  "Africa": 9,
+  "America": 6,
+  "Benin": 10,
+  "Bilateral": 28,
+  "Ethiopia": 10,
+  "Ghana": 7,
+  "Guatemala": 14,
+  "Haiti": 11,
+  "Honduras": 8,
+  "Mali": 9,
+  "Namibia": 11,
+  "Peru": 7,
+  "Regional Programs": 24,
+  "Uganda": 8,
+  "unspecified": 28
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1977,
+ "largest_projects": [
+  {
+   "amount_usd": 144000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1989,
+   "title": "PRIMARY EDUCATION"
+  },
+  {
+   "amount_usd": 77000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "PRIMARY EDUCATION"
+  },
+  {
+   "amount_usd": 49176000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 46000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "BASIC EDUCATION"
+  },
+  {
+   "amount_usd": 37000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 36000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 24228000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 23786000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "MACRO MEASURE/DHS"
+  },
+  {
+   "amount_usd": 23000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "BASIC EDUCATION SYSTEMS OVERHAUL (NPA)"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/primary-education/",
+ "projects": 238,
+ "projects_by_first_fy": {
+  "1977": 1,
+  "1979": 1,
+  "1980": 3,
+  "1981": 7,
+  "1982": 9,
+  "1983": 2,
+  "1984": 13,
+  "1985": 4,
+  "1986": 2,
+  "1987": 1,
+  "1989": 3,
+  "1990": 4,
+  "1991": 5,
+  "1992": 14,
+  "1993": 3,
+  "1994": 49,
+  "1995": 7,
+  "1996": 31,
+  "1997": 6,
+  "1998": 3,
+  "1999": 32,
+  "2000": 38
+ },
+ "sector": "PRIMARY EDUCATION"
+}

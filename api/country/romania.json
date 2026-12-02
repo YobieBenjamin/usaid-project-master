@@ -1,0 +1,104 @@
+{
+ "amount_single_country_usd": 330806632.56,
+ "country": "Romania",
+ "data_date": "2026-11-29",
+ "documents": 51,
+ "first_year": 1970,
+ "iso3": "ROU",
+ "largest_projects": [
+  {
+   "amount_usd": 60205816.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "Accelerated Priv. Sec. Growth by Supp. a Market Driven Envir"
+  },
+  {
+   "amount_usd": 37403701.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2010,
+   "title": "Improved Effectiveness of Selected Social..."
+  },
+  {
+   "amount_usd": 35791320.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "Improved Democratic Governance at Local Level"
+  },
+  {
+   "amount_usd": 20849999.88,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 15040000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCR.,BETTER-INFORMED CIT. PART. IN POL. AND ECON."
+  },
+  {
+   "amount_usd": 13857999.76,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 9802566.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2013,
+   "title": "Improve the Welfare of Children and Women in Romania"
+  },
+  {
+   "amount_usd": 9534000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ACCELERATED DEVELOPMENT AND GROWTH OF PRIVATE ENTERPRISES"
+  },
+  {
+   "amount_usd": 7241000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE COMPETITIVE AND MARKET-RESPONSIVE PRIVATE FIN"
+  },
+  {
+   "amount_usd": 6575000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INITIATIVES & CROSS-CUTTING PROGRAMS/ACTIV"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 97,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/romania/",
+ "projects": 256,
+ "single_country_amount_by_first_fy_usd": {
+  "1991": 1500000.0,
+  "1992": 3499000.0,
+  "1995": 39599000.0,
+  "1997": 3298000.0,
+  "1999": 55400252.57,
+  "2000": 35700000.0,
+  "2001": 137113561.0,
+  "2002": 47696166.0,
+  "2003": 498693.0,
+  "2004": 1802512.0,
+  "2005": 2237860.0,
+  "2006": 659615.0,
+  "2007": 1637831.0,
+  "2008": 143724.0,
+  "2013": 20410.0,
+  "2014": 8.0,
+  "2017": 0.0,
+  "unknown": 0.0
+ }
+}

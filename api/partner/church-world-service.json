@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "1982": 276000.0,
+  "2001": 41971963.0,
+  "2002": 80393370.0,
+  "2003": 18327378.0,
+  "2004": 71506165.0,
+  "2005": 19924807.0,
+  "2006": 9053737.0,
+  "2007": 8972991.0,
+  "2008": 4277061.0,
+  "2009": 574856.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2016": 500000.0
+ },
+ "amount_usd": 255778328.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Bermuda": 1,
+  "Dominican Republic": 1,
+  "Indonesia": 25,
+  "Lebanon": 1,
+  "Myanmar": 2,
+  "Pakistan": 2,
+  "Peru": 1,
+  "Sub-Saharan Africa Region": 3,
+  "Sudan": 1,
+  "Thailand": 1,
+  "Timor-Leste": 2,
+  "United States": 1,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "last_fy": 2020,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/church-world-service/",
+ "partner": "Church World Service",
+ "projects": 46,
+ "see_also": []
+}

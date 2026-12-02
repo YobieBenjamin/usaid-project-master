@@ -1,0 +1,93 @@
+{
+ "amount_single_country_usd": 7254962.0,
+ "country": "Latvia",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1995,
+ "iso3": "LVA",
+ "largest_projects": [
+  {
+   "amount_usd": 2060000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 1397000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCR.,BETTER-INFORMED CIT. PART. IN POL. AND ECON."
+  },
+  {
+   "amount_usd": 1351000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE COMPETITIVE AND MARKET-RESPONSIVE PRIVATE FIN"
+  },
+  {
+   "amount_usd": 1112000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE ECONOMICALLY SOUND AND ENVIRONMENTALLY SUSTAI"
+  },
+  {
+   "amount_usd": 357000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "ACCELERATED DEVELOPMENT AND GROWTH OF PRIVATE ENTE"
+  },
+  {
+   "amount_usd": 239967.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Political Process"
+  },
+  {
+   "amount_usd": 215000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "CITIZENS' PARTICIPATION IN POLITICAL & ECONOMIC DECISION MAKING"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 85409.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "LAT SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 78839.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Privatization + Enterprise Restructuring"
+  }
+ ],
+ "last_year": 2016,
+ "multi_country_projects": 9,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latvia/",
+ "projects": 29,
+ "single_country_amount_by_first_fy_usd": {
+  "1995": 6325000.0,
+  "2000": 415000.0,
+  "2001": 385463.0,
+  "2002": 115845.0,
+  "2003": 13654.0,
+  "2004": 0.0,
+  "2006": 0.0
+ }
+}

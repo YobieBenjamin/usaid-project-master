@@ -1,0 +1,75 @@
+{
+ "amount_single_country_usd": 168013.0,
+ "country": "Samoa",
+ "data_date": "2026-11-29",
+ "documents": 57,
+ "first_year": 1978,
+ "iso3": "WSM",
+ "largest_projects": [
+  {
+   "amount_usd": 160000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2019,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 8013.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "146 PALLETS OF PRIVATE SECTOR FOOD, CLOTHING, BLANKETS AND TENTS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "PROVIDE HUMANITARIAN RELIEF TO SAMOA DUE TO EARTHQUAKE AND TSUNAMI DESTRUCTION."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 8,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/samoa/",
+ "projects": 16,
+ "single_country_amount_by_first_fy_usd": {
+  "2010": 8013.0,
+  "2019": 160000.0,
+  "unknown": 0.0
+ }
+}

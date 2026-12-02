@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "1974": 11200000.0,
+  "1980": 9250000.0,
+  "1981": 29759000.0,
+  "1982": 17450000.0,
+  "1984": 184736000.0,
+  "1985": 4803000.0,
+  "1986": 27037000.0,
+  "1987": 13167000.0,
+  "1988": 922000.0,
+  "1989": 1300000.0,
+  "1992": 132000.0,
+  "1996": 42800000.0
+ },
+ "amount_usd": 342556000.0,
+ "countries": {
+  "Brazil": 6,
+  "Burkina Faso": 5,
+  "Colombia": 7,
+  "Costa Rica": 5,
+  "Development Support": 9,
+  "Dominican Republic": 8,
+  "Ecuador": 9,
+  "Guatemala": 7,
+  "Indonesia": 9,
+  "Kenya": 6,
+  "Latin American Regional": 19,
+  "Panama": 7,
+  "Peru": 138,
+  "Technical Assistance": 13,
+  "Thailand": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1974,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-peru/",
+ "partner": "USAID. Mission to Peru",
+ "projects": 154,
+ "see_also": []
+}

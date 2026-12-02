@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Near East Regional",
+ "data_date": "2026-11-29",
+ "documents": 2671,
+ "first_year": 1969,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract no. AID/NE-1550 with the University of Arizona to conduct a study of the potential for cooperative projects and activities with regard to the environment and natural resources"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. AID/NE-G-1627 to Social Science Research Council to provide support for a program of research, training and conference activities related to the project for law and social structures in the Near East (PLSS)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. AID/NESA-G-1184 to the Catholic Relief Services to support a program for rural self-help projects in agriculture, health, and education in Jerusalem/West Bank"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. NEB-0168-G-SS-1059-00 to the City University of New York (CUNY) to support a joint Arab-Israeli study of perceptions of the Middle East conflict"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Catholic Relief Services to provide support for a program for health education (nutrition, child development, and first aid) in the West Bank and Gaza Strip"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Helen Keller International, Inc. to develop a vitamin A deficiency course in collaboration with an institutional member of the historically black colleges and universities and counterpart institutions overseas"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to support WFP/India project no. 2206-expansion IV, supplementary nutrition for pre-school children, pregnant women and nursing mothers -- grant no. 398-0282-G-IN-6098-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to support WFP/India project no. 2206-expansion IV, supplementary nutrition for pre-school children, pregnant women and nursing mothers -- grant no. 398-0282-G-IN-6098-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to the Catholic Relief Services to assist in the development of institutional capability in the West Bank and Gaza to provide community inreach services for handicapped persons"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to the Children's Television Workshop for a project entitled mass media basic education"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 56,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/near-east-regional/",
+ "projects": 122,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

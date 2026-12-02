@@ -1,0 +1,120 @@
+{
+ "amount_usd": 2845898433.0,
+ "countries": {
+  "Afghanistan": 6,
+  "Cambodia": 5,
+  "Colombia": 25,
+  "Croatia": 5,
+  "DR Congo": 15,
+  "Eurasia Region": 7,
+  "Iraq": 9,
+  "Jamaica": 12,
+  "Latin America and Caribbean Region": 23,
+  "Liberia": 8,
+  "Sierra Leone": 15,
+  "Sudan": 11,
+  "Uganda": 6,
+  "United States": 6,
+  "World": 16
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1999,
+ "largest_projects": [
+  {
+   "amount_usd": 458774426.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2021,
+   "title": "Support Which Implements Fast Transition II (SWIFT II) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 351179264.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2015,
+   "title": "Stabilization Operations and Security Sector Reform - Operational Support"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 264673915.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2018,
+   "title": "Relief and Stabilization"
+  },
+  {
+   "amount_usd": 196066879.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "USAID DO3 - OTI Pakistan Transition Initiative Project"
+  },
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 140075769.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2023,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 123843485.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2016,
+   "title": "Community Oriented Reintegration of Ex-combatants"
+  },
+  {
+   "amount_usd": 90774912.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 2000,
+   "title": "International Disaster Assistance Country Program funds managed by OTI"
+  },
+  {
+   "amount_usd": 74900000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Reconciliation Activity"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/stabilization-operations-and-security-sector-reform/",
+ "projects": 130,
+ "projects_by_first_fy": {
+  "1999": 3,
+  "2001": 5,
+  "2002": 5,
+  "2003": 4,
+  "2004": 3,
+  "2005": 4,
+  "2006": 9,
+  "2007": 26,
+  "2008": 16,
+  "2009": 17,
+  "2010": 8,
+  "2011": 10,
+  "2012": 7,
+  "2013": 4,
+  "2014": 1,
+  "2015": 1,
+  "2016": 4,
+  "2017": 1,
+  "2018": 1,
+  "2021": 1
+ },
+ "sector": "Stabilization Operations and Security Sector Reform"
+}

@@ -1,0 +1,38 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "183",
+ "data_date": "2026-11-29",
+ "documents": 26,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "183-0130, economic growth and increased prosperity : strategic & special objective closeout report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Bulgaria local government strategic assessment"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-course review of fiscal decentralization : the unfinished agenda"
+  }
+ ],
+ "last_year": 2008,
+ "multi_country_projects": 3,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/183/",
+ "projects": 6,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

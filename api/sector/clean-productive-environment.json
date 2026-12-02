@@ -1,0 +1,125 @@
+{
+ "amount_usd": 21558349228.0,
+ "countries": {
+  "Asia Region": 98,
+  "Eastern Asia Region": 76,
+  "Eastern Europe Region": 72,
+  "Eurasia Region": 75,
+  "India": 96,
+  "Indonesia": 117,
+  "Kenya": 100,
+  "Latin America and Caribbean Region": 91,
+  "Middle East and North Africa Region": 72,
+  "Peru": 79,
+  "Philippines": 105,
+  "Sub-Saharan Africa Region": 155,
+  "Tanzania": 83,
+  "United States": 86,
+  "World": 399
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 922167626.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Energy Security Project (ESP)"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 494848440.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2016,
+   "title": "Thriving Eco Led By Private Sector"
+  },
+  {
+   "amount_usd": 369870740.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "BRDG Task Order 2: SO4 Governance"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 360730352.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Prosper Africa Trade and Investment (PATI) Activity"
+  },
+  {
+   "amount_usd": 306522768.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
+  },
+  {
+   "amount_usd": 287926608.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "WHO Umbrella Grant"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/clean-productive-environment/",
+ "projects": 1713,
+ "projects_by_first_fy": {
+  "2001": 173,
+  "2002": 122,
+  "2003": 72,
+  "2004": 81,
+  "2005": 97,
+  "2006": 97,
+  "2007": 69,
+  "2008": 72,
+  "2009": 55,
+  "2010": 61,
+  "2011": 72,
+  "2012": 75,
+  "2013": 167,
+  "2014": 109,
+  "2015": 99,
+  "2016": 96,
+  "2017": 69,
+  "2018": 36,
+  "2019": 24,
+  "2020": 18,
+  "2021": 17,
+  "2022": 18,
+  "2023": 8,
+  "2024": 4,
+  "2025": 2
+ },
+ "sector": "Clean Productive Environment"
+}

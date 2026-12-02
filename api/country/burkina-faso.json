@@ -1,0 +1,130 @@
+{
+ "amount_single_country_usd": 1035192557.0,
+ "country": "Burkina Faso",
+ "data_date": "2026-11-29",
+ "documents": 8074,
+ "first_year": 1957,
+ "iso3": "BFA",
+ "largest_projects": [
+  {
+   "amount_usd": 64000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "FY18 DFSA Award for Burkina Faso - ViMPlus"
+  },
+  {
+   "amount_usd": 39995320.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 39962268.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 39000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 38149751.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Integrated Health Services Activity"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Emergency Assistance"
+  },
+  {
+   "amount_usd": 24440446.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "Title II Development Program"
+  },
+  {
+   "amount_usd": 23000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 20141445.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Title II Emergency Commodity Credit Corporation Fund"
+  },
+  {
+   "amount_usd": 19800000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2021,
+   "title": "Improving Malaria Care (IMC)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 842,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/burkina-faso/",
+ "projects": 1667,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 14260000.0,
+  "1981": 10189000.0,
+  "1982": 5600000.0,
+  "1983": 80000.0,
+  "1985": 2240000.0,
+  "1986": 7979000.0,
+  "1988": 4477000.0,
+  "1989": 5916000.0,
+  "1991": 694000.0,
+  "1992": 17280700.0,
+  "1993": 10866600.0,
+  "1994": 10397300.0,
+  "1995": 12605700.0,
+  "1996": 11146900.0,
+  "1997": 11760500.0,
+  "1998": 14623900.0,
+  "1999": 29962600.0,
+  "2000": 27333800.0,
+  "2001": 11066071.0,
+  "2002": 10292800.0,
+  "2003": 12420411.0,
+  "2004": 9314235.0,
+  "2005": 14779800.0,
+  "2006": 16344414.0,
+  "2007": 15467300.0,
+  "2008": 13079100.0,
+  "2009": 7721951.0,
+  "2010": 8128600.0,
+  "2011": 8189000.0,
+  "2012": 19845864.0,
+  "2013": 1903838.0,
+  "2014": 21649753.0,
+  "2015": 5405300.0,
+  "2016": 4502975.0,
+  "2017": 5794700.0,
+  "2018": 78455029.0,
+  "2019": 15214231.0,
+  "2020": 59424255.0,
+  "2021": 95161458.0,
+  "2022": 109579440.0,
+  "2023": 70939999.0,
+  "2024": 183136765.0,
+  "2025": 39962268.0,
+  "unknown": 0.0
+ }
+}

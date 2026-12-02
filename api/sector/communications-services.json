@@ -1,0 +1,104 @@
+{
+ "amount_usd": 1560191.0,
+ "countries": {
+  "Bangladesh": 3,
+  "Bolivia": 5,
+  "Brazil": 2,
+  "Colombia": 6,
+  "Congo Republic": 2,
+  "Guatemala": 4,
+  "Jordan": 3,
+  "Kazakhstan": 3,
+  "Kenya": 3,
+  "Liberia": 3,
+  "Pakistan": 4,
+  "Russia": 4,
+  "Serbia": 5,
+  "United States": 16,
+  "Vietnam": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 1349891.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "Bolivia Communications Activity (BCA)"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2011,
+   "title": "USAID/Bolivia Environment SOT Public Outreach Strategy Development and Implementation"
+  },
+  {
+   "amount_usd": 10300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2016,
+   "title": "Purchase Order for USAID/WorldBank Workshop"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "12 MONTHS INTERNET SUBSCRIPTION FEE FROM 10/01/2011 TO 09/30/2012[NET OF VAT - VAT WILL BE CHARGED ON MISCELLANEOUS OBLIGATION,#LO/673-MO-11-2520900-VAT] N$467,820.00 INCL. VAT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "20/EA BLACKBERRY MOBILE PHONES, MODEL SOTRM2 9550 + 20/EA HIP CASESTAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "36 8520 BLACKBERRY + CHARGER + BATTERYTAS::19 1154::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "512 & 256 KBPS LINKS TO EMBASSY"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "512&256 KBPS LINKS TO THE EMBASSY, OPENET AND DSTPO CONNECTION 09/30/2011-09/29/2012"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "ANNUAL FLAT RATE LEAED LINE INTERNET ACCESS FEE (4 MBPS)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2012,
+   "title": "ANNUAL FLAT RATE LEASED LINE INTERNET ACCESS (2 MBPS) FOR USAID/RSC BUDAPEST OFFICE (SERVICE PERIOD: 07/29/2010-07/28/2011)TAS::72 1000::TAS"
+  }
+ ],
+ "last_fy": 2020,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/communications-services/",
+ "projects": 95,
+ "projects_by_first_fy": {
+  "2008": 17,
+  "2009": 17,
+  "2010": 26,
+  "2011": 35
+ },
+ "sector": "COMMUNICATIONS SERVICES"
+}

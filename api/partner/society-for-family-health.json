@@ -1,0 +1,32 @@
+{
+ "amount_by_first_fy": {
+  "2005": 30810374.0,
+  "2007": 15026536.0,
+  "2008": 6016673.0,
+  "2009": 29058267.0,
+  "2010": 0.0,
+  "2011": 63783105.0,
+  "2012": 39447510.0,
+  "2013": 13360421.0,
+  "2015": 14758965.0,
+  "2017": 5599450.0,
+  "2019": 27758401.0,
+  "2020": 13515232.0
+ },
+ "amount_usd": 259134934.0,
+ "countries": {
+  "Namibia": 2,
+  "Nigeria": 20,
+  "Portugal": 1,
+  "Rwanda": 1,
+  "Zambia": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/society-for-family-health/",
+ "partner": "Society for Family Health",
+ "projects": 26,
+ "see_also": []
+}

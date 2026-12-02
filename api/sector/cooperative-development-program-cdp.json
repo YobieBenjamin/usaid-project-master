@@ -1,0 +1,110 @@
+{
+ "amount_usd": 1598570567.0,
+ "countries": {
+  "Asia": 3,
+  "Bangladesh": 4,
+  "Brazil": 4,
+  "Ghana": 4,
+  "Haiti": 10,
+  "India": 5,
+  "Iraq": 4,
+  "Kenya": 6,
+  "Madagascar": 5,
+  "South Africa": 4,
+  "Sub-Saharan Africa Region": 5,
+  "Sudan": 4,
+  "Uganda": 4,
+  "United States": 47,
+  "World": 18
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "largest_projects": [
+  {
+   "amount_usd": 156252059.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 137745241.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2017,
+   "title": "Contraceptive and Reproductive Health Technology Research and Utilization (CRTU)"
+  },
+  {
+   "amount_usd": 136835000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2015,
+   "title": "The Product Development Agreement"
+  },
+  {
+   "amount_usd": 104630744.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2018,
+   "title": "Konbit Ak Tet Ansanm (KATA)"
+  },
+  {
+   "amount_usd": 91490860.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Preventive Technologies Agreement (PTA)"
+  },
+  {
+   "amount_usd": 91011000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2013,
+   "title": "Community Action Program III (ICAP III)"
+  },
+  {
+   "amount_usd": 88092719.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2015,
+   "title": "Community Action Program III"
+  },
+  {
+   "amount_usd": 86991953.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2015,
+   "title": "Community Action Program III"
+  },
+  {
+   "amount_usd": 75755320.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2018,
+   "title": "Global Labor Program"
+  },
+  {
+   "amount_usd": 65391793.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2017,
+   "title": "USAID-AMPATH Partnership"
+  }
+ ],
+ "last_fy": 2023,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/cooperative-development-program-cdp/",
+ "projects": 99,
+ "projects_by_first_fy": {
+  "2002": 4,
+  "2003": 1,
+  "2004": 2,
+  "2005": 2,
+  "2006": 1,
+  "2007": 6,
+  "2008": 57,
+  "2009": 18,
+  "2010": 6,
+  "2011": 2
+ },
+ "sector": "COOPERATIVE DEVELOPMENT PROGRAM (CDP)"
+}

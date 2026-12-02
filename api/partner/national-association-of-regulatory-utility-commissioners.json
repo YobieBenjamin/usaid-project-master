@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 48632560.0,
+  "2002": 18588603.0,
+  "2003": 1184721.0,
+  "2004": 2811000.0,
+  "2005": 7986032.0,
+  "2006": 1503296.0,
+  "2007": 19773139.0,
+  "2008": 0.0,
+  "2009": 12350517.0,
+  "2016": 23118563.0
+ },
+ "amount_usd": 135948431.0,
+ "countries": {
+  "Albania": 3,
+  "Armenia": 3,
+  "Bangladesh": 5,
+  "Croatia": 2,
+  "Eastern Europe Region": 5,
+  "Eurasia Region": 6,
+  "Georgia": 3,
+  "Kazakhstan": 3,
+  "Kyrgyzstan": 3,
+  "Moldova": 3,
+  "Romania": 3,
+  "Serbia": 3,
+  "Sub-Saharan Africa Region": 3,
+  "Ukraine": 4,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-association-of-regulatory-utility-commissioners/",
+ "partner": "National Association of Regulatory Utility Commissioners",
+ "projects": 39,
+ "see_also": []
+}

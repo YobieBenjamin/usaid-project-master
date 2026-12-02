@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Program and Policy Coordination",
+ "data_date": "2026-11-29",
+ "documents": 1025,
+ "first_year": 1967,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. PDC-0800-C-00-8194-00 to Synetics Corporation in support of the international trade and investment project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to American Political Foundation for a program entitled support for democracy"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Estudios Conjuntos Sobre Integracion Economica Latinoamericana for studies on the role of economic and social factors in determining labor supply in four less developed countries in Latin America"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Georgetown University for the initial development and establishment of an Investment Negotiation Center within the Institute for International and Foreign Trade Law"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to United Nations Industrial Development Organization for the Investment Promotion Service - North America"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to the Centre for Population Activities for a program entitled impact of training opportunities for women on fertility"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to the International Bank for Reconstruction and Development for research on substitution of labor for equipment in civil construction"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID transitional grant report for 1974- 75"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Applied and environmental microbiology"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Decisionmaking and human capital in less developed countries; progress report, Jan. 1976-May, 1977"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 34,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/program-and-policy-coordination/",
+ "projects": 58,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

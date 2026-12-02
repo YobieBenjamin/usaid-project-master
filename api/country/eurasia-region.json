@@ -1,0 +1,110 @@
+{
+ "amount_single_country_usd": 289419332.0,
+ "country": "Eurasia Region",
+ "data_date": "2026-11-29",
+ "documents": 211,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 31017631.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2016,
+   "title": "NIS REG SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 16757000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Central Asia Republics Regional (FSA)"
+  },
+  {
+   "amount_usd": 13575000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "USAID CASA-1000 Secretariat Project"
+  },
+  {
+   "amount_usd": 11500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2018,
+   "title": "CASA-1000 (Central Asia-South Asia Electricity Transmission and Trade Program)"
+  },
+  {
+   "amount_usd": 9999449.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "USAID Power the Future Activity in Central Asia Task Order"
+  },
+  {
+   "amount_usd": 9479000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Central Asia Republics (FSA)"
+  },
+  {
+   "amount_usd": 9231615.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2014,
+   "title": "CAR REG SO 1.61 ENVIRONMENTAL MANAGEMENT"
+  },
+  {
+   "amount_usd": 9224214.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "Assistance For the Independent States Of the Former Soviet Union"
+  },
+  {
+   "amount_usd": 9202192.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Enterprise Fund"
+  },
+  {
+   "amount_usd": 8290000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Caucasus (FSA)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 465,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eurasia-region/",
+ "projects": 786,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 17769000.0,
+  "2000": 19855900.0,
+  "2001": 81000360.0,
+  "2002": 87257931.0,
+  "2003": 3938752.0,
+  "2004": 6217969.0,
+  "2005": 1837568.0,
+  "2006": 1410339.0,
+  "2007": 3724273.0,
+  "2008": 3097630.0,
+  "2009": 585356.0,
+  "2010": 1453948.0,
+  "2011": 1533996.0,
+  "2012": 2945390.0,
+  "2013": 2032821.0,
+  "2014": 5088463.0,
+  "2015": 12524390.0,
+  "2016": 61536.0,
+  "2018": 10144085.0,
+  "2019": 13575000.0,
+  "2021": 5100000.0,
+  "2022": 0.0,
+  "2023": 8012065.0,
+  "2024": 252560.0
+ }
+}

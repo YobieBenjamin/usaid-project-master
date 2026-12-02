@@ -1,0 +1,61 @@
+{
+ "amount_single_country_usd": 14500000.0,
+ "country": "Malta",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1973,
+ "iso3": "MLT",
+ "largest_projects": [
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "CURRENT IMPORTS FINANCE"
+  },
+  {
+   "amount_usd": 4750000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "AN. SHARE UNDER NATO"
+  },
+  {
+   "amount_usd": 4750000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1974,
+   "title": "AN. SHARE UNDER NATO AGR."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "AIR TRANSPORT DENMARK TO MALTA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "D20112620 2 IEHKS TO SALOUM FROM MALTA FOR IMC IN LIBYA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "D20114154-NATIONAL AIR CARGO FOR THE MOVEMENT OF 2 IEHKS TO MALTA FOR IMC"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 2,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/malta/",
+ "projects": 8,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 9750000.0,
+  "1974": 4750000.0,
+  "2011": 0.0
+ }
+}

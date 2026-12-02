@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1233728171.0,
+  "2002": 287065211.0,
+  "2003": 26895864.0,
+  "2004": 42958010.0,
+  "2005": 112701.0,
+  "2009": 0.0,
+  "2010": 874740.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "2013": 0.0
+ },
+ "amount_usd": 1591634697.0,
+ "countries": {
+  "Albania": 3,
+  "Angola": 1,
+  "Bosnia and Herzegovina": 6,
+  "Bulgaria": 1,
+  "Central and Eastern Europe Region": 1,
+  "Eastern Europe Region": 5,
+  "Ecuador": 1,
+  "Egypt": 1,
+  "Eurasia Region": 4,
+  "Georgia": 4,
+  "Kazakhstan": 1,
+  "Russia": 3,
+  "United States": 3,
+  "World": 12,
+  "Zambia": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-maryland/",
+ "partner": "University of Maryland",
+ "projects": 49,
+ "see_also": []
+}

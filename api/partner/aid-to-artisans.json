@@ -1,0 +1,38 @@
+{
+ "amount_by_first_fy": {
+  "2001": 184647702.0,
+  "2002": 99684870.0,
+  "2003": 77328627.0,
+  "2004": 9612752.0,
+  "2005": 34676808.0,
+  "2006": 2750203.0,
+  "2008": 367059.0,
+  "2010": 3400000.0
+ },
+ "amount_usd": 412468021.0,
+ "countries": {
+  "698": 1,
+  "Colombia": 1,
+  "Egypt": 1,
+  "El Salvador": 4,
+  "Ghana": 2,
+  "Guatemala": 1,
+  "Haiti": 2,
+  "Honduras": 1,
+  "Latin America and Caribbean Region": 5,
+  "Mexico": 1,
+  "Morocco": 1,
+  "North Macedonia": 3,
+  "Peru": 2,
+  "Romania": 2,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2019,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/aid-to-artisans/",
+ "partner": "Aid to Artisans",
+ "projects": 27,
+ "see_also": []
+}

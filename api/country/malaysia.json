@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 1252709.0,
+ "country": "Malaysia",
+ "data_date": "2026-11-29",
+ "documents": 4694,
+ "first_year": 1962,
+ "iso3": "MYS",
+ "largest_projects": [
+  {
+   "amount_usd": 600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2016,
+   "title": "USAID/OFDA GRANT FOR MALAYSIA FLOODS"
+  },
+  {
+   "amount_usd": 370948.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2019,
+   "title": "USAID/OFDA Grant for Malaysia"
+  },
+  {
+   "amount_usd": 136598.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID/OFDA GRANT FOR MALAYSIA FLOODS"
+  },
+  {
+   "amount_usd": 129550.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2015,
+   "title": "USAID/OFDA CONTRACT FOR MALAYSIA FLOODS"
+  },
+  {
+   "amount_usd": 15613.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2015,
+   "title": "USAID/OFDA CONTRACT FOR MALAYSIA FLOODS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "DEVELOPMENT CREDIT AUTHORITY PERMITS USAID TO ISSUE PARTIAL LOAN GUARANTEES TO PRIVATE LENDERS FOR ECONOMIC DEVELOPMENT. FOREIGN ASSIST ACT 1961"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the PL-480 Title II program; country report : Malaysia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Female employment and fertility in peninsular Malaysia : the maternal role incompatibility hypothesis reconsidered"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of improved water supplies and excreta disposal facilities on diarrheal morbidity, growth and mortality among children"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 109,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/malaysia/",
+ "projects": 119,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 0.0,
+  "2015": 881761.0,
+  "2016": 370948.0,
+  "unknown": 0.0
+ }
+}

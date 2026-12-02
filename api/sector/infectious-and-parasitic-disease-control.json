@@ -1,0 +1,116 @@
+{
+ "amount_usd": 1113230629.0,
+ "countries": {
+  "Africa": 21,
+  "America": 8,
+  "Asia": 5,
+  "Benin": 7,
+  "Bilateral": 39,
+  "Bolivia": 9,
+  "Egypt": 7,
+  "Kenya": 6,
+  "Malawi": 6,
+  "Nicaragua": 7,
+  "Nigeria": 7,
+  "Peru": 10,
+  "Regional Programs": 39,
+  "South of Sahara": 11,
+  "unspecified": 39
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1978,
+ "largest_projects": [
+  {
+   "amount_usd": 48775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 39056000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "AFRICAN DISEASE CONTROL"
+  },
+  {
+   "amount_usd": 36850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 30493999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 24700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "2630140  SCIENCE AND TECHNOLOGY FOR DEVELOPMENT"
+  },
+  {
+   "amount_usd": 24228000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 21380001.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 20510000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "9366006  BASIC SUPPORT FOR INSTITUTIONALIZING CS"
+  },
+  {
+   "amount_usd": 19189000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 17603001.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/infectious-and-parasitic-disease-control/",
+ "projects": 256,
+ "projects_by_first_fy": {
+  "1978": 1,
+  "1979": 1,
+  "1980": 2,
+  "1981": 1,
+  "1985": 1,
+  "1986": 3,
+  "1987": 3,
+  "1989": 1,
+  "1991": 3,
+  "1992": 1,
+  "1993": 1,
+  "1994": 66,
+  "1995": 2,
+  "1996": 6,
+  "1999": 45,
+  "2000": 119
+ },
+ "sector": "Infectious & Parasitic disease control"
+}

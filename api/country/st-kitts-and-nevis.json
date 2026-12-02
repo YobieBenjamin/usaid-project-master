@@ -1,0 +1,47 @@
+{
+ "amount_single_country_usd": 9700000.0,
+ "country": "St. Kitts and Nevis",
+ "data_date": "2026-11-29",
+ "documents": 1,
+ "first_year": 1982,
+ "iso3": "KNA",
+ "largest_projects": [
+  {
+   "amount_usd": 9700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1988,
+   "title": "MULTI-SECTOR AID"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Health care financing : a preliminary study of the health care system on St. Kitts/Nevis"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "REHABILITATION OF HOSPITALS"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 3,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/st-kitts-and-nevis/",
+ "projects": 7,
+ "single_country_amount_by_first_fy_usd": {
+  "1987": 9700000.0,
+  "2009": 0.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1003243641.0,
+  "2002": 830742777.0,
+  "2003": 1670388000.0,
+  "2007": 120000000.0,
+  "2010": 2489261.0,
+  "2015": 0.0,
+  "2016": 1500000.0
+ },
+ "amount_usd": 3628363679.0,
+ "countries": {
+  "Dominican Republic": 1,
+  "Ethiopia": 2,
+  "Eurasia Region": 6,
+  "Israel": 7,
+  "Kazakhstan": 4,
+  "Kyrgyzstan": 3,
+  "Middle East and North Africa Region": 1,
+  "Palestine": 3,
+  "Romania": 1,
+  "Tajikistan": 4,
+  "Turkmenistan": 1,
+  "Uzbekistan": 5,
+  "World": 1
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2020,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-israel/",
+ "partner": "Government of Israel",
+ "projects": 30,
+ "see_also": []
+}

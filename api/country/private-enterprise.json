@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Private Enterprise",
+ "data_date": "2026-11-29",
+ "documents": 684,
+ "first_year": 1970,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "1988 annual report Agricultural Cooperative Development International : developing farmer cooperatives and farm credit systems overseas"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "A.I.D grant no. PDC-0012-G-SS-9007-00 to the International Executive Service Corps for the continuation of the worldwide volunteer executive (VE) program providing management and technical assistance to private enterprises in developing countries"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID cooperative agreement no. DPE-0209-A-00-5022-00 with Volunteers in Overseas Cooperative Assistance (VOCA) to manage the Farmer-to-farmer Program in Central America and the Caribbean"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. OTR-0050-G-SS-1086-05 amendment no. 5 to the World Trade Institute for phase out activities"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. PDC-0331-G-SS-6049-00 to Cooperative League of the USA to provide support to the National Cooperative Business Association (NCBA) International Division in initiating projects in developing countries that strengthen private cooperative business institutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. PDC-0332-G-SS-6035-00 to the Credit Union National Association for a program to provide financial and related services essential for the economic and social development of lower and middle income people of developing countries"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Credit Union National Association, Inc. for further support for the grantee's program which plans and manages credit union projects"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Program for Appropriate Technology in Health (PATH) to increase the availability and accessibility of oral rehydration salt"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Sequoia Institute to provide the coordination and supporting staff necessary to carry out the privatization workshop"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Universities Field Staff International to provide support for the Pan American Economic Leadership Conference"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 22,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/private-enterprise/",
+ "projects": 39,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

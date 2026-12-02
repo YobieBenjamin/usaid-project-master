@@ -1,0 +1,59 @@
+{
+ "amount_single_country_usd": 66112.0,
+ "country": "New Zealand",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2007,
+ "iso3": "NZL",
+ "largest_projects": [
+  {
+   "amount_usd": 66112.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2016,
+   "title": "Inter-Agnency Agreement with Federal Emergency Management Agency"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "CONTRACT FOR THE TRANSPORT OF THE ADDITIONAL LA COUNTY USAR GEAR."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "CONTRACT FOR THE TRANSPORT OF THE LA COUNTY USAR TEAM FROM LAX TO NEW ZEALAND FOR THE EARTHQUAKE RESPONSE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "D20112541 - TRANSPORT OF LAX USAR TEAM BACK HOME VIA COMMERCIAL MEANS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "D20112549 - TRANSPORT OF USAR GEAR VIA AIR-FREIGHTH FROM CHC TO LAX"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "D20112560 - TRANSPORT OF USAR EQUIPMENT VIA SURFACE FREIGHT BACK TO LOS ANGELES"
+  }
+ ],
+ "last_year": 2016,
+ "multi_country_projects": 6,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/new-zealand/",
+ "projects": 12,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 66112.0
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Anguilla",
+ "data_date": "2026-11-29",
+ "documents": 303,
+ "first_year": 2004,
+ "iso3": "AIA",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ADRA DRC jenga jamaa final evaluation, eastern DRC MYAP"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Decentralised evaluation : baseline report of the WFP McGovern Dole funded school feeding programme in the Republic of Congo 2018 - 2022"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Development food assistance programs in the Democratic Republic of Congo : final performance evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the Kasai child survival project : Democratic Republic of the Congo (Muene Ditu and Sankurur Districts) -- 10/01/2005-09/30/2010"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation report : Community learning and resource center, Vanga, Bandundu Province, and Complementary instructional strategies, Luozi, Bas-Congo Province[, Democratic Republic of Congo]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation report : Community learning and resource center, Vanga, Bandundu Province, and Complementary instructional strategies, Luozi, Bas-Congo Province[, Democratic Republic of Congo]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation report : Community learning and resource center, Vanga, Bandundu Province, and Complementary instructional strategies, Luozi, Bas-Congo Province[, Democratic Republic of Congo]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Multi-year assistance program 2008-2011, Katanga Province, Democratic Republic of the Congo : final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Report of the internal midterm evaluation, April 20th-May 1st, 2004"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/DRC integrated youth development activity (IYDA) cohort I midline outcome evaluation report"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 21,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/anguilla/",
+ "projects": 31,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

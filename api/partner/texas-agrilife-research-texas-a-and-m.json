@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2005": 121531932.0,
+  "2006": 2224741.0,
+  "2007": 7669941.0,
+  "2008": 17155337.0,
+  "2009": 739081.0,
+  "2010": 45015.0,
+  "2011": 10354607.0,
+  "2012": 1499766.0,
+  "2013": 34634525.0,
+  "2014": 1800404.0,
+  "2017": 3879059.0,
+  "2023": 27259.0
+ },
+ "amount_usd": 201561667.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Central America Region": 1,
+  "DR Congo": 1,
+  "Ethiopia": 16,
+  "Indonesia": 1,
+  "Iraq": 4,
+  "Mali": 1,
+  "Mexico": 1,
+  "Mexico Latin America Nicaragua": 1,
+  "Nigeria": 1,
+  "Rwanda": 2,
+  "South Sudan": 1,
+  "Sub-Saharan Africa Region": 1,
+  "Sudan": 1,
+  "World": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/texas-agrilife-research-texas-a-and-m/",
+ "partner": "Texas Agrilife Research (Texas A&M)",
+ "projects": 26,
+ "see_also": []
+}

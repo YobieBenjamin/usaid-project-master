@@ -1,0 +1,26 @@
+{
+ "data_date": "2026-11-29",
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/",
+ "stats": {
+  "dec_documents": 74350,
+  "docs_linked_to_projects": 56859,
+  "docs_with_pdf_located": 68647,
+  "fa_source": "ForeignAssistance.gov official S3",
+  "fa_transaction_rows": 3095568,
+  "fuzzy_links": 1700,
+  "historical_summary_rows": 45692,
+  "hub_identifiers_not_merged": 363,
+  "projects": 135601,
+  "projects_with_amount": 74934,
+  "projects_with_beneficiary_info": 34455,
+  "projects_with_country": 129090,
+  "source_records_aiddata31": 10389,
+  "source_records_fa": 109491,
+  "source_records_iati": 56574,
+  "source_records_total": 204731,
+  "source_records_usas": 28277,
+  "sources_unavailable_this_run": "USAspending partial (missing 1 files)",
+  "total_project_amount_usd": 582652758656.16,
+  "wayback_pdfs_indexed": 234940
+ }
+}

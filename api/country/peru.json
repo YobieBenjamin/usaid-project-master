@@ -1,0 +1,138 @@
+{
+ "amount_single_country_usd": 2643370299.0,
+ "country": "Peru",
+ "data_date": "2026-11-29",
+ "documents": 11850,
+ "first_year": 1963,
+ "iso3": "PER",
+ "largest_projects": [
+  {
+   "amount_usd": 60000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "DISASTER ASSISTANCE"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 44543000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - COMMODITY"
+  },
+  {
+   "amount_usd": 42898370.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2015,
+   "title": "IMPROVED HEALTH FOR PERUVIANS AT HIGH RISK"
+  },
+  {
+   "amount_usd": 36282569.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2026,
+   "title": "Natural Infrastructure for Water Security (NIWS)"
+  },
+  {
+   "amount_usd": 32574000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "OTHER ACTIVITIES IN SUPPORT OF AGENCY GOALS"
+  },
+  {
+   "amount_usd": 31247000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - COMMODITY - REGULAR DEVELOPMENT - CDO/PVO"
+  },
+  {
+   "amount_usd": 29460146.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Peru Cacao Alliance Phase II"
+  },
+  {
+   "amount_usd": 29122534.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2008,
+   "title": "Alternative Development Program"
+  },
+  {
+   "amount_usd": 26335822.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Institutional Strengthening Partnership for DEVIDA"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1175,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/peru/",
+ "projects": 3706,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 11200000.0,
+  "1975": 18000000.0,
+  "1977": 15000000.0,
+  "1978": 19000000.0,
+  "1979": 28800000.0,
+  "1980": 32679000.0,
+  "1981": 56509000.0,
+  "1982": 57039000.0,
+  "1983": 59236000.0,
+  "1984": 84505000.0,
+  "1985": 26170000.0,
+  "1986": 32392000.0,
+  "1987": 22692000.0,
+  "1988": 13286000.0,
+  "1989": 4704000.0,
+  "1990": 219000.0,
+  "1991": 58418000.0,
+  "1992": 121170200.0,
+  "1993": 102148500.0,
+  "1994": 119107300.0,
+  "1995": 109593900.0,
+  "1996": 111755200.0,
+  "1997": 63053900.0,
+  "1998": 58608800.0,
+  "1999": 139821900.0,
+  "2000": 145677500.0,
+  "2001": 135417442.0,
+  "2002": 139566313.0,
+  "2003": 89667880.0,
+  "2004": 38482073.0,
+  "2005": 19377600.0,
+  "2006": 17117689.0,
+  "2007": 10395446.0,
+  "2008": 15975036.0,
+  "2009": 15854826.0,
+  "2010": 17940960.0,
+  "2011": 38893884.0,
+  "2012": 14115042.0,
+  "2013": 28747157.0,
+  "2014": 34866167.0,
+  "2015": 11521718.0,
+  "2016": 39027776.0,
+  "2017": 19182289.0,
+  "2018": 50029751.0,
+  "2019": 77174200.0,
+  "2020": 114937123.0,
+  "2021": 85950375.0,
+  "2022": 53158375.0,
+  "2023": 24541797.0,
+  "2024": 38093399.0,
+  "2025": 2549781.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "amount_single_country_usd": 4858249.0,
+ "country": "Tonga",
+ "data_date": "2026-11-29",
+ "documents": 66,
+ "first_year": 1978,
+ "iso3": "TON",
+ "largest_projects": [
+  {
+   "amount_usd": 1425353.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2021,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 1067607.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "Reduce the Impact of Natural Disasters"
+  },
+  {
+   "amount_usd": 500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Disaster Risk Reduction"
+  },
+  {
+   "amount_usd": 498711.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2018,
+   "last_fy": 2019,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 498711.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 454867.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2019,
+   "title": "USAID/OFDA Grant for Tonga"
+  },
+  {
+   "amount_usd": 375000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2023,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 38000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "EMERGENCY/DISTRESS RELIEF"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Capacity Building, Preparedness, and Planning"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 18,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tonga/",
+ "projects": 37,
+ "single_country_amount_by_first_fy_usd": {
+  "1982": 38000.0,
+  "2008": 0.0,
+  "2013": 1425353.0,
+  "2016": 454867.0,
+  "2017": 498711.0,
+  "2018": 498711.0,
+  "2020": 1067607.0,
+  "2022": 375000.0,
+  "2024": 500000.0,
+  "unknown": 0.0
+ }
+}

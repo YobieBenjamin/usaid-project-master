@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 43827615.0,
+  "2002": 74628935.0,
+  "2004": 127091880.0,
+  "2005": 66242808.0,
+  "2006": 1327084.0,
+  "2007": 21820.0,
+  "2008": 514011.0,
+  "2009": 141973.0,
+  "2010": 24887.0,
+  "2011": 40315.0,
+  "2012": 2997.0,
+  "2013": 16758.0,
+  "2014": 405664.0
+ },
+ "amount_usd": 314286747.0,
+ "countries": {
+  "Bolivia": 2,
+  "El Salvador": 3,
+  "Ghana": 7,
+  "Haiti": 9,
+  "Nigeria": 6,
+  "Peru": 5,
+  "Philippines": 4,
+  "Southern Africa Region": 4,
+  "Sudan": 7,
+  "Timor-Leste": 3,
+  "Uganda": 11,
+  "West Africa Region": 6,
+  "World": 3,
+  "Zambia": 9,
+  "Zimbabwe": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-hotel-register-company/",
+ "partner": "American Hotel Register Company",
+ "projects": 71,
+ "see_also": []
+}

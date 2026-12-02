@@ -1,0 +1,110 @@
+{
+ "amount_usd": 7988988462.0,
+ "countries": {
+  "Bangladesh": 25,
+  "Egypt": 10,
+  "Ethiopia": 12,
+  "Georgia": 28,
+  "Indonesia": 10,
+  "Iraq": 11,
+  "Kenya": 15,
+  "Nigeria": 10,
+  "Paraguay": 57,
+  "Peru": 19,
+  "South Africa": 13,
+  "Uganda": 15,
+  "United States": 151,
+  "World": 15,
+  "Zambia": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "largest_projects": [
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 195376476.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Scaling Up for Most-at-Risk Populations  Technical Support Project (SUM I)"
+  },
+  {
+   "amount_usd": 142933180.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2024,
+   "title": "Health Policy Initiative - Strengthen Health System Peru"
+  },
+  {
+   "amount_usd": 129490059.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+  },
+  {
+   "amount_usd": 128555657.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2025,
+   "title": "Partnerships for Integrated Social Marketing Program (PRISM)"
+  },
+  {
+   "amount_usd": 81758661.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Support to the HIV/AIDS Response in Zambia (SHARe II)"
+  },
+  {
+   "amount_usd": 69150320.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Integrated HIV/AIDS Project (ProVIC)"
+  },
+  {
+   "amount_usd": 39288105.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2023,
+   "title": "Environmental Monitoring and Capacity Building for Vector Control Interventions (EMCAB)"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/miscellaneous-items/",
+ "projects": 476,
+ "projects_by_first_fy": {
+  "2003": 1,
+  "2004": 1,
+  "2005": 3,
+  "2006": 2,
+  "2007": 4,
+  "2008": 103,
+  "2009": 69,
+  "2010": 232,
+  "2011": 58,
+  "2012": 3
+ },
+ "sector": "MISCELLANEOUS ITEMS"
+}

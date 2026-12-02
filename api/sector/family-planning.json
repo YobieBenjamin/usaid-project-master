@@ -1,0 +1,123 @@
+{
+ "amount_usd": 4169485787.36,
+ "countries": {
+  "Africa": 21,
+  "Bangladesh": 15,
+  "Bilateral": 74,
+  "Dominican Republic": 10,
+  "Ecuador": 14,
+  "Ghana": 10,
+  "Guatemala": 10,
+  "India": 15,
+  "Indonesia": 12,
+  "Kenya": 16,
+  "Nepal": 13,
+  "Nicaragua": 11,
+  "Peru": 17,
+  "Regional Programs": 42,
+  "unspecified": 74
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "largest_projects": [
+  {
+   "amount_usd": 245152000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "FAMILY PLANNING"
+  },
+  {
+   "amount_usd": 168395000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1991,
+   "title": "FAMILY PLANNING"
+  },
+  {
+   "amount_usd": 136647000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 90372000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "WOMEN & MEN VOLUNTARY PRACTICES THAT CONTRIBUTE TO REDUCED FERTILITY"
+  },
+  {
+   "amount_usd": 67550000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "FAMILY PLANNING"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 60000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1978,
+   "last_fy": 1982,
+   "title": "ORAL CONTRACEPTIVES"
+  },
+  {
+   "amount_usd": 58867000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "9363057  CENTRAL CONTRACEPTIVE PROCUREMENT"
+  },
+  {
+   "amount_usd": 48357000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "FAMILY PLANNING AND HEALTH SERVICES"
+  },
+  {
+   "amount_usd": 48164000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "CENTRAL CONTRACEPTIVE PROCUREMENT"
+  }
+ ],
+ "last_fy": 2004,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/family-planning/",
+ "projects": 479,
+ "projects_by_first_fy": {
+  "1976": 1,
+  "1978": 1,
+  "1980": 9,
+  "1981": 15,
+  "1982": 23,
+  "1983": 13,
+  "1984": 13,
+  "1985": 8,
+  "1986": 10,
+  "1987": 6,
+  "1988": 2,
+  "1989": 3,
+  "1990": 6,
+  "1991": 28,
+  "1992": 31,
+  "1993": 24,
+  "1994": 104,
+  "1995": 8,
+  "1996": 45,
+  "1997": 11,
+  "1998": 6,
+  "1999": 56,
+  "2000": 56
+ },
+ "sector": "FAMILY PLANNING"
+}

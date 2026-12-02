@@ -1,0 +1,88 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "611",
+ "data_date": "2026-11-29",
+ "documents": 583,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation : USAID/Zambia economic growth program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation : USAID/Zambia economic growth program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation : THANZI (\"good health\") (TB health activities in Zambia)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of Land O'Lakes Zambia Title II development assistance program (March 1, 2004-September 30, 2009) : dairy development FFP DAP for vulnerable populations in Zambia (TA no. FFP-A-00-04-00001-00)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final report for the end of program evaluation of the C-FAARM program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "HIV/AIDS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of safe motherhood action groups on use of maternal health care in Zambia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of safe motherhood action groups on use of maternal health care in Zambia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of safe motherhood action groups on use of maternal health care in Zambia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of safe motherhood action groups on use of maternal health care in Zambia"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 52,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/611/",
+ "projects": 85,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "unknown": 0.0
+ }
+}

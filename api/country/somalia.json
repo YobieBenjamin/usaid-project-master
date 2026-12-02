@@ -1,0 +1,131 @@
+{
+ "amount_single_country_usd": 6187253888.0,
+ "country": "Somalia",
+ "data_date": "2026-11-29",
+ "documents": 1709,
+ "first_year": 1965,
+ "iso3": "SOM",
+ "largest_projects": [
+  {
+   "amount_usd": 403420288.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 245013459.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 231092510.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2020,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 215163500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2016,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 196000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 192675000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 169800000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Emergency Cash-Based Food Assistance"
+  },
+  {
+   "amount_usd": 167257129.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "Food for Peace Award"
+  },
+  {
+   "amount_usd": 150250000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 127914472.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2020,
+   "title": "Emergency Food Security Program (EFSP) for Somalia"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 802,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/somalia/",
+ "projects": 1711,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 38065000.0,
+  "1981": 17002000.0,
+  "1982": 79116000.0,
+  "1983": 39415000.0,
+  "1984": 58050000.0,
+  "1985": 22737000.0,
+  "1986": 28511000.0,
+  "1987": 15898000.0,
+  "1988": 6780000.0,
+  "1989": 10261000.0,
+  "1992": 39049900.0,
+  "1993": 57160500.0,
+  "1994": 32748600.0,
+  "1995": 14778500.0,
+  "1996": 15631000.0,
+  "1997": 3118100.0,
+  "1998": 9206000.0,
+  "1999": 21385600.0,
+  "2000": 22890700.0,
+  "2001": 20491242.0,
+  "2002": 14835234.0,
+  "2003": 18073988.0,
+  "2004": 15826726.0,
+  "2005": 20414764.0,
+  "2006": 62885973.0,
+  "2007": 27954240.0,
+  "2008": 173120270.0,
+  "2009": 104799200.0,
+  "2010": 13364911.0,
+  "2011": 105967457.0,
+  "2012": 133590466.0,
+  "2013": 251985668.0,
+  "2014": 116610247.0,
+  "2015": 191233563.0,
+  "2016": 527400747.0,
+  "2017": 34666601.0,
+  "2018": 487771591.0,
+  "2019": 393892441.0,
+  "2020": 314805966.0,
+  "2021": 559459348.0,
+  "2022": 933181259.0,
+  "2023": 625968147.0,
+  "2024": 451176466.0,
+  "2025": 55973473.0,
+  "unknown": 0.0
+ }
+}

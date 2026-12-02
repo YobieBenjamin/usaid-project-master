@@ -1,0 +1,125 @@
+{
+ "amount_usd": 73467741453.0,
+ "countries": {
+  "Bangladesh": 168,
+  "Ethiopia": 244,
+  "Ghana": 156,
+  "Haiti": 155,
+  "India": 158,
+  "Kenya": 211,
+  "Malawi": 161,
+  "Mali": 162,
+  "Mozambique": 214,
+  "Nigeria": 163,
+  "Sub-Saharan Africa Region": 171,
+  "Tanzania": 187,
+  "Uganda": 189,
+  "World": 488,
+  "Zambia": 154
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 4000000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2021,
+   "title": "Contribution for COVID-19 response"
+  },
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 2480798655.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2022,
+   "title": "PIO Grant-GAVI Alliance."
+  },
+  {
+   "amount_usd": 880000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "The 2021-2025 Strategy (GAVI 5.0)"
+  },
+  {
+   "amount_usd": 816088161.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Family Planning/Reproductive Health (PRH) Task Order"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/maternal-and-child-health/",
+ "projects": 2059,
+ "projects_by_first_fy": {
+  "2001": 41,
+  "2002": 32,
+  "2003": 24,
+  "2004": 35,
+  "2005": 59,
+  "2006": 56,
+  "2007": 156,
+  "2008": 137,
+  "2009": 121,
+  "2010": 88,
+  "2011": 113,
+  "2012": 97,
+  "2013": 155,
+  "2014": 116,
+  "2015": 103,
+  "2016": 113,
+  "2017": 70,
+  "2018": 99,
+  "2019": 72,
+  "2020": 85,
+  "2021": 72,
+  "2022": 66,
+  "2023": 60,
+  "2024": 64,
+  "2025": 25
+ },
+ "sector": "Maternal and Child Health"
+}

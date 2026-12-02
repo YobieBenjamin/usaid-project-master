@@ -1,0 +1,103 @@
+{
+ "amount_single_country_usd": 96423665.0,
+ "country": "Eastern Asia Region",
+ "data_date": "2026-11-29",
+ "documents": 82,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 19952889.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "The Oceans and Fisheries Partnership"
+  },
+  {
+   "amount_usd": 16345591.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "Clean Power Asia Activity"
+  },
+  {
+   "amount_usd": 10974715.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2021,
+   "title": "Mekong Partnership for the Environment (MPE)"
+  },
+  {
+   "amount_usd": 7480554.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Sustainable Fish Asia Technical Support (SUFIA TS)"
+  },
+  {
+   "amount_usd": 7135838.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "USAIDs Feed the Future Asia Innovative Farmers Activity"
+  },
+  {
+   "amount_usd": 4300000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Reducing Demand for Wildlife"
+  },
+  {
+   "amount_usd": 4100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "End Wildlife Crime Activity"
+  },
+  {
+   "amount_usd": 3152400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Climate Change - Sustainable Landscapes"
+  },
+  {
+   "amount_usd": 2011338.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2017,
+   "title": "Local NGO RECOFTC"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2013,
+   "title": "Support to MRC Fisheries and Adaptation Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 347,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-asia-region/",
+ "projects": 419,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 309011.0,
+  "2002": 118766.0,
+  "2009": 10800.0,
+  "2012": 5973274.0,
+  "2013": 13647318.0,
+  "2014": 3882590.0,
+  "2015": 28580234.0,
+  "2016": 16417347.0,
+  "2017": 3891.0,
+  "2018": 1355867.0,
+  "2019": 10380.0,
+  "2020": 1850040.0,
+  "2021": 4300951.0,
+  "2022": 7864238.0,
+  "2023": 600304.0,
+  "2024": 9503442.0,
+  "2025": 1995212.0
+ }
+}

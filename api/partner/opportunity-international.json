@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 363531130.0,
+  "2002": 57714611.0,
+  "2003": 18101987.0,
+  "2004": 64753318.0,
+  "2006": 3982409.0,
+  "2007": 55673296.0,
+  "2008": 24413756.0,
+  "2009": 797036.0,
+  "2015": 7585.0,
+  "2023": 6954344.0
+ },
+ "amount_usd": 595929472.0,
+ "countries": {
+  "Albania": 5,
+  "Bulgaria": 3,
+  "Central and Eastern Europe Region": 1,
+  "Croatia": 2,
+  "Eastern Europe Region": 5,
+  "Eurasia Region": 2,
+  "Ghana": 5,
+  "Malawi": 5,
+  "Montenegro": 3,
+  "Mozambique": 2,
+  "North Macedonia": 5,
+  "Serbia": 3,
+  "Sub-Saharan Africa Region": 2,
+  "World": 7,
+  "Zimbabwe": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/opportunity-international/",
+ "partner": "Opportunity International",
+ "projects": 52,
+ "see_also": []
+}

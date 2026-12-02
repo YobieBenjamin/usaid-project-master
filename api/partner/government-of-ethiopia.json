@@ -1,0 +1,34 @@
+{
+ "amount_by_first_fy": {
+  "2001": 59615374.0,
+  "2002": 2549006.0,
+  "2003": 2610908.0,
+  "2004": 18763366.0,
+  "2005": 83281886.0,
+  "2006": 313515.0,
+  "2007": 9425.0,
+  "2008": 3015331.0,
+  "2009": 9108104.0,
+  "2010": 379644.0,
+  "2011": 597150.0,
+  "2012": 1682.0,
+  "2013": 1305568.0,
+  "2014": 10123153.0,
+  "2015": 8639402.0,
+  "2019": 27047.0
+ },
+ "amount_usd": 200340561.0,
+ "countries": {
+  "Ethiopia": 60,
+  "Sub-Saharan Africa Region": 2,
+  "World": 1
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-ethiopia/",
+ "partner": "Government of Ethiopia",
+ "projects": 60,
+ "see_also": []
+}

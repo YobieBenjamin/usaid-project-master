@@ -1,0 +1,24 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "119",
+ "data_date": "2026-11-29",
+ "documents": 141,
+ "first_year": 2007,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End-of-project performance evaluation of the economic and social connections: multi-input area development financing facility (ESCOMIAD) for Tajikistan"
+  }
+ ],
+ "last_year": 2020,
+ "multi_country_projects": 8,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/119/",
+ "projects": 9,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

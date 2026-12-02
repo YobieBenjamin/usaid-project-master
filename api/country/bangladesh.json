@@ -1,0 +1,136 @@
+{
+ "amount_single_country_usd": 4471770967.0,
+ "country": "Bangladesh",
+ "data_date": "2026-11-29",
+ "documents": 11048,
+ "first_year": 1960,
+ "iso3": "BGD",
+ "largest_projects": [
+  {
+   "amount_usd": 155343000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1977,
+   "last_fy": 1991,
+   "title": "RURAL ELECTRIFICATION"
+  },
+  {
+   "amount_usd": 125000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "Bangladesh Emergency Program"
+  },
+  {
+   "amount_usd": 120000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 109000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 105006898.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "FERTILITY REDUCED AND FAMILY HEALTH IMPROVED"
+  },
+  {
+   "amount_usd": 98800000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 85865914.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2025,
+   "title": "NGO Health Service Delivery Project (NHSDP)"
+  },
+  {
+   "amount_usd": 83704695.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Advancing Universal Health Coverage (AUHC)"
+  },
+  {
+   "amount_usd": 78006732.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Title II Emergency Commodity Credit Corporation Fund"
+  },
+  {
+   "amount_usd": 73565187.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Emergency Food Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1365,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bangladesh/",
+ "projects": 2535,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 55000000.0,
+  "1975": 71000000.0,
+  "1976": 14750000.0,
+  "1977": 155343000.0,
+  "1980": 68642000.0,
+  "1981": 107345000.0,
+  "1982": 13970000.0,
+  "1983": 56666000.0,
+  "1985": 34672000.0,
+  "1986": 10300000.0,
+  "1987": 53184000.0,
+  "1988": 17703000.0,
+  "1989": 3577000.0,
+  "1990": 2746000.0,
+  "1991": 9177000.0,
+  "1992": 92552700.0,
+  "1993": 37963100.0,
+  "1994": 69275500.0,
+  "1995": 52618100.0,
+  "1996": 53629100.0,
+  "1997": 98384000.0,
+  "1998": 38217300.0,
+  "1999": 142451696.0,
+  "2000": 85236200.0,
+  "2001": 265692239.0,
+  "2002": 33023232.0,
+  "2003": 43850549.0,
+  "2004": 38074667.0,
+  "2005": 51530753.0,
+  "2006": 54627654.0,
+  "2007": 37341015.0,
+  "2008": 104486799.0,
+  "2009": 52179834.0,
+  "2010": 102615323.0,
+  "2011": 109527053.0,
+  "2012": 182599405.0,
+  "2013": 282160067.0,
+  "2014": 20201916.0,
+  "2015": 107602899.0,
+  "2016": 34261705.0,
+  "2017": 259894214.0,
+  "2018": 102955768.0,
+  "2019": 59723031.0,
+  "2020": 269374872.0,
+  "2021": 226824270.0,
+  "2022": 220499923.0,
+  "2023": 196854828.0,
+  "2024": 179360840.0,
+  "2025": 92105415.0,
+  "unknown": 0.0
+ }
+}

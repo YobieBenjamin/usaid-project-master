@@ -1,0 +1,107 @@
+{
+ "amount_single_country_usd": 7111317344.0,
+ "country": "Syria",
+ "data_date": "2026-11-29",
+ "documents": 141,
+ "first_year": 1962,
+ "iso3": "SYR",
+ "largest_projects": [
+  {
+   "amount_usd": 505648600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2016,
+   "title": "Syria Emergency Food Security Program (EFSP) Award"
+  },
+  {
+   "amount_usd": 413500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 348138339.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 319940422.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 277830256.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2020,
+   "title": "Title II -  Protracted Relief and Recovery Operations (PRRO) - FY2017 Syria Award"
+  },
+  {
+   "amount_usd": 225000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2021,
+   "title": "First tranche of FY 19 IDA funding to WFP/Syria emergency program"
+  },
+  {
+   "amount_usd": 205000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "Emergency food assistance award"
+  },
+  {
+   "amount_usd": 173537469.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Health, WASH, and Shelter assistance"
+  },
+  {
+   "amount_usd": 142180000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 111052772.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 607,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/syria/",
+ "projects": 1188,
+ "single_country_amount_by_first_fy_usd": {
+  "1975": 93000000.0,
+  "1976": 123500000.0,
+  "1977": 114700000.0,
+  "1979": 55000000.0,
+  "2007": 492600.0,
+  "2008": 12185300.0,
+  "2012": 555233841.0,
+  "2013": 851030214.0,
+  "2014": 71114861.0,
+  "2015": 344751757.0,
+  "2016": 552077952.0,
+  "2017": 565506673.0,
+  "2018": 446031598.0,
+  "2019": 621814339.0,
+  "2020": 569510913.0,
+  "2021": 636818827.0,
+  "2022": 950453543.0,
+  "2023": 182037664.0,
+  "2024": 356454404.0,
+  "2025": 9602858.0,
+  "unknown": 0.0
+ }
+}

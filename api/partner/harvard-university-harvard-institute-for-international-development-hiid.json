@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "1981": 12330000.0,
+  "1987": 1821000.0,
+  "1990": 800000.0,
+  "1992": 69000000.0,
+  "1996": 42992000.0
+ },
+ "amount_usd": 126943000.0,
+ "countries": {
+  "Africa Regional": 3,
+  "Bangladesh": 5,
+  "Bilateral": 3,
+  "Development Support": 5,
+  "Dominican Republic": 4,
+  "Ecuador": 4,
+  "Honduras": 4,
+  "India": 3,
+  "Indonesia": 3,
+  "Latin American Regional": 3,
+  "Mali": 3,
+  "Philippines": 4,
+  "Program and Policy Coordination": 5,
+  "Sri Lanka": 5,
+  "Thailand": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1981,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/harvard-university-harvard-institute-for-international-development-hiid/",
+ "partner": "Harvard University. Harvard Institute for International Development (HIID)",
+ "projects": 25,
+ "see_also": []
+}

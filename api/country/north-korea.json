@@ -1,0 +1,89 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "North Korea",
+ "data_date": "2026-11-29",
+ "documents": 53,
+ "first_year": 1980,
+ "iso3": "PRK",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2011,
+   "title": "FOOD ASSISTANCE CARGOES TO THE DPRK"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "OFDA/Disaster Response"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2010,
+   "title": "PURCHASE OF 16,000 MT OF HFO FOR THE DPRK"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2010,
+   "title": "PURCHASE OF HEAVY FUEL OIL FOR DPRK"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2010,
+   "title": "PURCHASE OF HFO FOR DELIVERY TO THE DPRK"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2011,
+   "title": "SHIPMENT OF HEAVY FUEL OIL"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "TESTTESTTESTTESTVTESTTESTTESTTAS::72 1000::TAS"
+  }
+ ],
+ "last_year": 2020,
+ "multi_country_projects": 14,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/north-korea/",
+ "projects": 31,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "unknown": 0.0
+ }
+}

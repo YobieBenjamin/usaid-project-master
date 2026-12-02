@@ -1,0 +1,119 @@
+{
+ "amount_usd": 1046929701.0,
+ "countries": {
+  "Africa": 10,
+  "Asia": 4,
+  "Bilateral": 11,
+  "Burundi": 5,
+  "Ecuador": 6,
+  "Egypt": 6,
+  "Haiti": 5,
+  "Honduras": 7,
+  "India": 7,
+  "Indonesia": 5,
+  "Peru": 7,
+  "Philippines": 6,
+  "Regional Programs": 34,
+  "West Indies": 9,
+  "unspecified": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "largest_projects": [
+  {
+   "amount_usd": 125000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "CASH TRANSFER FY93 APPROPRIATED"
+  },
+  {
+   "amount_usd": 110086000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "BOSNIA RECONSTRUCTION FINANCE"
+  },
+  {
+   "amount_usd": 80000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "PRIV. ENTERPRISE CREDIT"
+  },
+  {
+   "amount_usd": 75000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "CASH TRANSFER FY92 CARRYOVER"
+  },
+  {
+   "amount_usd": 40000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "PRIV. ENTERPRISE SECTOR DEV."
+  },
+  {
+   "amount_usd": 36500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "REG DEV FUND"
+  },
+  {
+   "amount_usd": 27000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "FINANCE AND ENTERPRISE DEVELOPMENT"
+  },
+  {
+   "amount_usd": 17500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "PHILIPPINE ASSISTANCE PROGRAM"
+  },
+  {
+   "amount_usd": 17222000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "A ROBUST AND MARKET-SUPPORTIVE FINANCIAL SECTOR"
+  },
+  {
+   "amount_usd": 16512000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "RESETTLEMENT"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-policy-and-administrative-management/",
+ "projects": 199,
+ "projects_by_first_fy": {
+  "1982": 1,
+  "1983": 5,
+  "1984": 21,
+  "1985": 8,
+  "1986": 29,
+  "1987": 10,
+  "1988": 9,
+  "1989": 1,
+  "1990": 5,
+  "1991": 6,
+  "1992": 22,
+  "1993": 9,
+  "1994": 51,
+  "1995": 3,
+  "1996": 4,
+  "1997": 2,
+  "1998": 1,
+  "1999": 4,
+  "2000": 8
+ },
+ "sector": "Financial policy and administrative management"
+}

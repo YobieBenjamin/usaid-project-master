@@ -1,0 +1,116 @@
+{
+ "amount_usd": 9601213194.0,
+ "countries": {
+  "Bangladesh": 36,
+  "Cambodia": 34,
+  "Colombia": 33,
+  "DR Congo": 37,
+  "Ethiopia": 52,
+  "Ghana": 33,
+  "Kenya": 48,
+  "Nepal": 39,
+  "Nigeria": 41,
+  "Rwanda": 35,
+  "Sub-Saharan Africa Region": 56,
+  "Tanzania": 41,
+  "Uganda": 36,
+  "West Africa Region": 35,
+  "World": 133
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2009,
+ "largest_projects": [
+  {
+   "amount_usd": 922167626.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Energy Security Project (ESP)"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  },
+  {
+   "amount_usd": 360730352.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Prosper Africa Trade and Investment (PATI) Activity"
+  },
+  {
+   "amount_usd": 311079411.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2025,
+   "title": "Linkages Across the Continuum of HIV Services for Key Populations Affected by HIV (LINKAGES) Project"
+  },
+  {
+   "amount_usd": 288612013.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "MOMENTUM 2A - Global Technical Leadership and Targeted Technical Assistance for MNCH/FP/RH"
+  },
+  {
+   "amount_usd": 242055105.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "UNICEF PIO"
+  },
+  {
+   "amount_usd": 240176359.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "Local Health Systems Sustainability (LHSS)"
+  },
+  {
+   "amount_usd": 228814313.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2021,
+   "title": "Measure Evaluation IV"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/monitoring-and-evaluation/",
+ "projects": 313,
+ "projects_by_first_fy": {
+  "2009": 1,
+  "2011": 1,
+  "2012": 4,
+  "2013": 17,
+  "2014": 14,
+  "2015": 12,
+  "2016": 14,
+  "2017": 22,
+  "2018": 37,
+  "2019": 35,
+  "2020": 34,
+  "2021": 24,
+  "2022": 36,
+  "2023": 32,
+  "2024": 21,
+  "2025": 9
+ },
+ "sector": "Monitoring and Evaluation"
+}

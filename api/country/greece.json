@@ -1,0 +1,96 @@
+{
+ "amount_single_country_usd": 4651895.0,
+ "country": "Greece",
+ "data_date": "2026-11-29",
+ "documents": 384,
+ "first_year": 1963,
+ "iso3": "GRC",
+ "largest_projects": [
+  {
+   "amount_usd": 1100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2024,
+   "title": "The American College of Greece The American College of Greece"
+  },
+  {
+   "amount_usd": 819181.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "The American College of Greece The American College of Greece"
+  },
+  {
+   "amount_usd": 750000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2023,
+   "title": "The American College of Greece The American College of Greece"
+  },
+  {
+   "amount_usd": 685714.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "American Farm School American Farm School"
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2018,
+   "title": "FY 2016 ASHA Award - American College of Greece"
+  },
+  {
+   "amount_usd": 242000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2018,
+   "title": "FY 2015 ASHA Award - Trustees of Anatolia College"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2017,
+   "title": "FY 2015 ASHA Award - Trustees of the American Farm School"
+  },
+  {
+   "amount_usd": 165000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2015,
+   "title": "FY 2012 ASHA Award - American College of Greece"
+  },
+  {
+   "amount_usd": 150000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2017,
+   "title": "FY 2013 ASHA Award - Trustees of the American Farm School"
+  },
+  {
+   "amount_usd": 120000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2015,
+   "title": "FY 2012 ASHA Award - Trustees of the American Farm School"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 19,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/greece/",
+ "projects": 41,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2012": 285000.0,
+  "2014": 270000.0,
+  "2016": 442000.0,
+  "2017": 300000.0,
+  "2018": 750000.0,
+  "2019": 1504895.0,
+  "2020": 1100000.0,
+  "unknown": 0.0
+ }
+}

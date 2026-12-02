@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "656",
+ "data_date": "2026-11-29",
+ "documents": 601,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Care International in Mozambique : viable initiatives for the development of agriculture (VIDA2) -- mid-term evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the 'supporting electoral choice' : political party, electoral campaign, finance program -- (USAID project no. 656-0247)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of clinical HIV/AIDS system strengthening project in Niassa Province"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of the clinical HIV/AIDS system strengthening project in Sofala-Manica-Tete provinces"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[FY 2015 McGovern-Dole project] Food for education phase 2 : baseline report [Mozambique]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA FY 2013 food for progress] MozaCaju project mid-term evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] Baseline survey report : Mozambique local and regional food and procurement program (LRP) [FY 2017]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] End of programme evaluation report educating children together project 1"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] End of programme evaluation report educating children together project 1"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] FY 2020 McGovern-Dole International food for education and child nutrition program in Mozambique : our bright future! : baseline study"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 24,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/656/",
+ "projects": 36,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "680",
+ "data_date": "2026-11-29",
+ "documents": 222,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Community action for girls education : CAGE final evaluation, 2001-2005"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of Benin's basic education reform : pedagogical component -- final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Girls' education & community participation project (GECP) : final evaluation, February 25 - March 18, 2013"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "PROSAF : behavioral change communication lessons learned report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "PROSAF : behavioral change communication lessons learned report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] Benin local and regional food aid procurement project : final evaluation [FY 2017]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] Midterm evaluation of TechnoServe's FY 2015 food for progress benincaju project : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] Midterm report : keun faaba project in Benin, McGovern-Dole [food for education and child nutrition FY 2017] program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] midterm evaluation report of the pineapple processing for export (PINEX) project [FY2015]"
+  }
+ ],
+ "last_year": 2016,
+ "multi_country_projects": 8,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/680/",
+ "projects": 17,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

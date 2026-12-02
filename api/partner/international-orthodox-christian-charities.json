@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 134404186.0,
+  "2002": 97551394.0,
+  "2004": 35498656.0,
+  "2005": 5891435.0,
+  "2006": 6561479.0,
+  "2007": 21857081.0,
+  "2008": 29164875.0,
+  "2009": 0.0,
+  "2010": 1460783.0,
+  "2011": 0.0,
+  "2012": 8242304.0,
+  "2013": 37245002.0,
+  "2015": 10337455.0,
+  "2016": 6000000.0,
+  "2017": 8643177.0,
+  "2018": 6000000.0,
+  "2019": 4294600.0
+ },
+ "amount_usd": 413152427.0,
+ "countries": {
+  "Bosnia and Herzegovina": 1,
+  "Ethiopia": 9,
+  "Georgia": 4,
+  "Lebanon": 5,
+  "Palestine": 2,
+  "Romania": 4,
+  "Syria": 10,
+  "United States": 2,
+  "World": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-orthodox-christian-charities/",
+ "partner": "International Orthodox Christian Charities",
+ "projects": 44,
+ "see_also": []
+}

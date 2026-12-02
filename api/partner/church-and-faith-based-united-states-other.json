@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 11927732.0,
+  "2002": 16606316.0,
+  "2003": 4610761.0,
+  "2004": 29340258.0,
+  "2005": 98662083.0,
+  "2006": 341377.0,
+  "2007": 63221092.0,
+  "2008": 24458756.0,
+  "2012": 6601365.0,
+  "2018": 300000.0,
+  "2021": 175000.0,
+  "2024": 469158.0
+ },
+ "amount_usd": 256713898.0,
+ "countries": {
+  "Angola": 1,
+  "Bolivia": 1,
+  "Central America and Caribbean Region": 1,
+  "Cuba": 1,
+  "Dominican Republic": 2,
+  "Ghana": 2,
+  "Haiti": 8,
+  "Honduras": 6,
+  "Jamaica": 4,
+  "Lebanon": 2,
+  "Malawi": 4,
+  "Peru": 2,
+  "Philippines": 2,
+  "Sudan": 2,
+  "World": 14
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/church-and-faith-based-united-states-other/",
+ "partner": "Church and Faith Based - United States Other",
+ "projects": 42,
+ "see_also": []
+}

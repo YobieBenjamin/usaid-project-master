@@ -1,0 +1,106 @@
+{
+ "amount_usd": 612080756.0,
+ "countries": {
+  "Afghanistan": 4,
+  "Egypt": 5,
+  "El Salvador": 5,
+  "Georgia": 4,
+  "Iraq": 4,
+  "Jordan": 5,
+  "Kazakhstan": 5,
+  "Lebanon": 5,
+  "Morocco": 4,
+  "Nepal": 4,
+  "Pakistan": 10,
+  "Peru": 7,
+  "Thailand": 6,
+  "United States": 21,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 207231297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2024,
+   "title": "Quick Response Technical Activities to Support Water Sector Programs Globally"
+  },
+  {
+   "amount_usd": 125150673.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "Encourage Global Anticorruption and Good Governance Efforts (ENGAGE) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 82578320.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "Evaluation of the Environmental Governance Project Phase 2 Project (EcoGov)"
+  },
+  {
+   "amount_usd": 76041016.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "Initiative for Conservation in the Andean Amazon (ICAA)"
+  },
+  {
+   "amount_usd": 65236075.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "The Early Grade Reading Assessment (EGRA) Plus: Liberia Program (2008-2011)"
+  },
+  {
+   "amount_usd": 40460563.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Sustainable Water and Sanitation in Africa (SUWASA)"
+  },
+  {
+   "amount_usd": 5899997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2015,
+   "title": "Pakistan Participant Training Services"
+  },
+  {
+   "amount_usd": 4909215.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2016,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 3850335.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2022,
+   "title": "Development Scholarship and Higher Education Program (DSHEP)"
+  },
+  {
+   "amount_usd": 473552.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2013,
+   "title": "El Salvador Higher Education Assessment Report"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/education-training-other/",
+ "projects": 83,
+ "projects_by_first_fy": {
+  "2004": 4,
+  "2008": 5,
+  "2009": 2,
+  "2010": 2,
+  "2011": 12,
+  "2012": 58
+ },
+ "sector": "EDUCATION/TRAINING- OTHER"
+}

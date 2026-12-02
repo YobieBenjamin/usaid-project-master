@@ -1,0 +1,131 @@
+{
+ "amount_single_country_usd": 2080879826.0,
+ "country": "Ghana",
+ "data_date": "2026-11-29",
+ "documents": 8723,
+ "first_year": 1963,
+ "iso3": "GHA",
+ "largest_projects": [
+  {
+   "amount_usd": 96675564.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "USAID Partnership for Education: Learning"
+  },
+  {
+   "amount_usd": 62756253.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2023,
+   "title": "Systems for Health"
+  },
+  {
+   "amount_usd": 46592321.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Enhancing WASH Activity"
+  },
+  {
+   "amount_usd": 43322775.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Strengthening HIV/AIDS Continuum of Care Services project"
+  },
+  {
+   "amount_usd": 41556780.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Agriculture Development and Value Chain Enhancement (ADVANCE) II"
+  },
+  {
+   "amount_usd": 35112659.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2015,
+   "title": "FOCUS Region Health Project"
+  },
+  {
+   "amount_usd": 31679991.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2016,
+   "title": "Agricultural Development and Value Chain Enhancement (ADVANCE) project"
+  },
+  {
+   "amount_usd": 30080897.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2010,
+   "title": "Trade and Investment Program for a Competitive Export Economy (TIPCEE)"
+  },
+  {
+   "amount_usd": 30022171.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2022,
+   "title": "WASH for Health"
+  },
+  {
+   "amount_usd": 29018457.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2024,
+   "title": "Monitoring & Evaluation Technical Support Service (METSS) II"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1414,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ghana/",
+ "projects": 2996,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 19000000.0,
+  "1976": 10000000.0,
+  "1980": 9450000.0,
+  "1981": 1000000.0,
+  "1982": 1368000.0,
+  "1985": 15530000.0,
+  "1988": 6020000.0,
+  "1989": 2820000.0,
+  "1990": 13810000.0,
+  "1991": 14340000.0,
+  "1992": 73836300.0,
+  "1993": 15766900.0,
+  "1994": 41498000.0,
+  "1995": 35776500.0,
+  "1996": 67668900.0,
+  "1997": 17356500.0,
+  "1998": 14874800.0,
+  "1999": 80976938.0,
+  "2000": 79740700.0,
+  "2001": 122327757.0,
+  "2002": 35519737.0,
+  "2003": 67178917.0,
+  "2004": 109073466.0,
+  "2005": 51831022.0,
+  "2006": 23383657.0,
+  "2007": 16294175.0,
+  "2008": 29641709.0,
+  "2009": 123946314.0,
+  "2010": 16801107.0,
+  "2011": 32894427.0,
+  "2012": 14522265.0,
+  "2013": 91948471.0,
+  "2014": 180697663.0,
+  "2015": 207328563.0,
+  "2016": 89198857.0,
+  "2017": 19079956.0,
+  "2018": 6953348.0,
+  "2019": 5859967.0,
+  "2020": 12516042.0,
+  "2021": 114931926.0,
+  "2022": 89046546.0,
+  "2023": 67005796.0,
+  "2024": 24705737.0,
+  "2025": 7358863.0,
+  "unknown": 0.0
+ }
+}

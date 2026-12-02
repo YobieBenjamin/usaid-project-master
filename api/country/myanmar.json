@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 1501024144.0,
+ "country": "Myanmar",
+ "data_date": "2026-11-29",
+ "documents": 967,
+ "first_year": 1962,
+ "iso3": "MMR",
+ "largest_projects": [
+  {
+   "amount_usd": 113280539.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 100020346.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 66432371.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 60000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2018,
+   "title": "Project for Local Empowerment"
+  },
+  {
+   "amount_usd": 54824251.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2026,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 47100001.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 44000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 42000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2018,
+   "title": "Emergency Food Assistance for Internally Displaced Persons (IDPs) in Burma"
+  },
+  {
+   "amount_usd": 40930214.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 35907158.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2021,
+   "title": "Public International Organization Grant to WFP for Emergency Food Security Program (EFSP) in Burma"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 911,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/myanmar/",
+ "projects": 1297,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 14320000.0,
+  "1982": 7649000.0,
+  "1983": 18810000.0,
+  "1985": 17250000.0,
+  "1986": 5204000.0,
+  "1987": 13150000.0,
+  "1995": 100000.0,
+  "1997": 5572000.0,
+  "1999": 6500446.0,
+  "2000": 6732000.0,
+  "2001": 14141775.0,
+  "2002": 2089103.0,
+  "2004": 2000000.0,
+  "2006": 398357.0,
+  "2007": 619885.0,
+  "2008": 27487043.0,
+  "2009": 3726509.0,
+  "2010": 151705.0,
+  "2011": 216342.0,
+  "2012": 93444763.0,
+  "2013": 79953550.0,
+  "2014": 118364395.0,
+  "2015": 3298740.0,
+  "2016": 64316441.0,
+  "2017": 67394765.0,
+  "2018": 170968840.0,
+  "2019": 127257658.0,
+  "2020": 124005912.0,
+  "2021": 155427299.0,
+  "2022": 95785082.0,
+  "2023": 194038109.0,
+  "2024": 50038495.0,
+  "2025": 10611930.0,
+  "unknown": 0.0
+ }
+}

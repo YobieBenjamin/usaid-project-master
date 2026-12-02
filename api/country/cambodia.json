@@ -1,0 +1,125 @@
+{
+ "amount_single_country_usd": 1483599313.0,
+ "country": "Cambodia",
+ "data_date": "2026-11-29",
+ "documents": 496,
+ "first_year": 1973,
+ "iso3": "KHM",
+ "largest_projects": [
+  {
+   "amount_usd": 70100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1974,
+   "title": "CURRENT IMPORTS FINANCE"
+  },
+  {
+   "amount_usd": 65780301.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2017,
+   "title": "Improved Health Services in HIV/AIDS & Infectious Diseases"
+  },
+  {
+   "amount_usd": 56789256.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "Helping Address Rural Vulnerabilities and Ecosystem STability (HARVEST)"
+  },
+  {
+   "amount_usd": 31462585.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2016,
+   "title": "Better Health Services (BHS)"
+  },
+  {
+   "amount_usd": 31083537.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2016,
+   "title": "Together for Good Health (ToGoH)"
+  },
+  {
+   "amount_usd": 30706345.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2009,
+   "title": "Increased Competition in Cambodian Political Life"
+  },
+  {
+   "amount_usd": 27589354.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Enhancing Quality of Healthcare (EQH) Activity"
+  },
+  {
+   "amount_usd": 26500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "COMMODITIES"
+  },
+  {
+   "amount_usd": 26355316.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2016,
+   "title": "The Maternal and Child Health Program"
+  },
+  {
+   "amount_usd": 24616448.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2023,
+   "title": "Supporting Forests and Biodiversity (SFB) Project"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1097,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cambodia/",
+ "projects": 1845,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 114250000.0,
+  "1974": 8750000.0,
+  "1989": 17078000.0,
+  "1990": 2000000.0,
+  "1991": 18000000.0,
+  "1992": 34806400.0,
+  "1993": 22834000.0,
+  "1994": 29477000.0,
+  "1995": 42111600.0,
+  "1996": 48923000.0,
+  "1998": 5586000.0,
+  "1999": 15900000.0,
+  "2000": 24033000.0,
+  "2001": 28346536.0,
+  "2002": 120439179.0,
+  "2003": 23463236.0,
+  "2004": 34704077.0,
+  "2005": 37456814.0,
+  "2006": 24399214.0,
+  "2007": 23578679.0,
+  "2008": 107799504.0,
+  "2009": 40919764.0,
+  "2010": 3595437.0,
+  "2011": 59522331.0,
+  "2012": 7370652.0,
+  "2013": 66996756.0,
+  "2014": 53038784.0,
+  "2015": 40201391.0,
+  "2016": 26436608.0,
+  "2017": 39696377.0,
+  "2018": 111063956.0,
+  "2019": 74232109.0,
+  "2020": 6700000.0,
+  "2021": 76171529.0,
+  "2022": 44765244.0,
+  "2023": 16775704.0,
+  "2024": 30523432.0,
+  "2025": 1653000.0,
+  "unknown": 0.0
+ }
+}

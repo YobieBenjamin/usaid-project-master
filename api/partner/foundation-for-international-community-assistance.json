@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "1986": 4035000.0,
+  "2001": 146623022.0,
+  "2002": 71797476.0,
+  "2003": 110763.0,
+  "2004": 8559450.0,
+  "2012": 471759.0,
+  "2013": 78936.0,
+  "2014": 38646089.0,
+  "2018": 7723800.0,
+  "2024": 1300000.0
+ },
+ "amount_usd": 279346295.0,
+ "countries": {
+  "Azerbaijan": 1,
+  "Bolivia": 2,
+  "Central America Region": 1,
+  "Central America and Caribbean Region": 1,
+  "Congo Republic": 1,
+  "Eastern Europe Region": 3,
+  "Ecuador": 1,
+  "Eurasia Region": 4,
+  "Jordan": 4,
+  "Kosovo": 1,
+  "Kyrgyzstan": 3,
+  "Nicaragua": 2,
+  "Russia": 2,
+  "Sub-Saharan Africa Region": 2,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1986,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/foundation-for-international-community-assistance/",
+ "partner": "Foundation for International Community Assistance",
+ "projects": 34,
+ "see_also": []
+}

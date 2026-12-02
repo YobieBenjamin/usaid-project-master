@@ -1,0 +1,107 @@
+{
+ "amount_usd": 497566783.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Congo Republic": 4,
+  "DEMOCRATIC REPUBLIC OF THE": 4,
+  "Dominican Republic": 4,
+  "Egypt": 99,
+  "Ghana": 16,
+  "Indonesia": 6,
+  "Israel": 10,
+  "Kenya": 7,
+  "Nigeria": 16,
+  "Russia": 6,
+  "Senegal": 5,
+  "Sudan": 14,
+  "United States": 69,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 65236075.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "The Early Grade Reading Assessment (EGRA) Plus: Liberia Program (2008-2011)"
+  },
+  {
+   "amount_usd": 59675761.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "Effective Municipalities Initiatives (EMI) Program"
+  },
+  {
+   "amount_usd": 40699610.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2019,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 40460563.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Sustainable Water and Sanitation in Africa (SUWASA)"
+  },
+  {
+   "amount_usd": 10279657.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2018,
+   "title": "Early Warning and Response Design Support (EWARDS)"
+  },
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "2 ROVING SEC.FOR MATERNITY LEAVE."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "ADMINISTRATIVE AND PROGRAM SUPPORT SERVICES TO THE ADVISORY COMMITTEE ON VOLUNTARY FOREIGN AID (ACVFA) FOR THE COMMITTEE'S ANNUAL PUBLIC AND BUSINESS MEETINGS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "ADMINISTRATIVE AND TECHNICAL SUPPORT"
+  }
+ ],
+ "last_fy": 2023,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-administrative-support-svcs/",
+ "projects": 274,
+ "projects_by_first_fy": {
+  "2004": 2,
+  "2005": 2,
+  "2007": 1,
+  "2008": 121,
+  "2009": 55,
+  "2010": 41,
+  "2011": 52
+ },
+ "sector": "OTHER ADMINISTRATIVE SUPPORT SVCS"
+}

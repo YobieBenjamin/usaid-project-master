@@ -1,0 +1,127 @@
+{
+ "amount_single_country_usd": 280858868.0,
+ "country": "Botswana",
+ "data_date": "2026-11-29",
+ "documents": 6627,
+ "first_year": 1963,
+ "iso3": "BWA",
+ "largest_projects": [
+  {
+   "amount_usd": 33024342.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Botswana Comprehensive Care and Support for Orphan"
+  },
+  {
+   "amount_usd": 17164373.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2022,
+   "title": "Botswana Civil Society Strengthening Program"
+  },
+  {
+   "amount_usd": 16705986.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2018,
+   "title": "Tsela Kgopo (Winding Road) Orphans and Vulnerable Children (OVC) and Gender Project"
+  },
+  {
+   "amount_usd": 14427000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "SECONDARY EDUCATION"
+  },
+  {
+   "amount_usd": 14202297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Accelerating Progress in Communities (APC 2.0) in Botswana"
+  },
+  {
+   "amount_usd": 12542000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1991,
+   "title": "VOCATIONAL TRAINING"
+  },
+  {
+   "amount_usd": 10500000.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "98 SO2: A MORE INTEGRATED REGIONAL MARKET"
+  },
+  {
+   "amount_usd": 9524559.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Preventing New HIV Infections"
+  },
+  {
+   "amount_usd": 9252000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1990,
+   "title": "WORKFORCE & SKILLS TRAINING"
+  },
+  {
+   "amount_usd": 9251152.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2026,
+   "title": "QVC and Dreams Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 598,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/botswana/",
+ "projects": 813,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 4000000.0,
+  "1974": 190000.0,
+  "1975": 1000000.0,
+  "1980": 15800000.0,
+  "1981": 6265000.0,
+  "1982": 14161000.0,
+  "1983": 6382000.0,
+  "1984": 7995000.0,
+  "1985": 21400000.0,
+  "1986": 14597000.0,
+  "1987": 433000.0,
+  "1988": 9896000.0,
+  "1989": 2020000.0,
+  "1990": 830000.0,
+  "1991": 2000000.0,
+  "1992": 15754300.0,
+  "1993": 594000.0,
+  "1994": 6475000.0,
+  "1995": 4926600.0,
+  "2001": 271075.0,
+  "2002": 10527880.0,
+  "2003": 44206.0,
+  "2005": 36358.0,
+  "2006": 16441.0,
+  "2008": 48663.0,
+  "2009": 0.0,
+  "2010": 135165.0,
+  "2011": 34024487.0,
+  "2012": 0.0,
+  "2013": 206534.0,
+  "2014": 244598.0,
+  "2016": 33024342.0,
+  "2017": 417684.0,
+  "2018": 126094.0,
+  "2019": 14331363.0,
+  "2020": 21863571.0,
+  "2021": 18108457.0,
+  "2022": 1217926.0,
+  "2023": 638494.0,
+  "2024": 10856630.0,
+  "unknown": 0.0
+ }
+}

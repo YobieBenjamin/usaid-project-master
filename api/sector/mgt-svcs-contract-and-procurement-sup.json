@@ -1,0 +1,106 @@
+{
+ "amount_usd": 333679028.0,
+ "countries": {
+  "Bangladesh": 4,
+  "Colombia": 4,
+  "Cuba": 2,
+  "Egypt": 16,
+  "Ghana": 2,
+  "Kenya": 2,
+  "Liberia": 2,
+  "Morocco": 19,
+  "Nigeria": 2,
+  "Sri Lanka": 2,
+  "Sudan": 4,
+  "Thailand": 4,
+  "Timor-Leste": 3,
+  "United States": 23,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "largest_projects": [
+  {
+   "amount_usd": 116997184.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Accelerated Skills Acquisition Program (ASAP)"
+  },
+  {
+   "amount_usd": 115900543.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Staples Value Chain Project - NAFAKA"
+  },
+  {
+   "amount_usd": 61889079.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Civic Engagement Program II (CEP II)"
+  },
+  {
+   "amount_usd": 28081221.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2018,
+   "title": "Initial Governance Response Progreso"
+  },
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  },
+  {
+   "amount_usd": 2708881.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2018,
+   "title": "Post Election Needs Assessment"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "A PROCUREMENT REQUEST TO HIRE A CONSULTANT TO LEAD A STRATEGY DEVELOPMENT TEAM FOR THE AWARE II FOLLOW-ON"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "ADF FY2011 FISMA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Administration and Oversight"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Administration and Oversight"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/mgt-svcs-contract-and-procurement-sup/",
+ "projects": 79,
+ "projects_by_first_fy": {
+  "2005": 1,
+  "2006": 1,
+  "2008": 38,
+  "2009": 14,
+  "2010": 10,
+  "2011": 15
+ },
+ "sector": "MGT SVCS/CONTRACT & PROCUREMENT SUP"
+}

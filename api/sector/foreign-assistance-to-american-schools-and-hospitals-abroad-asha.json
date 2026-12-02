@@ -1,0 +1,105 @@
+{
+ "amount_usd": 166907493.0,
+ "countries": {
+  "Armenia": 7,
+  "Bulgaria": 6,
+  "China": 8,
+  "Egypt": 10,
+  "Haiti": 7,
+  "Iceland": 9,
+  "India": 9,
+  "Israel": 15,
+  "Kenya": 9,
+  "Lebanon": 15,
+  "South Africa": 6,
+  "Switzerland": 6,
+  "Taiwan": 6,
+  "Tanzania": 8,
+  "United States": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 126865271.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2018,
+   "title": "Global Health Fellows Program"
+  },
+  {
+   "amount_usd": 2294242.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2014,
+   "title": "FY 2010 ASHA Award - American University of Beirut."
+  },
+  {
+   "amount_usd": 1993633.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2015,
+   "title": "FY 2011 ASHA Award - American University of Beirut."
+  },
+  {
+   "amount_usd": 1600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2013,
+   "title": "FY 2010 ASHA Award - Hadassah"
+  },
+  {
+   "amount_usd": 1600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2014,
+   "title": "FY 2011 ASHA Award - Hadassah"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2013,
+   "title": "FY 2010 ASHA Award - Trustees of the Feinberg Graduate School of the Weizmann Institute of Science"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2015,
+   "title": "FY 2011 ASHA Award - Friends United Meeting"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2013,
+   "title": "FY 2011 ASHA Award - Trustees of the Feinberg Graduate School of the Weizmann Institute of Science"
+  },
+  {
+   "amount_usd": 900000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2015,
+   "title": "FY 2010 ASHA Award - Fred Hutchinson Cancer Research Center"
+  },
+  {
+   "amount_usd": 824338.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2015,
+   "title": "FY 2011 ASHA Award - Escuela Agricola Panamericana/Zamorano University"
+  }
+ ],
+ "last_fy": 2020,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/foreign-assistance-to-american-schools-and-hospitals-abroad-asha/",
+ "projects": 232,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 88,
+  "2009": 68,
+  "2010": 44,
+  "2011": 31
+ },
+ "sector": "FOREIGN ASSISTANCE TO AMERICAN SCHOOLS AND HOSPITALS ABROAD (ASHA)"
+}

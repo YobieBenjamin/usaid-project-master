@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Private and Development Cooperation",
+ "data_date": "2026-11-29",
+ "documents": 956,
+ "first_year": 1963,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "1988 annual report to the United States Agency for International Development in fulfillment of the 1985-1988 AID/IIDI matching grant"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID cooperative agreement no. OTR-0288-A-00-7196-00 to Foster Parents Plan for a program to assist poorer rural families to increase their income in a substantive manner"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID cooperative agreement no. PDC-0267-A-00-5058-00 with Cooperative for American Relief Everywhere to increase CARE's ability to design, implement and evaluate field projects that lead to the sustained creation of rural capital"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. AID/SOD/PDC-G-0280 to Sister Cities International to conduct technical assistance projects in affiliated cities in developing countries"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. PDC-0177-G-SS-3134-00 to International Division of YMCA of the USA to provide support for assistance to YMCAs in lesser developed countries to strengthen local institutional capacity and support community projects, primarily in education and vocational training"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. PDC-0212-G-SS-3129-00 to Town Affiliation Association of the US/Sister Cities International, Inc. to assist American cities to plan and implement technical assistance programs with their Third World sister cities"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. PDC-0276-G-SS-6126-00 to the African Medical and Research Foundation for a program to provide improved primary health care to rural areas"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant to Town Affiliates Association to support development assistance collaboration between US and LDC sisters cities in the areas of public health and vocational training"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID matching grant no. PDC-0258-G-SS-5137-00 to the Heifer Project International for the comprehensive livestock development program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Accion International/AITEC : a methodology for working with the informal sector"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 60,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/private-and-development-cooperation/",
+ "projects": 124,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

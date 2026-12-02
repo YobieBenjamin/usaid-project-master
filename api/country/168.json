@@ -1,0 +1,31 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "168",
+ "data_date": "2026-11-29",
+ "documents": 40,
+ "first_year": 2008,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Formative evaluation of justice sector development project II"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of the civic advocacy partnership project (CAPP II)"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 5,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/168/",
+ "projects": 7,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 150244755.0,
+  "2002": 366478760.0,
+  "2004": 1618903.0,
+  "2005": 60272678.0,
+  "2006": 175326.0,
+  "2007": 467936.0,
+  "2008": 846.0,
+  "2009": 50058.0,
+  "2010": 19945.0,
+  "2012": 23416.0,
+  "2013": 1127867.0,
+  "2014": 174109.0,
+  "2025": 10005.0
+ },
+ "amount_usd": 580664604.0,
+ "countries": {
+  "Azerbaijan": 2,
+  "Egypt": 1,
+  "Ethiopia": 1,
+  "Hong Kong": 1,
+  "India": 1,
+  "Indonesia": 9,
+  "Iraq": 2,
+  "Jordan": 16,
+  "Kazakhstan": 9,
+  "Montenegro": 2,
+  "Serbia": 9,
+  "Syria": 2,
+  "Tajikistan": 2,
+  "Uzbekistan": 2,
+  "World": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hyatt-corporation/",
+ "partner": "Hyatt Corporation",
+ "projects": 39,
+ "see_also": []
+}

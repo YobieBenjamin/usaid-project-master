@@ -1,0 +1,96 @@
+{
+ "amount_single_country_usd": 16242126.0,
+ "country": "Czechia",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1995,
+ "iso3": "CZE",
+ "largest_projects": [
+  {
+   "amount_usd": 3809000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INTEREST/CROSS-CUTTING"
+  },
+  {
+   "amount_usd": 3082000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE ECONOMICALLY SOUND AND ENVIRONMENTALLY SUSTAI"
+  },
+  {
+   "amount_usd": 3021000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "IMPROVED SUSTAINABILITY OF SOCIAL BENEFITS AND SER"
+  },
+  {
+   "amount_usd": 2045000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE EFFECTIVE, RESPONSIBLE, AND ACCOUNTABLE LOCAL"
+  },
+  {
+   "amount_usd": 1879000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE COMPETITIVE AND MARKET-RESPONSIVE PRIVATE FIN"
+  },
+  {
+   "amount_usd": 613000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCR.,BETTER-INFORMED CIT. PART. IN POL. AND ECON."
+  },
+  {
+   "amount_usd": 450000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2021,
+   "title": "FY 2016 ASHA Award - Center for Economic Research & Graduate Education Foundation (CERGE-EI)"
+  },
+  {
+   "amount_usd": 400000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2011,
+   "title": "ASHA/STRENGTHEN OSI'S THAT DEMO U.S. IDEAS & PRACTICES"
+  },
+  {
+   "amount_usd": 400000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2015,
+   "title": "FY 2012 ASHA Award - Center for Economic Research & Graduate Education Foundation (CERGE-EI)"
+  },
+  {
+   "amount_usd": 250001.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2002,
+   "title": "Human Resource Program"
+  }
+ ],
+ "last_year": 2021,
+ "multi_country_projects": 4,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/czechia/",
+ "projects": 26,
+ "single_country_amount_by_first_fy_usd": {
+  "1995": 14580000.0,
+  "2001": 409414.0,
+  "2002": 0.0,
+  "2003": 2712.0,
+  "2005": 0.0,
+  "2006": 400000.0,
+  "2012": 400000.0,
+  "2015": 0.0,
+  "2017": 450000.0,
+  "unknown": 0.0
+ }
+}

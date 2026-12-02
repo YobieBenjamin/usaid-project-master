@@ -1,0 +1,124 @@
+{
+ "amount_usd": 1298359000.0,
+ "countries": {
+  "Asia": 4,
+  "Bilateral": 3,
+  "Dominican Republic": 4,
+  "Egypt": 10,
+  "Honduras": 4,
+  "India": 9,
+  "Indonesia": 14,
+  "Jordan": 4,
+  "Nepal": 3,
+  "Pakistan": 4,
+  "Philippines": 3,
+  "Regional Programs": 7,
+  "Senegal": 10,
+  "Sri Lanka": 4,
+  "Thailand": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 166000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1988,
+   "title": "IRRIGATION"
+  },
+  {
+   "amount_usd": 71000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1993,
+   "title": "IRRIGATION MANAGEMENT SYSTEMS"
+  },
+  {
+   "amount_usd": 62866000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "2630174  CANAL CITIES II"
+  },
+  {
+   "amount_usd": 60000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 55500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1988,
+   "title": "IRRIGATION"
+  },
+  {
+   "amount_usd": 52850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1989,
+   "title": "IRRIGATION"
+  },
+  {
+   "amount_usd": 47000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "MAHARASHTRA IRRIG. TECH."
+  },
+  {
+   "amount_usd": 46000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "MAHARASHTRA MINOR IRRIGATION"
+  },
+  {
+   "amount_usd": 38000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "IRRIG.,WATER MANAGEMENT"
+  },
+  {
+   "amount_usd": 36900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "IRRIGATION SYSTEMS MANAGEMENT"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-water-resources/",
+ "projects": 97,
+ "projects_by_first_fy": {
+  "1973": 2,
+  "1974": 1,
+  "1975": 3,
+  "1976": 5,
+  "1977": 2,
+  "1978": 3,
+  "1979": 2,
+  "1980": 5,
+  "1981": 6,
+  "1982": 5,
+  "1983": 7,
+  "1984": 3,
+  "1985": 7,
+  "1986": 13,
+  "1987": 5,
+  "1988": 2,
+  "1989": 5,
+  "1990": 3,
+  "1991": 5,
+  "1992": 2,
+  "1993": 3,
+  "1994": 5,
+  "1996": 2,
+  "1999": 1
+ },
+ "sector": "Agricultural water resources"
+}

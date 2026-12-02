@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 306815644.0,
+ "country": "Timor-Leste",
+ "data_date": "2026-11-29",
+ "documents": 261,
+ "first_year": 1981,
+ "iso3": "TLS",
+ "largest_projects": [
+  {
+   "amount_usd": 21197414.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2021,
+   "title": "Avansa Agrikultura (AVANSA )Project"
+  },
+  {
+   "amount_usd": 20840598.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2008,
+   "title": "DEMOCRATIC DEVELOPMENT STRENGTHENED"
+  },
+  {
+   "amount_usd": 16660206.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2009,
+   "title": "DEMOCRATIC DEVELOPMENT STRENGTHENED"
+  },
+  {
+   "amount_usd": 14997010.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Tourism For All Project"
+  },
+  {
+   "amount_usd": 13084400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2015,
+   "title": "Small Grants Program (SGP)"
+  },
+  {
+   "amount_usd": 11346091.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2015,
+   "title": "Key Foundations for Good Governance Strengthened"
+  },
+  {
+   "amount_usd": 10260296.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Timor-Leste Trade Governance Activity"
+  },
+  {
+   "amount_usd": 9591655.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2012,
+   "title": "Improved Health of the Timorese People, Especially Women and"
+  },
+  {
+   "amount_usd": 9556747.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "USAID/Timor-Leste NGO Advocacy for Good Governance Activity"
+  },
+  {
+   "amount_usd": 9488799.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2015,
+   "title": "District Water Supply, Sanitation and Hygiene (DWASH)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 734,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/timor-leste/",
+ "projects": 1169,
+ "single_country_amount_by_first_fy_usd": {
+  "2000": 6089200.0,
+  "2001": 20668846.0,
+  "2002": 29679619.0,
+  "2003": 10002217.0,
+  "2004": 16209064.0,
+  "2005": 30966864.0,
+  "2006": 6799172.0,
+  "2007": 10703761.0,
+  "2008": 11933457.0,
+  "2009": 1976553.0,
+  "2010": 3668820.0,
+  "2011": 9891781.0,
+  "2012": 9323642.0,
+  "2013": 15366162.0,
+  "2014": 2787110.0,
+  "2015": 25516992.0,
+  "2016": 5798415.0,
+  "2017": 11855423.0,
+  "2018": 17609099.0,
+  "2019": 2563887.0,
+  "2020": 11332997.0,
+  "2021": 4174550.0,
+  "2022": 21141364.0,
+  "2023": 11717493.0,
+  "2024": 8039156.0,
+  "2025": 1000000.0,
+  "unknown": 0.0
+ }
+}

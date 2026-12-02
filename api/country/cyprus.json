@@ -1,0 +1,110 @@
+{
+ "amount_single_country_usd": 376590739.0,
+ "country": "Cyprus",
+ "data_date": "2026-11-29",
+ "documents": 13,
+ "first_year": 1980,
+ "iso3": "CYP",
+ "largest_projects": [
+  {
+   "amount_usd": 64957000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1991,
+   "title": "EMERGENCY/DISTRESS RELIEF"
+  },
+  {
+   "amount_usd": 61591569.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2019,
+   "title": "UNDP Action for Cooperation Trust Programme (ACT)"
+  },
+  {
+   "amount_usd": 36605034.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2007,
+   "title": "CYP SO 4.1 SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 32479000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1990,
+   "title": "SCHOLARSHIPS"
+  },
+  {
+   "amount_usd": 20000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "2330001  BI-COMMUNAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 20000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "BI-COMMUNAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 16500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1983,
+   "title": "SCHOLARSHIP PROGRAM"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "RELIEF & REHAB. ACTIVITIES"
+  },
+  {
+   "amount_usd": 14345119.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "CYP SO 4.1 SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 13425696.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Cyprus Bicommunal Development"
+  }
+ ],
+ "last_year": 2023,
+ "multi_country_projects": 51,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cyprus/",
+ "projects": 104,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 15000000.0,
+  "1981": 81457000.0,
+  "1984": 15000000.0,
+  "1985": 32479000.0,
+  "1986": 19355000.0,
+  "1991": 5000000.0,
+  "1992": 25000000.0,
+  "1994": 29999000.0,
+  "1996": 9422000.0,
+  "1997": 4000000.0,
+  "1999": 10000000.0,
+  "2000": 205000.0,
+  "2001": 64375849.0,
+  "2002": 101733.0,
+  "2003": 28572.0,
+  "2004": 675897.0,
+  "2005": 62114214.0,
+  "2007": 798987.0,
+  "2008": 389.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2013": 1553911.0,
+  "2014": 24187.0,
+  "unknown": 0.0
+ }
+}

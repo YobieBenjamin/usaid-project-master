@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "621",
+ "data_date": "2026-11-29",
+ "documents": 811,
+ "first_year": 1997,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "\"Love me, parents\" : an evaluation of Tanzania's national safe motherhood campaign"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Education through technology : bridge IT evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation report : tackling girls' and young women's vulnerability to HIV and AIDS in Tanzania"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Leveraging the power of public private partnerships to improve human resources for health in the Lake Zone of Tanzania : an end of project evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Rapid funding envelope for HIV/AIDS : second external review"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "The evaluation of EngenderHealth/CHAMPION's men as partners (MAP) project : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID Tanzania : the Wajibika project mid-term evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/Tanzania mid-term performance evaluation of the kizazi kipya ?new generations? project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "WellShare International final evaluation report : Tanzania child survival project, Karatu District, Tanzania"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[FY 2013 McGovern-Dole project] PCI-Tanzania : end-line evaluation report for the  FFE II project"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 38,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/621/",
+ "projects": 51,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

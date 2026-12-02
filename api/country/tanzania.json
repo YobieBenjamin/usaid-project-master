@@ -1,0 +1,131 @@
+{
+ "amount_single_country_usd": 4086705373.0,
+ "country": "Tanzania",
+ "data_date": "2026-11-29",
+ "documents": 7887,
+ "first_year": 1963,
+ "iso3": "TZA",
+ "largest_projects": [
+  {
+   "amount_usd": 159995182.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "Caring for Children and Empowering Young People (C2EYP)"
+  },
+  {
+   "amount_usd": 125393385.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Boresha Afya Project"
+  },
+  {
+   "amount_usd": 108300000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2020,
+   "title": "Sauti-Tz"
+  },
+  {
+   "amount_usd": 94524163.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Comprehensive Health Service Delivery program (CHSD)"
+  },
+  {
+   "amount_usd": 88886064.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Comprehensive Client-Centered Health Program HIV/TB LOC (C3HP)"
+  },
+  {
+   "amount_usd": 75980345.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Comprehensive Client-Centered Health Program HIV/TB LOC (C3HP)"
+  },
+  {
+   "amount_usd": 67213782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2026,
+   "title": "Health Assistance"
+  },
+  {
+   "amount_usd": 63849545.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2019,
+   "title": "Scale-up of Indoor Residual Spraying on Mainland and Zanzibar"
+  },
+  {
+   "amount_usd": 62097926.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2022,
+   "title": "TUNAJALI II"
+  },
+  {
+   "amount_usd": 61984452.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "Public Sector Systems Strengthening (PS3) Project"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1564,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tanzania/",
+ "projects": 3108,
+ "single_country_amount_by_first_fy_usd": {
+  "1976": 3870000.0,
+  "1980": 13916000.0,
+  "1981": 20202000.0,
+  "1982": 10646000.0,
+  "1984": 1190000.0,
+  "1987": 12000000.0,
+  "1988": 7610000.0,
+  "1989": 35440000.0,
+  "1990": 10695000.0,
+  "1991": 3214000.0,
+  "1992": 41961000.0,
+  "1993": 10446000.0,
+  "1994": 19686000.0,
+  "1995": 28786000.0,
+  "1996": 28679000.0,
+  "1997": 4500000.0,
+  "1998": 18803700.0,
+  "1999": 95319048.0,
+  "2000": 34911700.0,
+  "2001": 99643493.0,
+  "2002": 49569245.0,
+  "2003": 36310736.0,
+  "2004": 22935956.0,
+  "2005": 71351604.0,
+  "2006": 73648454.0,
+  "2007": 98737287.0,
+  "2008": 251350690.0,
+  "2009": 61636252.0,
+  "2010": 371286680.0,
+  "2011": 219213606.0,
+  "2012": 66298292.0,
+  "2013": 145124199.0,
+  "2014": 81861866.0,
+  "2015": 272350598.0,
+  "2016": 606175164.0,
+  "2017": 163958220.0,
+  "2018": 102600715.0,
+  "2019": 70184018.0,
+  "2020": 234010152.0,
+  "2021": 93314773.0,
+  "2022": 386330583.0,
+  "2023": 58321511.0,
+  "2024": 33617670.0,
+  "2025": 14998161.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "amount_by_first_fy": {
+  "1980": 291983000.0,
+  "1981": 12276000.0,
+  "1982": 10600000.0,
+  "1985": 28300000.0
+ },
+ "amount_usd": 343159000.0,
+ "countries": {
+  "Bolivia": 1,
+  "Botswana": 1,
+  "Brazil": 1,
+  "Burundi": 1,
+  "Cameroon": 1,
+  "Côte d'Ivoire": 1,
+  "DR Congo": 1,
+  "Egypt": 5,
+  "Morocco": 4,
+  "Near East Regional": 25,
+  "Palestine": 2,
+  "Private and Development Cooperation": 2,
+  "Tunisia": 2,
+  "Türkiye": 3,
+  "Yemen": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "last_fy": 1991,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-near-east/",
+ "partner": "USAID. Bur. for Near East",
+ "projects": 41,
+ "see_also": []
+}

@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 73500000.0,
+ "country": "South Korea",
+ "data_date": "2026-11-29",
+ "documents": 6137,
+ "first_year": 1963,
+ "iso3": "KOR",
+ "largest_projects": [
+  {
+   "amount_usd": 25700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1975,
+   "title": "IRRIGATION"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "GENERAL IMPORTS"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "CROP DEVELOPMENT"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "HEALTH DEMONSTR. PRO"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "RESEARCH INSTITUTE P"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "UNIV. GRADUATE PROGR"
+  },
+  {
+   "amount_usd": 2800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1974,
+   "title": "SEWAGE TREATMENT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "1980 evaluation requirements for the health demonstration project of the Korea Health Development Institute (KHDI), Seoul, Korea"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ADVANCED MANAGEMENT TRAINING"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AGRICULTURAL PLANNING"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 182,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-korea/",
+ "projects": 258,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 30000000.0,
+  "1974": 28500000.0,
+  "1975": 15000000.0,
+  "unknown": 0.0
+ }
+}

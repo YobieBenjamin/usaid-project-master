@@ -1,0 +1,134 @@
+{
+ "amount_single_country_usd": 1691424719.0,
+ "country": "Nepal",
+ "data_date": "2026-11-29",
+ "documents": 10117,
+ "first_year": 1963,
+ "iso3": "NPL",
+ "largest_projects": [
+  {
+   "amount_usd": 91418675.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Suaahara II (Integrated Nutrition Program II)"
+  },
+  {
+   "amount_usd": 60185812.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2010,
+   "title": "REDUCED FERTILITY AND PROTECTED HEALTH OF NEPALESE FAMILIES"
+  },
+  {
+   "amount_usd": 43396191.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2022,
+   "title": "USAIDs Early Grade Reading Program in Nepal (EGRP)"
+  },
+  {
+   "amount_usd": 37602083.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "Sustainable Action For Resilience And Food Security (Sabal)"
+  },
+  {
+   "amount_usd": 35032857.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Nepal Health System Strengthening (HSS) Program"
+  },
+  {
+   "amount_usd": 33000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "Tayar Nepal Improved DRM Activity"
+  },
+  {
+   "amount_usd": 32091773.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2021,
+   "title": "Sajhedari (Partnership for Local Development)"
+  },
+  {
+   "amount_usd": 30802449.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2021,
+   "title": "Strengthen Political Parties, Electoral and Legislative Processes program (SPPELP)"
+  },
+  {
+   "amount_usd": 29295297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2016,
+   "title": "Nepal Family Health Program II"
+  },
+  {
+   "amount_usd": 25804766.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2022,
+   "title": "Health for Life (Core Contract)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1193,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nepal/",
+ "projects": 2202,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 7000000.0,
+  "1980": 23312000.0,
+  "1981": 25149000.0,
+  "1982": 8187000.0,
+  "1983": 4876000.0,
+  "1984": 13945000.0,
+  "1985": 35643000.0,
+  "1986": 29528000.0,
+  "1987": 20635000.0,
+  "1988": 900000.0,
+  "1989": 14167000.0,
+  "1990": 5314000.0,
+  "1991": 2250000.0,
+  "1992": 24822500.0,
+  "1993": 8546300.0,
+  "1994": 16802000.0,
+  "1995": 14791000.0,
+  "1996": 14160200.0,
+  "1997": 30799800.0,
+  "1998": 2142800.0,
+  "1999": 17034000.0,
+  "2000": 16956000.0,
+  "2001": 83332688.0,
+  "2002": 47566957.0,
+  "2003": 17240728.0,
+  "2004": 13259539.0,
+  "2005": 14015375.0,
+  "2006": 36814497.0,
+  "2007": 31495496.0,
+  "2008": 58658318.0,
+  "2009": 18715902.0,
+  "2010": 57771323.0,
+  "2011": 39004148.0,
+  "2012": 22179317.0,
+  "2013": 70856659.0,
+  "2014": 24061117.0,
+  "2015": 154005135.0,
+  "2016": 215060399.0,
+  "2017": 67024915.0,
+  "2018": 51385832.0,
+  "2019": 73792083.0,
+  "2020": 46941587.0,
+  "2021": 26158610.0,
+  "2022": 53184098.0,
+  "2023": 86770050.0,
+  "2024": 43397217.0,
+  "2025": 1772129.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 476178713.0,
+  "2002": 365827393.0,
+  "2003": 38450277.0,
+  "2004": 348435877.0,
+  "2007": 1427399.0,
+  "2009": 7278.0,
+  "2010": 3804097.0,
+  "2011": 817862602.0,
+  "2016": 12703933.0,
+  "2017": 868466394.0
+ },
+ "amount_usd": 2933163963.0,
+ "countries": {
+  "Asia": 7,
+  "Bangladesh": 5,
+  "DR Congo": 4,
+  "Ethiopia": 5,
+  "Eurasia Region": 5,
+  "Ghana": 4,
+  "India": 7,
+  "Latin America and Caribbean Region": 5,
+  "Malawi": 4,
+  "Middle East and North Africa Region": 7,
+  "Rwanda": 5,
+  "Sub-Saharan Africa Region": 23,
+  "Uganda": 6,
+  "West Africa Region": 5,
+  "World": 29
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cgiar/",
+ "partner": "CGIAR",
+ "projects": 84,
+ "see_also": []
+}

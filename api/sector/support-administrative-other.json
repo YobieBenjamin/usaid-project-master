@@ -1,0 +1,108 @@
+{
+ "amount_usd": 403513584.0,
+ "countries": {
+  "615": 2,
+  "Afghanistan": 4,
+  "Asia Region": 2,
+  "Brazil": 2,
+  "Ghana": 4,
+  "Indonesia": 3,
+  "Israel": 8,
+  "Kenya": 6,
+  "Liberia": 3,
+  "Nigeria": 3,
+  "Panama": 3,
+  "Philippines": 4,
+  "Thailand": 3,
+  "United States": 58,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 65236075.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "The Early Grade Reading Assessment (EGRA) Plus: Liberia Program (2008-2011)"
+  },
+  {
+   "amount_usd": 40699610.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2019,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 10279657.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2018,
+   "title": "Early Warning and Response Design Support (EWARDS)"
+  },
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  },
+  {
+   "amount_usd": 6083125.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2018,
+   "title": "FSO Hiring and Language Training Support"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "1000 GLS OF DIESEL FUEL FOR TANK GENERATOR. ITEM NEEDED TO RUN GENERATOR AND IS A POWER BACK UP UNIT IN CASE OF ANY ELECTRICITY EMERGENCY."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "2 ROVING SEC.FOR MATERNITY LEAVE."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "37 SAMSUNG 20INCH LED VGA/DVI MONITORS  VENDOR: B&H PHOTO&VIDEO"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "ADMINISTRATIVE SERVICES FOR G-16 ACTIVITIES UNDER USAID MANAGEMENT FROM JUNE TO DECEMBER 2012 (MARIA AMPARO DE VALENCIA VALLADARES)"
+  }
+ ],
+ "last_fy": 2023,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-administrative-other/",
+ "projects": 95,
+ "projects_by_first_fy": {
+  "2004": 1,
+  "2005": 2,
+  "2007": 1,
+  "2008": 3,
+  "2009": 6,
+  "2010": 14,
+  "2011": 21,
+  "2012": 47
+ },
+ "sector": "SUPPORT- ADMINISTRATIVE: OTHER"
+}

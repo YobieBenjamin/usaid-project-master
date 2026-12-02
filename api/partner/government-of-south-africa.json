@@ -1,0 +1,31 @@
+{
+ "amount_by_first_fy": {
+  "2001": 264740264.0,
+  "2004": 27385451.0,
+  "2006": 6952610.0,
+  "2008": 1487857.0,
+  "2010": 294332.0,
+  "2013": 4129.0,
+  "2014": 400000.0,
+  "2021": 756405.0,
+  "2023": 550000.0,
+  "2024": 4132434.0,
+  "2025": 8190418.0
+ },
+ "amount_usd": 314893900.0,
+ "countries": {
+  "Malawi": 1,
+  "Mozambique": 1,
+  "South Africa": 29,
+  "Southern Africa Region": 1,
+  "Sudan": 1
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-south-africa/",
+ "partner": "Government of South Africa",
+ "projects": 33,
+ "see_also": []
+}

@@ -1,0 +1,114 @@
+{
+ "amount_usd": 321100000.0,
+ "countries": {
+  "Africa": 2,
+  "America": 2,
+  "Bangladesh": 1,
+  "Congo Republic": 2,
+  "Democratic Republic of": 2,
+  "Ecuador": 3,
+  "Egypt": 3,
+  "Haiti": 4,
+  "India": 4,
+  "Lesotho": 2,
+  "Nepal": 4,
+  "Nicaragua": 2,
+  "Population and Humanitarian Assistance": 2,
+  "Regional Programs": 5,
+  "South of Sahara": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "largest_projects": [
+  {
+   "amount_usd": 94108000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 20300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "URBAN LOW-COST HEALTH DELIVERY"
+  },
+  {
+   "amount_usd": 15181000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1988,
+   "title": "RURAL HEALTH SUPPORT"
+  },
+  {
+   "amount_usd": 14949000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1987,
+   "title": "RURAL HEALTH SERVICES"
+  },
+  {
+   "amount_usd": 10999000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1990,
+   "title": "BASIC RURAL HEALTH"
+  },
+  {
+   "amount_usd": 9900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "RURAL CLINIC/DISPENSARY"
+  },
+  {
+   "amount_usd": 9523000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "KITUI RURAL HEALTH"
+  },
+  {
+   "amount_usd": 9500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1976,
+   "last_fy": 1976,
+   "title": "RUR. HEALTH DELIV. SYSTEM"
+  },
+  {
+   "amount_usd": 9400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "INTEG.RURAL HEALTH"
+  },
+  {
+   "amount_usd": 8038000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1983,
+   "title": "RURAL HEALTH DELIVERY"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-health-infrastructure/",
+ "projects": 57,
+ "projects_by_first_fy": {
+  "1976": 2,
+  "1977": 1,
+  "1978": 1,
+  "1979": 1,
+  "1980": 9,
+  "1981": 8,
+  "1982": 7,
+  "1983": 8,
+  "1985": 1,
+  "1986": 1,
+  "1988": 1,
+  "1993": 1,
+  "1999": 2,
+  "2000": 14
+ },
+ "sector": "Basic health infrastructure"
+}

@@ -1,0 +1,24 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Montenegro Serbia Central And Eastern Europe",
+ "data_date": "2026-11-29",
+ "documents": 26,
+ "first_year": 2010,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Legislative strengthening and political party program performance evaluation : final report"
+  }
+ ],
+ "last_year": 2013,
+ "multi_country_projects": 4,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/montenegro-serbia-central-and-eastern-europe/",
+ "projects": 5,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "amount_usd": 1356409795.01,
+ "countries": {
+  "Armenia": 4,
+  "Asia": 7,
+  "Bilateral": 15,
+  "Ecuador": 3,
+  "Egypt": 14,
+  "El Salvador": 4,
+  "Indonesia": 7,
+  "Jamaica": 5,
+  "Morocco": 7,
+  "Panama": 4,
+  "Philippines": 4,
+  "Regional Programs": 16,
+  "Russia": 4,
+  "South Africa": 7,
+  "unspecified": 15
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 107267000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ACCESS TO SUSTAINABLE UTILITY SERVICE IN SELECTED AREAS INCREASED"
+  },
+  {
+   "amount_usd": 90000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1180013  ENERGY AND ENVIROMENT CIP."
+  },
+  {
+   "amount_usd": 88655000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 62866000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "2630174  CANAL CITIES II"
+  },
+  {
+   "amount_usd": 61000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "LOCAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 60601000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "BOSNIA MUNICIPAL INFRASTRUCTURE AND SERVICES"
+  },
+  {
+   "amount_usd": 60516000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1992,
+   "title": "MINDANAO AREA DEVELOPMENT"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "PROVINCIAL CITIES"
+  },
+  {
+   "amount_usd": 37000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 33462000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100003  ENVIRONMENTAL POLICY AND TECHNOLOGY"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/urban-development-and-management/",
+ "projects": 135,
+ "projects_by_first_fy": {
+  "1973": 1,
+  "1974": 1,
+  "1981": 3,
+  "1983": 1,
+  "1985": 1,
+  "1986": 9,
+  "1987": 1,
+  "1989": 1,
+  "1990": 2,
+  "1991": 1,
+  "1992": 4,
+  "1993": 2,
+  "1994": 45,
+  "1996": 14,
+  "1997": 1,
+  "1998": 2,
+  "1999": 26,
+  "2000": 20
+ },
+ "sector": "Urban development and management"
+}

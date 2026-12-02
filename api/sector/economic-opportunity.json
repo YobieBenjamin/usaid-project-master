@@ -1,0 +1,123 @@
+{
+ "amount_usd": 11925649665.0,
+ "countries": {
+  "Afghanistan": 52,
+  "Eurasia Region": 43,
+  "Georgia": 39,
+  "Ghana": 37,
+  "Haiti": 49,
+  "India": 36,
+  "Jamaica": 45,
+  "Kazakhstan": 36,
+  "Kenya": 69,
+  "Kyrgyzstan": 45,
+  "Liberia": 54,
+  "Pakistan": 40,
+  "Sub-Saharan Africa Region": 49,
+  "United States": 46,
+  "World": 253
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 351003054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Cuba Democracy and Contingency Planning Program (CDCPP)"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 251498390.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "Advancing Partners and Community-based Family Planning"
+  },
+  {
+   "amount_usd": 222087396.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Private Capital Group for Africa (PCGA)"
+  },
+  {
+   "amount_usd": 207231297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2024,
+   "title": "Quick Response Technical Activities to Support Water Sector Programs Globally"
+  },
+  {
+   "amount_usd": 206622815.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2016,
+   "title": "Consultative Group on International Agricultural Research (CGIAR) - International Agricultural Research Centers"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/economic-opportunity/",
+ "projects": 829,
+ "projects_by_first_fy": {
+  "2001": 59,
+  "2002": 38,
+  "2003": 21,
+  "2004": 25,
+  "2005": 31,
+  "2006": 21,
+  "2007": 69,
+  "2008": 66,
+  "2009": 66,
+  "2010": 57,
+  "2011": 64,
+  "2012": 81,
+  "2013": 78,
+  "2014": 46,
+  "2015": 35,
+  "2016": 40,
+  "2017": 20,
+  "2018": 5,
+  "2019": 1,
+  "2020": 2,
+  "2021": 1,
+  "2022": 2,
+  "2023": 1
+ },
+ "sector": "Economic Opportunity"
+}

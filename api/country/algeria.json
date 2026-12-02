@@ -1,0 +1,102 @@
+{
+ "amount_single_country_usd": 55411000.0,
+ "country": "Algeria",
+ "data_date": "2026-11-29",
+ "documents": 1,
+ "first_year": 1989,
+ "iso3": "DZA",
+ "largest_projects": [
+  {
+   "amount_usd": 6597600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2013,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 5606400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 4942300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 4504900.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2014,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 3691200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Commodity Cost of USAID Title II Food Aid for Refugee Feeding Program. This is an emergency-funded program."
+  },
+  {
+   "amount_usd": 3500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2016,
+   "title": "Algeria Emergency Food and Shelter Program (EFSP)"
+  },
+  {
+   "amount_usd": 3192700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2018,
+   "title": "award for Algeria"
+  },
+  {
+   "amount_usd": 2851400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2021,
+   "title": "Food Assistance Activity"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 23,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/algeria/",
+ "projects": 55,
+ "single_country_amount_by_first_fy_usd": {
+  "1998": 724200.0,
+  "2004": 870900.0,
+  "2008": 4618300.0,
+  "2009": 5940800.0,
+  "2010": 4762800.0,
+  "2011": 6823000.0,
+  "2012": 8068500.0,
+  "2013": 6597600.0,
+  "2014": 4504900.0,
+  "2015": 3500000.0,
+  "2016": 3000000.0,
+  "2019": 2000000.0,
+  "2022": 1000000.0,
+  "2023": 1500000.0,
+  "2024": 1500000.0,
+  "unknown": 0.0
+ }
+}

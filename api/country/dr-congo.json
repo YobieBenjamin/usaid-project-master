@@ -1,0 +1,114 @@
+{
+ "amount_single_country_usd": 6531562191.0,
+ "country": "DR Congo",
+ "data_date": "2026-11-29",
+ "documents": 9292,
+ "first_year": 1967,
+ "iso3": "COD",
+ "largest_projects": [
+  {
+   "amount_usd": 272475275.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2026,
+   "title": "Integrated Health Program - DRC"
+  },
+  {
+   "amount_usd": 224976345.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 175617693.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 171000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 170212078.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Title II Emergency Commodity Credit Corporation Fund"
+  },
+  {
+   "amount_usd": 138682371.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2022,
+   "title": "Integrated Health Project (IHP)"
+  },
+  {
+   "amount_usd": 135327867.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "Equitable Access to Education and Learning Project"
+  },
+  {
+   "amount_usd": 133948784.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "Food Assistance"
+  },
+  {
+   "amount_usd": 111319604.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2020,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 95830000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2026,
+   "title": "Emergency Food Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1684,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dr-congo/",
+ "projects": 3048,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 5855800.0,
+  "2000": 3331800.0,
+  "2001": 74343554.0,
+  "2002": 41450527.0,
+  "2003": 35642759.0,
+  "2004": 108845335.0,
+  "2005": 28595040.0,
+  "2006": 131719552.0,
+  "2007": 41458770.0,
+  "2008": 105727666.0,
+  "2009": 153762137.0,
+  "2010": 303651046.0,
+  "2011": 100751302.0,
+  "2012": 95317530.0,
+  "2013": 136051959.0,
+  "2014": 122929343.0,
+  "2015": 198336371.0,
+  "2016": 356004729.0,
+  "2017": 257886262.0,
+  "2018": 624291871.0,
+  "2019": 615543038.0,
+  "2020": 481832181.0,
+  "2021": 580531887.0,
+  "2022": 774611097.0,
+  "2023": 307119122.0,
+  "2024": 840557347.0,
+  "2025": 5414166.0,
+  "unknown": 0.0
+ }
+}

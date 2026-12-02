@@ -1,0 +1,91 @@
+{
+ "amount_single_country_usd": 2046780.0,
+ "country": "Bhutan",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1992,
+ "iso3": "BTN",
+ "largest_projects": [
+  {
+   "amount_usd": 298080.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2018,
+   "title": "OFDA-2014-UNDP"
+  },
+  {
+   "amount_usd": 250000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 236200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Commodity Value for  Wheat, Soy Blend / Metric Tons: 635."
+  },
+  {
+   "amount_usd": 199300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Commodity Value for  Vegetable Oil, 4 Liters / Metric Tons: 251."
+  },
+  {
+   "amount_usd": 142900.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Total Freight for  Wheat, Soy Blend / Metric Tons: 635."
+  },
+  {
+   "amount_usd": 128700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Total Freight for  Soy Fortified Bulgur / Approximate Number of people fed: 35000. / Metric Tons: 572."
+  },
+  {
+   "amount_usd": 114400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Commodity Value for  Soy Fortified Bulgur / Approximate Number of people fed: 35000. / Metric Tons: 572."
+  },
+  {
+   "amount_usd": 103300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Commodity Value for  Soy Fortified Bulgur / Metric Tons: 390."
+  },
+  {
+   "amount_usd": 98500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Commodity Value for  Wheat, Soy Blend / Metric Tons: 225."
+  },
+  {
+   "amount_usd": 87800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Total Freight for  Soy Fortified Bulgur / Metric Tons: 390."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bhutan/",
+ "projects": 27,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 878000.0,
+  "1993": 620700.0,
+  "2014": 298080.0,
+  "2017": 250000.0,
+  "unknown": 0.0
+ }
+}

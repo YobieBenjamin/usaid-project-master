@@ -1,0 +1,32 @@
+{
+ "amount_by_first_fy": {
+  "2001": 76492544.0,
+  "2003": 191104986.0,
+  "2004": 9850550.0,
+  "2008": 15627428.0,
+  "2009": 1191684.0,
+  "2010": 1000000.0,
+  "2011": 26792900.0,
+  "2012": 420.0,
+  "2013": 24063.0,
+  "2015": 5003013.0,
+  "2019": 1200.0,
+  "2020": 1152874.0,
+  "2022": 8083366.0,
+  "2023": 8485014.0
+ },
+ "amount_usd": 344810042.0,
+ "countries": {
+  "617": 1,
+  "Morocco": 1,
+  "Uganda": 60
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-uganda/",
+ "partner": "Government of Uganda",
+ "projects": 60,
+ "see_also": []
+}

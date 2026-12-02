@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "1980": 2915000.0,
+  "1981": 6116000.0,
+  "1982": 26883000.0,
+  "1984": 175705000.0,
+  "1985": 26974000.0,
+  "1986": 5000000.0,
+  "1989": 6729000.0,
+  "1992": 2000000.0,
+  "1996": 10371000.0,
+  "1997": 2285000.0
+ },
+ "amount_usd": 264978000.0,
+ "countries": {
+  "Africa Regional": 23,
+  "Bangladesh": 4,
+  "Bilateral": 3,
+  "Burkina Faso": 5,
+  "DR Congo": 3,
+  "Development Support": 4,
+  "Ecuador": 4,
+  "Gambia": 4,
+  "India": 4,
+  "Nepal": 4,
+  "Niger": 5,
+  "Pakistan": 4,
+  "Sahel Regional": 22,
+  "Senegal": 61,
+  "Technical Assistance": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-senegal/",
+ "partner": "USAID. Mission to Senegal",
+ "projects": 91,
+ "see_also": []
+}

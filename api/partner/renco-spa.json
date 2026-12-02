@@ -1,0 +1,34 @@
+{
+ "amount_by_first_fy": {
+  "2001": 226647350.0,
+  "2002": 224410637.0,
+  "2004": 5989366.0,
+  "2006": 9712.0,
+  "2007": 16213.0,
+  "2009": 132644.0,
+  "2010": 13640141.0,
+  "2012": 0.0,
+  "2013": 23561550.0,
+  "2014": 9525.0,
+  "2015": 268.0
+ },
+ "amount_usd": 494417406.0,
+ "countries": {
+  "Eurasia Region": 6,
+  "Hungary": 1,
+  "Kazakhstan": 21,
+  "Kyrgyzstan": 13,
+  "Tajikistan": 13,
+  "Turkmenistan": 7,
+  "Uzbekistan": 11,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/renco-spa/",
+ "partner": "Renco SpA",
+ "projects": 49,
+ "see_also": []
+}

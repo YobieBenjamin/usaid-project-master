@@ -1,0 +1,133 @@
+{
+ "amount_single_country_usd": 737933710.0,
+ "country": "Cameroon",
+ "data_date": "2026-11-29",
+ "documents": 7463,
+ "first_year": 1965,
+ "iso3": "CMR",
+ "largest_projects": [
+  {
+   "amount_usd": 51342012.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "ITSH Funding for Food Assistance"
+  },
+  {
+   "amount_usd": 35301488.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2024,
+   "title": "Continuum of Prevention, Care and Treatment of HIV/AIDS in Most at Risk Poupulations in Cameroon-CHAMP"
+  },
+  {
+   "amount_usd": 34859696.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2024,
+   "title": "Key Interventions for Developing Systems and Services (KIDSS) Program"
+  },
+  {
+   "amount_usd": 31660000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "AGR.-RELATED EDUCATION"
+  },
+  {
+   "amount_usd": 25862891.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2022,
+   "title": "Emergency food and nutrition assistance"
+  },
+  {
+   "amount_usd": 21358000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1987,
+   "title": "PRIMARY EDUCATION"
+  },
+  {
+   "amount_usd": 20982700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2015,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 18000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2023,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 17088051.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2019,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 15999799.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Strengthening Civil Society and Community Resilience Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 675,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cameroon/",
+ "projects": 1082,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 770000.0,
+  "1978": 7500000.0,
+  "1980": 2014000.0,
+  "1981": 5875000.0,
+  "1982": 44548000.0,
+  "1983": 2571000.0,
+  "1984": 49112000.0,
+  "1985": 6333000.0,
+  "1986": 8082000.0,
+  "1987": 22087000.0,
+  "1988": 6973000.0,
+  "1989": 16134000.0,
+  "1990": 18600000.0,
+  "1991": 5243000.0,
+  "1992": 23481600.0,
+  "1993": 6350000.0,
+  "1994": 49000.0,
+  "1996": 349000.0,
+  "1998": 1299100.0,
+  "1999": 3949500.0,
+  "2000": 82000.0,
+  "2001": 612861.0,
+  "2002": 692288.0,
+  "2003": 111548.0,
+  "2004": 21890.0,
+  "2005": 146480.0,
+  "2006": 101782.0,
+  "2007": 563300.0,
+  "2008": 3997800.0,
+  "2009": 4216600.0,
+  "2010": 3016700.0,
+  "2011": 1288375.0,
+  "2012": 873900.0,
+  "2013": 23757.0,
+  "2014": 96924526.0,
+  "2015": 2089603.0,
+  "2016": 4891011.0,
+  "2017": 6349127.0,
+  "2018": 37104689.0,
+  "2019": 26910186.0,
+  "2020": 76009067.0,
+  "2021": 24217811.0,
+  "2022": 95093331.0,
+  "2023": 72991543.0,
+  "2024": 47433335.0,
+  "2025": 850000.0,
+  "unknown": 0.0
+ }
+}

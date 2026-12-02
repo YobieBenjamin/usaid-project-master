@@ -1,0 +1,114 @@
+{
+ "amount_single_country_usd": 1791237916.0,
+ "country": "Sub-Saharan Africa Region",
+ "data_date": "2026-11-29",
+ "documents": 472,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 82865876.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Child Survival & Health Programs Fund"
+  },
+  {
+   "amount_usd": 71481410.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Other Africa (DA)"
+  },
+  {
+   "amount_usd": 70484419.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2008,
+   "title": "EDUCATION SECTOR PROGRAMS IN AFRICA IMPROVED"
+  },
+  {
+   "amount_usd": 42728492.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2012,
+   "title": "Reduce the Rate of Forest Degradation and Loss of Biodiversi"
+  },
+  {
+   "amount_usd": 41892000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Other Africa Regional (DA)"
+  },
+  {
+   "amount_usd": 41469951.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "98SO 7 HEALTH: ADPTN OF POLICIES & STRATEGIES FOR INCRSD SU"
+  },
+  {
+   "amount_usd": 40907978.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2010,
+   "title": "Enhanced regional capacity to improve health systems"
+  },
+  {
+   "amount_usd": 40896611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Other Africa (CSD)"
+  },
+  {
+   "amount_usd": 39098000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID: Carry over into next FY: SubSaharan African Disaster Assistance (DA)"
+  },
+  {
+   "amount_usd": 35482000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Other Africa Regional (CSD)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 928,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sub-saharan-africa-region/",
+ "projects": 1438,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 233568181.0,
+  "2000": 178796000.0,
+  "2001": 363058022.0,
+  "2002": 198576116.0,
+  "2003": 91975167.0,
+  "2004": 16428995.0,
+  "2005": 56585990.0,
+  "2006": 34993802.0,
+  "2007": 52419530.0,
+  "2008": 19736749.0,
+  "2009": 9690359.0,
+  "2010": 16628927.0,
+  "2011": 14258912.0,
+  "2012": 21391769.0,
+  "2013": 84985341.0,
+  "2014": 40766271.0,
+  "2015": 32487311.0,
+  "2016": 72049144.0,
+  "2017": 16148587.0,
+  "2018": 7383575.0,
+  "2019": 16277188.0,
+  "2020": 37523943.0,
+  "2021": 14183209.0,
+  "2022": 15490882.0,
+  "2023": 22958654.0,
+  "2024": 92119324.0,
+  "2025": 30755968.0,
+  "2026": 0.0
+ }
+}

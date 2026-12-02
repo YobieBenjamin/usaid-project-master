@@ -1,0 +1,122 @@
+{
+ "amount_usd": 2000147619.0,
+ "countries": {
+  "Africa": 25,
+  "Bilateral": 17,
+  "Cameroon": 9,
+  "Congo Republic": 6,
+  "Democratic Republic of": 6,
+  "Ecuador": 7,
+  "Egypt": 7,
+  "El Salvador": 14,
+  "Guinea": 5,
+  "Kenya": 10,
+  "Morocco": 7,
+  "Peru": 9,
+  "Regional Programs": 36,
+  "South of Sahara": 13,
+  "unspecified": 17
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1977,
+ "largest_projects": [
+  {
+   "amount_usd": 593426000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 130000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "AG POLICY REFORM"
+  },
+  {
+   "amount_usd": 72291000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ENVIRONMENT FOR TRADE AND INVESTMENT STRENGTHENED"
+  },
+  {
+   "amount_usd": 66000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1985,
+   "title": "AGRARIAN REFORM CREDIT"
+  },
+  {
+   "amount_usd": 62250000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ILLICIT CROP PRODUCTION REDUCED"
+  },
+  {
+   "amount_usd": 60366000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1990,
+   "title": "AGRARIAN REFORM"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "AGRARIAN REFORM"
+  },
+  {
+   "amount_usd": 48343999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 35495000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1987,
+   "title": "AGR. REFORM"
+  },
+  {
+   "amount_usd": 30000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "AGRICULTURE POLICY REFORM"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-policy-and-administrative-management/",
+ "projects": 237,
+ "projects_by_first_fy": {
+  "1977": 1,
+  "1979": 1,
+  "1980": 12,
+  "1981": 8,
+  "1982": 23,
+  "1983": 14,
+  "1984": 13,
+  "1985": 5,
+  "1986": 13,
+  "1987": 13,
+  "1988": 9,
+  "1989": 4,
+  "1990": 5,
+  "1991": 1,
+  "1992": 6,
+  "1993": 7,
+  "1994": 44,
+  "1995": 1,
+  "1996": 14,
+  "1997": 1,
+  "1999": 15,
+  "2000": 27
+ },
+ "sector": "Agricultural policy and administrative management"
+}

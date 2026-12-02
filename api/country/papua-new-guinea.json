@@ -1,0 +1,102 @@
+{
+ "amount_single_country_usd": 72740142.0,
+ "country": "Papua New Guinea",
+ "data_date": "2026-11-29",
+ "documents": 526,
+ "first_year": 1980,
+ "iso3": "PNG",
+ "largest_projects": [
+  {
+   "amount_usd": 21355858.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "USAID HIV Support Activity in PNG"
+  },
+  {
+   "amount_usd": 19197535.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2022,
+   "title": "Strengthening HIV/AIDS Services for More-at-Risk Populations in Papua New Guinea"
+  },
+  {
+   "amount_usd": 7150000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2026,
+   "title": "USAID Papua New Guinea Peace Project"
+  },
+  {
+   "amount_usd": 4656962.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2022,
+   "title": "Strengthening early warning system and preparedness actions for disaster risk reduction"
+  },
+  {
+   "amount_usd": 4290193.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2019,
+   "title": "Grant for Risk Management Policy and Practice in Papua New Guinea"
+  },
+  {
+   "amount_usd": 2767842.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2024,
+   "title": "Damage Risk Reduction"
+  },
+  {
+   "amount_usd": 2200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 1646439.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2017,
+   "title": "FFP award for Papua New Guinea"
+  },
+  {
+   "amount_usd": 1500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency Food Assistance"
+  },
+  {
+   "amount_usd": 1200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 398,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/papua-new-guinea/",
+ "projects": 464,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2011": 3066.0,
+  "2012": 19199335.0,
+  "2013": 4630227.0,
+  "2014": 800000.0,
+  "2015": 1091344.0,
+  "2016": 2578553.0,
+  "2017": 4656962.0,
+  "2018": 21355858.0,
+  "2019": 0.0,
+  "2020": 2767842.0,
+  "2022": 3700000.0,
+  "2023": 2905000.0,
+  "2024": 9050000.0,
+  "2025": 1955.0,
+  "unknown": 0.0
+ }
+}

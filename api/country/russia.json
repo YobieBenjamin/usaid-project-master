@@ -1,0 +1,108 @@
+{
+ "amount_single_country_usd": 2433368683.1,
+ "country": "Russia",
+ "data_date": "2026-11-29",
+ "documents": 315,
+ "first_year": 1992,
+ "iso3": "RUS",
+ "largest_projects": [
+  {
+   "amount_usd": 244466000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100005  PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 180979000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100008  HOUSING SECTOR REFORM"
+  },
+  {
+   "amount_usd": 134109000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 126963000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES."
+  },
+  {
+   "amount_usd": 119000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100011  ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 94870000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2006,
+   "title": "Enterprise Funds"
+  },
+  {
+   "amount_usd": 90000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1180013  ENERGY AND ENVIROMENT CIP."
+  },
+  {
+   "amount_usd": 82856000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 78990008.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2014,
+   "title": "RUS SO 3.21 HEALTH"
+  },
+  {
+   "amount_usd": 72112000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INITIATIVES, NOT ELSEWHERE CLASSIFIED"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 332,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/russia/",
+ "projects": 877,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 5000000.0,
+  "1994": 902047000.0,
+  "1995": 282308000.0,
+  "1996": 134109000.0,
+  "1999": 161161281.09,
+  "2000": 193587000.0,
+  "2001": 248952670.0,
+  "2002": 252571941.0,
+  "2003": 11921407.0,
+  "2004": 5204898.0,
+  "2005": 2397410.0,
+  "2006": 81877276.0,
+  "2007": 36319234.0,
+  "2008": 42900487.0,
+  "2009": 22727485.0,
+  "2010": 23520183.0,
+  "2011": 24141382.0,
+  "2012": 2436959.0,
+  "2013": 185070.0,
+  "2015": 0.0,
+  "2020": 0.0,
+  "unknown": 0.0
+ }
+}

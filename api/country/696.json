@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "696",
+ "data_date": "2026-11-29",
+ "documents": 470,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Catholic Relief Services/Rwanda development assistance program (DAP) : food security program -- transfer authorization award no. FFP-A-00-00-00086-00 : final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of ACDI/VOCA Rwanda P. L. 480, Title II monetization development program (2000-2005) : transfer authorization FFP-A-00-00-00037-00 -- development assistance grant no. 623-G-00-00-00119-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of ACDI/VOCA Rwanda P. L. 480, Title II monetization development program (2000-2005) : transfer authorization FFP-A-00-00-00037-00 -- development assistance grant no. 623-G-00-00-00119-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of World Vision Rwanda Title II P.L. 480 DAP program : World Vision soil fertility improvement & conservation DAP -- (FFP-A-00-00066-00 [i.e. FFP-A-00-00-00066-00])"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact evaluation of the Rwanda green leaf  tea pricing reform : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of the akazi kanoze youth livelihoods project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mureke dusome performance evaluation : documenting successful approaches and lessons learned in promoting early grade reading through sustainable school-community partnerships in Rwanda"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of human and institutional capacity development in Rwanda project : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/Rwanda HIV/AIDS clinical services project (HCSP) end of project evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Voice and data communications infrastructure for the Ministry of Justice of Rwanda : final evaluation"
+  }
+ ],
+ "last_year": 2023,
+ "multi_country_projects": 37,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/696/",
+ "projects": 49,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

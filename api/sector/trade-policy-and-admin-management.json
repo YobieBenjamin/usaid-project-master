@@ -1,0 +1,116 @@
+{
+ "amount_usd": 1078345000.0,
+ "countries": {
+  "Afghanistan": 3,
+  "America": 4,
+  "Armenia": 3,
+  "Belarus": 3,
+  "Georgia": 3,
+  "Kazakhstan": 4,
+  "Kyrgyzstan": 4,
+  "Moldova": 4,
+  "Regional Programs": 10,
+  "Russia": 4,
+  "Tajikistan": 4,
+  "Turkmenistan": 4,
+  "Ukraine": 4,
+  "Uzbekistan": 4,
+  "West Indies": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "largest_projects": [
+  {
+   "amount_usd": 244466000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100005  PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 119000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100011  ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 49252000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100005  PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 45267000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 39580000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100005  PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 35801000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100004  HEALTH CARE IMPROVEMENT"
+  },
+  {
+   "amount_usd": 31315000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1989,
+   "title": "EXPORT PROMOTION"
+  },
+  {
+   "amount_usd": 28916000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "EXPORT PROMOTION"
+  },
+  {
+   "amount_usd": 24902000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 20600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "COMMODITY EXPORT PROGRAM"
+  }
+ ],
+ "last_fy": 1998,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-policy-and-admin-management/",
+ "projects": 93,
+ "projects_by_first_fy": {
+  "1982": 1,
+  "1983": 1,
+  "1984": 1,
+  "1985": 3,
+  "1986": 4,
+  "1987": 4,
+  "1988": 3,
+  "1989": 6,
+  "1990": 1,
+  "1991": 5,
+  "1992": 9,
+  "1993": 1,
+  "1994": 44,
+  "1995": 5,
+  "1996": 4,
+  "1997": 1
+ },
+ "sector": "TRADE POLICY AND ADMIN. MANAGEMENT"
+}

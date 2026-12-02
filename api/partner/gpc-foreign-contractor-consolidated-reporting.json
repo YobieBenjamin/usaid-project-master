@@ -1,0 +1,36 @@
+{
+ "amount_by_first_fy": {
+  "2007": 129334204.0,
+  "2008": 0.0,
+  "2009": 3295664.0,
+  "2010": 19279145.0,
+  "2011": 19385893.0,
+  "2012": 0.0
+ },
+ "amount_usd": 171294906.0,
+ "countries": {
+  "Angola": 1,
+  "Belgium": 1,
+  "Burundi": 3,
+  "DR Congo": 1,
+  "Djibouti": 7,
+  "Jordan": 70,
+  "Kenya": 56,
+  "Liberia": 2,
+  "Malawi": 4,
+  "Namibia": 4,
+  "South Africa": 3,
+  "Southern Africa Region": 3,
+  "Uganda": 4,
+  "United Kingdom": 3,
+  "Zimbabwe": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2007,
+ "last_fy": 2021,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/gpc-foreign-contractor-consolidated-reporting/",
+ "partner": "GPC FOREIGN CONTRACTOR CONSOLIDATED REPORTING",
+ "projects": 166,
+ "see_also": []
+}

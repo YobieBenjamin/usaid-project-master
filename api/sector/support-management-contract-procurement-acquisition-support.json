@@ -1,0 +1,106 @@
+{
+ "amount_usd": 249434746.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Azerbaijan": 3,
+  "Bangladesh": 4,
+  "DR Congo": 2,
+  "El Salvador": 2,
+  "Georgia": 2,
+  "Ghana": 3,
+  "Kazakhstan": 2,
+  "Kenya": 3,
+  "Liberia": 2,
+  "Morocco": 2,
+  "Pakistan": 3,
+  "South Africa": 4,
+  "United States": 17,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 116997184.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Accelerated Skills Acquisition Program (ASAP)"
+  },
+  {
+   "amount_usd": 115900543.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Staples Value Chain Project - NAFAKA"
+  },
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  },
+  {
+   "amount_usd": 4203553.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2024,
+   "title": "Building Local Capacity for Development"
+  },
+  {
+   "amount_usd": 3726562.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2014,
+   "title": "Acquisitions Budget and Management Support"
+  },
+  {
+   "amount_usd": 504784.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2013,
+   "title": "PROGATI - Anti-Corruption Initiatives"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "A PROCUREMENT REQUEST TO HIRE A CONSULTANT TO LEAD A STRATEGY DEVELOPMENT TEAM FOR THE AWARE II FOLLOW-ON"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "ADF FY2011 FISMA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "APPLICATIONS FOR THE JUDICIAL TRAINING ADVISOR."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "APPLICATIONS FOR THE JUDICIAL TRAINING ADVISOR."
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-contract-procurement-acquisition-support/",
+ "projects": 117,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 2,
+  "2009": 3,
+  "2010": 5,
+  "2011": 6,
+  "2012": 100
+ },
+ "sector": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT"
+}

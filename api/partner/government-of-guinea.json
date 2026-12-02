@@ -1,0 +1,29 @@
+{
+ "amount_by_first_fy": {
+  "2001": 104639322.0,
+  "2002": 5764.0,
+  "2004": 48382.0,
+  "2007": 457712.0,
+  "2008": 1049288.0,
+  "2010": 25345.0,
+  "2011": 40.0,
+  "2012": 24205.0,
+  "2013": 153791.0,
+  "2014": 27019.0,
+  "2015": 0.0,
+  "2016": 6263.0
+ },
+ "amount_usd": 106437131.0,
+ "countries": {
+  "Guinea": 24,
+  "Sierra Leone": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-guinea/",
+ "partner": "Government of Guinea",
+ "projects": 27,
+ "see_also": []
+}

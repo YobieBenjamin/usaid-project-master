@@ -1,0 +1,119 @@
+{
+ "amount_single_country_usd": 1418775137.0,
+ "country": "Bosnia and Herzegovina",
+ "data_date": "2026-11-29",
+ "documents": 44,
+ "first_year": 1994,
+ "iso3": "BIH",
+ "largest_projects": [
+  {
+   "amount_usd": 180000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 110086000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "BOSNIA RECONSTRUCTION FINANCE"
+  },
+  {
+   "amount_usd": 74173370.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2024,
+   "title": "BHZ SO 3.1 HUMANITARIAN"
+  },
+  {
+   "amount_usd": 72784092.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2014,
+   "title": "BHZ SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 62977361.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2017,
+   "title": "BHZ SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 60601000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "BOSNIA MUNICIPAL INFRASTRUCTURE AND SERVICES"
+  },
+  {
+   "amount_usd": 51986000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "HUMAN SUFFERING AND NEGATIVE CONSEQUENCES OF CRISES ARE REDUCED"
+  },
+  {
+   "amount_usd": 22854867.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2016,
+   "title": "BHZ SO 3.11 SUSTAINABLE MINORITY RETURNS"
+  },
+  {
+   "amount_usd": 20296015.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2015,
+   "title": "Fostering Interventions for Rapid Market Advancement (FIRMA)"
+  },
+  {
+   "amount_usd": 20257773.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Fostering Agricultural Markets Activity (FARMA)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 703,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bosnia-and-herzegovina/",
+ "projects": 1401,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 86271300.0,
+  "1995": 70604500.0,
+  "1996": 98344100.0,
+  "1997": 45612800.0,
+  "1998": 193011700.0,
+  "1999": 192320000.0,
+  "2000": 86171000.0,
+  "2001": 87872780.0,
+  "2002": 165934421.0,
+  "2003": 928148.0,
+  "2004": 7931683.0,
+  "2005": 325981.0,
+  "2006": 13455265.0,
+  "2007": 10206125.0,
+  "2008": 1922304.0,
+  "2009": 50979977.0,
+  "2010": 10777738.0,
+  "2011": 14432930.0,
+  "2012": 1883488.0,
+  "2013": 33416583.0,
+  "2014": 24717518.0,
+  "2015": 10498220.0,
+  "2016": 20223844.0,
+  "2017": 40508373.0,
+  "2018": 26804078.0,
+  "2019": 44372934.0,
+  "2020": 31876222.0,
+  "2021": 12699162.0,
+  "2022": 19546930.0,
+  "2023": 6749885.0,
+  "2024": 8375148.0,
+  "2025": 0.0,
+  "unknown": 0.0
+ }
+}

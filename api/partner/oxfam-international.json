@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2007": 49388778.0,
+  "2012": 428364.0,
+  "2013": 1428357.0,
+  "2014": 10867892.0,
+  "2015": 5959848.0,
+  "2016": 11299533.0,
+  "2017": 18595461.0,
+  "2018": 31343249.0,
+  "2019": 6799508.0,
+  "2020": 10000000.0,
+  "2022": 8500000.0,
+  "2023": 850000.0
+ },
+ "amount_usd": 155460990.0,
+ "countries": {
+  "Burkina Faso": 2,
+  "Central African Republic": 7,
+  "Chad": 2,
+  "DR Congo": 6,
+  "Ethiopia": 2,
+  "Haiti": 3,
+  "Iraq": 2,
+  "Malawi": 2,
+  "Mali": 4,
+  "Mauritania": 3,
+  "Niger": 3,
+  "Philippines": 3,
+  "South Sudan": 4,
+  "World": 5,
+  "Zimbabwe": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2007,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/oxfam-international/",
+ "partner": "Oxfam International",
+ "projects": 34,
+ "see_also": []
+}

@@ -1,0 +1,119 @@
+{
+ "amount_usd": 2425677088.18,
+ "countries": {
+  "Africa": 18,
+  "Bilateral": 33,
+  "Bolivia": 13,
+  "Egypt": 11,
+  "El Salvador": 14,
+  "Guatemala": 12,
+  "Haiti": 12,
+  "India": 11,
+  "Indonesia": 7,
+  "Morocco": 8,
+  "Peru": 14,
+  "Regional Programs": 35,
+  "Senegal": 9,
+  "South of Sahara": 10,
+  "unspecified": 33
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "largest_projects": [
+  {
+   "amount_usd": 337262000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASED USE BY WOMEN & MEN OF VOLUN. PRACTICES T"
+  },
+  {
+   "amount_usd": 88655000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 76221000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1990,
+   "title": "CHILD SURVIVAL"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 53000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1993,
+   "title": "CHILD SURVIVAL"
+  },
+  {
+   "amount_usd": 48775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 46965000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT FOR FAMILY PLANNING AND CHILD HEALTH"
+  },
+  {
+   "amount_usd": 36850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 30493999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 30357000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/reproductive-health-care/",
+ "projects": 352,
+ "projects_by_first_fy": {
+  "1980": 1,
+  "1983": 1,
+  "1984": 3,
+  "1985": 8,
+  "1986": 10,
+  "1987": 19,
+  "1988": 7,
+  "1989": 10,
+  "1990": 2,
+  "1991": 13,
+  "1992": 19,
+  "1993": 11,
+  "1994": 54,
+  "1995": 12,
+  "1996": 13,
+  "1997": 5,
+  "1998": 10,
+  "1999": 56,
+  "2000": 98
+ },
+ "sector": "REPRODUCTIVE HEALTH CARE"
+}

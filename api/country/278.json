@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "278",
+ "data_date": "2026-11-29",
+ "documents": 222,
+ "first_year": 1997,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End-of-project report : qysas (stories) : an Arabic leveled digital library for every classroom"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of an AED/WEPIA [water efficiency and public information for action] grant program made to poor communities in the Hashemite Kingdom of Jordan to improve their financial situation while reducing their water consumption"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of instituting water demand management (IDARA) project in Jordan : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Jordan education initiative : synthesis report -- overview and recommendations to the Jordan education initiative"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of utilization of health services delivery and health status"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation report : PDA pilot program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation report : reach and effect of the social marketing campaign for oral contraceptive pills, 2011-13"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Jordan fiscal reform II (component D) : midterm review"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Jordan training results evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid term review of economic opportunities for Jordanian youth project (INJAZ III) program : final report"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 24,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/278/",
+ "projects": 38,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "675",
+ "data_date": "2026-11-29",
+ "documents": 211,
+ "first_year": 1997,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Internal evaluation of the performance of the literacy centers of the PACEEQ project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Leadership capacity strengthening program (LCSP) for the Ministry of Health[,] Guinea : follow-up inquiry Conakry and Kankan, March 10-21, 2004"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Report on the final evaluation for ADRA's projet d'augmentation des ressource[s] alimentaires de Siguiri (PADRAS) program (FFP-A-00-00-00085-00)"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/675/",
+ "projects": 10,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

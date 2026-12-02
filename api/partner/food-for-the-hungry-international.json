@@ -1,0 +1,38 @@
+{
+ "amount_by_first_fy": {
+  "2001": 167808258.0,
+  "2002": 57352719.0,
+  "2003": 63128925.0,
+  "2004": 88709953.0,
+  "2005": 95803232.0,
+  "2006": 8546591.0,
+  "2007": 10668263.0,
+  "2008": 0.0,
+  "2013": 63126.0,
+  "2016": 185542061.0,
+  "2021": 138064642.0
+ },
+ "amount_usd": 815687770.0,
+ "countries": {
+  "Bolivia": 36,
+  "Burkina Faso": 1,
+  "Congo Republic": 1,
+  "DR Congo": 4,
+  "Djibouti": 1,
+  "Ethiopia": 23,
+  "India": 1,
+  "Kenya": 25,
+  "Mozambique": 11,
+  "Private and Development Cooperation": 1,
+  "Sudan": 1,
+  "World": 14
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-for-the-hungry-international/",
+ "partner": "Food for the Hungry International",
+ "projects": 103,
+ "see_also": []
+}

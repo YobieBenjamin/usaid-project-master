@@ -1,0 +1,124 @@
+{
+ "amount_usd": 34794738620.0,
+ "countries": {
+  "Africa": 8,
+  "America": 6,
+  "Belize": 6,
+  "Bolivia": 5,
+  "Costa Rica": 7,
+  "Egypt": 5,
+  "Guatemala": 11,
+  "Honduras": 8,
+  "Israel": 13,
+  "Jamaica": 6,
+  "Kenya": 11,
+  "Liberia": 5,
+  "Regional Programs": 32,
+  "Türkiye": 9,
+  "West Indies": 13
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 6696000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1988,
+   "title": "CASH TRANSFER"
+  },
+  {
+   "amount_usd": 6258840000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 1898400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "CASH TRANSFERS"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "271K634  ISRAELI CASH TRANSFER FY 94"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1997,
+   "title": "ISRAEL CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1996,
+   "title": "ISRAEL CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "ISRAEL CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "ISRAELI CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "ISRAELI CASH TRANSFER FY 93"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "PROVIDE BROADBASE ECONOMIC GROWTH"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/general-budget-support/",
+ "projects": 225,
+ "projects_by_first_fy": {
+  "1973": 10,
+  "1974": 4,
+  "1979": 2,
+  "1980": 4,
+  "1981": 4,
+  "1982": 8,
+  "1983": 13,
+  "1984": 33,
+  "1985": 19,
+  "1986": 38,
+  "1987": 8,
+  "1988": 8,
+  "1989": 7,
+  "1990": 3,
+  "1991": 8,
+  "1992": 19,
+  "1993": 3,
+  "1994": 4,
+  "1995": 1,
+  "1996": 3,
+  "1997": 3,
+  "1998": 1,
+  "1999": 7,
+  "2000": 15
+ },
+ "sector": "GENERAL BUDGET SUPPORT"
+}

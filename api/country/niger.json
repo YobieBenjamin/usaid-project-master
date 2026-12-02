@@ -1,0 +1,132 @@
+{
+ "amount_single_country_usd": 1481320866.0,
+ "country": "Niger",
+ "data_date": "2026-11-29",
+ "documents": 7568,
+ "first_year": 1967,
+ "iso3": "NER",
+ "largest_projects": [
+  {
+   "amount_usd": 63567800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2016,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 63464602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Title II Food Aid: FY18 Award for Niger"
+  },
+  {
+   "amount_usd": 46500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 40497000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2014,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 31497900.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "USAID Title II Development Program"
+  },
+  {
+   "amount_usd": 29999999.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2014,
+   "title": "Niger Emergency Food and Shelter Program (EFSP) - 2012 Award Mod 1"
+  },
+  {
+   "amount_usd": 27000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 25408236.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2019,
+   "title": "ICSP"
+  },
+  {
+   "amount_usd": 25290953.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2022,
+   "title": "USAID Title II Development Program"
+  },
+  {
+   "amount_usd": 24985401.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2018,
+   "title": "Title II Development Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 822,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/niger/",
+ "projects": 1559,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 10699000.0,
+  "1981": 18647000.0,
+  "1982": 13580000.0,
+  "1983": 14090000.0,
+  "1984": 22367000.0,
+  "1985": 3284000.0,
+  "1986": 6933000.0,
+  "1987": 19080000.0,
+  "1988": 35006000.0,
+  "1989": 1100000.0,
+  "1991": 3965000.0,
+  "1992": 35029800.0,
+  "1993": 3829200.0,
+  "1994": 20095800.0,
+  "1995": 12226700.0,
+  "1996": 2360000.0,
+  "1997": 5590900.0,
+  "1998": 3479200.0,
+  "1999": 1509700.0,
+  "2000": 5765200.0,
+  "2001": 7947662.0,
+  "2002": 10236000.0,
+  "2003": 12331981.0,
+  "2004": 5468900.0,
+  "2005": 11666400.0,
+  "2006": 17561401.0,
+  "2007": 26513478.0,
+  "2008": 10104183.0,
+  "2009": 13431679.0,
+  "2010": 67163272.0,
+  "2011": 41143529.0,
+  "2012": 146133653.0,
+  "2013": 44664567.0,
+  "2014": 104986455.0,
+  "2015": 17603642.0,
+  "2016": 15068802.0,
+  "2017": 42163307.0,
+  "2018": 118903440.0,
+  "2019": 84559393.0,
+  "2020": 66314584.0,
+  "2021": 81585831.0,
+  "2022": 67328390.0,
+  "2023": 108026051.0,
+  "2024": 114316013.0,
+  "2025": 7460753.0,
+  "unknown": 0.0
+ }
+}

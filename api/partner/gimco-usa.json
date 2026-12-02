@@ -1,0 +1,30 @@
+{
+ "amount_by_first_fy": {
+  "2001": 85964796.0,
+  "2002": 1574224.0,
+  "2007": 1068257.0,
+  "2008": 447766.0,
+  "2009": 916778.0,
+  "2010": 1423.0,
+  "2013": 147850507.0,
+  "2014": 45933590.0,
+  "2015": 40280.0
+ },
+ "amount_usd": 283797621.0,
+ "countries": {
+  "Bangladesh": 1,
+  "Dominican Republic": 9,
+  "El Salvador": 3,
+  "Haiti": 30,
+  "Jamaica": 1,
+  "World": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/gimco-usa/",
+ "partner": "GIMCO USA",
+ "projects": 39,
+ "see_also": []
+}

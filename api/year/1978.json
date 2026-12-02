@@ -1,0 +1,32 @@
+{
+ "amount_by_country_usd": {
+  "Bolivia": 28300000.0,
+  "Cameroon": 7500000.0,
+  "Costa Rica": 5500000.0,
+  "Dominican Republic": 13500000.0,
+  "Egypt": 954450000.0,
+  "El Salvador": 5650000.0,
+  "Eswatini": 5400000.0,
+  "Guatemala": 7000000.0,
+  "Guyana": 22500000.0,
+  "Honduras": 10000000.0,
+  "India": 68000000.0,
+  "Indonesia": 114700000.0,
+  "Jordan": 46500000.0,
+  "Kenya": 20200000.0,
+  "Nicaragua": 10500000.0,
+  "Panama": 10000000.0,
+  "Peru": 19000000.0,
+  "Philippines": 92440000.0,
+  "Sri Lanka": 26000000.0,
+  "Tunisia": 9500000.0,
+  "Zambia": 50000000.0
+ },
+ "amount_multi_country_usd": 27500000.0,
+ "amount_no_country_usd": 0.0,
+ "amount_usd": 1554140000.0,
+ "data_date": "2026-11-29",
+ "fiscal_year": 1978,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1978/",
+ "projects_starting": 51
+}

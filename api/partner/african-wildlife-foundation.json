@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "2001": 78843897.0,
+  "2002": 21026623.0,
+  "2003": 47262270.0,
+  "2004": 41535968.0,
+  "2005": 19810391.0,
+  "2006": 13727296.0,
+  "2007": 12245440.0,
+  "2008": 11062700.0,
+  "2009": 10587176.0,
+  "2010": 9209698.0,
+  "2012": 11600000.0,
+  "2013": 14652202.0
+ },
+ "amount_usd": 291563661.0,
+ "countries": {
+  "DR Congo": 1,
+  "Kenya": 4,
+  "Mozambique": 3,
+  "Rwanda": 3,
+  "Southern Africa Region": 2,
+  "Sub-Saharan Africa Region": 5,
+  "Tanzania": 18,
+  "Uganda": 5,
+  "United States": 1,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2023,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/african-wildlife-foundation/",
+ "partner": "African Wildlife Foundation",
+ "projects": 47,
+ "see_also": []
+}

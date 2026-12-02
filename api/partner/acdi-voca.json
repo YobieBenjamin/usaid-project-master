@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2007": 8896415.0,
+  "2008": 143301970.0,
+  "2009": 41122573.0,
+  "2010": 267721350.0,
+  "2011": 118310744.0,
+  "2012": 69218248.0,
+  "2014": 41556780.0,
+  "2015": 13436357.0,
+  "2016": 111226800.0,
+  "2018": 64000000.0
+ },
+ "amount_usd": 878791237.0,
+ "countries": {
+  "636": 2,
+  "669": 5,
+  "Bolivia": 3,
+  "Burkina Faso": 3,
+  "Colombia": 3,
+  "Ethiopia": 4,
+  "Haiti": 4,
+  "Kenya": 4,
+  "Liberia": 4,
+  "Russia": 3,
+  "Serbia": 3,
+  "Sierra Leone": 4,
+  "Uganda": 6,
+  "United States": 17,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2007,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/acdi-voca/",
+ "partner": "ACDI/VOCA",
+ "projects": 90,
+ "see_also": []
+}

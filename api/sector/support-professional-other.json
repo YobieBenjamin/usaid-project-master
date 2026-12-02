@@ -1,0 +1,109 @@
+{
+ "amount_usd": 10152521583.0,
+ "countries": {
+  "Afghanistan": 26,
+  "Cambodia": 25,
+  "Ethiopia": 22,
+  "Georgia": 24,
+  "Haiti": 26,
+  "Indonesia": 21,
+  "Kenya": 33,
+  "Nepal": 24,
+  "Peru": 22,
+  "Rwanda": 20,
+  "Senegal": 22,
+  "South Africa": 36,
+  "Tanzania": 28,
+  "United States": 149,
+  "World": 43
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 306522768.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
+  },
+  {
+   "amount_usd": 276349376.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Sudan Infrastructure Services Project (SISP) - General Management and Administration"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 250397306.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Maternal and Child Centers of Excellence project"
+  },
+  {
+   "amount_usd": 222087396.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Private Capital Group for Africa (PCGA)"
+  },
+  {
+   "amount_usd": 207231297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2024,
+   "title": "Quick Response Technical Activities to Support Water Sector Programs Globally"
+  },
+  {
+   "amount_usd": 206777356.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2018,
+   "title": "Decentralization/Local Governance Strengthening Technical Assistance - indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 204774738.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2020,
+   "title": "Peru and Andean Trade Capacity Building (PATCB) Program"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-other/",
+ "projects": 494,
+ "projects_by_first_fy": {
+  "2004": 4,
+  "2005": 11,
+  "2006": 5,
+  "2007": 9,
+  "2008": 33,
+  "2009": 46,
+  "2010": 39,
+  "2011": 51,
+  "2012": 296
+ },
+ "sector": "SUPPORT- PROFESSIONAL: OTHER"
+}

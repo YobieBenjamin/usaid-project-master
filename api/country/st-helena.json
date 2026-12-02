@@ -1,0 +1,45 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "St. Helena",
+ "data_date": "2026-11-29",
+ "documents": 62,
+ "first_year": 1996,
+ "iso3": "SHN",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Chianga PROPLANALTO, revitalization of agriculture investigation and development in the central highlands of Angola : final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Christian Children's Fund, Angola : emergency health and nutrition project, Bocoio, Angola -- final evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Community health and nutrition program, Malange [Malanje] Province[, Angola] : end evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Support to Angola's democratic transition (SADT) program : final evaluation report"
+  }
+ ],
+ "last_year": 2018,
+ "multi_country_projects": 4,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/st-helena/",
+ "projects": 8,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

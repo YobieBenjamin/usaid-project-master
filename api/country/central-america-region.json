@@ -1,0 +1,110 @@
+{
+ "amount_single_country_usd": 1030767503.0,
+ "country": "Central America Region",
+ "data_date": "2026-11-29",
+ "documents": 204,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 505390000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Geographic and Central Programs:  Central Am/Carib Disaster Recovery Fund (DA)"
+  },
+  {
+   "amount_usd": 108110000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID: Carry over into next FY: Central Am/Carib Disaster Recovery Fund (DA)"
+  },
+  {
+   "amount_usd": 31000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "CARSI-ESF-Regional E-CAM-InfoSegura"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2018,
+   "title": "Title II -  Protracted Relief and Recovery Operations (PRRO) - Central America Regional"
+  },
+  {
+   "amount_usd": 20067975.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2020,
+   "title": "Regional Climate Change Program"
+  },
+  {
+   "amount_usd": 18807226.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Regional Trade Facilitation and Border Management"
+  },
+  {
+   "amount_usd": 15261797.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "IMPROVED ENVIRONMENTAL MANAGEMENT"
+  },
+  {
+   "amount_usd": 13409785.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Regional Coastal Biodiversity Project"
+  },
+  {
+   "amount_usd": 12000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Upper Lempa Transboundary WRM Activity"
+  },
+  {
+   "amount_usd": 11926852.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2010,
+   "title": "INCREASED DIVERSIFICATION OF THE RURAL ECONOMY"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 262,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-region/",
+ "projects": 384,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 625949000.0,
+  "2000": 11350000.0,
+  "2001": 46119637.0,
+  "2002": 20895402.0,
+  "2003": 23881202.0,
+  "2004": 24267597.0,
+  "2005": 3708867.0,
+  "2006": 1965153.0,
+  "2007": 75765.0,
+  "2009": 75592.0,
+  "2012": 5402923.0,
+  "2013": 28011751.0,
+  "2014": 65540449.0,
+  "2015": 9710437.0,
+  "2016": 29923022.0,
+  "2017": 10771991.0,
+  "2018": 33759042.0,
+  "2019": 24212.0,
+  "2020": 1621.0,
+  "2021": 10379607.0,
+  "2022": 33899084.0,
+  "2023": 8330249.0,
+  "2024": 30724900.0,
+  "2025": 6000000.0
+ }
+}

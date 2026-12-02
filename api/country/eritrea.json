@@ -1,0 +1,106 @@
+{
+ "amount_single_country_usd": 315597935.0,
+ "country": "Eritrea",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1993,
+ "iso3": "ERI",
+ "largest_projects": [
+  {
+   "amount_usd": 31548500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 25091600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2004,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 24870400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 14252000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Ocean Freight of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 13721600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2004,
+   "title": "Ocean Freight of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 10894000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "RURAL ENTERPRISE INVESTMENT PARTNERSHIP"
+  },
+  {
+   "amount_usd": 10880000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ERITREA HEALTH AND POPULATION"
+  },
+  {
+   "amount_usd": 10645100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Ocean Freight of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Ocean Freight for Bill Emerson Humanitarian Trust Food Aid"
+  },
+  {
+   "amount_usd": 8169728.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "INCREASED USE OF PRIMARY HEALTH CARE SERVICES BY ERITREANS"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 73,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eritrea/",
+ "projects": 407,
+ "single_country_amount_by_first_fy_usd": {
+  "1993": 6000000.0,
+  "1994": 32861000.0,
+  "1995": 9576100.0,
+  "1996": 27853300.0,
+  "1997": 3817500.0,
+  "1998": 494900.0,
+  "1999": 11250600.0,
+  "2000": 11711700.0,
+  "2001": 19516199.0,
+  "2002": 11935032.0,
+  "2003": 61909495.0,
+  "2004": 51060953.0,
+  "2005": 67487699.0,
+  "2006": 74620.0,
+  "2007": 48837.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2013": 0.0,
+  "2014": 0.0,
+  "unknown": 0.0
+ }
+}

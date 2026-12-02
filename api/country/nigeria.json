@@ -1,0 +1,124 @@
+{
+ "amount_single_country_usd": 5449910854.0,
+ "country": "Nigeria",
+ "data_date": "2026-11-29",
+ "documents": 9566,
+ "first_year": 1963,
+ "iso3": "NGA",
+ "largest_projects": [
+  {
+   "amount_usd": 439352465.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2025,
+   "title": "Strengthening Integrated Delivery of HIV/AIDS Services (SIDHAS)"
+  },
+  {
+   "amount_usd": 154699999.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2020,
+   "title": "Regional Emergency Operation (EMOP) for Nigeria"
+  },
+  {
+   "amount_usd": 106211372.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2021,
+   "title": "Title II - WFP's Emergency Operation (EMOP), Nigeria"
+  },
+  {
+   "amount_usd": 95000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 77971039.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "Malaria Action Program for the States (MAPS)"
+  },
+  {
+   "amount_usd": 69500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2023,
+   "title": "Emergency food assistance program"
+  },
+  {
+   "amount_usd": 65729126.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "INCR USE OF FP MCH HIV/AIDS SERVCS/PRVNTV MEASURES"
+  },
+  {
+   "amount_usd": 65000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 59242275.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Accelerating Control of the HIV Epidemic in Nigeria"
+  },
+  {
+   "amount_usd": 58544127.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "KP-CARE 1 Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1729,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nigeria/",
+ "projects": 3461,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 700000.0,
+  "1988": 15000000.0,
+  "1989": 36000000.0,
+  "1991": 2800000.0,
+  "1992": 11605000.0,
+  "1993": 7100000.0,
+  "1994": 5893000.0,
+  "1995": 2380000.0,
+  "1996": 3776000.0,
+  "1998": 1410000.0,
+  "1999": 34215000.0,
+  "2000": 78535000.0,
+  "2001": 149532731.0,
+  "2002": 48855815.0,
+  "2003": 11693341.0,
+  "2004": 89358364.0,
+  "2005": 145409136.0,
+  "2006": 18768333.0,
+  "2007": 76615260.0,
+  "2008": 66090853.0,
+  "2009": 55267449.0,
+  "2010": 92570177.0,
+  "2011": 605338619.0,
+  "2012": 49847127.0,
+  "2013": 127117153.0,
+  "2014": 126705459.0,
+  "2015": 69893266.0,
+  "2016": 178319839.0,
+  "2017": 276603409.0,
+  "2018": 428509186.0,
+  "2019": 468105006.0,
+  "2020": 736350228.0,
+  "2021": 408917633.0,
+  "2022": 505501890.0,
+  "2023": 315032838.0,
+  "2024": 188756271.0,
+  "2025": 11337471.0,
+  "unknown": 0.0
+ }
+}

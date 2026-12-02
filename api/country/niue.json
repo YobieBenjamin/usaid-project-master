@@ -1,0 +1,89 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Niue",
+ "data_date": "2026-11-29",
+ "documents": 2,
+ "first_year": 2007,
+ "iso3": "NIU",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "EMERGENCY SHELTER AND SANITATION PROGRAM"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "GRANT AWARDED TO ASSIST WITH CONSTRUCTING AND FURNISHING ACADEMIC BUILDINGS THAT WILL HOUSE CLASSROOMS, LIBRARIES AND COMPUTERS ON FABRETTO CHILDREN'"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "GRANTEE REQUESTED ASSISTANCE WITH THE CONSTRUCTION OF THE FIRST THREE OF FOUR FPF CAMPUS FACILITIES ON FABRETTO'S PREPARATORY ACADEMY CAMPUS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS MODIFICATION IS TO REVISE SECTION A.6- SPECIAL PROVISIONS TO INCORPORATE THE PROVISION ON HOMELAND SECURITY PRESIDENTIAL DIRECTIV"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS PROGRAM IS TO PROVIDE OPERATING COSTS FOR THE NATIONAL INSTITUTE OF STATISTIC AND CENSUS (INEC) TO CONDUCT THE NICARAGUAN DEMOGRA"
+  }
+ ],
+ "last_year": 2013,
+ "multi_country_projects": 8,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/niue/",
+ "projects": 23,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0
+ }
+}

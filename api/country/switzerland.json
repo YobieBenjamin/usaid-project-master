@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Switzerland",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2004,
+ "iso3": "CHE",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2011,
+   "title": "ADMINISTRATIVE ASSISTANT - U.S. MISSION, GENEVA, SWITZERLAND"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CLOSE-OUT DEOBLIGATION OF EXPIRED GRANTS TO WORLD HEALTH ORGANIZATION (WHO) AMENDMENT 02 FOR $75 836."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CLOSE-OUT DEOBLIGATION OF WORLD HEALTH ORGANIZATION (WHO) AMENDMENT 03 FOR $10 370 FOR THIS GRANT."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CONTRACTOR SHALL PROVIDE 7,700 TREATED MOSQUITO NETS IN ACCORDANCE WITH WHO STANDARDS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2011,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "DEVELOPMENT ADVISOR POSITION IN GENEVA, SWITZERLAND"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "EMERGENCY HUMANITARIAN RESPONSE ALLL CAMP SITES HOTING IDPS AND TRACKING AND PROFILING OF IDPS  MANAGING THE SHELTER CLUSTERS AND DETERMINING THE NUM"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "HUMANITARIAN ACTIVITIES"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2012,
+   "title": "HUMANITARIAN ADVISOR - USUN GENEVA"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 16,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/switzerland/",
+ "projects": 36,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0
+ }
+}

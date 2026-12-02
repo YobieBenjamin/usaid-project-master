@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "962",
+ "data_date": "2026-11-29",
+ "documents": 12,
+ "first_year": null,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ACDI/VOCA mid-term review : Title II institutional capacity building (ICB) grant agreement number AFP-A-00-03-00009-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Activities to promote mother and child well-being in CARE's PL480 Title II integrated programs : a closer look at the Honduras & Mozambique programs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "American Red Cross : mid-term evaluation -- institutional capacity building grant (FY04-FY08) : cooperative agreement no. AFP-A-00-03-00007-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation : Catholic Relief Services (CRS) -- institutional capacity buiding (ICB) grant number AFP-A-00-03-00015-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Food for the Hungry International : PL 480 Title II institutional support agreement [assistance (ISA)] program -- award # FAO-A-00-98-00032-00 : mid-term review report -- improving food security programming and resource management"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Institutional capacity building grant 2003-2008 : midterm evaluation -- Counterpart International, Inc."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Institutional capacity building grant AFP-A-00-03-00039-00 : midterm review"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Institutional capacity building program (ICB) : mid-term review -- final report, grant number : AFP-A-00-03-00026-01"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Institutional capacity building program (ICB) : mid-term review -- final report, grant number : AFP-A-00-03-00026-01"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation : food aid management institutional support assistance program for the period covering October 1, 1998-March 31, 2001"
+  }
+ ],
+ "last_year": null,
+ "multi_country_projects": 0,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/962/",
+ "projects": 10,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

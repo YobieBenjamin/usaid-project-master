@@ -1,0 +1,129 @@
+{
+ "amount_usd": 77959014406.0,
+ "countries": {
+  "Asia Region": 46,
+  "Bangladesh": 47,
+  "Colombia": 54,
+  "Eastern Africa Region": 48,
+  "Egypt": 85,
+  "Indonesia": 57,
+  "Jordan": 70,
+  "Kenya": 58,
+  "Latin America and Caribbean Region": 48,
+  "Peru": 51,
+  "Philippines": 55,
+  "Sub-Saharan Africa Region": 158,
+  "Tanzania": 47,
+  "Vietnam": 50,
+  "World": 329
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1991,
+ "largest_projects": [
+  {
+   "amount_usd": 27513695782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2026,
+   "title": "Macroeconomic Support"
+  },
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 2573183837.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Country Program (ESF)"
+  },
+  {
+   "amount_usd": 2385277000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Country Program (ESF)"
+  },
+  {
+   "amount_usd": 1700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2022,
+   "title": "PIO Grant Agreement with World Bank on Ukraine"
+  },
+  {
+   "amount_usd": 1453500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2013,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 1000000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2022,
+   "title": "Ukraine Budget Support"
+  },
+  {
+   "amount_usd": 992835936.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "Private Sector (CIP)"
+  },
+  {
+   "amount_usd": 922167626.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Energy Security Project (ESP)"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/macroeconomic-foundation-for-growth/",
+ "projects": 1281,
+ "projects_by_first_fy": {
+  "1991": 1,
+  "1999": 110,
+  "2000": 98,
+  "2001": 3,
+  "2002": 44,
+  "2003": 6,
+  "2004": 2,
+  "2005": 8,
+  "2006": 4,
+  "2007": 32,
+  "2008": 38,
+  "2009": 24,
+  "2010": 9,
+  "2011": 15,
+  "2012": 13,
+  "2013": 47,
+  "2014": 47,
+  "2015": 45,
+  "2016": 47,
+  "2017": 45,
+  "2018": 61,
+  "2019": 73,
+  "2020": 88,
+  "2021": 94,
+  "2022": 111,
+  "2023": 79,
+  "2024": 97,
+  "2025": 38,
+  "2026": 2
+ },
+ "sector": "Macroeconomic Foundation for Growth"
+}

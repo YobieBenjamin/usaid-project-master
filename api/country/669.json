@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "669",
+ "data_date": "2026-11-29",
+ "documents": 649,
+ "first_year": 2003,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "An evaluation of the National Democratic Institute (NDI) legislative strengthening program in Liberia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "An evaluation of the National Democratic Institute (NDI) legislative strengthening program in Liberia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "An evaluation of the core education skills for Liberian youth (CESLY) program and recommendations for future non-formal education programming in Liberia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civil society and media leadership (CSML) program mid-term evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civil society and media leadership (CSML) program mid-term evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civil society and media leadership (CSML) program mid-term evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Creating a river between two fires : impact assessment of the locally initiated networks for community strengthening program (LINCS), Lofa County, Liberia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of rule of law programs in Liberia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the land rights and community forestry program (LRCFP)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of the Liberia grants and solicitation mechanism (LGSM) project"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 54,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/669/",
+ "projects": 76,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

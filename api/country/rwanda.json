@@ -1,0 +1,133 @@
+{
+ "amount_single_country_usd": 2229668282.0,
+ "country": "Rwanda",
+ "data_date": "2026-11-29",
+ "documents": 6654,
+ "first_year": 1970,
+ "iso3": "RWA",
+ "largest_projects": [
+  {
+   "amount_usd": 71403409.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "Soma Umenye Activity"
+  },
+  {
+   "amount_usd": 56766046.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "Family Health Project"
+  },
+  {
+   "amount_usd": 53393006.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Ingobyi Activity - Rwanda Service Delivery Activity (RSDA)"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2018,
+   "title": "Feeder Roads Improvement Project (FRDP)"
+  },
+  {
+   "amount_usd": 42140052.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2023,
+   "title": "Twiyubake - Integrated Strengthening for Vulnerable Populations (ISVP)"
+  },
+  {
+   "amount_usd": 37078858.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "Program Research for Strengthening Services (PROGRESS)"
+  },
+  {
+   "amount_usd": 34277433.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Inclusive Nutrition and Early Childhood development (INCED) Activity"
+  },
+  {
+   "amount_usd": 32664038.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2022,
+   "title": "Feed the Future Rwanda Hinga Weze"
+  },
+  {
+   "amount_usd": 30048123.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2014,
+   "title": "HIV/AIDS Clinical Services program in Rwanda"
+  },
+  {
+   "amount_usd": 28038265.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2013,
+   "title": "Twubakane Decentralization and Health Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1239,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/rwanda/",
+ "projects": 2586,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 1938000.0,
+  "1981": 4718000.0,
+  "1982": 7234000.0,
+  "1983": 2462000.0,
+  "1984": 3000000.0,
+  "1985": 19944000.0,
+  "1986": 6000000.0,
+  "1987": 9300000.0,
+  "1988": 4908000.0,
+  "1989": 13255000.0,
+  "1990": 3700000.0,
+  "1991": 26814000.0,
+  "1992": 20447000.0,
+  "1993": 18770100.0,
+  "1994": 53882700.0,
+  "1995": 138814600.0,
+  "1996": 118699200.0,
+  "1997": 87874500.0,
+  "1998": 29652200.0,
+  "1999": 52842286.0,
+  "2000": 37970600.0,
+  "2001": 69497123.0,
+  "2002": 27475218.0,
+  "2003": 18531187.0,
+  "2004": 42998923.0,
+  "2005": 84545098.0,
+  "2006": 32286703.0,
+  "2007": 101937324.0,
+  "2008": 64712319.0,
+  "2009": 23394133.0,
+  "2010": 34248305.0,
+  "2011": 32186448.0,
+  "2012": 162596375.0,
+  "2013": 31013542.0,
+  "2014": 36228732.0,
+  "2015": 155359974.0,
+  "2016": 114808743.0,
+  "2017": 59473028.0,
+  "2018": 95766056.0,
+  "2019": 16285844.0,
+  "2020": 26617957.0,
+  "2021": 138593860.0,
+  "2022": 105035006.0,
+  "2023": 54266758.0,
+  "2024": 20116603.0,
+  "2025": 19466837.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "amount_single_country_usd": 1049994.0,
+ "country": "Maldives",
+ "data_date": "2026-11-29",
+ "documents": 54,
+ "first_year": 1971,
+ "iso3": "MDV",
+ "largest_projects": [
+  {
+   "amount_usd": 600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Enhancing Resilience Planning and Strengthening Community Preparedness (ERCP)"
+  },
+  {
+   "amount_usd": 449994.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Disaster Risk Reduction"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Enhancing Resilience Planning and Strengthening Community Preparedness (ERCP)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "MALDIVES GENDER ANALYSIS"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 38,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/maldives/",
+ "projects": 43,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 0.0,
+  "2023": 600000.0,
+  "2025": 449994.0,
+  "unknown": 0.0
+ }
+}

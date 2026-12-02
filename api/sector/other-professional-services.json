@@ -1,0 +1,109 @@
+{
+ "amount_usd": 12626353208.0,
+ "countries": {
+  "Afghanistan": 30,
+  "Cambodia": 28,
+  "Colombia": 54,
+  "Egypt": 29,
+  "Georgia": 28,
+  "Ghana": 41,
+  "Guatemala": 42,
+  "Haiti": 35,
+  "Kenya": 63,
+  "Liberia": 27,
+  "Namibia": 37,
+  "Senegal": 117,
+  "South Africa": 30,
+  "United States": 230,
+  "World": 50
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "largest_projects": [
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 1059242267.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 458774426.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2021,
+   "title": "Support Which Implements Fast Transition II (SWIFT II) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 351003054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Cuba Democracy and Contingency Planning Program (CDCPP)"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 306522768.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
+  },
+  {
+   "amount_usd": 276349376.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Sudan Infrastructure Services Project (SISP) - General Management and Administration"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 250397306.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Maternal and Child Centers of Excellence project"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-professional-services/",
+ "projects": 901,
+ "projects_by_first_fy": {
+  "2003": 2,
+  "2004": 7,
+  "2005": 18,
+  "2006": 8,
+  "2007": 14,
+  "2008": 255,
+  "2009": 257,
+  "2010": 159,
+  "2011": 181
+ },
+ "sector": "OTHER PROFESSIONAL SERVICES"
+}

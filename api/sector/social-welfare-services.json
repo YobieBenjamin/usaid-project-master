@@ -1,0 +1,119 @@
+{
+ "amount_usd": 1150263927.3,
+ "countries": {
+  "Africa": 11,
+  "Armenia": 4,
+  "Asia": 7,
+  "Bilateral": 4,
+  "Brazil": 5,
+  "El Salvador": 10,
+  "Far East Asia": 4,
+  "Jamaica": 4,
+  "Kenya": 4,
+  "Liberia": 4,
+  "Malawi": 6,
+  "Mozambique": 4,
+  "Peru": 4,
+  "Regional Programs": 37,
+  "Ukraine": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "largest_projects": [
+  {
+   "amount_usd": 175681000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 69337000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 65000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "TALKHA COMBINED CYCLE"
+  },
+  {
+   "amount_usd": 60416000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1989,
+   "title": "PUBLIC SERVICE RESTORATION"
+  },
+  {
+   "amount_usd": 59504000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "COMMUNITY/SOCIAL SERVICES"
+  },
+  {
+   "amount_usd": 35000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1990,
+   "title": "COMMUNITY/SOCIAL SERVICES"
+  },
+  {
+   "amount_usd": 26784000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "SOCIAL SERVICES"
+  },
+  {
+   "amount_usd": 24650000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "PVO CO-FINANCING"
+  },
+  {
+   "amount_usd": 20849999.88,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 18940000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "SOCIAL SERVICES"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-welfare-services/",
+ "projects": 193,
+ "projects_by_first_fy": {
+  "1982": 6,
+  "1983": 4,
+  "1984": 6,
+  "1985": 17,
+  "1986": 7,
+  "1987": 9,
+  "1988": 36,
+  "1989": 6,
+  "1990": 4,
+  "1991": 4,
+  "1992": 11,
+  "1993": 5,
+  "1994": 9,
+  "1995": 10,
+  "1996": 14,
+  "1997": 2,
+  "1998": 3,
+  "1999": 20,
+  "2000": 20
+ },
+ "sector": "Social/ welfare services"
+}

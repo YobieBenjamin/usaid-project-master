@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2001": 180581453.0,
+  "2002": 29436910.0,
+  "2004": 34883200.0,
+  "2005": 34789304.0,
+  "2006": 17150652.0,
+  "2007": 41590998.0,
+  "2008": 64578188.0,
+  "2011": 0.0,
+  "2013": 78454946.0,
+  "2015": 337455.0,
+  "2017": 242701.0,
+  "2024": 22825000.0
+ },
+ "amount_usd": 504870807.0,
+ "countries": {
+  "294": 1,
+  "Asia Region": 1,
+  "Georgia": 1,
+  "Israel": 1,
+  "Lebanon": 5,
+  "Middle East and North Africa Region": 1,
+  "Near East Regional": 4,
+  "Palestine": 15,
+  "Private and Development Cooperation": 1,
+  "STATE OF": 1,
+  "United States": 1,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-near-east-refugee-aid-anera/",
+ "partner": "American Near East Refugee Aid (ANERA)",
+ "projects": 34,
+ "see_also": []
+}

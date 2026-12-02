@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "596",
+ "data_date": "2026-11-29",
+ "documents": 54,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Activity completion report -- Guatemala-Central America programs : [Hurricane] Mitch special objective : improved regional capacity to mitigate transnational effects of disasters (596-004)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Activity completion report -- Guatemala-Central America programs : [Hurricane] Mitch special objective : improved regional capacity to mitigate transnational effects of disasters (596-004)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Activity completion report -- Guatemala-Central America programs : [Hurricane] Mitch special objective : improved regional capacity to mitigate transnational effects of disasters (596-004)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the PROALCA II program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the regional and bilateral programs to support trade compliance under CAFTA-DR : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the regional and bilateral programs to support trade compliance under CAFTA-DR : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the regional and bilateral programs to support trade compliance under CAFTA-DR : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Risk management/community preparedness, El Salvador, Guatemala, Honduras and Nicaragua : OFDA Agreement # AOT-G-00-01-00040-00, 23 January 2001-30 April 2003 : final impact evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Strategic objective close out report (SOCR) : increased diversification of the rural economy"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Strategic objective close out report (SOCR) : increased diversification of the rural economy"
+  }
+ ],
+ "last_year": 2016,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/596/",
+ "projects": 19,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

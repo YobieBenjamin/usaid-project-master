@@ -1,0 +1,106 @@
+{
+ "amount_usd": 444796699.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Albania": 5,
+  "Cambodia": 5,
+  "Egypt": 7,
+  "El Salvador": 5,
+  "Ethiopia": 6,
+  "Ghana": 6,
+  "Haiti": 6,
+  "Indonesia": 9,
+  "Kenya": 7,
+  "Pakistan": 10,
+  "Peru": 66,
+  "Sudan": 5,
+  "United States": 86,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "largest_projects": [
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 129490059.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+  },
+  {
+   "amount_usd": 32116147.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "CSO Sustainability Index for Sub-Saharan Africa"
+  },
+  {
+   "amount_usd": 26684763.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Review of Office of Middle East Programs (OMEP) Youth Initiatives"
+  },
+  {
+   "amount_usd": 25612969.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2023,
+   "title": "IT support - Phoenix Support Task Order"
+  },
+  {
+   "amount_usd": 15031636.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Process, Quality, and Engineering (PQE) Support"
+  },
+  {
+   "amount_usd": 12376000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2011,
+   "title": "Bolivian Trade and Business Competitiveness Project (BTBC) Phase II"
+  },
+  {
+   "amount_usd": 6564480.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Bangladeshs Democracy and Governance Program Evaluations Project (BDGPE)"
+  },
+  {
+   "amount_usd": 2708881.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2018,
+   "title": "Post Election Needs Assessment"
+  },
+  {
+   "amount_usd": 838700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2014,
+   "title": "Sukkur Support Facility, Northern Sidh"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/services-management-support/",
+ "projects": 199,
+ "projects_by_first_fy": {
+  "2005": 1,
+  "2006": 1,
+  "2008": 27,
+  "2009": 46,
+  "2010": 70,
+  "2011": 54
+ },
+ "sector": "SERVICES (MANAGEMENT/SUPPORT)"
+}

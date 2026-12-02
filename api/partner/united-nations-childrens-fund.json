@@ -1,0 +1,34 @@
+{
+ "amount_by_first_fy": {
+  "2007": 505196861.0,
+  "2008": 0.0,
+  "2009": 3559638.0,
+  "2010": 31202658.0
+ },
+ "amount_usd": 539959157.0,
+ "countries": {
+  "Afghanistan": 3,
+  "Congo Republic": 4,
+  "DR Congo": 6,
+  "Guinea": 3,
+  "India": 3,
+  "Indonesia": 5,
+  "Kenya": 3,
+  "Laos": 3,
+  "Liberia": 3,
+  "Mongolia": 3,
+  "Niger": 3,
+  "Pakistan": 5,
+  "Senegal": 3,
+  "Sudan": 3,
+  "United States": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2007,
+ "last_fy": 2023,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-childrens-fund/",
+ "partner": "UNITED NATIONS CHILDRENS FUND",
+ "projects": 47,
+ "see_also": []
+}

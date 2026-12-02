@@ -1,0 +1,97 @@
+{
+ "amount_single_country_usd": 1834635.0,
+ "country": "Japan",
+ "data_date": "2026-11-29",
+ "documents": 644,
+ "first_year": 1961,
+ "iso3": "JPN",
+ "largest_projects": [
+  {
+   "amount_usd": 769570.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Disaster Risk Reduction Policy"
+  },
+  {
+   "amount_usd": 153214.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 138755.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 119367.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 109251.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2010,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 99556.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 87108.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2008,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 57448.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2010,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 57207.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 53703.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2005,
+   "title": "Administrative Costs (ICASS)"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 46,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/japan/",
+ "projects": 78,
+ "single_country_amount_by_first_fy_usd": {
+  "2002": 60133.0,
+  "2003": 57207.0,
+  "2004": 53703.0,
+  "2005": 48318.0,
+  "2007": 124894.0,
+  "2008": 137895.0,
+  "2009": 166699.0,
+  "2010": 258122.0,
+  "2011": 158094.0,
+  "2023": 769570.0,
+  "unknown": 0.0
+ }
+}

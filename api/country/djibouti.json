@@ -1,0 +1,128 @@
+{
+ "amount_single_country_usd": 234273802.0,
+ "country": "Djibouti",
+ "data_date": "2026-11-29",
+ "documents": 1105,
+ "first_year": 1976,
+ "iso3": "DJI",
+ "largest_projects": [
+  {
+   "amount_usd": 22306000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2022,
+   "title": "Workforce Development (WFD) project"
+  },
+  {
+   "amount_usd": 12387628.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Early Grade Reading Activity in Djibouti"
+  },
+  {
+   "amount_usd": 11043772.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2013,
+   "title": "Basic Education Improved"
+  },
+  {
+   "amount_usd": 10514952.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2013,
+   "title": "Expanded Coverage of Essential Health Services"
+  },
+  {
+   "amount_usd": 9906558.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Citizen Engagement for Advocacy and Accountability Activity (CEAA)"
+  },
+  {
+   "amount_usd": 9344476.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Play to Learn Activity"
+  },
+  {
+   "amount_usd": 9158980.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Youth Employment Activity"
+  },
+  {
+   "amount_usd": 7769518.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2019,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 7062000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "SECTORS NOT IDENTIFIABLE"
+  },
+  {
+   "amount_usd": 6621300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2015,
+   "title": "USAID Title II Emergency Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 436,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/djibouti/",
+ "projects": 790,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 1100000.0,
+  "1981": 1700000.0,
+  "1982": 2565000.0,
+  "1983": 3386000.0,
+  "1984": 3000000.0,
+  "1985": 2100000.0,
+  "1986": 2545000.0,
+  "1987": 1898000.0,
+  "1988": 6471000.0,
+  "1989": 7062000.0,
+  "1992": 2000000.0,
+  "1993": 2508300.0,
+  "1994": 1000000.0,
+  "1995": 1719200.0,
+  "1998": 434200.0,
+  "1999": 3107700.0,
+  "2000": 1427000.0,
+  "2001": 113941.0,
+  "2002": 498200.0,
+  "2003": 12864181.0,
+  "2004": 13022795.0,
+  "2005": 2726073.0,
+  "2006": 3819561.0,
+  "2007": 3145883.0,
+  "2008": 2367100.0,
+  "2009": 777985.0,
+  "2010": 1509800.0,
+  "2011": 10739176.0,
+  "2012": 3633050.0,
+  "2013": 7817579.0,
+  "2014": 553853.0,
+  "2015": 1510.0,
+  "2016": 5884390.0,
+  "2017": 23630936.0,
+  "2018": 10617758.0,
+  "2019": 15278572.0,
+  "2020": 9643401.0,
+  "2021": 17507904.0,
+  "2022": 20471310.0,
+  "2023": 22469394.0,
+  "2024": 1156050.0,
+  "unknown": 0.0
+ }
+}

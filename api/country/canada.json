@@ -1,0 +1,55 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Canada",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2008,
+ "iso3": "CAN",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2010,
+   "title": "BASIC EDUCATION TEAM LEADER FOR A PROGRAM OF $25 MILLION."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "PROVISION OF STTA CONSULTING SUPPORT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "STORAGE OF HHE FOR USAID SPECIAL PROJECT SPECIALIST PAM MAZERTAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "SUBSCRIPTION TO PRIVAWORKS - PRIVACY KNOWLEDGEMENT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "THIS PROGRAM SEEKS TO SUPPORT THE ARAB PARLIAMENTARIANS AGAINST CORRUPTION (ARPAC) AS AN EFFECTIVE GOPAC CHAPTER IN THE MIDDLE EAST - NORTH AFRICA RE"
+  }
+ ],
+ "last_year": 2011,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/canada/",
+ "projects": 12,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0
+ }
+}

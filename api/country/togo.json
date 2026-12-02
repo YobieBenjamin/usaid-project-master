@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 82192549.0,
+ "country": "Togo",
+ "data_date": "2026-11-29",
+ "documents": 5195,
+ "first_year": 1971,
+ "iso3": "TGO",
+ "largest_projects": [
+  {
+   "amount_usd": 9762000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1992,
+   "title": "CHILD SURVIVAL"
+  },
+  {
+   "amount_usd": 7850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "ECON. POLICY REFORM PROG."
+  },
+  {
+   "amount_usd": 4940000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1990,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 3380000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "RURAL INST & PRIVATE SECTOR"
+  },
+  {
+   "amount_usd": 3320000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "TOGO CHILD SURVIVAL (PA)"
+  },
+  {
+   "amount_usd": 3248000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "RURAL WATER SUPPLY"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "HEALTH & POP SECTOR SUPPORT (NPA)"
+  },
+  {
+   "amount_usd": 2800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "RURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 2431000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "LIVESTOCK SERVICES"
+  },
+  {
+   "amount_usd": 2392000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "RURAL WATER/ENVIRON.SANITATION"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 139,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/togo/",
+ "projects": 353,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 1500000.0,
+  "1981": 4248000.0,
+  "1982": 3414000.0,
+  "1983": 4555000.0,
+  "1984": 4647000.0,
+  "1985": 4777000.0,
+  "1986": 9350000.0,
+  "1987": 9762000.0,
+  "1988": 1370000.0,
+  "1989": 5010000.0,
+  "1990": 40000.0,
+  "1991": 2800000.0,
+  "1992": 17234800.0,
+  "1993": 5014200.0,
+  "1994": 2652600.0,
+  "1995": 816400.0,
+  "2001": 1342.0,
+  "2006": 78440.0,
+  "2008": 94445.0,
+  "2009": 114144.0,
+  "2010": 4045.0,
+  "2011": 355600.0,
+  "2014": 33480.0,
+  "2021": 830000.0,
+  "2023": 3000000.0,
+  "2024": 490053.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "amount_single_country_usd": 5193091481.0,
+ "country": "Haiti",
+ "data_date": "2026-11-29",
+ "documents": 9194,
+ "first_year": 1957,
+ "iso3": "HTI",
+ "largest_projects": [
+  {
+   "amount_usd": 104630744.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2018,
+   "title": "Konbit Ak Tet Ansanm (KATA)"
+  },
+  {
+   "amount_usd": 97637754.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Health Service Delivery (HSD) Project"
+  },
+  {
+   "amount_usd": 93915508.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Emergency Food Assistance"
+  },
+  {
+   "amount_usd": 92288010.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2013,
+   "title": "Programme de Revitalisation et de Promotion de l`Entente et de la Paix (PREPEP)"
+  },
+  {
+   "amount_usd": 85724811.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2021,
+   "title": "HEALTHIER FAMILIES OF DESIRED SIZE"
+  },
+  {
+   "amount_usd": 85287491.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2025,
+   "title": "Feed the Future North (AVANSE)"
+  },
+  {
+   "amount_usd": 79099000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "PROMOTE SMALLER, HEALTHIER, BETTER-EDUCATED FAMILI"
+  },
+  {
+   "amount_usd": 66473000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1990,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 63750000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 53573000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "EDUCATION 2004"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1712,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/haiti/",
+ "projects": 5129,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 3700000.0,
+  "1974": 6000000.0,
+  "1976": 14800000.0,
+  "1980": 4042000.0,
+  "1981": 10439000.0,
+  "1982": 49042000.0,
+  "1983": 21104000.0,
+  "1984": 11989000.0,
+  "1985": 122294000.0,
+  "1986": 34168000.0,
+  "1987": 6355000.0,
+  "1988": 5762000.0,
+  "1989": 15815000.0,
+  "1990": 16584000.0,
+  "1991": 14949000.0,
+  "1992": 114450200.0,
+  "1993": 36573200.0,
+  "1994": 88682900.0,
+  "1995": 174179400.0,
+  "1996": 154080700.0,
+  "1997": 108116700.0,
+  "1998": 25250900.0,
+  "1999": 128761499.0,
+  "2000": 97917500.0,
+  "2001": 247835738.0,
+  "2002": 35458383.0,
+  "2003": 63426933.0,
+  "2004": 188756698.0,
+  "2005": 98163986.0,
+  "2006": 47585122.0,
+  "2007": 171743958.0,
+  "2008": 158063552.0,
+  "2009": 180349024.0,
+  "2010": 365245894.0,
+  "2011": 135363969.0,
+  "2012": 115008332.0,
+  "2013": 319269024.0,
+  "2014": 139564094.0,
+  "2015": 140772090.0,
+  "2016": 103290837.0,
+  "2017": 111408747.0,
+  "2018": 200622462.0,
+  "2019": 84220966.0,
+  "2020": 139364323.0,
+  "2021": 213664523.0,
+  "2022": 199102987.0,
+  "2023": 309335980.0,
+  "2024": 153999844.0,
+  "2025": 6418016.0,
+  "unknown": 0.0
+ }
+}

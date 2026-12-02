@@ -1,0 +1,108 @@
+{
+ "amount_usd": 1827752605.0,
+ "countries": {
+  "Africa": 12,
+  "America": 6,
+  "Armenia": 6,
+  "Asia": 9,
+  "Bilateral": 6,
+  "Bulgaria": 5,
+  "Croatia": 5,
+  "Georgia": 5,
+  "Lithuania": 5,
+  "Moldova": 6,
+  "Regional Programs": 30,
+  "Serbia": 11,
+  "South of Sahara": 12,
+  "Ukraine": 8,
+  "unspecified": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1986,
+ "largest_projects": [
+  {
+   "amount_usd": 385142000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ENVIRONMENT FOR TRADE AND INVESTMENT STRENGTHENED"
+  },
+  {
+   "amount_usd": 258906000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "PRIVATE SECTOR INITIATIVES"
+  },
+  {
+   "amount_usd": 126963000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES."
+  },
+  {
+   "amount_usd": 102428000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 75929000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 53075000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "INCREASED ECONOMIC OPPORTUNITIES FOR JORDANIANS"
+  },
+  {
+   "amount_usd": 52777000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "PRIVATIZATION AND ENTERPRISE RESTRUCTURING"
+  },
+  {
+   "amount_usd": 51986000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "HUMAN SUFFERING AND NEGATIVE CONSEQUENCES OF CRISES ARE REDUCED"
+  },
+  {
+   "amount_usd": 29530000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 27578000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/privatisation/",
+ "projects": 173,
+ "projects_by_first_fy": {
+  "1986": 1,
+  "1992": 1,
+  "1993": 1,
+  "1994": 1,
+  "1996": 4,
+  "1998": 1,
+  "1999": 2,
+  "2000": 162
+ },
+ "sector": "PRIVATISATION"
+}

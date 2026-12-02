@@ -1,0 +1,125 @@
+{
+ "amount_usd": 15306592140.0,
+ "countries": {
+  "Afghanistan": 68,
+  "Asia Region": 49,
+  "Eastern Africa Region": 54,
+  "Egypt": 94,
+  "El Salvador": 61,
+  "Ghana": 74,
+  "Indonesia": 61,
+  "Jordan": 54,
+  "Latin America and Caribbean Region": 63,
+  "Peru": 53,
+  "Sub-Saharan Africa Region": 87,
+  "Uganda": 64,
+  "United States": 50,
+  "West Africa Region": 72,
+  "World": 198
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 985524030.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2017,
+   "title": "ENVIRONMENT FOR TRADE AND INVESTMENT STRENGTHENED"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 369870740.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "BRDG Task Order 2: SO4 Governance"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 360730352.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Prosper Africa Trade and Investment (PATI) Activity"
+  },
+  {
+   "amount_usd": 326209083.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Economic Resilience Activity"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 222087396.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Private Capital Group for Africa (PCGA)"
+  },
+  {
+   "amount_usd": 207231297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2024,
+   "title": "Quick Response Technical Activities to Support Water Sector Programs Globally"
+  },
+  {
+   "amount_usd": 206622815.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2016,
+   "title": "Consultative Group on International Agricultural Research (CGIAR) - International Agricultural Research Centers"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-and-investment/",
+ "projects": 1044,
+ "projects_by_first_fy": {
+  "2001": 42,
+  "2002": 28,
+  "2003": 25,
+  "2004": 35,
+  "2005": 48,
+  "2006": 46,
+  "2007": 105,
+  "2008": 125,
+  "2009": 83,
+  "2010": 56,
+  "2011": 51,
+  "2012": 36,
+  "2013": 91,
+  "2014": 57,
+  "2015": 27,
+  "2016": 21,
+  "2017": 23,
+  "2018": 32,
+  "2019": 29,
+  "2020": 15,
+  "2021": 20,
+  "2022": 23,
+  "2023": 10,
+  "2024": 10,
+  "2025": 6
+ },
+ "sector": "Trade and Investment"
+}

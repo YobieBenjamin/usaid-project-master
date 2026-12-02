@@ -1,0 +1,106 @@
+{
+ "amount_usd": 1742102655.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Egypt": 5,
+  "Ethiopia": 4,
+  "Ghana": 3,
+  "Guatemala": 3,
+  "Haiti": 12,
+  "India": 4,
+  "Kazakhstan": 6,
+  "Kenya": 4,
+  "Latin America and Caribbean Region": 3,
+  "Nigeria": 5,
+  "South Africa": 4,
+  "Uganda": 4,
+  "United States": 7,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "largest_projects": [
+  {
+   "amount_usd": 1059242267.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 142933180.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2024,
+   "title": "Health Policy Initiative - Strengthen Health System Peru"
+  },
+  {
+   "amount_usd": 136404922.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 121455782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2025,
+   "title": "Engineering Quality and Logistic Support (EQUALS)"
+  },
+  {
+   "amount_usd": 109728416.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Empower Pakistan: Energy Policy"
+  },
+  {
+   "amount_usd": 81758661.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Support to the HIV/AIDS Response in Zambia (SHARe II)"
+  },
+  {
+   "amount_usd": 45304443.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "HIV/AIDS Sexual Prevention Program"
+  },
+  {
+   "amount_usd": 16202954.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "HIVCore: Strengthening HIV and AIDS Treatment, Care, and Support and PMTCT Service Delivery Programs"
+  },
+  {
+   "amount_usd": 13996337.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2018,
+   "title": "Access to Justice"
+  },
+  {
+   "amount_usd": 7974926.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "A&E IQC: KMRR Task Order for Post-Conflict/Disaster Infrastructure"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/engineering-and-technical-services/",
+ "projects": 61,
+ "projects_by_first_fy": {
+  "2005": 1,
+  "2006": 1,
+  "2008": 19,
+  "2009": 10,
+  "2010": 15,
+  "2011": 15
+ },
+ "sector": "ENGINEERING AND TECHNICAL SERVICES"
+}

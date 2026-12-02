@@ -1,0 +1,100 @@
+{
+ "amount_single_country_usd": 437836034.0,
+ "country": "Libya",
+ "data_date": "2026-11-29",
+ "documents": 55,
+ "first_year": 1958,
+ "iso3": "LBY",
+ "largest_projects": [
+  {
+   "amount_usd": 99563231.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Task Order for OTI/Libya"
+  },
+  {
+   "amount_usd": 54984360.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Support for Local Governance and Civil Society (LGCS)"
+  },
+  {
+   "amount_usd": 47371826.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Libya Elections and Civic Education Activity (ELSA)"
+  },
+  {
+   "amount_usd": 34672291.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2023,
+   "title": "Libya Elections and Governance Support (LEGS) project"
+  },
+  {
+   "amount_usd": 33899938.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Libya Public Financial Management (LPFM) project"
+  },
+  {
+   "amount_usd": 29196348.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2025,
+   "title": "SWIFT IV Task Order for Lybia"
+  },
+  {
+   "amount_usd": 25025000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "SWIFT 5 OTI Program"
+  },
+  {
+   "amount_usd": 12750000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Libya Economic Acceleration Project (LEAP / Aqfuz)"
+  },
+  {
+   "amount_usd": 11474353.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "Libya Consensus Building (LCB)"
+  },
+  {
+   "amount_usd": 5503649.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Monitoring, Evaluation and Learning Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 445,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/libya/",
+ "projects": 567,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 4644100.0,
+  "2012": 35503553.0,
+  "2014": 45628804.0,
+  "2016": 5114875.0,
+  "2017": 101894371.0,
+  "2018": 55294751.0,
+  "2019": 90093809.0,
+  "2020": 5890235.0,
+  "2021": 38803382.0,
+  "2022": 17550000.0,
+  "2023": 14502500.0,
+  "2024": 22213767.0,
+  "2025": 701887.0,
+  "unknown": 0.0
+ }
+}

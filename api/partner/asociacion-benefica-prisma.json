@@ -1,0 +1,30 @@
+{
+ "amount_by_first_fy": {
+  "2001": 40883500.0,
+  "2002": 34050900.0,
+  "2003": 18399500.0,
+  "2004": 22647000.0,
+  "2006": 1785700.0,
+  "2007": 3542617.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 995401.0,
+  "2021": 4107122.0
+ },
+ "amount_usd": 126411740.0,
+ "countries": {
+  "527": 1,
+  "Peru": 32,
+  "United States": 1,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/asociacion-benefica-prisma/",
+ "partner": "Asociacion Benefica PRISMA",
+ "projects": 34,
+ "see_also": []
+}

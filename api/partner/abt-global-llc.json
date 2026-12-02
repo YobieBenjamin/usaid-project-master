@@ -1,0 +1,45 @@
+{
+ "amount_by_first_fy": {
+  "2003": 60726351.0,
+  "2004": 58623277.0,
+  "2006": 134312978.0,
+  "2007": 287942107.0,
+  "2008": 214798690.0,
+  "2009": 346292159.0,
+  "2010": 45661446.0,
+  "2011": 153618864.0,
+  "2012": 79804387.0
+ },
+ "amount_usd": 1381780259.0,
+ "countries": {
+  "Bolivia": 5,
+  "Ethiopia": 6,
+  "Ghana": 4,
+  "India": 4,
+  "Jordan": 5,
+  "Kenya": 4,
+  "Malawi": 5,
+  "Mali": 4,
+  "Mozambique": 5,
+  "Nigeria": 5,
+  "Senegal": 6,
+  "Uganda": 6,
+  "United States": 8,
+  "Vietnam": 5,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/abt-global-llc/",
+ "partner": "ABT GLOBAL LLC",
+ "projects": 35,
+ "see_also": [
+  {
+   "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/abt-associates/",
+   "partner": "Abt Associates",
+   "relation": "its former name; Abt Associates renamed itself Abt Global in 2024"
+  }
+ ]
+}

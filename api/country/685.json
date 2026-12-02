@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "685",
+ "data_date": "2026-11-29",
+ "documents": 571,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of DynaEnterprises activities in Senegal"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of DynaEnterprises activities in Senegal"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of DynaEnterprises activities in Senegal"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the USAID-funded textbooks and learning materials program (TLMP) in Ethiopia, Ghana, Malawi, Senegal, South Africa and Tanzania : TLMP in Senegal"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of education priorite qualite (EPQ)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Lessons learned from the USAID/Senegal community health program (CHP) : final evaluation of CHP, as implementeed by ChildFund 2006-2011"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "McGovern-Dole Saint Louis region, Senegal : midterm evaluation [FY 2014]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of USAID/Senegal health program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of task order no. 1 : support for accelerated growth and increased competitiveness IQC -- final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term performance evaluation of USAID/COMFISH"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 22,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/685/",
+ "projects": 45,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

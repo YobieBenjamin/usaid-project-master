@@ -1,0 +1,28 @@
+{
+ "amount_by_first_fy": {
+  "2001": 73215457.0,
+  "2002": 80000.0,
+  "2006": 15127216.0,
+  "2007": 4282732.0,
+  "2008": 49833.0,
+  "2009": 4638000.0,
+  "2010": 14297007.0,
+  "2011": 124558.0,
+  "2013": 3329861.0,
+  "2016": 9555885.0,
+  "2017": 5600163.0,
+  "2018": 57000.0
+ },
+ "amount_usd": 130357712.0,
+ "countries": {
+  "Tanzania": 31
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-tanzania/",
+ "partner": "Government of Tanzania",
+ "projects": 31,
+ "see_also": []
+}

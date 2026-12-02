@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2006": 77299978.0,
+  "2007": 45364156.0,
+  "2008": 0.0,
+  "2009": 5103733.0,
+  "2010": 40199183.0,
+  "2011": 110441655.0,
+  "2012": 24902916.0,
+  "2015": 15855703.0,
+  "2017": 74955372.0
+ },
+ "amount_usd": 394122696.0,
+ "countries": {
+  "621": 1,
+  "Armenia": 2,
+  "Azerbaijan": 1,
+  "Eastern Asia Region": 1,
+  "Eurasia Region": 1,
+  "Georgia": 1,
+  "Honduras": 1,
+  "Jordan": 1,
+  "Kazakhstan": 1,
+  "Kenya": 1,
+  "Kosovo": 1,
+  "Kyrgyzstan": 1,
+  "Malawi": 1,
+  "Nigeria": 1,
+  "Tanzania": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/deloitte-consulting-llp/",
+ "partner": "DELOITTE CONSULTING LLP",
+ "projects": 25,
+ "see_also": []
+}

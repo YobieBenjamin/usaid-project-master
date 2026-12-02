@@ -1,0 +1,112 @@
+{
+ "amount_usd": 165977000.0,
+ "countries": {
+  "Africa": 2,
+  "Bilateral": 7,
+  "Bolivia": 4,
+  "Congo Republic": 2,
+  "Costa Rica": 7,
+  "Guatemala": 2,
+  "Haiti": 2,
+  "Nepal": 2,
+  "Niger": 2,
+  "Pakistan": 2,
+  "Peru": 2,
+  "Regional Programs": 7,
+  "Senegal": 3,
+  "South America": 3,
+  "unspecified": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "largest_projects": [
+  {
+   "amount_usd": 18276000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "5110617  COCHABAMBA REGIONAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1986,
+   "title": "FORESTRY PLANNING & DEV."
+  },
+  {
+   "amount_usd": 10278000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "SUSTAINABLE FORESTRY MANAGEMENT PROJECT"
+  },
+  {
+   "amount_usd": 8415000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6980478  POLICY ANALYSIS RESEARCH & TECH SUPPORT"
+  },
+  {
+   "amount_usd": 7500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1990,
+   "title": "FOREST MANAGEMENT"
+  },
+  {
+   "amount_usd": 7200000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6870110  SUS APPROACHES VIA ENV MGT (SAVEM)"
+  },
+  {
+   "amount_usd": 6387000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USE, CONSERVATION, & MANAGEMENT OF RENEWABLE NATURAL RESOURCES"
+  },
+  {
+   "amount_usd": 6090000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "4920470  PVO COFINANCING IV"
+  },
+  {
+   "amount_usd": 6050000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "FORESTRY MANAGEMENT"
+  },
+  {
+   "amount_usd": 6000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6170124  ACTION PROGRAM FOR THE ENVIRONMENT (PA)"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/forestry-policy-and-administrative-management/",
+ "projects": 59,
+ "projects_by_first_fy": {
+  "1980": 1,
+  "1983": 2,
+  "1984": 3,
+  "1986": 1,
+  "1989": 1,
+  "1990": 1,
+  "1993": 2,
+  "1994": 29,
+  "1995": 1,
+  "1996": 2,
+  "1997": 1,
+  "2000": 15
+ },
+ "sector": "Forestry policy and administrative management"
+}

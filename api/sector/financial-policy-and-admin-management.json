@@ -1,0 +1,114 @@
+{
+ "amount_usd": 2768548000.0,
+ "countries": {
+  "Africa": 12,
+  "Asia": 4,
+  "Bilateral": 4,
+  "Dominican Republic": 4,
+  "Ecuador": 4,
+  "Egypt": 6,
+  "El Salvador": 9,
+  "Guatemala": 4,
+  "Honduras": 4,
+  "Indonesia": 4,
+  "Jamaica": 4,
+  "Kenya": 5,
+  "Regional Programs": 32,
+  "South of Sahara": 5,
+  "West Indies": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "largest_projects": [
+  {
+   "amount_usd": 375000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "PRIVATE ENTERPRISE CREDIT (CIP)"
+  },
+  {
+   "amount_usd": 250000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1990,
+   "title": "PRIVATE ENTERPRISE CREDIT"
+  },
+  {
+   "amount_usd": 242195000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1989,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 180979000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100008  HOUSING SECTOR REFORM"
+  },
+  {
+   "amount_usd": 166150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1985,
+   "title": "PRIVATE SECTOR SUPPORT"
+  },
+  {
+   "amount_usd": 160070000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 158000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "PRIVATE ENTERPRISE"
+  },
+  {
+   "amount_usd": 111367000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1990,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 100194000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1990,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 68000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "FINANCE, BUSINESS"
+  }
+ ],
+ "last_fy": 1998,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-policy-and-admin-management/",
+ "projects": 177,
+ "projects_by_first_fy": {
+  "1982": 1,
+  "1983": 4,
+  "1984": 6,
+  "1985": 32,
+  "1986": 5,
+  "1987": 20,
+  "1988": 13,
+  "1989": 12,
+  "1990": 9,
+  "1991": 8,
+  "1992": 33,
+  "1994": 15,
+  "1995": 17,
+  "1997": 2
+ },
+ "sector": "FINANCIAL POLICY & ADMIN. MANAGEMENT"
+}

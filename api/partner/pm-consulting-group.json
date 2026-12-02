@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2018": 29006013.0,
+  "2020": 28552017.0,
+  "2022": 58461684.0,
+  "2023": 1844320.0,
+  "2025": 1360723.0
+ },
+ "amount_usd": 119224757.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Belarus": 2,
+  "Egypt": 2,
+  "Georgia": 1,
+  "Iraq": 1,
+  "Jordan": 12,
+  "Kyrgyzstan": 1,
+  "Lebanon": 1,
+  "Libya": 2,
+  "Moldova": 4,
+  "Morocco": 2,
+  "Palestine": 2,
+  "Ukraine": 5,
+  "World": 6,
+  "Yemen": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2018,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pm-consulting-group/",
+ "partner": "PM Consulting Group",
+ "projects": 26,
+ "see_also": []
+}

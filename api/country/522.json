@@ -1,0 +1,73 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "522",
+ "data_date": "2026-11-29",
+ "documents": 480,
+ "first_year": 1984,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Baseline evaluation report of local and regional food aid procurement program (LRP) [FY2018 Honduras]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Employment, employability and violence in Honduras : pilot impact evaluation baseline report for the workforce development activity"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation report : July-September 2009"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "HIV/AIDS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Honduras post electoral assessment : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA FY 2015 McGovern Dole] Baseline evaluation report :  food for education (FFE) phase II project - USDA CRS Honduras"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA FY2017] Impact evaluation baseline report for FY 2017 food for progress mejoramiento agrícola sostenible (MAS+) project in Honduras"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] Final evaluation report for FY 2012 food for progress sustainable agriculture improvement project (MAS) in Honduras"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 25,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/522/",
+ "projects": 33,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "amount_usd": 598456000.03,
+ "countries": {
+  "America": 5,
+  "Bilateral": 8,
+  "Colombia": 7,
+  "Ecuador": 7,
+  "El Salvador": 5,
+  "Guatemala": 8,
+  "Haiti": 5,
+  "Honduras": 9,
+  "Kyrgyzstan": 5,
+  "North & Central America": 5,
+  "Panama": 7,
+  "Peru": 5,
+  "Regional Programs": 21,
+  "Uzbekistan": 5,
+  "unspecified": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1974,
+ "largest_projects": [
+  {
+   "amount_usd": 37608000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100007  DEMOCRATIC PLURALISM INITIATIVE"
+  },
+  {
+   "amount_usd": 30720000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "COLOMBIA JUSTICE SECTOR REFORM"
+  },
+  {
+   "amount_usd": 27996999.97,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 23425000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 18225000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ADMINISTRATION OF JUSTICE"
+  },
+  {
+   "amount_usd": 16485000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100007  DEMOCRATIC PLURALISM INITIATIVE"
+  },
+  {
+   "amount_usd": 13734000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1990,
+   "title": "JUDICIAL REFORM"
+  },
+  {
+   "amount_usd": 13700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "POLICE SERVICES IMPROVEMENT"
+  },
+  {
+   "amount_usd": 13614000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/legal-and-judicial-development/",
+ "projects": 180,
+ "projects_by_first_fy": {
+  "1974": 1,
+  "1982": 1,
+  "1984": 1,
+  "1985": 1,
+  "1986": 3,
+  "1987": 5,
+  "1988": 5,
+  "1989": 6,
+  "1990": 5,
+  "1992": 8,
+  "1993": 3,
+  "1994": 45,
+  "1995": 4,
+  "1996": 17,
+  "1997": 6,
+  "1998": 4,
+  "1999": 26,
+  "2000": 39
+ },
+ "sector": "Legal and judicial development"
+}

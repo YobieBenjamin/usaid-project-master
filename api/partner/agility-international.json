@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2003": 892161.0,
+  "2004": 94184474.0,
+  "2007": 41006459.0,
+  "2008": 8791595.0,
+  "2009": 600863.0,
+  "2010": 0.0,
+  "2013": 1440036.0,
+  "2015": 0.0,
+  "2017": 2133013.0,
+  "2018": 460754.0,
+  "2019": 0.0
+ },
+ "amount_usd": 149509355.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Algeria": 1,
+  "Asia Region": 1,
+  "Bangladesh": 1,
+  "Brazil": 1,
+  "Cambodia": 1,
+  "Caribbean Region": 2,
+  "DR Congo": 3,
+  "Haiti": 6,
+  "Indonesia": 2,
+  "Iraq": 3,
+  "Malawi": 2,
+  "Timor-Leste": 2,
+  "United States": 8,
+  "World": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/agility-international/",
+ "partner": "Agility International",
+ "projects": 32,
+ "see_also": []
+}

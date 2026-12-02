@@ -1,0 +1,116 @@
+{
+ "amount_single_country_usd": 36082750089.56,
+ "country": "Ukraine",
+ "data_date": "2026-11-29",
+ "documents": 344,
+ "first_year": 1994,
+ "iso3": "UKR",
+ "largest_projects": [
+  {
+   "amount_usd": 27513695782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2026,
+   "title": "Macroeconomic Support"
+  },
+  {
+   "amount_usd": 1700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2022,
+   "title": "PIO Grant Agreement with World Bank on Ukraine"
+  },
+  {
+   "amount_usd": 1000000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2022,
+   "title": "Ukraine Budget Support"
+  },
+  {
+   "amount_usd": 670500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 535245137.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Extraordinary Revenue Acceleration Loan to Ukraine Subsidy Cost"
+  },
+  {
+   "amount_usd": 447326058.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Procurement Assistance to the Government of Ukraine"
+  },
+  {
+   "amount_usd": 292522547.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 165653653.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Competitive Economy Program (CEP)"
+  },
+  {
+   "amount_usd": 156902049.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 119305333.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Ukraine Humanitarian Assistance Response Program (UHARP)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1246,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ukraine/",
+ "projects": 2011,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 137681000.0,
+  "1995": 151500000.0,
+  "1999": 203573971.55,
+  "2000": 170854000.0,
+  "2001": 287724094.0,
+  "2002": 20639931.0,
+  "2003": 145021411.0,
+  "2004": 12398523.0,
+  "2005": 4572147.0,
+  "2006": 2127546.0,
+  "2007": 39686438.0,
+  "2008": 24077386.0,
+  "2009": 2834105.0,
+  "2010": 44980168.0,
+  "2011": 76683486.0,
+  "2012": 46634488.0,
+  "2013": 85502760.0,
+  "2014": 30512968.0,
+  "2015": 42092710.0,
+  "2016": 217072390.0,
+  "2017": 180452600.0,
+  "2018": 288398890.0,
+  "2019": 49091632.0,
+  "2020": 13206206.0,
+  "2021": 41755890.0,
+  "2022": 31529148035.0,
+  "2023": 590924543.0,
+  "2024": 1021890087.0,
+  "2025": 621712684.0,
+  "unknown": 0.0
+ }
+}

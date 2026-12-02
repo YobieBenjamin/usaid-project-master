@@ -1,0 +1,108 @@
+{
+ "amount_usd": 1681657348.0,
+ "countries": {
+  "Asia Region": 4,
+  "Eastern Europe Region": 5,
+  "Egypt": 5,
+  "Ghana": 6,
+  "Jordan": 6,
+  "Kenya": 7,
+  "Kosovo": 5,
+  "Liberia": 5,
+  "Mali": 5,
+  "Nigeria": 5,
+  "Sub-Saharan Africa Region": 7,
+  "Sudan": 7,
+  "Tanzania": 5,
+  "United States": 41,
+  "World": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "largest_projects": [
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 222087396.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Private Capital Group for Africa (PCGA)"
+  },
+  {
+   "amount_usd": 204774738.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2020,
+   "title": "Peru and Andean Trade Capacity Building (PATCB) Program"
+  },
+  {
+   "amount_usd": 185362678.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Food, Agribusiness and Rural Markets (FARM)"
+  },
+  {
+   "amount_usd": 151807618.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2023,
+   "title": "Forest, Carbon, Markets and Climate (FCMC)"
+  },
+  {
+   "amount_usd": 137843933.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Business Environments for Agile Markets (BEAM)"
+  },
+  {
+   "amount_usd": 136196619.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "ACCESO"
+  },
+  {
+   "amount_usd": 60726351.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2015,
+   "title": "Promoting Alliances and Strategies (PRAES)"
+  },
+  {
+   "amount_usd": 48443183.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Governance and Economic Management Support (GEMS)"
+  },
+  {
+   "amount_usd": 32776874.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2019,
+   "title": "Azerbaijan Competitiveness and Trade"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-other/",
+ "projects": 77,
+ "projects_by_first_fy": {
+  "2003": 1,
+  "2006": 1,
+  "2007": 6,
+  "2008": 6,
+  "2009": 7,
+  "2010": 26,
+  "2011": 11,
+  "2012": 19
+ },
+ "sector": "SUPPORT- MANAGEMENT: OTHER"
+}

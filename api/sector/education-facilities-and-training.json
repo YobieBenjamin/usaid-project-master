@@ -1,0 +1,121 @@
+{
+ "amount_usd": 2440209000.0,
+ "countries": {
+  "Africa": 19,
+  "America": 9,
+  "Asia": 7,
+  "Bolivia": 10,
+  "Botswana": 7,
+  "Congo Republic": 7,
+  "Dominican Republic": 10,
+  "Egypt": 8,
+  "El Salvador": 8,
+  "Eswatini": 9,
+  "Indonesia": 18,
+  "North & Central America": 10,
+  "Regional Programs": 58,
+  "South of Sahara": 8,
+  "regional": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 291000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 113531000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 94108000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 86309000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 67000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 58172000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1988,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 43700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "SUPPORT TO TERTIARY EDUCATION"
+  },
+  {
+   "amount_usd": 41592000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1988,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 40761000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 35429000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "HUMAN RESOURCES DEV. FOR AFRICA"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/education-facilities-and-training/",
+ "projects": 288,
+ "projects_by_first_fy": {
+  "1973": 1,
+  "1976": 1,
+  "1977": 1,
+  "1978": 1,
+  "1979": 1,
+  "1980": 15,
+  "1981": 18,
+  "1982": 27,
+  "1983": 18,
+  "1984": 30,
+  "1985": 25,
+  "1986": 29,
+  "1987": 22,
+  "1988": 5,
+  "1989": 29,
+  "1990": 9,
+  "1991": 6,
+  "1992": 34,
+  "1993": 11,
+  "1996": 2,
+  "1999": 3
+ },
+ "sector": "Education facilities and training"
+}

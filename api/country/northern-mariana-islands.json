@@ -1,0 +1,89 @@
+{
+ "amount_single_country_usd": 20696000.0,
+ "country": "Northern Mariana Islands",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1984,
+ "iso3": "MNP",
+ "largest_projects": [
+  {
+   "amount_usd": 10158000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "FISHERY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 4225000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "MARINE RESOURCES"
+  },
+  {
+   "amount_usd": 1234000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "MOTHER / CHILD CARE"
+  },
+  {
+   "amount_usd": 1068000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL SERVICES"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "REGIONAL AGR. DEV."
+  },
+  {
+   "amount_usd": 800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "FAMILY PLANNING"
+  },
+  {
+   "amount_usd": 672000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "ENVIRONMENTAL PROTECTION"
+  },
+  {
+   "amount_usd": 547000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "AIDS PREVENTION/CONTROL"
+  },
+  {
+   "amount_usd": 495000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "DISASTER RELIEF"
+  },
+  {
+   "amount_usd": 441000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  }
+ ],
+ "last_year": 1991,
+ "multi_country_projects": 0,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/northern-mariana-islands/",
+ "projects": 11,
+ "single_country_amount_by_first_fy_usd": {
+  "1984": 1000000.0,
+  "1986": 495000.0,
+  "1991": 19201000.0
+ }
+}

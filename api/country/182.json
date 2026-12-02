@@ -1,0 +1,59 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "182",
+ "data_date": "2026-11-29",
+ "documents": 76,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Albania DGA evaluation : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Albanian social sector rehabilitation and support program (SSRP)/A) : cooperative agreement # 182-A-00-00-00104-00 -- external evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "An evaluation of ACCESS-FP's work in Albania : postpartum and postabortion family planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Anti-trafficking technical assistance : Albania anti-trafficking evaluation, October 24-December 19, 2005"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Albania land market project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation : Albania child survival project -- Diber Prefecture, Albania (districts of Diber, Bulqize, and Mat), October 1, 2003-September 30, 2008"
+  }
+ ],
+ "last_year": 2021,
+ "multi_country_projects": 12,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/182/",
+ "projects": 18,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

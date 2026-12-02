@@ -1,0 +1,31 @@
+{
+ "amount_by_first_fy": {
+  "2001": 33776523.0,
+  "2002": 6386113.0,
+  "2003": 456044.0,
+  "2004": 2794915.0,
+  "2005": 64617253.0,
+  "2006": 318234.0,
+  "2007": 11319829.0,
+  "2008": 9021644.0,
+  "2010": 3678388.0,
+  "2013": 757794.0,
+  "2014": 44323.0
+ },
+ "amount_usd": 133171060.0,
+ "countries": {
+  "Djibouti": 1,
+  "Eastern Africa Region": 2,
+  "Egypt": 2,
+  "Ethiopia": 61,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-ethiopia/",
+ "partner": "Unspecified Vendors - Ethiopia",
+ "projects": 61,
+ "see_also": []
+}

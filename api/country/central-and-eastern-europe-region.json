@@ -1,0 +1,95 @@
+{
+ "amount_single_country_usd": 216864587.0,
+ "country": "Central and Eastern Europe Region",
+ "data_date": "2026-11-29",
+ "documents": 8,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 138800900.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Central and Eastern Europe (SEED)"
+  },
+  {
+   "amount_usd": 75629000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Central and Eastern Europe Regional (SEED)"
+  },
+  {
+   "amount_usd": 492116.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2003,
+   "title": "Assistance for Eastern Europe and the Baltic States"
+  },
+  {
+   "amount_usd": 280364.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Assistance for Eastern Europe and the Baltic States"
+  },
+  {
+   "amount_usd": 271493.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2003,
+   "title": "EUR REG SO 2.2 RULE OF LAW"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2003,
+   "title": "EUR REG SO 3.4 SOCIAL TRANSITIONS"
+  },
+  {
+   "amount_usd": 150000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2004,
+   "title": "Fiscal and Administrative Decentralization"
+  },
+  {
+   "amount_usd": 114788.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2005,
+   "title": "Non-Bank Financial Institutions Development"
+  },
+  {
+   "amount_usd": 113608.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2007,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 89918.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Pension Reform"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 141,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-and-eastern-europe-region/",
+ "projects": 184,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 138800900.0,
+  "2000": 75629000.0,
+  "2001": 887227.0,
+  "2002": 1241246.0,
+  "2003": 40814.0,
+  "2004": 1634.0,
+  "2005": 19951.0,
+  "2006": 228815.0,
+  "2009": 15000.0
+ }
+}

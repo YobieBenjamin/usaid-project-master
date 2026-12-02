@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 2363334873.0,
+  "2002": 330551146.0,
+  "2003": 39134651.0,
+  "2004": 104781773.0,
+  "2005": 48172536.0,
+  "2006": 204000.0,
+  "2007": 4524123.0,
+  "2008": 5587503.0,
+  "2009": 1000000.0,
+  "2013": 163028.0
+ },
+ "amount_usd": 2897453633.0,
+ "countries": {
+  "Asia": 4,
+  "Eastern Europe Region": 3,
+  "Ghana": 3,
+  "Guatemala": 3,
+  "Kenya": 7,
+  "Latin America and Caribbean Region": 4,
+  "Lebanon": 4,
+  "Malawi": 7,
+  "Middle East and North Africa Region": 4,
+  "Mozambique": 3,
+  "Philippines": 5,
+  "Romania": 5,
+  "South Africa": 6,
+  "Sub-Saharan Africa Region": 13,
+  "World": 28
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2021,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/multilateral-organizations-other/",
+ "partner": "Multilateral Organizations - Other",
+ "projects": 125,
+ "see_also": []
+}

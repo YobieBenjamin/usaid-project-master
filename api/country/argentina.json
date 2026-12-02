@@ -1,0 +1,89 @@
+{
+ "amount_single_country_usd": 466000.0,
+ "country": "Argentina",
+ "data_date": "2026-11-29",
+ "documents": 434,
+ "first_year": 1963,
+ "iso3": "ARG",
+ "largest_projects": [
+  {
+   "amount_usd": 251000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - EAI Interest to Environmental Fund"
+  },
+  {
+   "amount_usd": 215000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID EAI INTEREST TO ENVIRONMENTAL FUND"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ANIMAL DISEASE AND MEAT TECHNOLOGY LABORATORIES"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ARGENTINA - FARM AND COUNTRY ELEVATOR GRAIN STORAGE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Argentina -- feasibility studies"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "BALCARCE AGRICULTURAL COLLEGE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "PUBLIC ADMINISTRATION"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Pre-contract survey report of the secondary schools"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "TEXTBOOK RENTAL LIBRARIES"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "U.S. component of Argentine-United States Joint Commission on Foot-and-Mouth Disease and the U.S. Advisory Committee on Foot-and-Mouth Disease : final report"
+  }
+ ],
+ "last_year": 2000,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/argentina/",
+ "projects": 17,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 251000.0,
+  "2000": 215000.0,
+  "unknown": 0.0
+ }
+}

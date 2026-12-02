@@ -1,0 +1,80 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "687",
+ "data_date": "2026-11-29",
+ "documents": 381,
+ "first_year": 1983,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ADRA Madagascar child survival XIV : Toamasina child survival project -- mid-term evaluation report : Toamasina II District, Toamasina Province, Madagascar"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Community healthcare SANTENET2 project : final evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation of the PSI social marketing project in Madagascar"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation of the PSI social marketing project in Madagascar"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Madagascar anti-corruption initiative program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term program evaluation consultancy report of module 3, profitable and environmentally sound farming systems replace slash-and-burn agricultural practices at the landscape scale"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of three biodiversity and ecotourism activities in Mozambique"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of three biodiversity and ecotourism activities in Mozambique"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of three biodiversity and ecotourism activities in Mozambique"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 16,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/687/",
+ "projects": 25,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

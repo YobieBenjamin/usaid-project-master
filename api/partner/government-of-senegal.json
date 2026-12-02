@@ -1,0 +1,36 @@
+{
+ "amount_by_first_fy": {
+  "2001": 108858639.0,
+  "2006": 733451.0,
+  "2007": 268375.0,
+  "2008": 15190089.0,
+  "2009": 154927.0,
+  "2010": 175000.0,
+  "2012": 3144765.0,
+  "2013": 1602002.0,
+  "2014": 9219619.0,
+  "2015": 349826.0,
+  "2016": 7792638.0,
+  "2018": 12676391.0,
+  "2019": 3404204.0,
+  "2020": 13776359.0,
+  "2021": 10485216.0,
+  "2022": 7493400.0,
+  "2023": 10491271.0,
+  "2024": 439999.0
+ },
+ "amount_usd": 206256171.0,
+ "countries": {
+  "Burkina Faso": 1,
+  "Senegal": 54,
+  "West Africa Region": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-senegal/",
+ "partner": "Government of Senegal",
+ "projects": 54,
+ "see_also": []
+}

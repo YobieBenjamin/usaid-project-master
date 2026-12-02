@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "1996": 16970000.0,
+  "2001": 61701447.0,
+  "2002": 15522268.0,
+  "2003": 1315575.0,
+  "2004": 33893979.0,
+  "2006": 9519105.0,
+  "2007": 420000.0,
+  "2008": 1962628.0,
+  "2009": 16829514.0,
+  "2011": 23587234.0,
+  "2012": 8119019.0,
+  "2019": 26805223.0,
+  "2020": 6500000.0
+ },
+ "amount_usd": 223145992.0,
+ "countries": {
+  "521": 1,
+  "613": 1,
+  "Bangladesh": 2,
+  "Burkina Faso": 2,
+  "Colombia": 2,
+  "DR Congo": 6,
+  "Development Support": 2,
+  "Haiti": 2,
+  "Population and Humanitarian Assistance": 2,
+  "Rwanda": 7,
+  "Senegal": 2,
+  "South Africa": 2,
+  "Sub-Saharan Africa Region": 4,
+  "West Africa Region": 4,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1996,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/tulane-university/",
+ "partner": "Tulane University",
+ "projects": 31,
+ "see_also": []
+}

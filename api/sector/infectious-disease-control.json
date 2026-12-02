@@ -1,0 +1,119 @@
+{
+ "amount_usd": 893274909.42,
+ "countries": {
+  "Africa": 7,
+  "Bilateral": 6,
+  "Ecuador": 3,
+  "Haiti": 4,
+  "Kazakhstan": 4,
+  "Kyrgyzstan": 4,
+  "Nigeria": 3,
+  "Pakistan": 3,
+  "Regional Programs": 12,
+  "Russia": 4,
+  "Tajikistan": 3,
+  "Turkmenistan": 5,
+  "Ukraine": 4,
+  "Uzbekistan": 5,
+  "unspecified": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1975,
+ "largest_projects": [
+  {
+   "amount_usd": 48775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 47100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1991,
+   "title": "MALARIA CONTROL"
+  },
+  {
+   "amount_usd": 45267000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 39056000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "AFRICAN DISEASE CONTROL"
+  },
+  {
+   "amount_usd": 38000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1978,
+   "last_fy": 1979,
+   "title": "MALARIA CONTROL"
+  },
+  {
+   "amount_usd": 36850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 35801000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100004  HEALTH CARE IMPROVEMENT"
+  },
+  {
+   "amount_usd": 29098000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1977,
+   "last_fy": 1985,
+   "title": "MALARIA CONTROL"
+  },
+  {
+   "amount_usd": 26000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "DIARRHEAL DISEASES CONTROL"
+  },
+  {
+   "amount_usd": 24902000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/infectious-disease-control/",
+ "projects": 95,
+ "projects_by_first_fy": {
+  "1975": 1,
+  "1977": 1,
+  "1978": 1,
+  "1979": 1,
+  "1981": 5,
+  "1982": 2,
+  "1983": 1,
+  "1985": 2,
+  "1986": 1,
+  "1987": 1,
+  "1988": 3,
+  "1989": 2,
+  "1990": 2,
+  "1991": 6,
+  "1992": 3,
+  "1994": 24,
+  "1996": 6,
+  "1999": 24,
+  "2000": 9
+ },
+ "sector": "INFECTIOUS DISEASE CONTROL"
+}

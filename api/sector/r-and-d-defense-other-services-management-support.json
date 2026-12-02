@@ -1,0 +1,106 @@
+{
+ "amount_usd": 425351435.0,
+ "countries": {
+  "Afghanistan": 4,
+  "Armenia": 3,
+  "Cambodia": 4,
+  "DR Congo": 3,
+  "El Salvador": 3,
+  "Ethiopia": 9,
+  "Haiti": 5,
+  "Indonesia": 7,
+  "Myanmar": 3,
+  "Nepal": 3,
+  "Nigeria": 3,
+  "Pakistan": 7,
+  "Ukraine": 5,
+  "United States": 44,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 129490059.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+  },
+  {
+   "amount_usd": 32116147.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "CSO Sustainability Index for Sub-Saharan Africa"
+  },
+  {
+   "amount_usd": 26684763.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Review of Office of Middle East Programs (OMEP) Youth Initiatives"
+  },
+  {
+   "amount_usd": 25612969.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2023,
+   "title": "IT support - Phoenix Support Task Order"
+  },
+  {
+   "amount_usd": 15031636.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Process, Quality, and Engineering (PQE) Support"
+  },
+  {
+   "amount_usd": 2708881.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2018,
+   "title": "Post Election Needs Assessment"
+  },
+  {
+   "amount_usd": 838700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2014,
+   "title": "Sukkur Support Facility, Northern Sidh"
+  },
+  {
+   "amount_usd": 98350.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2013,
+   "title": "Final Evaluation of LOKAL"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "2011 FOREIGN SERVICE PERFORMANCE BOARDS - SUMMER TENURE BOARD CARL RAHMAAN RETIRED MEMBER"
+  }
+ ],
+ "last_fy": 2023,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/r-and-d-defense-other-services-management-support/",
+ "projects": 64,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 2,
+  "2009": 10,
+  "2010": 11,
+  "2011": 20,
+  "2012": 20
+ },
+ "sector": "R&D- DEFENSE OTHER: SERVICES (MANAGEMENT/SUPPORT)"
+}

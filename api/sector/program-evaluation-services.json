@@ -1,0 +1,108 @@
+{
+ "amount_usd": 246375175.0,
+ "countries": {
+  "Egypt": 11,
+  "El Salvador": 6,
+  "Ethiopia": 8,
+  "Georgia": 9,
+  "Ghana": 6,
+  "Indonesia": 6,
+  "Jamaica": 9,
+  "Kenya": 7,
+  "Kosovo": 7,
+  "Nepal": 10,
+  "Pakistan": 15,
+  "Philippines": 16,
+  "Serbia": 7,
+  "United States": 21,
+  "World": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 59675761.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "Effective Municipalities Initiatives (EMI) Program"
+  },
+  {
+   "amount_usd": 28786531.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Afghan Biodiversity Support Program (ABSP)"
+  },
+  {
+   "amount_usd": 26684763.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Review of Office of Middle East Programs (OMEP) Youth Initiatives"
+  },
+  {
+   "amount_usd": 23432837.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2015,
+   "title": "Assessment of Basic Education in Kosovo"
+  },
+  {
+   "amount_usd": 22108475.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2021,
+   "title": "Monitoring and Evaluation of Emergency Plan Progress II (MEEPP II)"
+  },
+  {
+   "amount_usd": 21195289.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2021,
+   "title": "Evaluation of USAID/CMMs People-to-People Reconciliation Fund"
+  },
+  {
+   "amount_usd": 16651009.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Agricultural Knowledge and Program Support (AKPS)"
+  },
+  {
+   "amount_usd": 11612655.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2016,
+   "title": "Knowledge Sharing and Analysis Project"
+  },
+  {
+   "amount_usd": 10279657.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2018,
+   "title": "Early Warning and Response Design Support (EWARDS)"
+  },
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/program-evaluation-services/",
+ "projects": 106,
+ "projects_by_first_fy": {
+  "2004": 1,
+  "2005": 1,
+  "2006": 1,
+  "2007": 1,
+  "2008": 27,
+  "2009": 36,
+  "2010": 23,
+  "2011": 16
+ },
+ "sector": "PROGRAM EVALUATION SERVICES"
+}

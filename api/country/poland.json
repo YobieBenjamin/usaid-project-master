@@ -1,0 +1,101 @@
+{
+ "amount_single_country_usd": 136978325.05,
+ "country": "Poland",
+ "data_date": "2026-11-29",
+ "documents": 15,
+ "first_year": 1982,
+ "iso3": "POL",
+ "largest_projects": [
+  {
+   "amount_usd": 36352000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "ACCELERATED DEVELOPMENT AND GROWTH OF PRIVATE ENTE"
+  },
+  {
+   "amount_usd": 19412000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE COMPETITIVE AND MARKET-RESPONSIVE PRIVATE FIN"
+  },
+  {
+   "amount_usd": 18898000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 10513410.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2017,
+   "title": "Assistance for Eastern Europe and the Baltic States"
+  },
+  {
+   "amount_usd": 8236957.03,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 6913000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE EFFECTIVE, RESPONSIBLE, AND ACCOUNTABLE LOCAL"
+  },
+  {
+   "amount_usd": 6236000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 5775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1988,
+   "title": "PRIVATE FARMER ASSISTANCE"
+  },
+  {
+   "amount_usd": 5671000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "EFFECTIVE RESPONSIBLE ACCOUNTABLE LOCAL GOVERNMENT PUBLIC ADMINISTRATION"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "MEDICAL SUPPLIES"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 44,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/poland/",
+ "projects": 105,
+ "single_country_amount_by_first_fy_usd": {
+  "1986": 4000000.0,
+  "1988": 6775000.0,
+  "1995": 81575000.0,
+  "1999": 20000430.06,
+  "2000": 7442000.0,
+  "2001": 13252474.0,
+  "2002": 3801270.0,
+  "2003": 0.0,
+  "2004": 75000.0,
+  "2005": 57151.0,
+  "2006": 0.0,
+  "2007": 0.0,
+  "2009": 0.0,
+  "2016": 0.0,
+  "unknown": 0.0
+ }
+}

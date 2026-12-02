@@ -1,0 +1,28 @@
+{
+ "amount_by_first_fy": {
+  "2001": 119045650.0,
+  "2002": 2176009.0,
+  "2004": 8743809.0,
+  "2005": 4552006.0,
+  "2006": 44900914.0,
+  "2008": 6990361.0,
+  "2009": 9048797.0,
+  "2010": 243116.0,
+  "2013": 8931360.0,
+  "2014": 0.0,
+  "2015": 509551202.0,
+  "2017": 4000000.0
+ },
+ "amount_usd": 718183224.0,
+ "countries": {
+  "Kenya": 33
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-kenya/",
+ "partner": "Government of Kenya",
+ "projects": 33,
+ "see_also": []
+}

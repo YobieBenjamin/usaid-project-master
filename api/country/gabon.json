@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 5603996.0,
+ "country": "Gabon",
+ "data_date": "2026-11-29",
+ "documents": 4,
+ "first_year": 1975,
+ "iso3": "GAB",
+ "largest_projects": [
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "SECTORS NOT SPECIFIED"
+  },
+  {
+   "amount_usd": 600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2018,
+   "title": "FY 2013 ASHA Award - The Christian and Missionary Alliance/Bongolo Hospital"
+  },
+  {
+   "amount_usd": 3996.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2013,
+   "title": "Development Assistance - Development Assistance"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Analysis of private sector housing initiatives in Gabon"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 11,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/gabon/",
+ "projects": 68,
+ "single_country_amount_by_first_fy_usd": {
+  "1975": 5000000.0,
+  "2006": 3996.0,
+  "2014": 600000.0,
+  "unknown": 0.0
+ }
+}

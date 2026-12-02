@@ -1,0 +1,129 @@
+{
+ "amount_single_country_usd": 4524219111.0,
+ "country": "Mozambique",
+ "data_date": "2026-11-29",
+ "documents": 1201,
+ "first_year": 1976,
+ "iso3": "MOZ",
+ "largest_projects": [
+  {
+   "amount_usd": 227859959.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Efficiencies for Clinical HIV Outcomes (ECHO) Activity in Mozambique"
+  },
+  {
+   "amount_usd": 189900565.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "CHASS -Clinical HIV/AIDS Services Strengthening - Mozambique"
+  },
+  {
+   "amount_usd": 101791333.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "Gait Post Emergency Reconstruction PA (Government Accountability Improves Trust)"
+  },
+  {
+   "amount_usd": 93015194.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2013,
+   "title": "INCREASED RURAL HOUSEHOLD INCOME IN FOCUS AREAS"
+  },
+  {
+   "amount_usd": 89038417.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2022,
+   "title": "Clinical HIV/AIDS Services Strengthening Project"
+  },
+  {
+   "amount_usd": 84210316.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Service Delivery and Support for Orphans and Vulnerable Children (SDS-OVC-MZ)"
+  },
+  {
+   "amount_usd": 73304964.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Nisome!/Let's Read Activity"
+  },
+  {
+   "amount_usd": 70106241.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "IRIP Post Emergency Reconstruction PA"
+  },
+  {
+   "amount_usd": 68349014.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "USAID Quality Health Initiative"
+  },
+  {
+   "amount_usd": 61352403.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2024,
+   "title": "Strengthening Communities through Integrated Programming (SCIP) - Zambezia"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1536,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mozambique/",
+ "projects": 3596,
+ "single_country_amount_by_first_fy_usd": {
+  "1985": 26550000.0,
+  "1986": 9570000.0,
+  "1987": 24850000.0,
+  "1988": 1439000.0,
+  "1989": 24482000.0,
+  "1990": 42674000.0,
+  "1991": 23000000.0,
+  "1992": 99770200.0,
+  "1993": 43179300.0,
+  "1994": 52366100.0,
+  "1995": 51227800.0,
+  "1996": 90464500.0,
+  "1997": 23530700.0,
+  "1998": 65258200.0,
+  "1999": 104065200.0,
+  "2000": 96656400.0,
+  "2001": 361649693.0,
+  "2002": 45826697.0,
+  "2003": 19578458.0,
+  "2004": 133661267.0,
+  "2005": 65115465.0,
+  "2006": 34677512.0,
+  "2007": 51924984.0,
+  "2008": 54961503.0,
+  "2009": 246501992.0,
+  "2010": 268524965.0,
+  "2011": 162852305.0,
+  "2012": 116873667.0,
+  "2013": 46678647.0,
+  "2014": 59629995.0,
+  "2015": 68187454.0,
+  "2016": 249919014.0,
+  "2017": 115112355.0,
+  "2018": 67904602.0,
+  "2019": 537545476.0,
+  "2020": 235297788.0,
+  "2021": 268466131.0,
+  "2022": 346519451.0,
+  "2023": 87647172.0,
+  "2024": 88995851.0,
+  "2025": 9460960.0,
+  "2026": 1622307.0,
+  "unknown": 0.0
+ }
+}

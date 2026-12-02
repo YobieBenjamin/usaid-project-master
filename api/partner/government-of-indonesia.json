@@ -1,0 +1,28 @@
+{
+ "amount_by_first_fy": {
+  "2001": 287087689.0,
+  "2006": 3000620.0,
+  "2007": 588892.0,
+  "2008": 12429.0,
+  "2009": 207224.0,
+  "2010": 2212998.0,
+  "2012": 3000000.0,
+  "2013": 35066.0,
+  "2014": 59882.0,
+  "2015": 6000000.0,
+  "2017": 689806.0,
+  "2018": 2611179.0
+ },
+ "amount_usd": 305505785.0,
+ "countries": {
+  "Indonesia": 27
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-indonesia/",
+ "partner": "Government of Indonesia",
+ "projects": 27,
+ "see_also": []
+}

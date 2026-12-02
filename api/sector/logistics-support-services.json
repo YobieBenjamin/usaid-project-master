@@ -1,0 +1,105 @@
+{
+ "amount_usd": 81235932.0,
+ "countries": {
+  "Bangladesh": 2,
+  "Brazil": 5,
+  "Congo Republic": 4,
+  "DEMOCRATIC REPUBLIC OF THE": 4,
+  "DR Congo": 2,
+  "Egypt": 10,
+  "Ghana": 4,
+  "Guinea": 2,
+  "Iraq": 3,
+  "Kazakhstan": 7,
+  "Madagascar": 3,
+  "Peru": 4,
+  "Rwanda": 3,
+  "Thailand": 3,
+  "United States": 17
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 81235932.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "A SEMINAR AND CONTEST FOR TURKMENISTAN MEDIA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "ARTC: HANDLING SERVICE AND STORAGE CHARGE FOR SECURITY EQUIPMENT ON TRAINING CENTER (31ST FLOOR)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Administration and Oversight"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "CASUAL LABORS SERVICES THIS IS A BPA WITH AN OVERALL CEILING PRICE OF $4000.00. THE MAXIMUM AGGREGATE DOLLAR VALUE OF ALL TASK ORDERS AWARDED TO ALL CONTRACTORS CANNOT EXCEED THE CONTRACT CEILING. THI"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CONFERENCE FACILITIES FOR A MEETING"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CONFERENCE FACILITIES FOR A WORKSHOP"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CONFERENCE FACILITIES/LOGISTICS FOR A RETREAT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "CONFERENCE PACKAGE 50TH ANNIVERSARY EVENT/ALMATY (115-11-1380)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "CONFERENCE PACKAGE FOR PEACE AND SECURITY TEAM FOR THE HOSTING OF A TECHNICAL ADVISORY GROUP MEETING FROM MAY 19-21, 2009TAS::72 1021::TAS"
+  }
+ ],
+ "last_fy": 2020,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/logistics-support-services/",
+ "projects": 100,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 19,
+  "2009": 38,
+  "2010": 20,
+  "2011": 22
+ },
+ "sector": "LOGISTICS SUPPORT SERVICES"
+}

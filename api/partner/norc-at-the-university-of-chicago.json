@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2011": 43712863.0,
+  "2012": 64918541.0,
+  "2013": 73206105.0,
+  "2015": 14286924.0,
+  "2016": 23564996.0,
+  "2018": 50575121.0,
+  "2023": 12330694.0,
+  "2024": 22509950.0,
+  "2025": 133348.0
+ },
+ "amount_usd": 305238542.0,
+ "countries": {
+  "114": 5,
+  "527": 4,
+  "617": 5,
+  "621": 5,
+  "Bangladesh": 4,
+  "Cambodia": 4,
+  "Colombia": 5,
+  "Georgia": 4,
+  "Kenya": 10,
+  "Liberia": 6,
+  "Malawi": 4,
+  "Philippines": 4,
+  "Uganda": 7,
+  "World": 8,
+  "Zambia": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2011,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norc-at-the-university-of-chicago/",
+ "partner": "NORC at the University of Chicago",
+ "projects": 44,
+ "see_also": []
+}

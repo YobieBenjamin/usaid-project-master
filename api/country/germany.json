@@ -1,0 +1,54 @@
+{
+ "amount_single_country_usd": 37000000.0,
+ "country": "Germany",
+ "data_date": "2026-11-29",
+ "documents": 204,
+ "first_year": 1970,
+ "iso3": "DEU",
+ "largest_projects": [
+  {
+   "amount_usd": 37000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2026,
+   "title": "Childcare Incentive Fund"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- EARTH-LEAKAGE CIRCUIT BREAKERS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "OFFICE SUPPLIES PER THE LIST (115-12-0422)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "PROCURE WATER DISTILLERS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "TO PARTICIPATE IN A SIMULATION EXERCISE."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/germany/",
+ "projects": 12,
+ "single_country_amount_by_first_fy_usd": {
+  "2009": 0.0,
+  "2012": 0.0,
+  "2022": 37000000.0
+ }
+}

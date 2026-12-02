@@ -1,0 +1,136 @@
+{
+ "amount_single_country_usd": 4428523657.0,
+ "country": "El Salvador",
+ "data_date": "2026-11-29",
+ "documents": 8478,
+ "first_year": 1958,
+ "iso3": "SLV",
+ "largest_projects": [
+  {
+   "amount_usd": 582000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "BALANCE-OF-PAYMENT SUPP."
+  },
+  {
+   "amount_usd": 381960000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1990,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 254410000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "INDUSTRIAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 166150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1985,
+   "title": "PRIVATE SECTOR SUPPORT"
+  },
+  {
+   "amount_usd": 147352000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "PEACE AND NATIONAL RECOVERY"
+  },
+  {
+   "amount_usd": 110776150.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "LIVES OF TARGETED EARTHQUAKE VICTIMS IMPROVED"
+  },
+  {
+   "amount_usd": 82000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "POLICY REFORM SUPPORT"
+  },
+  {
+   "amount_usd": 78783000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "HEALTH, HEALTH SERVICES"
+  },
+  {
+   "amount_usd": 75000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "EARTHQUAKE RECONS."
+  },
+  {
+   "amount_usd": 66000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1985,
+   "title": "AGRARIAN REFORM CREDIT"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1151,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/el-salvador/",
+ "projects": 2380,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 6500000.0,
+  "1978": 5650000.0,
+  "1979": 4200000.0,
+  "1980": 121630000.0,
+  "1981": 68750000.0,
+  "1982": 469538000.0,
+  "1983": 47522000.0,
+  "1984": 269278000.0,
+  "1985": 712024000.0,
+  "1986": 78158000.0,
+  "1987": 505899000.0,
+  "1988": 84653000.0,
+  "1989": 28950000.0,
+  "1990": 74447000.0,
+  "1991": 29590000.0,
+  "1992": 325759200.0,
+  "1993": 102727200.0,
+  "1994": 56428000.0,
+  "1995": 62671000.0,
+  "1996": 65237100.0,
+  "1997": 20466000.0,
+  "1998": 9581400.0,
+  "1999": 62353800.0,
+  "2000": 32441000.0,
+  "2001": 196841745.0,
+  "2002": 86877203.0,
+  "2003": 14193183.0,
+  "2004": 7842218.0,
+  "2005": 36812450.0,
+  "2006": 38653086.0,
+  "2007": 8546509.0,
+  "2008": 4926262.0,
+  "2009": 2918433.0,
+  "2010": 16558213.0,
+  "2011": 47469694.0,
+  "2012": 27825150.0,
+  "2013": 106607433.0,
+  "2014": 27166070.0,
+  "2015": 34688939.0,
+  "2016": 24954207.0,
+  "2017": 71943806.0,
+  "2018": 64827064.0,
+  "2019": 9691251.0,
+  "2020": 9679225.0,
+  "2021": 61590016.0,
+  "2022": 100879616.0,
+  "2023": 92593427.0,
+  "2024": 66469632.0,
+  "2025": 23515125.0,
+  "unknown": 0.0
+ }
+}

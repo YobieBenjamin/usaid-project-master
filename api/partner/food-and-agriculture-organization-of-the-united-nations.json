@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2006": 463081392.0,
+  "2008": 0.0,
+  "2009": 29946551.0,
+  "2010": 14591889.0,
+  "2011": 9582468.0
+ },
+ "amount_usd": 517202300.0,
+ "countries": {
+  "Burkina Faso": 2,
+  "Chad": 3,
+  "Côte d'Ivoire": 2,
+  "Egypt": 2,
+  "Ethiopia": 7,
+  "Georgia": 2,
+  "Italy": 2,
+  "Madagascar": 3,
+  "Nicaragua": 3,
+  "Niger": 3,
+  "Pakistan": 3,
+  "Senegal": 2,
+  "Somalia": 5,
+  "Sudan": 3,
+  "Zimbabwe": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-and-agriculture-organization-of-the-united-nations/",
+ "partner": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+ "projects": 42,
+ "see_also": []
+}

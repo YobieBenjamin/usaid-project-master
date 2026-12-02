@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2005": 26858601.0,
+  "2006": 17946793.0,
+  "2007": 8937054.0,
+  "2008": 3783147.0,
+  "2009": 188998.0,
+  "2012": 5084714.0,
+  "2013": 255456961.0,
+  "2014": 8036661.0,
+  "2015": 6704570.0,
+  "2022": 0.0
+ },
+ "amount_usd": 332997499.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Asia Region": 3,
+  "Dominican Republic": 14,
+  "Ecuador": 8,
+  "El Salvador": 17,
+  "Guatemala": 1,
+  "Haiti": 5,
+  "Honduras": 2,
+  "Jamaica": 5,
+  "Latin America and Caribbean Region": 2,
+  "Middle East and North Africa Region": 2,
+  "Pakistan": 2,
+  "Palestine": 4,
+  "Panama": 1,
+  "World": 15
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/open-system-sciences/",
+ "partner": "Open System Sciences",
+ "projects": 57,
+ "see_also": []
+}

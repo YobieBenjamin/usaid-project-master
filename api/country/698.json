@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "698",
+ "data_date": "2026-11-29",
+ "documents": 697,
+ "first_year": 1980,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Africa Biodiversity Collaborative Group (ABCG) : performance evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Africa Bureau anti-corruption initiative (ACI) mid-term evaluation : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Assessment of capacity strengthening in the C-Change project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Business as unusual : a summative evaluation of the education for development and democracy initiative for Africa [EDDI]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Catholic Relief Services/Senegambia : development activity program (DAP), FY 2002-FY2006 -- mid-term evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ENCAP achievements, lessons and future directions : a review of USAID Africa Bureau's environmental capacity building program, 1995-2003"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End-performance evaluation of the managing democratic elections in Africa (MDEA) activity"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "In-depth evaluation of the Reaching Every District [RED] approach in the African region"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of USAID's counter-extremism programming in Africa"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Pan-Africa artisan enterprise development (PAED) project : mid-term evaluation"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 32,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/698/",
+ "projects": 43,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

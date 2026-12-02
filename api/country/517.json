@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "517",
+ "data_date": "2026-11-29",
+ "documents": 258,
+ "first_year": 1986,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Development effectiveness evaluation study : program for political education and management, 2nd phase (formation of young leaders, FYL))"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation : USAID/Dominican Republic Batey community development project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation : USAID/Dominican Republic Batey community development project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of REDSALUD and USAID/DR strategic support to reform of the Dominican health sector"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of USAID strategy to increase potable water access and sanitation in rural areas : Dominican Republic"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the USAID/Dominican Republic biodiversity portfolio : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the USAID/Dominican Republic biodiversity portfolio : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the USAID/Dominican Republic biodiversity portfolio : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the USAID/Dominican Republic biodiversity portfolio : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the USAID/Dominican Republic biodiversity portfolio : final report"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 30,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/517/",
+ "projects": 48,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

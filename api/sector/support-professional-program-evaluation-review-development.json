@@ -1,0 +1,105 @@
+{
+ "amount_usd": 270511672.0,
+ "countries": {
+  "Afghanistan": 6,
+  "Egypt": 7,
+  "Ethiopia": 6,
+  "Georgia": 9,
+  "Ghana": 5,
+  "Indonesia": 6,
+  "Kenya": 8,
+  "Latin America and Caribbean Region": 5,
+  "Peru": 6,
+  "Serbia": 7,
+  "South Africa": 8,
+  "Uganda": 10,
+  "United States": 16,
+  "World": 8,
+  "Zimbabwe": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 57904548.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2024,
+   "title": "Asia and Middle East Economic Growth Best Practices (AMEG) Project"
+  },
+  {
+   "amount_usd": 48028669.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2019,
+   "title": "SPPM- Feedback M&E - MOBIS 5"
+  },
+  {
+   "amount_usd": 46245009.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2023,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 26684763.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Review of Office of Middle East Programs (OMEP) Youth Initiatives"
+  },
+  {
+   "amount_usd": 21497154.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "EDU: LAC Reads Component II: Evidence"
+  },
+  {
+   "amount_usd": 21195289.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2021,
+   "title": "Evaluation of USAID/CMMs People-to-People Reconciliation Fund"
+  },
+  {
+   "amount_usd": 16651009.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Agricultural Knowledge and Program Support (AKPS)"
+  },
+  {
+   "amount_usd": 13926651.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Assessment of the Asia-Pacific Regional Climate Change Adaptation"
+  },
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  },
+  {
+   "amount_usd": 6564480.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Bangladeshs Democracy and Governance Program Evaluations Project (BDGPE)"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-program-evaluation-review-development/",
+ "projects": 68,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 3,
+  "2009": 5,
+  "2010": 2,
+  "2012": 57
+ },
+ "sector": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT"
+}

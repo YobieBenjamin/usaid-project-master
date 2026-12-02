@@ -1,0 +1,59 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "China, Republic of (Taiwan)",
+ "data_date": "2026-11-29",
+ "documents": 4141,
+ "first_year": 1960,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Country economic program : China (Taiwan) telecommunications expansion"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Determinants of family planning attitudes and practices; report on study conducted in Taiwan, 1969-1972"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Divestiture of state enterprises in Taiwan : a case study of an economy in transition"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Extended risk housing guaranty paper -- Taiwan : United Builders, Ltd."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Grant by the United States of America to American Bureau for Medical Aid to China, Inc. for the Cheng Hsin Rehabilitation Center"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Lower Tachien hydroelectric project"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 27,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/china-republic-of-taiwan/",
+ "projects": 33,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

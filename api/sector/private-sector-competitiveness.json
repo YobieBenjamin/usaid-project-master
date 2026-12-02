@@ -1,0 +1,125 @@
+{
+ "amount_usd": 44749014121.0,
+ "countries": {
+  "Afghanistan": 150,
+  "Eastern Europe Region": 138,
+  "Egypt": 126,
+  "Ethiopia": 135,
+  "Eurasia Region": 110,
+  "Georgia": 107,
+  "Ghana": 111,
+  "Haiti": 94,
+  "Indonesia": 114,
+  "Jordan": 108,
+  "Kenya": 117,
+  "Pakistan": 118,
+  "Sub-Saharan Africa Region": 136,
+  "Ukraine": 107,
+  "World": 542
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 1059242267.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 494848440.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2016,
+   "title": "Thriving Eco Led By Private Sector"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  },
+  {
+   "amount_usd": 468971326.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/private-sector-competitiveness/",
+ "projects": 2758,
+ "projects_by_first_fy": {
+  "2001": 176,
+  "2002": 139,
+  "2003": 86,
+  "2004": 94,
+  "2005": 110,
+  "2006": 79,
+  "2007": 155,
+  "2008": 180,
+  "2009": 138,
+  "2010": 94,
+  "2011": 113,
+  "2012": 115,
+  "2013": 176,
+  "2014": 96,
+  "2015": 98,
+  "2016": 77,
+  "2017": 72,
+  "2018": 96,
+  "2019": 94,
+  "2020": 107,
+  "2021": 118,
+  "2022": 109,
+  "2023": 121,
+  "2024": 88,
+  "2025": 27
+ },
+ "sector": "Private Sector Competitiveness"
+}

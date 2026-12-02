@@ -1,0 +1,52 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "511",
+ "data_date": "2026-11-29",
+ "documents": 239,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the CIES adolescent program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation : Bolivian productivity and competitiveness project (BPC)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation for the FY 2002-2006 Bolivia Title II development assistance program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Project assistance completion report : special development activities II -- project 511-0623"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "The final evaluation of the FY2002-2008 Bolivia Title II development assistance program"
+  }
+ ],
+ "last_year": 2016,
+ "multi_country_projects": 11,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/511/",
+ "projects": 16,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

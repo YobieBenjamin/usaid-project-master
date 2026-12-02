@@ -1,0 +1,68 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Netherlands",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2008,
+ "iso3": "NLD",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "DEVELOPMENT CREDIT AUTHORITY PERMITS USAID TO ISSUE PARTIAL LOAN GUARANTEES TO PRIVATE LENDERS FOR ECONOMIC DEVELOPMENT. FOREIGN ASSIST ACT 1961"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "FOUNDATIONS OF FINANCE COURSE FOR TWO WEEKS IN AMSTERDAM.  BEN HUBBARD IS PARTICPANT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "NEW:PSC HR ADVISOR - C.GETTRIDGE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "ONGOING EMERGENCY EARTHQUAKE RESPONSE HUMANITARIAN SUPPORT REQUIREMENTS IN HAITI REQUIRED THE PROCUREMENT OF FOUR EMERGENCY HEALTH KITS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE CONTRACTOR SHALL PROVIDE 30 EMERGENCY HEALTH KITS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2011,
+   "title": "THE PURPOSE OF THIS PERSONAL SERVICE CONTRACT (PSC) IS TO ESTABLISH AN EMPLOYEE/EMPLOYER RELATIONSHIP WITH THE CONTRACTOR FOR PERFORMANCE OF SERVICES PERSONALLY BY HER AS ADVISOR FOR HUMAN RESOURCES A"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "TUITION, BOARDING AND INSURANCE FOR PARTICIPANTS AT A TRAINING COURSE"
+  }
+ ],
+ "last_year": 2021,
+ "multi_country_projects": 3,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/netherlands/",
+ "projects": 10,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2010": 0.0,
+  "2012": 0.0
+ }
+}

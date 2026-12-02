@@ -1,0 +1,102 @@
+{
+ "amount_single_country_usd": 42956449.0,
+ "country": "Hungary",
+ "data_date": "2026-11-29",
+ "documents": 2,
+ "first_year": 1989,
+ "iso3": "HUN",
+ "largest_projects": [
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 7235000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASED SOUNDNESS OF FISCAL POL. AND FISCAL MGT."
+  },
+  {
+   "amount_usd": 6415000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "ACCELERATED DEVELOPMENT AND GROWTH OF PRIVATE ENTE"
+  },
+  {
+   "amount_usd": 5850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCR.,BETTER-INFORMED CIT. PART. IN POL. AND ECON."
+  },
+  {
+   "amount_usd": 4400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "CROSS CUTTING AND SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 1850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE ECONOMICALLY SOUND AND ENVIRONMENTALLY SUSTAI"
+  },
+  {
+   "amount_usd": 1485000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE COMPETITIVE AND MARKET-RESPONSIVE PRIVATE FIN"
+  },
+  {
+   "amount_usd": 914236.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Urban Development Assistance"
+  },
+  {
+   "amount_usd": 887511.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2007,
+   "title": "HUN SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 663224.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "Restructuring Agriculture + Agribusiness"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 341,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/hungary/",
+ "projects": 539,
+ "single_country_amount_by_first_fy_usd": {
+  "1991": 10000000.0,
+  "1995": 27235000.0,
+  "2001": 2779082.0,
+  "2002": 2024962.0,
+  "2003": 17788.0,
+  "2004": 100309.0,
+  "2005": 0.0,
+  "2006": 25000.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 50000.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "2014": 157879.0,
+  "2021": 566429.0,
+  "unknown": 0.0
+ }
+}

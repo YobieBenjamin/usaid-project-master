@@ -1,0 +1,132 @@
+{
+ "amount_single_country_usd": 6135149059.0,
+ "country": "Uganda",
+ "data_date": "2026-11-29",
+ "documents": 4685,
+ "first_year": 1961,
+ "iso3": "UGA",
+ "largest_projects": [
+  {
+   "amount_usd": 179886686.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2017,
+   "title": "Improved Human Capacity"
+  },
+  {
+   "amount_usd": 104034156.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "Regional Health Integration to Enhance Services in South West Uganda (RHITES-SW)"
+  },
+  {
+   "amount_usd": 94001542.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Humanitarian Food Assistance"
+  },
+  {
+   "amount_usd": 91578703.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Regional Health Integration to Enhance Services in East Central Uganda (RHITES-EC)"
+  },
+  {
+   "amount_usd": 85736929.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Uganda Health Activity (UHA)"
+  },
+  {
+   "amount_usd": 82737086.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2026,
+   "title": "HIV Commodities"
+  },
+  {
+   "amount_usd": 82000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 79804387.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Indoor Residual Spraying (IRS) Project"
+  },
+  {
+   "amount_usd": 78255229.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "Strengthening Ugandas Systems for Treating AIDS Nationally (SUSTAIN)"
+  },
+  {
+   "amount_usd": 76179241.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Integrated Child and Youth Development (ICYD) Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1647,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uganda/",
+ "projects": 3517,
+ "single_country_amount_by_first_fy_usd": {
+  "1981": 5000000.0,
+  "1982": 6999000.0,
+  "1983": 7550000.0,
+  "1984": 9550000.0,
+  "1985": 25090000.0,
+  "1986": 4362000.0,
+  "1987": 5550000.0,
+  "1988": 32902000.0,
+  "1989": 18179000.0,
+  "1990": 26600000.0,
+  "1991": 29590000.0,
+  "1992": 55362300.0,
+  "1993": 33833900.0,
+  "1994": 35977800.0,
+  "1995": 54153500.0,
+  "1996": 37003600.0,
+  "1997": 56491800.0,
+  "1998": 35903600.0,
+  "1999": 91069699.0,
+  "2000": 78712900.0,
+  "2001": 116901508.0,
+  "2002": 78749630.0,
+  "2003": 322214754.0,
+  "2004": 150547556.0,
+  "2005": 92907936.0,
+  "2006": 183230770.0,
+  "2007": 116342969.0,
+  "2008": 228495049.0,
+  "2009": 320244878.0,
+  "2010": 360754374.0,
+  "2011": 103931010.0,
+  "2012": 244517440.0,
+  "2013": 257811856.0,
+  "2014": 116045388.0,
+  "2015": 214816309.0,
+  "2016": 309472437.0,
+  "2017": 227367270.0,
+  "2018": 301557275.0,
+  "2019": 195383314.0,
+  "2020": 570631779.0,
+  "2021": 250050120.0,
+  "2022": 223747309.0,
+  "2023": 344473663.0,
+  "2024": 120271735.0,
+  "2025": 34801631.0,
+  "unknown": 0.0
+ }
+}

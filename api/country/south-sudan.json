@@ -1,0 +1,102 @@
+{
+ "amount_single_country_usd": 7020226343.0,
+ "country": "South Sudan",
+ "data_date": "2026-11-29",
+ "documents": 127,
+ "first_year": 2001,
+ "iso3": "SSD",
+ "largest_projects": [
+  {
+   "amount_usd": 443485100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2016,
+   "title": "USAID Title II Program"
+  },
+  {
+   "amount_usd": 324999056.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 309915133.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2019,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 269715004.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "To Expand Access To Essential Primary Healthcare, Respiratory Care For Severe COVID-19 Patients, And Comprehensive And Lifesaving Gender-Based Violence Services For Internally Displaced Persons (IDPs) And Conflict-Affected Vulnerable People."
+  },
+  {
+   "amount_usd": 259430000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2019,
+   "title": "Title II -"
+  },
+  {
+   "amount_usd": 247774367.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 221481721.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 213659917.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2020,
+   "title": "Contribution to WFP South Sudan ICSP 2018-2020"
+  },
+  {
+   "amount_usd": 204755000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "Food For Peace Emergency Programs (EP)"
+  },
+  {
+   "amount_usd": 200000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1215,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-sudan/",
+ "projects": 1847,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 134675789.0,
+  "2012": 170722907.0,
+  "2013": 392901874.0,
+  "2014": 971462665.0,
+  "2015": 119300848.0,
+  "2016": 685550324.0,
+  "2017": 330548123.0,
+  "2018": 504266206.0,
+  "2019": 401245758.0,
+  "2020": 643678730.0,
+  "2021": 778675990.0,
+  "2022": 809838282.0,
+  "2023": 443138888.0,
+  "2024": 625996126.0,
+  "2025": 8223833.0,
+  "unknown": 0.0
+ }
+}

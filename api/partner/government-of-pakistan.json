@@ -1,0 +1,33 @@
+{
+ "amount_by_first_fy": {
+  "2002": 600000000.0,
+  "2005": 400000000.0,
+  "2006": 29432480.0,
+  "2008": 2687685.0,
+  "2010": 470535188.0,
+  "2011": 403613723.0,
+  "2012": 89751921.0,
+  "2013": 214567774.0,
+  "2015": 333479633.0,
+  "2016": 31798000.0,
+  "2017": 41691490.0,
+  "2018": 26975152.0,
+  "2019": 39847929.0,
+  "2020": 135000.0,
+  "2022": 366090.0
+ },
+ "amount_usd": 2684882065.0,
+ "countries": {
+  "Guatemala": 1,
+  "Mali": 1,
+  "Pakistan": 82
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-pakistan/",
+ "partner": "Government of Pakistan",
+ "projects": 82,
+ "see_also": []
+}

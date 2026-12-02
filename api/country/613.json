@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "613",
+ "data_date": "2026-11-29",
+ "documents": 568,
+ "first_year": 1987,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation : USAID's 'children first' orphans and vulnerable children (OVC) project in Zimbabwe"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation of the USAID/Zimbabwe family AIDS initiative (FAI) project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "End of project evaluation report : revitalisation of smallholder agricultural production in Zimbabwe (RSAPZ) 2010-2012"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Zimbabwe American Development Foundation project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation report : rebuilding livelihoods and resiliency in Zimbabwe (ZDL) project implemented by Land O'Lakes and funded by USAID"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final report : final evaluation of the Zimbabwe civil society strengthening program (CSSP)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Improving TB diagnosis :  performance evaluation of the TB CARE medical specimen transport system in Zimbabwe"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation : USAID/Zimbabwe promoting recovery in Zimbabwe (PRIZE) project : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of USAID/Zimbabwe's families and communities for the elimination of HIV (FACE-HIV) project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of the strengthening private sector services project in Zimbabwe"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 30,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/613/",
+ "projects": 42,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

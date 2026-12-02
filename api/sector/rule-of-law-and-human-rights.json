@@ -1,0 +1,125 @@
+{
+ "amount_usd": 30405384977.0,
+ "countries": {
+  "Afghanistan": 86,
+  "Cambodia": 91,
+  "Colombia": 109,
+  "DR Congo": 75,
+  "Dominican Republic": 74,
+  "Eastern Europe Region": 75,
+  "Ethiopia": 85,
+  "Haiti": 80,
+  "Kenya": 66,
+  "Latin America and Caribbean Region": 102,
+  "Liberia": 83,
+  "Mexico": 77,
+  "Nigeria": 66,
+  "Sub-Saharan Africa Region": 81,
+  "World": 312
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 1371991195.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Afghanistan Reconstruction Trust Fund (ARTF) I"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 470000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 371219447.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "Challenge Tuberculosis (TB)"
+  },
+  {
+   "amount_usd": 370409598.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 369870740.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "BRDG Task Order 2: SO4 Governance"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/rule-of-law-and-human-rights/",
+ "projects": 1897,
+ "projects_by_first_fy": {
+  "2001": 87,
+  "2002": 61,
+  "2003": 43,
+  "2004": 43,
+  "2005": 51,
+  "2006": 67,
+  "2007": 113,
+  "2008": 131,
+  "2009": 94,
+  "2010": 68,
+  "2011": 62,
+  "2012": 88,
+  "2013": 109,
+  "2014": 72,
+  "2015": 66,
+  "2016": 77,
+  "2017": 66,
+  "2018": 91,
+  "2019": 85,
+  "2020": 73,
+  "2021": 79,
+  "2022": 101,
+  "2023": 82,
+  "2024": 68,
+  "2025": 20
+ },
+ "sector": "Rule of Law and Human Rights"
+}

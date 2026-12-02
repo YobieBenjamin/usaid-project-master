@@ -1,0 +1,38 @@
+{
+ "amount_by_first_fy": {
+  "2002": 135761453.0,
+  "2004": 6884372.0,
+  "2006": 13170796.0,
+  "2007": 1019445.0,
+  "2008": 857419.0,
+  "2009": 240.0,
+  "2010": 51129.0,
+  "2013": 9655330.0,
+  "2014": 1976380.0,
+  "2015": 350471.0,
+  "2024": 15226.0
+ },
+ "amount_usd": 169742261.0,
+ "countries": {
+  "Albania": 10,
+  "Bosnia and Herzegovina": 32,
+  "Egypt": 4,
+  "Hungary": 10,
+  "Moldova": 12,
+  "North Macedonia": 11,
+  "Pakistan": 1,
+  "Saudi Arabia": 2,
+  "Syria": 9,
+  "Türkiye": 10,
+  "World": 10,
+  "Yemen": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-bosnia-and-herzegovina/",
+ "partner": "Unspecified Vendors - Bosnia and Herzegovina",
+ "projects": 35,
+ "see_also": []
+}

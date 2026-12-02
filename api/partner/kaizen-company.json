@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2011": 1549480.0,
+  "2014": 8328541.0,
+  "2015": 16561562.0,
+  "2016": 13786439.0,
+  "2017": 3576958.0,
+  "2018": 21575878.0,
+  "2019": 23876656.0,
+  "2020": 38089745.0,
+  "2021": 12175203.0,
+  "2022": 13834458.0,
+  "2023": 22552720.0,
+  "2025": 249903.0
+ },
+ "amount_usd": 176157543.0,
+ "countries": {
+  "278": 1,
+  "386": 1,
+  "656": 1,
+  "Djibouti": 2,
+  "Eastern Africa Region": 2,
+  "Egypt": 1,
+  "Ethiopia": 2,
+  "Georgia": 1,
+  "Jordan": 3,
+  "Liberia": 1,
+  "Morocco": 2,
+  "Niger West Africa South Of Sahara": 2,
+  "Pakistan": 6,
+  "West Africa Region": 3,
+  "World": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2011,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/kaizen-company/",
+ "partner": "Kaizen Company",
+ "projects": 36,
+ "see_also": []
+}

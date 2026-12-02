@@ -1,0 +1,104 @@
+{
+ "amount_usd": 40949048.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Bolivia": 1,
+  "Egypt": 22,
+  "Haiti": 3,
+  "Israel": 1,
+  "Italy": 1,
+  "Jordan": 1,
+  "Kenya": 1,
+  "Mali": 1,
+  "Mexico": 1,
+  "Montenegro": 1,
+  "Nepal": 3,
+  "Nicaragua": 1,
+  "Nigeria": 2,
+  "United States": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 40949048.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2016,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "BASAR PROJECT BASE AWARD TAS::72 1037::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "BPA FOR ATTESTATION ENGAGEMENT FOR COOPERATIVE AGREEMENT WITH RJC."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CHANGE OF LABOR CATAGORY FOR ANE STAFFER PLUS FUNDS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "CONFLICT MANAGEMENT AND MITIGATION - FINANCIAL REVIEWSTAS::72 1037::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "CONTRACTORS SERVICSE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "DELIVERY ORDER FOR FS SHARE AGAINST THE BLANKET PURCHASE AGREEMENT."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "Financial Sector Enabling Environment"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "GEORGE JENKINS  ACTING CONTROLLERTAS::72 1000::TAS"
+  }
+ ],
+ "last_fy": 2016,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-services/",
+ "projects": 52,
+ "projects_by_first_fy": {
+  "2008": 30,
+  "2009": 7,
+  "2010": 9,
+  "2011": 6
+ },
+ "sector": "FINANCIAL SERVICES"
+}

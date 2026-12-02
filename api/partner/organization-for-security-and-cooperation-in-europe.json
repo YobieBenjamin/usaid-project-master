@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2001": 237854021.0,
+  "2002": 124083651.0,
+  "2003": 58020129.0,
+  "2004": 50560266.0,
+  "2005": 750.0,
+  "2009": 2342940.0,
+  "2010": 898789.0,
+  "2011": 715354.0,
+  "2012": 388366.0,
+  "2014": 0.0,
+  "2015": 0.0,
+  "2018": 82292.0
+ },
+ "amount_usd": 474946558.0,
+ "countries": {
+  "Armenia": 2,
+  "Azerbaijan": 5,
+  "Bosnia and Herzegovina": 5,
+  "Bulgaria": 1,
+  "Georgia": 3,
+  "Kazakhstan": 1,
+  "Kyrgyzstan": 2,
+  "Moldova": 2,
+  "North Macedonia": 3,
+  "Serbia": 1,
+  "Tajikistan": 3,
+  "Ukraine": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/organization-for-security-and-cooperation-in-europe/",
+ "partner": "Organization for Security and Cooperation in Europe",
+ "projects": 29,
+ "see_also": []
+}

@@ -1,0 +1,97 @@
+{
+ "amount_single_country_usd": 18224980.0,
+ "country": "Mauritius",
+ "data_date": "2026-11-29",
+ "documents": 134,
+ "first_year": 1970,
+ "iso3": "MUS",
+ "largest_projects": [
+  {
+   "amount_usd": 6914000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1987,
+   "title": "GENERAL IMPORTS"
+  },
+  {
+   "amount_usd": 5350000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1991,
+   "title": "INDUSTRIAL DIVERSIFICATION"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "PUBLIC ADMINISTRATION"
+  },
+  {
+   "amount_usd": 178500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Commodity Value for  Wheat Flour / Approximate Number of people fed: 150000. / Metric Tons: 850."
+  },
+  {
+   "amount_usd": 172400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Commodity Value for  Wheat Flour / Metric Tons: 825."
+  },
+  {
+   "amount_usd": 108700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Commodity Value for  Wheat Flour / Metric Tons: 520."
+  },
+  {
+   "amount_usd": 106200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Total Freight for  Wheat Flour / Approximate Number of people fed: 150000. / Metric Tons: 850."
+  },
+  {
+   "amount_usd": 103100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Total Freight for  Wheat Flour / Metric Tons: 825."
+  },
+  {
+   "amount_usd": 65700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Commodity Value for  Wheat, Soy Blend / Metric Tons: 150."
+  },
+  {
+   "amount_usd": 65000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Total Freight for  Wheat Flour / Metric Tons: 520."
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 17,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mauritius/",
+ "projects": 87,
+ "single_country_amount_by_first_fy_usd": {
+  "1982": 6914000.0,
+  "1985": 5000000.0,
+  "1988": 5350000.0,
+  "1992": 348800.0,
+  "1993": 533700.0,
+  "1995": 63700.0,
+  "2001": 3238.0,
+  "2002": 8798.0,
+  "2006": 2744.0,
+  "2011": 0.0,
+  "unknown": 0.0
+ }
+}

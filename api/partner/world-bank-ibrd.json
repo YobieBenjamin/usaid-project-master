@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "1981": 2135000.0,
+  "1982": 28340000.0,
+  "1986": 1800000.0,
+  "1987": 13879000.0,
+  "1989": 3511000.0,
+  "2004": 206622815.0,
+  "2007": 19300000.0,
+  "2008": 28748628.0,
+  "2009": 7489165.0,
+  "2011": 13900762.0,
+  "2017": 868466394.0
+ },
+ "amount_usd": 1194192764.0,
+ "countries": {
+  "Africa Regional": 3,
+  "Bangladesh": 5,
+  "Colombia": 3,
+  "DR Congo": 3,
+  "Ethiopia": 3,
+  "Ghana": 3,
+  "Guatemala": 3,
+  "Honduras": 4,
+  "India": 7,
+  "Mali": 4,
+  "Nepal": 4,
+  "Nigeria": 5,
+  "Peru": 4,
+  "United States": 6,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1981,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-bank-ibrd/",
+ "partner": "World Bank (IBRD)",
+ "projects": 25,
+ "see_also": []
+}

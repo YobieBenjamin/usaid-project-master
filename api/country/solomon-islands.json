@@ -1,0 +1,93 @@
+{
+ "amount_single_country_usd": 4616434.0,
+ "country": "Solomon Islands",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2002,
+ "iso3": "SLB",
+ "largest_projects": [
+  {
+   "amount_usd": 2600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Disaster Risk Mitigation"
+  },
+  {
+   "amount_usd": 1500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2019,
+   "title": "Disaster Risk Reduction in Solomon Islands"
+  },
+  {
+   "amount_usd": 243290.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2017,
+   "title": "OFDA-2014-Solomon Islands/Floods-Grant-SCF US"
+  },
+  {
+   "amount_usd": 150050.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2016,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 50000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2015,
+   "title": "USAID/OFDA GRANT FOR SOLOMON ISLANDS CYCLONE"
+  },
+  {
+   "amount_usd": 40266.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "USAID Pay and Benefits"
+  },
+  {
+   "amount_usd": 32828.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "USAID Travel and Transportation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Capacity Building, Preparedness, and Planning"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 45,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/solomon-islands/",
+ "projects": 65,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 150050.0,
+  "2014": 243290.0,
+  "2015": 1550000.0,
+  "2022": 2600000.0,
+  "2024": 32828.0,
+  "2025": 40266.0,
+  "unknown": 0.0
+ }
+}

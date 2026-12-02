@@ -1,0 +1,33 @@
+{
+ "amount_by_first_fy": {
+  "2001": 334763788.0,
+  "2002": 13960991.0,
+  "2004": 37307.0,
+  "2005": 54017963.0,
+  "2006": 9894.0,
+  "2008": 3953955.0,
+  "2009": 7254735.0,
+  "2010": 8053904.0,
+  "2011": 119818.0,
+  "2013": 32860469.0,
+  "2014": 482349.0
+ },
+ "amount_usd": 455515173.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Burundi": 4,
+  "Central African Republic": 1,
+  "Eastern Africa Region": 1,
+  "Lebanon": 3,
+  "Mozambique": 51,
+  "World": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-mozambique/",
+ "partner": "Unspecified Vendors - Mozambique",
+ "projects": 59,
+ "see_also": []
+}

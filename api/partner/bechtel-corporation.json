@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "2001": 224745830.0,
+  "2002": 42866615.0,
+  "2003": 2290491925.0,
+  "2004": 65637297.0,
+  "2005": 275000.0,
+  "2010": 840460.0,
+  "2013": 0.0
+ },
+ "amount_usd": 2624857127.0,
+ "countries": {
+  "Asia": 3,
+  "Bosnia and Herzegovina": 2,
+  "Eastern Europe Region": 5,
+  "Egypt": 3,
+  "Eurasia Region": 1,
+  "Indonesia": 1,
+  "Iraq": 3,
+  "Latvia": 2,
+  "Lithuania": 2,
+  "Middle East and North Africa Region": 3,
+  "Nigeria": 1,
+  "Poland": 1,
+  "Romania": 2,
+  "Sub-Saharan Africa Region": 2,
+  "World": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2020,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/bechtel-corporation/",
+ "partner": "Bechtel Corporation",
+ "projects": 40,
+ "see_also": []
+}

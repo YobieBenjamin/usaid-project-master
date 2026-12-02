@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 14862835.0,
+  "2009": 1270011.0,
+  "2010": 40712077.0,
+  "2013": 192265.0,
+  "2014": 2540561.0,
+  "2015": 19191998.0,
+  "2016": 11218628.0,
+  "2017": 8173550.0,
+  "2021": 27793857.0,
+  "2022": 45123219.0,
+  "2023": 61929900.0,
+  "2024": 46616934.0,
+  "2025": 17997892.0
+ },
+ "amount_usd": 297623727.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Chad": 2,
+  "DR Congo": 3,
+  "Egypt": 2,
+  "Ethiopia": 2,
+  "Haiti": 7,
+  "Liberia": 5,
+  "Madagascar": 4,
+  "Nigeria": 2,
+  "Pakistan": 3,
+  "Somalia": 3,
+  "Sudan": 6,
+  "Syria": 5,
+  "World": 12,
+  "Yemen": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-population-fund/",
+ "partner": "United Nations Population Fund",
+ "projects": 71,
+ "see_also": []
+}

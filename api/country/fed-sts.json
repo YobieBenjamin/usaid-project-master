@@ -1,0 +1,14 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Fed. Sts.",
+ "data_date": "2026-11-29",
+ "documents": 2,
+ "first_year": 2008,
+ "iso3": null,
+ "largest_projects": [],
+ "last_year": 2025,
+ "multi_country_projects": 203,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/fed-sts/",
+ "projects": 203,
+ "single_country_amount_by_first_fy_usd": {}
+}

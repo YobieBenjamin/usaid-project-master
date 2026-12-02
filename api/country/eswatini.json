@@ -1,0 +1,128 @@
+{
+ "amount_single_country_usd": 361061828.0,
+ "country": "Eswatini",
+ "data_date": "2026-11-29",
+ "documents": 3333,
+ "first_year": 1969,
+ "iso3": "SWZ",
+ "largest_projects": [
+  {
+   "amount_usd": 49879021.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Ready, Resourceful, Risk Aware (Triple R): OVC, Adolescent Girls and Young Women"
+  },
+  {
+   "amount_usd": 22887159.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "ASPIRE"
+  },
+  {
+   "amount_usd": 21888637.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2023,
+   "title": "Eswanti HIV/AIDS Project"
+  },
+  {
+   "amount_usd": 17758216.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2021,
+   "title": "Community Rapid and Effective Action Combating HIV/AIDS (REACH) III program"
+  },
+  {
+   "amount_usd": 15654328.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Combination Prevention Program"
+  },
+  {
+   "amount_usd": 14076456.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Eliminating Pediatric AIDS in Swaziland (EPAS) Program"
+  },
+  {
+   "amount_usd": 14056592.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2021,
+   "title": "Voluntary Medical Male Circumcision (VMMC), Early Infant Circumcision (EIMC) Service Delivery and Support to the Government of the Kingdom of Swaziland (GKOS)"
+  },
+  {
+   "amount_usd": 13669709.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2026,
+   "title": "HIV Services Support"
+  },
+  {
+   "amount_usd": 12378329.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2022,
+   "title": "EGPAF HIV Services"
+  },
+  {
+   "amount_usd": 11399000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 481,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eswatini/",
+ "projects": 696,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 750000.0,
+  "1978": 5400000.0,
+  "1979": 4600000.0,
+  "1980": 4400000.0,
+  "1981": 9185000.0,
+  "1982": 11452000.0,
+  "1983": 1089000.0,
+  "1984": 9483000.0,
+  "1985": 14902000.0,
+  "1986": 5325000.0,
+  "1987": 1980000.0,
+  "1988": 8492000.0,
+  "1989": 5004000.0,
+  "1990": 2371000.0,
+  "1991": 1350000.0,
+  "1992": 8970000.0,
+  "1993": 1817600.0,
+  "1994": 6256000.0,
+  "1995": 12213000.0,
+  "2002": 7879.0,
+  "2003": 5000.0,
+  "2004": 0.0,
+  "2006": 22263.0,
+  "2008": 55888.0,
+  "2009": 201874.0,
+  "2010": 168620.0,
+  "2011": 30073051.0,
+  "2012": 9970068.0,
+  "2013": 588181.0,
+  "2014": 577936.0,
+  "2015": 31814808.0,
+  "2016": 18276945.0,
+  "2017": 636040.0,
+  "2018": 49963083.0,
+  "2019": 44418669.0,
+  "2020": 105587.0,
+  "2021": 37909839.0,
+  "2022": 5531063.0,
+  "2023": 14433187.0,
+  "2024": 414418.0,
+  "2025": 847829.0,
+  "unknown": 0.0
+ }
+}

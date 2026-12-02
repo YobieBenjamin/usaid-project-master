@@ -1,0 +1,105 @@
+{
+ "amount_usd": 320839643.0,
+ "countries": {
+  "Afghanistan": 71,
+  "Bosnia and Herzegovina": 40,
+  "Congo Republic": 14,
+  "Egypt": 17,
+  "Ethiopia": 25,
+  "Ghana": 34,
+  "Haiti": 46,
+  "Iraq": 48,
+  "Kenya": 35,
+  "Mozambique": 105,
+  "Pakistan": 48,
+  "Rwanda": 22,
+  "Sudan": 16,
+  "Thailand": 37,
+  "United States": 384
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 185362678.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Food, Agribusiness and Rural Markets (FARM)"
+  },
+  {
+   "amount_usd": 115900543.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Staples Value Chain Project - NAFAKA"
+  },
+  {
+   "amount_usd": 18576864.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "AFR/DP/POSE - Buy-in under Transparency, Accountability & Performance (TAP) Project IDIQ"
+  },
+  {
+   "amount_usd": 515980.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2017,
+   "title": "USAID/OFDA PSC FOR DRC/CE"
+  },
+  {
+   "amount_usd": 295748.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2015,
+   "title": "USPSC/TCN Senior ROL/Pillar II Team Leader for the Office of Democracy and Governance USAID/Mexico"
+  },
+  {
+   "amount_usd": 187830.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2016,
+   "title": "Development Assistance Fund"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "- THIS AWARD IS FOR THE CONTRACTOR TO PERFORM PERSONAL SERVICES AS EXECUTIVE OFFICER FOR USAID/GUINEA & SIERRA LEONE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2012,
+   "title": "2 YEAR PSC CONTRACT FOR A SENIOR PRIVATE SECTOR DEVELOPMENT SPECIALIST"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "A NEW CONTRACT NUMBER HAS BEEN ASSIGNED TO CONTRACTOR AS TO CHANGE THE STATEMENT OF DUTIES AND CALCULATE NEW BUDGET FOR THE NEW CONTRACT PERIOD. TAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "ACI COORDINATOR, LAC/SA"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-personal-services-contracts/",
+ "projects": 1297,
+ "projects_by_first_fy": {
+  "2008": 156,
+  "2009": 114,
+  "2010": 218,
+  "2011": 308,
+  "2012": 501
+ },
+ "sector": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS"
+}

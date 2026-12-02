@@ -1,0 +1,103 @@
+{
+ "amount_single_country_usd": 54798586.0,
+ "country": "Chile",
+ "data_date": "2026-11-29",
+ "documents": 5652,
+ "first_year": 1961,
+ "iso3": "CHL",
+ "largest_projects": [
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1974,
+   "title": "AGRICULTURAL CO-OPERATIVE"
+  },
+  {
+   "amount_usd": 14000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1976,
+   "last_fy": 1976,
+   "title": "AGR. PRODUCTION"
+  },
+  {
+   "amount_usd": 10400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "PRIMARY HEALTH CARE"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "NUTRITIONAL DEVELOPM"
+  },
+  {
+   "amount_usd": 2285000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "RESPONSIVENESS OF KEY INSTITUTIONS TO CITIZENS' NE"
+  },
+  {
+   "amount_usd": 1329000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - EAI Interest to Environmental Fund"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "CHILE CIVIC EDUCATION PROGRAM"
+  },
+  {
+   "amount_usd": 951000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASED PUBLIC AND PRIVATE SECTOR CAPACITY (EAI)"
+  },
+  {
+   "amount_usd": 950000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "CHILE LEGISLATIVE ASSISTANCE CENTER"
+  },
+  {
+   "amount_usd": 912000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID EAI INTEREST TO ENVIRONMENTAL FUND"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 62,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/chile/",
+ "projects": 142,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 15000000.0,
+  "1975": 5000000.0,
+  "1976": 14000000.0,
+  "1991": 11000000.0,
+  "1992": 400000.0,
+  "1993": 1950000.0,
+  "1995": 3236000.0,
+  "1999": 1329000.0,
+  "2000": 912000.0,
+  "2002": 0.0,
+  "2008": 0.0,
+  "2010": 0.0,
+  "2016": 682239.0,
+  "2017": 100000.0,
+  "2022": 789347.0,
+  "2024": 400000.0,
+  "unknown": 0.0
+ }
+}

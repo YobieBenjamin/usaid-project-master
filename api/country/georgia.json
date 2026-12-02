@@ -1,0 +1,116 @@
+{
+ "amount_single_country_usd": 1769472204.0,
+ "country": "Georgia",
+ "data_date": "2026-11-29",
+ "documents": 524,
+ "first_year": 1994,
+ "iso3": "GEO",
+ "largest_projects": [
+  {
+   "amount_usd": 251645000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2011,
+   "title": "Fiscal policy"
+  },
+  {
+   "amount_usd": 46817851.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "GEO SO 1.5 ENERGY"
+  },
+  {
+   "amount_usd": 40444456.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2013,
+   "title": "GEO SO 3.1 HUMANITARIAN"
+  },
+  {
+   "amount_usd": 40199183.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2022,
+   "title": "Economic Prosperity Initiative (EPI)"
+  },
+  {
+   "amount_usd": 39808291.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2013,
+   "title": "GEO SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 34460425.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2018,
+   "title": "Municipal Infrastructure and Internally Displaced Persons (IDPs) - Infrastructure Rehabilitation Project: IDP Durable Housing"
+  },
+  {
+   "amount_usd": 30456000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "REDUCED HUMAN SUFFERING AND CRISIS IMPACT"
+  },
+  {
+   "amount_usd": 29530000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 29479002.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 26969910.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2017,
+   "title": "Private Enterprise Growth"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 908,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/georgia/",
+ "projects": 1714,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 36750000.0,
+  "1995": 39273000.0,
+  "1999": 85407805.0,
+  "2000": 97102600.0,
+  "2001": 206765884.0,
+  "2002": 5889892.0,
+  "2003": 8309552.0,
+  "2004": 95810239.0,
+  "2005": 17677125.0,
+  "2006": 16291516.0,
+  "2007": 21351910.0,
+  "2008": 8012598.0,
+  "2009": 275034072.0,
+  "2010": 97756463.0,
+  "2011": 105794032.0,
+  "2012": 58481248.0,
+  "2013": 33565695.0,
+  "2014": 95024221.0,
+  "2015": 42415322.0,
+  "2016": 21312697.0,
+  "2017": 4500000.0,
+  "2018": 39038173.0,
+  "2019": 63323101.0,
+  "2020": 50173546.0,
+  "2021": 69034502.0,
+  "2022": 94610633.0,
+  "2023": 37146700.0,
+  "2024": 37019678.0,
+  "2025": 6600000.0,
+  "unknown": 0.0
+ }
+}

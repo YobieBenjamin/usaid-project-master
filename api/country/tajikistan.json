@@ -1,0 +1,117 @@
+{
+ "amount_single_country_usd": 534269929.0,
+ "country": "Tajikistan",
+ "data_date": "2026-11-29",
+ "documents": 205,
+ "first_year": 1992,
+ "iso3": "TJK",
+ "largest_projects": [
+  {
+   "amount_usd": 32656053.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Feed the Future Tajikistan Agriculture and Land Governance Activity"
+  },
+  {
+   "amount_usd": 26208548.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2016,
+   "title": "TAJ SO 3.2 HEALTH"
+  },
+  {
+   "amount_usd": 23975000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Learn Together"
+  },
+  {
+   "amount_usd": 19447483.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Read with Me Activity"
+  },
+  {
+   "amount_usd": 18689487.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Agribusiness Competitiveness Activity in Tajikistan (ACAT)"
+  },
+  {
+   "amount_usd": 18263986.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2014,
+   "title": "TAJ SO 1.31 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 17927706.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2026,
+   "title": "Healthy Mother, Healthy Baby Activity"
+  },
+  {
+   "amount_usd": 17000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Food assistance"
+  },
+  {
+   "amount_usd": 16554815.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2023,
+   "title": "Feed the Future Tajikistan Agriculture and Water Project"
+  },
+  {
+   "amount_usd": 13158832.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "Feed the Future Tajikistan Health and Nutrition Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 817,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tajikistan/",
+ "projects": 1196,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 820000.0,
+  "1994": 23070000.0,
+  "1995": 8401000.0,
+  "1997": 9652200.0,
+  "1998": 4166200.0,
+  "1999": 20612600.0,
+  "2000": 12040700.0,
+  "2001": 45656796.0,
+  "2002": 53749533.0,
+  "2003": 9716088.0,
+  "2004": 9889871.0,
+  "2005": 16039663.0,
+  "2006": 11798600.0,
+  "2007": 8413600.0,
+  "2008": 8077062.0,
+  "2009": 20304107.0,
+  "2010": 7923037.0,
+  "2011": 0.0,
+  "2012": 10350633.0,
+  "2013": 11020684.0,
+  "2014": 2487702.0,
+  "2015": 29733225.0,
+  "2016": 19447483.0,
+  "2017": 10933140.0,
+  "2018": 28689487.0,
+  "2020": 87044302.0,
+  "2021": 5357500.0,
+  "2022": 30934612.0,
+  "2023": 26270104.0,
+  "2024": 1670000.0,
+  "unknown": 0.0
+ }
+}

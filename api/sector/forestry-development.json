@@ -1,0 +1,118 @@
+{
+ "amount_usd": 210668000.0,
+ "countries": {
+  "America": 2,
+  "Bilateral": 1,
+  "Brazil": 1,
+  "Burkina Faso": 1,
+  "Ecuador": 4,
+  "Haiti": 4,
+  "Honduras": 2,
+  "India": 7,
+  "Mali": 2,
+  "Pakistan": 3,
+  "Peru": 6,
+  "Regional Programs": 2,
+  "Senegal": 5,
+  "Sri Lanka": 3,
+  "Sudan": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "SOCIAL FORESTRY DEV."
+  },
+  {
+   "amount_usd": 18600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "FORESTRY, LOGGING"
+  },
+  {
+   "amount_usd": 16400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "FORESTRY DEV."
+  },
+  {
+   "amount_usd": 15879000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1993,
+   "title": "FORESTRY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1986,
+   "title": "FORESTRY PLANNING & DEV."
+  },
+  {
+   "amount_usd": 14000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "VILLAGE FORESTRY DEVELOP."
+  },
+  {
+   "amount_usd": 13700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "FORESTRY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 9784000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1990,
+   "title": "FORESTRY, LOGGING"
+  },
+  {
+   "amount_usd": 6500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "FORESTRY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 6500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "FORESTRY SECTOR DEV."
+  }
+ ],
+ "last_fy": 1998,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/forestry-development/",
+ "projects": 50,
+ "projects_by_first_fy": {
+  "1973": 1,
+  "1980": 6,
+  "1981": 2,
+  "1982": 5,
+  "1983": 5,
+  "1984": 1,
+  "1985": 6,
+  "1986": 3,
+  "1987": 3,
+  "1988": 5,
+  "1989": 3,
+  "1990": 2,
+  "1991": 2,
+  "1992": 2,
+  "1994": 1,
+  "1995": 1,
+  "1996": 1,
+  "1997": 1
+ },
+ "sector": "Forestry development"
+}

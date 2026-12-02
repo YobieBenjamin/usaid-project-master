@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 98150407.0,
+ "country": "Cabo Verde",
+ "data_date": "2026-11-29",
+ "documents": 608,
+ "first_year": 1972,
+ "iso3": "CPV",
+ "largest_projects": [
+  {
+   "amount_usd": 7275000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1985,
+   "title": "WATERSHED MANAGEMENT"
+  },
+  {
+   "amount_usd": 3299000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1983,
+   "title": "FOOD CROP RESEARCH"
+  },
+  {
+   "amount_usd": 2900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1993,
+   "title": "EXPORT DEVELOPMENT SERVICES"
+  },
+  {
+   "amount_usd": 2517000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2004,
+   "title": "Commodity Cost of USAID Title II Food Aid for 100% Monetization"
+  },
+  {
+   "amount_usd": 2302000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - COMMODITY - REGULAR DEVELOPMENT - CDO/PVO"
+  },
+  {
+   "amount_usd": 2300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1989,
+   "title": "WATERSHED DEVELOPMENT"
+  },
+  {
+   "amount_usd": 2176800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Commodity Cost of USAID Title II Food Aid for 100% Monetization"
+  },
+  {
+   "amount_usd": 2094000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2006,
+   "title": "Commodity Cost of USAID Title II Food Aid for Monetization"
+  },
+  {
+   "amount_usd": 2093100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Commodity Cost of USAID Title II Food Aid for 100% Monetization"
+  },
+  {
+   "amount_usd": 2088000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "Commodity Value for  Corn, bulk w/bags, needles, & twine / Metric Tons: 18000."
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 29,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cabo-verde/",
+ "projects": 217,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 8818000.0,
+  "1982": 3899000.0,
+  "1984": 2000000.0,
+  "1986": 2887000.0,
+  "1987": 1000000.0,
+  "1988": 1900000.0,
+  "1989": 1865000.0,
+  "1990": 2900000.0,
+  "1991": 3044000.0,
+  "1992": 4060800.0,
+  "1993": 3499300.0,
+  "1994": 4257900.0,
+  "1995": 5668400.0,
+  "1996": 6207900.0,
+  "1997": 3803200.0,
+  "1998": 6765400.0,
+  "1999": 4165800.0,
+  "2000": 8349200.0,
+  "2001": 3710842.0,
+  "2002": 3837557.0,
+  "2003": 3682400.0,
+  "2004": 4393262.0,
+  "2005": 3671792.0,
+  "2006": 3717300.0,
+  "2008": 41472.0,
+  "2010": 4882.0,
+  "unknown": 0.0
+ }
+}

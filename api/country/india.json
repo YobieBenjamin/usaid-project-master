@@ -1,0 +1,135 @@
+{
+ "amount_single_country_usd": 4416609715.0,
+ "country": "India",
+ "data_date": "2026-11-29",
+ "documents": 11451,
+ "first_year": 1962,
+ "iso3": "IND",
+ "largest_projects": [
+  {
+   "amount_usd": 91165000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - COMMODITY"
+  },
+  {
+   "amount_usd": 84684400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Commodity Value for  Corn, Soya Blend / Metric Tons: 140205.8."
+  },
+  {
+   "amount_usd": 82635218.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "Improved Health and Reduced Fertility in Targeted Areas"
+  },
+  {
+   "amount_usd": 79000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "FERTILIZER IMPORT/DISTRIB"
+  },
+  {
+   "amount_usd": 73965786.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2019,
+   "title": "Improved Access to Clean Energy and Water in Selected States"
+  },
+  {
+   "amount_usd": 69566608.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2014,
+   "title": "Improved Health and Reduced Fertility in Targeted Areas"
+  },
+  {
+   "amount_usd": 63169000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - COMMODITY - REGULAR DEVELOPMENT - CDO/PVO"
+  },
+  {
+   "amount_usd": 58000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1979,
+   "title": "RURAL ELECTRIFICATION"
+  },
+  {
+   "amount_usd": 55600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 50043600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "Commodity Cost of USAID Title II Food Aid for Maternal Child Health"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1232,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/india/",
+ "projects": 2959,
+ "single_country_amount_by_first_fy_usd": {
+  "1978": 68000000.0,
+  "1979": 80000000.0,
+  "1980": 212886000.0,
+  "1981": 43400000.0,
+  "1982": 90976000.0,
+  "1983": 91500000.0,
+  "1984": 100700000.0,
+  "1985": 55380000.0,
+  "1986": 79911000.0,
+  "1987": 59800000.0,
+  "1988": 13070000.0,
+  "1989": 30800000.0,
+  "1990": 11098000.0,
+  "1991": 12000000.0,
+  "1992": 254089600.0,
+  "1993": 133774500.0,
+  "1994": 153919100.0,
+  "1995": 163678400.0,
+  "1996": 189852200.0,
+  "1997": 97092300.0,
+  "1998": 116150100.0,
+  "1999": 298718300.0,
+  "2000": 267241300.0,
+  "2001": 259869262.0,
+  "2002": 217235858.0,
+  "2003": 175187877.0,
+  "2004": 79280019.0,
+  "2005": 75929776.0,
+  "2006": 75823686.0,
+  "2007": 69058849.0,
+  "2008": 54498716.0,
+  "2009": 21542836.0,
+  "2010": 5121900.0,
+  "2011": 3460144.0,
+  "2012": 87012805.0,
+  "2013": 26766853.0,
+  "2014": 49755214.0,
+  "2015": 83613802.0,
+  "2016": 86230082.0,
+  "2017": 18417256.0,
+  "2018": 27728039.0,
+  "2019": 64483858.0,
+  "2020": 115731599.0,
+  "2021": 107598229.0,
+  "2022": 19340296.0,
+  "2023": 39636016.0,
+  "2024": 27902918.0,
+  "2025": 1347025.0,
+  "unknown": 0.0
+ }
+}

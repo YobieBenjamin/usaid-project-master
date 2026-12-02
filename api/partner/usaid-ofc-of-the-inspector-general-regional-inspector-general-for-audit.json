@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "1975": 53000000.0,
+  "1976": 2600000.0,
+  "1977": 34716000.0,
+  "1978": 10000000.0,
+  "1980": 29249000.0,
+  "1981": 33206000.0,
+  "1982": 92576000.0,
+  "1983": 18760000.0,
+  "1984": 300000.0,
+  "1985": 13564000.0,
+  "1986": 230000.0,
+  "1988": 1900000.0,
+  "1991": 9000000.0
+ },
+ "amount_usd": 299101000.0,
+ "countries": {
+  "Africa Regional": 10,
+  "Bangladesh": 3,
+  "Burkina Faso": 6,
+  "Caribbean Regional": 5,
+  "Egypt": 7,
+  "El Salvador": 3,
+  "Indonesia": 5,
+  "Kenya": 6,
+  "Mali": 5,
+  "Nepal": 5,
+  "Population and Humanitarian Assistance": 13,
+  "Private and Development Cooperation": 7,
+  "Sahel Regional": 8,
+  "Senegal": 4,
+  "Technical Assistance": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1975,
+ "last_fy": 1991,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit/",
+ "partner": "USAID. Ofc. of the Inspector General. Regional Inspector General for Audit",
+ "projects": 88,
+ "see_also": []
+}

@@ -1,0 +1,116 @@
+{
+ "amount_usd": 11738006415.0,
+ "countries": {
+  "Asia Region": 64,
+  "Brazil": 50,
+  "Dominican Republic": 50,
+  "Indonesia": 68,
+  "Kenya": 76,
+  "Latin America and Caribbean Region": 57,
+  "Mali": 56,
+  "Mozambique": 46,
+  "Peru": 49,
+  "Philippines": 58,
+  "Sub-Saharan Africa Region": 94,
+  "Tanzania": 81,
+  "Uganda": 50,
+  "United States": 61,
+  "World": 230
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 468971326.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 240754725.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "CGIAR: Consultative Group on International Agricultural Research"
+  },
+  {
+   "amount_usd": 207577705.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "TPSNP 4"
+  },
+  {
+   "amount_usd": 207231297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2024,
+   "title": "Quick Response Technical Activities to Support Water Sector Programs Globally"
+  },
+  {
+   "amount_usd": 206358704.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "SEGIR MACRO II - Task Order 3"
+  },
+  {
+   "amount_usd": 204774738.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2020,
+   "title": "Peru and Andean Trade Capacity Building (PATCB) Program"
+  },
+  {
+   "amount_usd": 185362678.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Food, Agribusiness and Rural Markets (FARM)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/natural-resources-and-biodiversity/",
+ "projects": 937,
+ "projects_by_first_fy": {
+  "2001": 4,
+  "2002": 8,
+  "2003": 10,
+  "2004": 30,
+  "2005": 18,
+  "2006": 59,
+  "2007": 87,
+  "2008": 157,
+  "2009": 109,
+  "2010": 78,
+  "2011": 64,
+  "2012": 45,
+  "2013": 108,
+  "2014": 71,
+  "2015": 44,
+  "2016": 45
+ },
+ "sector": "Natural Resources and Biodiversity"
+}

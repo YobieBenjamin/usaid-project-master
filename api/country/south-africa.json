@@ -1,0 +1,121 @@
+{
+ "amount_single_country_usd": 5202310808.0,
+ "country": "South Africa",
+ "data_date": "2026-11-29",
+ "documents": 627,
+ "first_year": 1977,
+ "iso3": "ZAF",
+ "largest_projects": [
+  {
+   "amount_usd": 430976415.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "ANOVA APACE (Accelerating Program Achievements to Control the Epidemic Activity"
+  },
+  {
+   "amount_usd": 229790806.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Accelerating Program Achievements to Control the Epidemic (APACE) in Kwa Zulu Natal and Mpumalanga provinces"
+  },
+  {
+   "amount_usd": 181056309.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2019,
+   "title": "Cooperative Agreement to Right to Care"
+  },
+  {
+   "amount_usd": 161295500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Accelerating Program Achievements to Control the Epidemic (APACE) activities in Free State (Thabo Mofutsanyane) and Mpumalanga (Enlanzeni)"
+  },
+  {
+   "amount_usd": 129334204.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2015,
+   "title": "HIV/AIDS Treatment Project"
+  },
+  {
+   "amount_usd": 125401780.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2021,
+   "title": "INCREASED USE PRIMARY HEALTH SERVICES AND HIV/AIDS PREVENTIO"
+  },
+  {
+   "amount_usd": 119864523.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2026,
+   "title": "Bilateral Health APACE award to MAtCH, a division of the Wits Health Consortium"
+  },
+  {
+   "amount_usd": 118807438.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2019,
+   "title": "Systems Strengthening for Better HIV/TB Patient Outcomes (BroadReach Healthcare)"
+  },
+  {
+   "amount_usd": 115608998.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2022,
+   "title": "Performance for Health through Focused Outputs, Results and Management (PerFORM)"
+  },
+  {
+   "amount_usd": 115146619.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2015,
+   "title": "Wits Health Consortium Reproductive Health & HIV Research Unit (RHRU)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1595,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-africa/",
+ "projects": 3237,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 124200000.0,
+  "1993": 34100000.0,
+  "1994": 133674000.0,
+  "1995": 99981000.0,
+  "1996": 151532000.0,
+  "1997": 58538000.0,
+  "1998": 8248000.0,
+  "1999": 46376000.0,
+  "2000": 49257000.0,
+  "2001": 287604405.0,
+  "2002": 64408601.0,
+  "2003": 25893665.0,
+  "2004": 84540424.0,
+  "2005": 26464709.0,
+  "2006": 34094015.0,
+  "2007": 732114491.0,
+  "2008": 8785759.0,
+  "2009": 90276569.0,
+  "2010": 89564842.0,
+  "2011": 11465475.0,
+  "2012": 739904966.0,
+  "2013": 374467848.0,
+  "2014": 101040356.0,
+  "2015": 49014646.0,
+  "2016": 146320905.0,
+  "2017": 25402342.0,
+  "2018": 1193152293.0,
+  "2019": 157711039.0,
+  "2020": 69068482.0,
+  "2021": 25521726.0,
+  "2022": 35715853.0,
+  "2023": 66695557.0,
+  "2024": 45270280.0,
+  "2025": 11905560.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1752780445.0,
+  "2002": 523128291.0,
+  "2003": 59678282.0,
+  "2004": 156464042.0,
+  "2005": 1255451223.0,
+  "2006": 331244552.0,
+  "2007": 488347870.0,
+  "2008": 744580706.0,
+  "2009": 570017845.0,
+  "2010": 637248803.0,
+  "2011": 896170244.0,
+  "2012": 319357586.0,
+  "2013": 315199678.0,
+  "2014": 729855864.0,
+  "2015": 425417564.0,
+  "2016": 428888593.0,
+  "2017": 191883593.0,
+  "2018": 495574838.0,
+  "2019": 212880199.0,
+  "2020": 161350556.0,
+  "2021": 199079617.0,
+  "2022": 145177288.0,
+  "2023": 95739196.0,
+  "2024": 114528510.0,
+  "2025": 3647600.0
+ },
+ "amount_usd": 11253692985.0,
+ "countries": {
+  "Bolivia": 34,
+  "DR Congo": 82,
+  "Ethiopia": 72,
+  "Ghana": 17,
+  "Kenya": 65,
+  "Malawi": 17,
+  "Mozambique": 70,
+  "Nigeria": 29,
+  "South Africa": 19,
+  "Sub-Saharan Africa Region": 29,
+  "Tanzania": 18,
+  "Uganda": 26,
+  "United States": 24,
+  "World": 85,
+  "Zambia": 19
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [
+  "FHI360"
+ ],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-360/",
+ "partner": "FHI 360",
+ "projects": 651,
+ "see_also": [
+  {
+   "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/family-health-international/",
+   "partner": "FAMILY HEALTH INTERNATIONAL",
+   "relation": "its former name; Family Health International became FHI 360 in 2011"
+  },
+  {
+   "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-development-360-llc/",
+   "partner": "FHI DEVELOPMENT 360 LLC",
+   "relation": "a separately registered organization; both carry the FHI 360 name"
+  }
+ ]
+}

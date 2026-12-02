@@ -1,0 +1,131 @@
+{
+ "amount_single_country_usd": 1680286169.0,
+ "country": "Madagascar",
+ "data_date": "2026-11-29",
+ "documents": 4045,
+ "first_year": 1973,
+ "iso3": "MDG",
+ "largest_projects": [
+  {
+   "amount_usd": 128407465.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Accessible Continuum of Care and Essential Services Sustained (ACCESS)"
+  },
+  {
+   "amount_usd": 57431206.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Improving Market Partnerships and Access to Commodities Together (IMPACT)"
+  },
+  {
+   "amount_usd": 48808513.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "Maharo"
+  },
+  {
+   "amount_usd": 42080000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Food Assistance"
+  },
+  {
+   "amount_usd": 41780072.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "FIOVANA Nutrition Project"
+  },
+  {
+   "amount_usd": 37270234.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2022,
+   "title": "Integrated Social Marketing"
+  },
+  {
+   "amount_usd": 37259293.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2008,
+   "title": "Biodiversity Conservation"
+  },
+  {
+   "amount_usd": 35747560.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2021,
+   "title": "ASOTRY"
+  },
+  {
+   "amount_usd": 34993066.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2025,
+   "title": "Community-Based Integrated Health Program"
+  },
+  {
+   "amount_usd": 31599410.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2016,
+   "title": "Social Marketing Program for Child, Maternal, and Reproductive Health Products and Services"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1221,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/madagascar/",
+ "projects": 2245,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 1200000.0,
+  "1974": 3000000.0,
+  "1982": 392000.0,
+  "1985": 5000000.0,
+  "1986": 2844000.0,
+  "1987": 6416000.0,
+  "1988": 33986000.0,
+  "1989": 15243000.0,
+  "1990": 8837000.0,
+  "1991": 1542000.0,
+  "1992": 67577900.0,
+  "1993": 13954900.0,
+  "1994": 31412200.0,
+  "1995": 28425000.0,
+  "1996": 37577400.0,
+  "1997": 15964600.0,
+  "1998": 7458400.0,
+  "1999": 30925500.0,
+  "2000": 31516700.0,
+  "2001": 70410801.0,
+  "2002": 14169238.0,
+  "2003": 30396651.0,
+  "2004": 59880961.0,
+  "2005": 22238994.0,
+  "2006": 17542308.0,
+  "2007": 38523978.0,
+  "2008": 66546279.0,
+  "2009": 9008956.0,
+  "2010": 17970325.0,
+  "2011": 51480366.0,
+  "2012": 13780336.0,
+  "2013": 73941961.0,
+  "2014": 37249850.0,
+  "2015": 6061342.0,
+  "2016": 55639179.0,
+  "2017": 46759030.0,
+  "2018": 250188487.0,
+  "2019": 112475832.0,
+  "2020": 25413006.0,
+  "2021": 102645946.0,
+  "2022": 101329552.0,
+  "2023": 41273902.0,
+  "2024": 72057124.0,
+  "2025": 29165.0,
+  "unknown": 0.0
+ }
+}

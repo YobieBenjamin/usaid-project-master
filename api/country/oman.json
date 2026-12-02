@@ -1,0 +1,98 @@
+{
+ "amount_single_country_usd": 192943000.0,
+ "country": "Oman",
+ "data_date": "2026-11-29",
+ "documents": 1047,
+ "first_year": 1977,
+ "iso3": "OMN",
+ "largest_projects": [
+  {
+   "amount_usd": 38000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1992,
+   "title": "WATER RESOURCES DEVELOPMENT"
+  },
+  {
+   "amount_usd": 32500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1984,
+   "title": "SCHOOL CONSTRUCTION"
+  },
+  {
+   "amount_usd": 30000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1988,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 20000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "FISHERY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "SCHOOL BUILDING/FURNITURE"
+  },
+  {
+   "amount_usd": 14550000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "IRRIGATION"
+  },
+  {
+   "amount_usd": 9935000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "WATER RESOURCES DEV."
+  },
+  {
+   "amount_usd": 9911000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "OMANIZATION TRAINING AND SUPPORT"
+  },
+  {
+   "amount_usd": 8000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "JOINT COMMISSION"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 35,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/oman/",
+ "projects": 67,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 5000000.0,
+  "1982": 30000000.0,
+  "1983": 32500000.0,
+  "1984": 5000000.0,
+  "1985": 15000000.0,
+  "1986": 14550000.0,
+  "1987": 9982000.0,
+  "1988": 38000000.0,
+  "1989": 5000000.0,
+  "1990": 28000000.0,
+  "1992": 9911000.0,
+  "unknown": 0.0
+ }
+}

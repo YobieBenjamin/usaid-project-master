@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 35292792.0,
+  "2002": 2749525.0,
+  "2003": 15834947.0,
+  "2004": 95746977.0,
+  "2005": 14987605.0,
+  "2006": 1018295.0,
+  "2007": 6157430.0,
+  "2009": 3039138.0,
+  "2012": 1693083.0,
+  "2013": 757.0,
+  "2014": 10062620.0,
+  "2016": 7760542.0,
+  "2017": 3300000.0,
+  "2018": 21267907.0,
+  "2019": 4999999.0,
+  "2023": 6819764.0
+ },
+ "amount_usd": 230731381.0,
+ "countries": {
+  "Bolivia": 2,
+  "Caribbean Region": 2,
+  "Colombia": 7,
+  "Dominican Republic": 2,
+  "Guatemala": 4,
+  "Haiti": 11,
+  "Honduras": 2,
+  "Jamaica": 3,
+  "Latin America and Caribbean Region": 22,
+  "Nicaragua": 3,
+  "World": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/organisation-of-american-states/",
+ "partner": "Organisation of American States",
+ "projects": 59,
+ "see_also": []
+}

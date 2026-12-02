@@ -1,0 +1,31 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Kenya Somalia Africa South Of Sahara",
+ "data_date": "2026-11-29",
+ "documents": 22,
+ "first_year": 2008,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of three countering violent extremism projects"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of three countering violent extremism projects"
+  }
+ ],
+ "last_year": 2023,
+ "multi_country_projects": 6,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kenya-somalia-africa-south-of-sahara/",
+ "projects": 8,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

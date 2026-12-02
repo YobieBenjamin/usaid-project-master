@@ -1,0 +1,110 @@
+{
+ "amount_usd": 997086000.0,
+ "countries": {
+  "Bangladesh": 4,
+  "Benin": 4,
+  "Bolivia": 4,
+  "Burkina Faso": 4,
+  "Cabo Verde": 4,
+  "Chad": 4,
+  "Ethiopia": 7,
+  "Gambia": 4,
+  "Ghana": 4,
+  "Guatemala": 5,
+  "Guinea": 4,
+  "Haiti": 7,
+  "Honduras": 4,
+  "Mali": 5,
+  "Mozambique": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 91165000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - COMMODITY"
+  },
+  {
+   "amount_usd": 63169000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - COMMODITY - REGULAR DEVELOPMENT - CDO/PVO"
+  },
+  {
+   "amount_usd": 58453000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "ENHANCE GLOBAL FOOD SECURITY"
+  },
+  {
+   "amount_usd": 44543000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - COMMODITY"
+  },
+  {
+   "amount_usd": 34650000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - FREIGHT"
+  },
+  {
+   "amount_usd": 34123000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - FREIGHT - REGULAR DEVELOPMENT - CDO/PVO"
+  },
+  {
+   "amount_usd": 31247000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - COMMODITY - REGULAR DEVELOPMENT - CDO/PVO"
+  },
+  {
+   "amount_usd": 30885000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - COMMODITY"
+  },
+  {
+   "amount_usd": 20181000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "FAMINE EARLY WARNING SYSTEMS III"
+  },
+  {
+   "amount_usd": 17633000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - DEVELOPMENT - COMMODITY"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/food-security-programmes-food-aid/",
+ "projects": 165,
+ "projects_by_first_fy": {
+  "1973": 1,
+  "1989": 3,
+  "1990": 1,
+  "1991": 1,
+  "1992": 6,
+  "1995": 4,
+  "1996": 1,
+  "1997": 1,
+  "1999": 92,
+  "2000": 55
+ },
+ "sector": "Food security programmes/food aid"
+}

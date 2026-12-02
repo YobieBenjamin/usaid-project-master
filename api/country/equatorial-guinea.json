@@ -1,0 +1,93 @@
+{
+ "amount_single_country_usd": 8735700.0,
+ "country": "Equatorial Guinea",
+ "data_date": "2026-11-29",
+ "documents": 30,
+ "first_year": 1981,
+ "iso3": "GNQ",
+ "largest_projects": [
+  {
+   "amount_usd": 3575000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1989,
+   "title": "AGRICULTURAL CO-OPERATIVE"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1985,
+   "title": "AGRICULTURAL SERVICES"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "COOPERATIVE DEV"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "COOPERATIVE DEV."
+  },
+  {
+   "amount_usd": 119600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "Commodity Value for  Wheat Flour / Approximate Number of people fed: 88700. / Metric Tons: 450."
+  },
+  {
+   "amount_usd": 41100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "Total Freight for  Wheat Flour / Approximate Number of people fed: 88700. / Metric Tons: 450."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Civic Participation"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 5,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/equatorial-guinea/",
+ "projects": 36,
+ "single_country_amount_by_first_fy_usd": {
+  "1981": 1000000.0,
+  "1982": 2000000.0,
+  "1983": 3575000.0,
+  "1984": 1000000.0,
+  "1986": 1000000.0,
+  "1995": 160700.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 1207011918.0,
+ "country": "Angola",
+ "data_date": "2026-11-29",
+ "documents": 191,
+ "first_year": 1976,
+ "iso3": "AGO",
+ "largest_projects": [
+  {
+   "amount_usd": 93050825.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "Projecto de SaudePara Todos (Health for All) Award"
+  },
+  {
+   "amount_usd": 37389000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "REHABILITING COMMUNITIES IN POST WAR ANGOLA"
+  },
+  {
+   "amount_usd": 33987329.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "NGO Strengthening through Health Service Delivery and Technical Activities"
+  },
+  {
+   "amount_usd": 27507751.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "Strengthening Angolan Systems for Health (SASH)"
+  },
+  {
+   "amount_usd": 23584000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - FREIGHT"
+  },
+  {
+   "amount_usd": 21100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Integrated Health Social Marketing"
+  },
+  {
+   "amount_usd": 20334700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Civil Strife"
+  },
+  {
+   "amount_usd": 18329400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Protracted Refugee"
+  },
+  {
+   "amount_usd": 16091245.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "Rehabilitating Communities"
+  },
+  {
+   "amount_usd": 15490200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Other Emergency"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 706,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/angola/",
+ "projects": 1609,
+ "single_country_amount_by_first_fy_usd": {
+  "1991": 596000.0,
+  "1992": 33983600.0,
+  "1993": 13867600.0,
+  "1994": 45452300.0,
+  "1995": 44749700.0,
+  "1996": 102914700.0,
+  "1997": 34723400.0,
+  "1998": 35222000.0,
+  "1999": 82712600.0,
+  "2000": 99117100.0,
+  "2001": 94461877.0,
+  "2002": 80771462.0,
+  "2003": 96773894.0,
+  "2004": 61500035.0,
+  "2005": 26820144.0,
+  "2006": 43291236.0,
+  "2007": 35229242.0,
+  "2008": 5566269.0,
+  "2009": 4273369.0,
+  "2010": 13471561.0,
+  "2011": 88206088.0,
+  "2012": 6263458.0,
+  "2013": 7816234.0,
+  "2014": 9550232.0,
+  "2016": 3539993.0,
+  "2017": 97865923.0,
+  "2018": 118724.0,
+  "2019": 5592190.0,
+  "2020": 5592940.0,
+  "2021": 5042551.0,
+  "2022": 9237007.0,
+  "2024": 7097727.0,
+  "2025": 5590762.0,
+  "unknown": 0.0
+ }
+}

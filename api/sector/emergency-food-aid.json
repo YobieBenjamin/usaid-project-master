@@ -1,0 +1,105 @@
+{
+ "amount_usd": 905898000.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Africa": 3,
+  "Albania": 3,
+  "Angola": 5,
+  "Burundi": 3,
+  "Congo Republic": 3,
+  "Democratic Republic of": 7,
+  "Ethiopia": 5,
+  "Indonesia": 6,
+  "Regional Programs": 4,
+  "Serbia": 5,
+  "Sierra Leone": 5,
+  "Somalia": 5,
+  "South Korea": 4,
+  "Sudan": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "largest_projects": [
+  {
+   "amount_usd": 173679000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID - INTERNATIONAL DISASTER ASSISTANCE"
+  },
+  {
+   "amount_usd": 50493000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - FREIGHT"
+  },
+  {
+   "amount_usd": 49276000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - FREIGHT - EMERGENCY - CDO/PVO"
+  },
+  {
+   "amount_usd": 34189000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - COMMODITY"
+  },
+  {
+   "amount_usd": 32690000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - COMMODITY"
+  },
+  {
+   "amount_usd": 31220000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "AID - TITLE II - COMMODITY - EMERGENCY - CDO/PVO"
+  },
+  {
+   "amount_usd": 25280000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - COMMODITY"
+  },
+  {
+   "amount_usd": 23584000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - FREIGHT"
+  },
+  {
+   "amount_usd": 22897000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - FREIGHT"
+  },
+  {
+   "amount_usd": 21691000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "TITLE II - EMERGENCY - COMMODITY"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/emergency-food-aid/",
+ "projects": 87,
+ "projects_by_first_fy": {
+  "1980": 1,
+  "1996": 1,
+  "1998": 1,
+  "1999": 59,
+  "2000": 25
+ },
+ "sector": "Emergency food aid"
+}

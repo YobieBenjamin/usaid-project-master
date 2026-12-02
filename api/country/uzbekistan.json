@@ -1,0 +1,112 @@
+{
+ "amount_single_country_usd": 304256525.0,
+ "country": "Uzbekistan",
+ "data_date": "2026-11-29",
+ "documents": 196,
+ "first_year": 1994,
+ "iso3": "UZB",
+ "largest_projects": [
+  {
+   "amount_usd": 26606635.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2024,
+   "title": "Uzbekistan Education Reform Activity"
+  },
+  {
+   "amount_usd": 19480000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2004,
+   "title": "Energy and Water"
+  },
+  {
+   "amount_usd": 18994969.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Judicial Reform in Uzbekistan program (JRUP)"
+  },
+  {
+   "amount_usd": 18903671.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Agribusiness Development Activity"
+  },
+  {
+   "amount_usd": 17823936.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2015,
+   "title": "UZB SO 1.31 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 17741331.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "Assistance For the Independent States Of the Former Soviet Union"
+  },
+  {
+   "amount_usd": 14054960.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "USAID Agricultural Value Chain (AVC)"
+  },
+  {
+   "amount_usd": 12194918.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 9866508.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Market Systems Transformed"
+  },
+  {
+   "amount_usd": 8387365.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "All Children Succeeding Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 666,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uzbekistan/",
+ "projects": 921,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 19438000.0,
+  "1995": 10562000.0,
+  "1999": 27333284.0,
+  "2000": 19759000.0,
+  "2001": 50981864.0,
+  "2002": 31120347.0,
+  "2003": 1019605.0,
+  "2004": 2630917.0,
+  "2005": 492872.0,
+  "2006": 98940.0,
+  "2007": 1209960.0,
+  "2008": 1081537.0,
+  "2009": 44946.0,
+  "2010": 323497.0,
+  "2011": 1696597.0,
+  "2012": 121747.0,
+  "2013": 1655277.0,
+  "2014": 5461982.0,
+  "2015": 14054960.0,
+  "2018": 18994969.0,
+  "2020": 46510129.0,
+  "2021": 7753009.0,
+  "2022": 6337950.0,
+  "2023": 31824883.0,
+  "2024": 3748253.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "amount_usd": 962348000.0,
+ "countries": {
+  "Bangladesh": 3,
+  "Belize": 5,
+  "Chad": 4,
+  "Dominican Republic": 6,
+  "El Salvador": 3,
+  "Gambia": 3,
+  "Haiti": 4,
+  "Honduras": 7,
+  "Indonesia": 6,
+  "Jordan": 4,
+  "Liberia": 4,
+  "Pakistan": 3,
+  "Philippines": 5,
+  "Regional Programs": 6,
+  "Sudan": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 105900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1976,
+   "last_fy": 1978,
+   "title": "HIGHWAY"
+  },
+  {
+   "amount_usd": 86100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "ROAD PROJECT, BALUCHISTAN"
+  },
+  {
+   "amount_usd": 81190000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1992,
+   "title": "RURAL INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 65000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1991,
+   "title": "RURAL ROAD INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 36300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1974,
+   "title": "ROAD INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 27120000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1980,
+   "title": "RURAL ROADS II"
+  },
+  {
+   "amount_usd": 24000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "EMERGENCY ROAD REPAIR"
+  },
+  {
+   "amount_usd": 23456000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "AGR. MARKETING ROAD"
+  },
+  {
+   "amount_usd": 22900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1987,
+   "title": "ROAD INFRASTRUCTURE"
+  },
+  {
+   "amount_usd": 21700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1974,
+   "title": "ROAD INFRASTRUCTURE"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/road-transport/",
+ "projects": 95,
+ "projects_by_first_fy": {
+  "1973": 7,
+  "1974": 4,
+  "1975": 2,
+  "1976": 5,
+  "1977": 3,
+  "1978": 1,
+  "1979": 2,
+  "1980": 7,
+  "1981": 4,
+  "1982": 9,
+  "1983": 6,
+  "1984": 6,
+  "1985": 3,
+  "1986": 6,
+  "1987": 6,
+  "1988": 2,
+  "1989": 1,
+  "1990": 3,
+  "1991": 6,
+  "1992": 4,
+  "1993": 1,
+  "1994": 6,
+  "1999": 1
+ },
+ "sector": "Road transport"
+}

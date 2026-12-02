@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "1973": 252000000.0,
+  "1975": 33500000.0,
+  "1977": 11550000.0,
+  "1980": 7300000.0,
+  "1982": 13241000.0,
+  "1983": 36000000.0,
+  "1985": 1807000.0,
+  "1988": 4413000.0,
+  "1989": 1500000.0
+ },
+ "amount_usd": 361311000.0,
+ "countries": {
+  "Africa Regional": 8,
+  "Burkina Faso": 7,
+  "Cameroon": 7,
+  "Development Support": 18,
+  "Dominican Republic": 6,
+  "Ecuador": 7,
+  "Egypt": 6,
+  "Honduras": 8,
+  "India": 9,
+  "Indonesia": 7,
+  "Jamaica": 8,
+  "Nepal": 7,
+  "Philippines": 10,
+  "Technical Assistance": 10,
+  "Thailand": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "last_fy": 1991,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-multisectoral-development/",
+ "partner": "USAID. Bur. for Science and Technology. Ofc. of Multisectoral Development",
+ "projects": 32,
+ "see_also": []
+}

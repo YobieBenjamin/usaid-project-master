@@ -1,0 +1,105 @@
+{
+ "amount_usd": 17850.0,
+ "countries": {
+  "Egypt": 6,
+  "Guatemala": 7,
+  "Honduras": 7,
+  "Indonesia": 9,
+  "Jordan": 12,
+  "Kazakhstan": 13,
+  "Nigeria": 5,
+  "Pakistan": 8,
+  "Peru": 12,
+  "Philippines": 4,
+  "Russia": 5,
+  "Senegal": 7,
+  "South Africa": 5,
+  "Thailand": 27,
+  "United States": 100
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 17850.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "USAID/Liberia Administration and Oversight - Office Supplies"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- CUBICLE FRAMES AND ACCESSORIES."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- CUBICLE FRAMES, PARTITIONS AND ACCESSORIES."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- OFFICE FURNITURE."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "-411739 SWIVEL-TILE CHAIR, MID-BACK, BLACK LEATHERETTE, CHROME FRAME, 16, $153.00 UNIT PRICE - TOTAL $2,448.00  -411740 GUEST CHAIR, CANTILEVER SLED BASE, BLACK LEATHERETTE, CHROME FRAME 8, 153.00 UNI"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "1.5 HOURS LIVE STREAMING VIDEO ONLY WEBCAST UP TO 250 VIEWERS. THIS SUPPLIES/EQUIPMENT WAS APPROVED BY SEAN CARROLL AND MARGIE SULLIVAN"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "3 STATION + 1 EQUIPMENT AREA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "3EA FILE CABINET"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "60 CHAIRS - NAT BUS FURN"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "ADDITIONAL PRIVATE OFFICE FURNITURE"
+  }
+ ],
+ "last_fy": 2012,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/office-furniture/",
+ "projects": 278,
+ "projects_by_first_fy": {
+  "2008": 28,
+  "2009": 39,
+  "2010": 81,
+  "2011": 80,
+  "2012": 50
+ },
+ "sector": "OFFICE FURNITURE"
+}

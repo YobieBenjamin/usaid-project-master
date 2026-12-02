@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "San Marino",
+ "data_date": "2026-11-29",
+ "documents": 778,
+ "first_year": 1996,
+ "iso3": "SMR",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the financial sector program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "GEAR agricultural privatization project mid term evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Johns Hopkins University (JHU) HIV communication programme project performance evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Key findings from an evaluation of the mothers2mothers program in KwaZulu-Natal, South Africa"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Natural Resources and Biodiversity"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Ndwedwe child survival project, KwaZulu Natal, South Africa : FAO-A-00-97-00025-00 -- 1 October 2001-30 November 2005 : final evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of USAID support to palliative care in South Africa"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of the education support to orphans and vulnerable children in Kwa-ZuluNatal Province program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Resilience in the Limpopo Basin (RESILIM) program evaluation : final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Resilience in the Limpopo Basin (RESILIM) program evaluation : final evaluation report"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 36,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/san-marino/",
+ "projects": 54,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

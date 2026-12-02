@@ -1,0 +1,135 @@
+{
+ "amount_single_country_usd": 907392559.0,
+ "country": "Morocco",
+ "data_date": "2026-11-29",
+ "documents": 7775,
+ "first_year": 1966,
+ "iso3": "MAR",
+ "largest_projects": [
+  {
+   "amount_usd": 31560000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1988,
+   "title": "FAMILY PLANNING"
+  },
+  {
+   "amount_usd": 28916000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "EXPORT PROMOTION"
+  },
+  {
+   "amount_usd": 26963719.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2013,
+   "title": "Advancing Learning and Employability for a Better Future"
+  },
+  {
+   "amount_usd": 26000001.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "Morocco Community Resilience Activity"
+  },
+  {
+   "amount_usd": 23129716.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2021,
+   "title": "USAID Career Center"
+  },
+  {
+   "amount_usd": 22897000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "PRIVATIZATION SUPPORT"
+  },
+  {
+   "amount_usd": 19086644.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "Reading for Success - National Program for Reading (NPR)"
+  },
+  {
+   "amount_usd": 18983000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1991,
+   "title": "AGRONOMIC INSTITUTE"
+  },
+  {
+   "amount_usd": 18300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "AGRO-INDUSTRIES"
+  },
+  {
+   "amount_usd": 18000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Inclusive Socio-Economic Development In Beni Mellal-Khenifra (BMK), Morocco"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 721,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/morocco/",
+ "projects": 1470,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 10000000.0,
+  "1976": 13000000.0,
+  "1980": 33049000.0,
+  "1981": 34935000.0,
+  "1982": 5746000.0,
+  "1983": 6261000.0,
+  "1984": 29315000.0,
+  "1985": 33047000.0,
+  "1986": 26784000.0,
+  "1987": 52090000.0,
+  "1988": 20500000.0,
+  "1989": 26970000.0,
+  "1990": 16278000.0,
+  "1991": 20900000.0,
+  "1992": 69799200.0,
+  "1993": 10749400.0,
+  "1994": 17946100.0,
+  "1995": 12862000.0,
+  "1996": 40667445.0,
+  "1997": 5007400.0,
+  "1998": 1799555.0,
+  "1999": 10826000.0,
+  "2000": 11295000.0,
+  "2001": 39081147.0,
+  "2002": 10279961.0,
+  "2003": 2885430.0,
+  "2004": 18400865.0,
+  "2005": 50072644.0,
+  "2006": 7080059.0,
+  "2007": 2518197.0,
+  "2008": 3953624.0,
+  "2009": 8884885.0,
+  "2010": 5112789.0,
+  "2011": 3039126.0,
+  "2012": 2111954.0,
+  "2013": 27290175.0,
+  "2014": 2256893.0,
+  "2015": 61948579.0,
+  "2016": 2890644.0,
+  "2017": 21839753.0,
+  "2018": 3393271.0,
+  "2019": 44848577.0,
+  "2020": 1238.0,
+  "2021": 26694904.0,
+  "2022": 28238749.0,
+  "2023": 3708288.0,
+  "2024": 10705396.0,
+  "2025": 10328311.0,
+  "unknown": 0.0
+ }
+}

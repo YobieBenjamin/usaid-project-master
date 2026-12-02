@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "1981": 4345000.0,
+  "1982": 479000.0,
+  "2001": 96855037.0,
+  "2003": 3857896.0,
+  "2004": 967591.0,
+  "2005": 9566897.0,
+  "2009": 0.0,
+  "2017": 868466394.0,
+  "2019": 15903562.0
+ },
+ "amount_usd": 1000441377.0,
+ "countries": {
+  "Africa Regional": 4,
+  "Brazil": 3,
+  "Cameroon": 2,
+  "DR Congo": 2,
+  "Development Support": 3,
+  "Ethiopia": 2,
+  "Ghana": 2,
+  "Malawi": 4,
+  "Mozambique": 3,
+  "Nigeria": 5,
+  "Peru": 2,
+  "Southern Africa Region": 3,
+  "Sub-Saharan Africa Region": 5,
+  "Sudan": 2,
+  "Technical Assistance": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1981,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-institute-of-tropical-agriculture/",
+ "partner": "International Institute of Tropical Agriculture",
+ "projects": 28,
+ "see_also": []
+}

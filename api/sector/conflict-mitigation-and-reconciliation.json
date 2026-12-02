@@ -1,0 +1,125 @@
+{
+ "amount_usd": 27344539269.0,
+ "countries": {
+  "Afghanistan": 154,
+  "DR Congo": 102,
+  "Eastern Africa Region": 75,
+  "Eastern Europe Region": 73,
+  "Ethiopia": 73,
+  "Haiti": 83,
+  "Kenya": 86,
+  "Nepal": 86,
+  "Pakistan": 81,
+  "Palestine": 133,
+  "Sub-Saharan Africa Region": 107,
+  "Sudan": 100,
+  "Uganda": 85,
+  "West Africa Region": 101,
+  "World": 292
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 1371991195.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Afghanistan Reconstruction Trust Fund (ARTF) I"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 458774426.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2021,
+   "title": "Support Which Implements Fast Transition II (SWIFT II) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 456250000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2026,
+   "title": "UNDP Stabilization Project"
+  },
+  {
+   "amount_usd": 370409598.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 360730352.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Prosper Africa Trade and Investment (PATI) Activity"
+  },
+  {
+   "amount_usd": 351003054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Cuba Democracy and Contingency Planning Program (CDCPP)"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/conflict-mitigation-and-reconciliation/",
+ "projects": 1855,
+ "projects_by_first_fy": {
+  "2001": 76,
+  "2002": 57,
+  "2003": 71,
+  "2004": 82,
+  "2005": 97,
+  "2006": 72,
+  "2007": 103,
+  "2008": 108,
+  "2009": 80,
+  "2010": 86,
+  "2011": 64,
+  "2012": 78,
+  "2013": 155,
+  "2014": 72,
+  "2015": 70,
+  "2016": 84,
+  "2017": 42,
+  "2018": 71,
+  "2019": 68,
+  "2020": 78,
+  "2021": 64,
+  "2022": 72,
+  "2023": 57,
+  "2024": 33,
+  "2025": 15
+ },
+ "sector": "Conflict Mitigation and Reconciliation"
+}

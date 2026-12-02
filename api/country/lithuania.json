@@ -1,0 +1,95 @@
+{
+ "amount_single_country_usd": 17044241.96,
+ "country": "Lithuania",
+ "data_date": "2026-11-29",
+ "documents": 165,
+ "first_year": 1995,
+ "iso3": "LTU",
+ "largest_projects": [
+  {
+   "amount_usd": 7278000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 3867000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE COMPETITIVE AND MARKET-RESPONSIVE PRIVATE FIN"
+  },
+  {
+   "amount_usd": 1105000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCR.,BETTER-INFORMED CIT. PART. IN POL. AND ECON."
+  },
+  {
+   "amount_usd": 929000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 739373.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2005,
+   "title": "Regional Energy Efficiency"
+  },
+  {
+   "amount_usd": 575000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 516289.98,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "Restructuring Agriculture + Agribusiness"
+  },
+  {
+   "amount_usd": 271010.99,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 259000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "CROSS-CUTTING"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 28,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lithuania/",
+ "projects": 63,
+ "single_country_amount_by_first_fy_usd": {
+  "1995": 12250000.0,
+  "1999": 2300300.97,
+  "2000": 719000.0,
+  "2001": 1007194.0,
+  "2002": 767747.0,
+  "2005": 0.0,
+  "2007": 0.0,
+  "2016": 0.0,
+  "unknown": 0.0
+ }
+}

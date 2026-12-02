@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "1983": 986000.0,
+  "1984": 143000.0,
+  "1991": 276900000.0,
+  "1992": 1700000.0,
+  "1997": 1250000.0
+ },
+ "amount_usd": 280979000.0,
+ "countries": {
+  "Bolivia": 2,
+  "DR Congo": 3,
+  "Djibouti": 2,
+  "Guatemala": 4,
+  "Haiti": 5,
+  "Honduras": 4,
+  "India": 4,
+  "Israel": 3,
+  "Kenya": 3,
+  "Mali": 3,
+  "Population and Humanitarian Assistance": 10,
+  "Private and Development Cooperation": 14,
+  "Sri Lanka": 4,
+  "Tanzania": 3,
+  "Technical Assistance": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1983,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance/",
+ "partner": "USAID. Bur. for Food for Peace and Voluntary Assistance",
+ "projects": 48,
+ "see_also": []
+}

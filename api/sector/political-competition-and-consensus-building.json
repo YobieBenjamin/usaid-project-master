@@ -1,0 +1,125 @@
+{
+ "amount_usd": 12931382360.0,
+ "countries": {
+  "Afghanistan": 61,
+  "Ethiopia": 50,
+  "Georgia": 46,
+  "Haiti": 47,
+  "Kenya": 69,
+  "Kyrgyzstan": 36,
+  "Liberia": 34,
+  "Nigeria": 37,
+  "Pakistan": 35,
+  "Sub-Saharan Africa Region": 34,
+  "Sudan": 45,
+  "Uganda": 44,
+  "United States": 34,
+  "West Africa Region": 35,
+  "World": 128
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 1059242267.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 370409598.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 242055105.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "UNICEF PIO"
+  },
+  {
+   "amount_usd": 238926207.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Global Health Support Initiative II (GHSI II)"
+  },
+  {
+   "amount_usd": 206358704.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "SEGIR MACRO II - Task Order 3"
+  },
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 172010152.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2023,
+   "title": "Iraq Governance Performance and Accountability Project - IGPA"
+  },
+  {
+   "amount_usd": 153701883.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2024,
+   "title": "Leadership, Management, Governance (LMG)"
+  },
+  {
+   "amount_usd": 147668326.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2017,
+   "title": "Support to the Eurasia Foundation under Core Grant III"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/political-competition-and-consensus-building/",
+ "projects": 1045,
+ "projects_by_first_fy": {
+  "2001": 9,
+  "2002": 5,
+  "2003": 7,
+  "2004": 8,
+  "2005": 21,
+  "2006": 19,
+  "2007": 83,
+  "2008": 98,
+  "2009": 83,
+  "2010": 64,
+  "2011": 68,
+  "2012": 51,
+  "2013": 88,
+  "2014": 52,
+  "2015": 39,
+  "2016": 52,
+  "2017": 37,
+  "2018": 43,
+  "2019": 42,
+  "2020": 38,
+  "2021": 31,
+  "2022": 35,
+  "2023": 45,
+  "2024": 21,
+  "2025": 6
+ },
+ "sector": "Political Competition and Consensus-Building"
+}

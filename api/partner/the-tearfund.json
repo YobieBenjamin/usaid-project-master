@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2003": 4915768.0,
+  "2008": 8154086.0,
+  "2009": 33822818.0,
+  "2011": 2145050.0,
+  "2014": 2656181.0,
+  "2015": 4406946.0,
+  "2016": 7891572.0,
+  "2017": 8567275.0,
+  "2018": 8133539.0,
+  "2019": 5210205.0,
+  "2020": 10000000.0,
+  "2021": 3500000.0,
+  "2024": 7000000.0
+ },
+ "amount_usd": 106403440.0,
+ "countries": {
+  "Burundi": 1,
+  "Central African Republic": 3,
+  "DR Congo": 6,
+  "Iraq": 4,
+  "Kenya": 1,
+  "South Africa": 1,
+  "South Sudan": 4,
+  "Sudan": 7,
+  "United Kingdom": 3,
+  "United States": 4,
+  "World": 4,
+  "Zambia": 1
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/the-tearfund/",
+ "partner": "The Tearfund",
+ "projects": 32,
+ "see_also": []
+}

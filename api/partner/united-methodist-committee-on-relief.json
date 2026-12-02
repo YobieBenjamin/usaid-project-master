@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2001": 158287349.0,
+  "2002": 96138959.0,
+  "2003": 169198.0,
+  "2004": 117698986.0,
+  "2007": 13911501.0,
+  "2008": 724158.0,
+  "2009": 400000.0,
+  "2014": 148034.0,
+  "2015": 0.0,
+  "2017": 3771060.0,
+  "2018": 3545407.0
+ },
+ "amount_usd": 394794652.0,
+ "countries": {
+  "Afghanistan": 3,
+  "Armenia": 3,
+  "Bosnia and Herzegovina": 2,
+  "DR Congo": 2,
+  "Eurasia Region": 1,
+  "Georgia": 1,
+  "Kazakhstan": 1,
+  "Liberia": 5,
+  "Sierra Leone": 3,
+  "Sri Lanka": 2,
+  "Sudan": 5,
+  "Tajikistan": 3,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2023,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-methodist-committee-on-relief/",
+ "partner": "United Methodist Committee on Relief",
+ "projects": 29,
+ "see_also": []
+}

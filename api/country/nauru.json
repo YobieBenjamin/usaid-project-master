@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Nauru",
+ "data_date": "2026-11-29",
+ "documents": 522,
+ "first_year": 1982,
+ "iso3": "NRU",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Activity completion report -- Guatemala Mitch special objective : rural economy recovers from [Hurricane] Mitch and is less vulnerable to disasters (520-007)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Baseline evaluation report  [FY 2016 McGovern-Dole learning for life project in Guatemala]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation : education reform in the classroom (ReAula) project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation for four Economic Growth Office projects : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation for four Economic Growth Office projects : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation for four Economic Growth Office projects : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation for four Economic Growth Office projects : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of the USAID/Guatemala lifelong learning project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final report of the comunidades Mayas alfabetizadas (COMAL) project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of the USAID/Guatemala AGIL project : team reflections on the AGIL experience"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 42,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nauru/",
+ "projects": 77,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

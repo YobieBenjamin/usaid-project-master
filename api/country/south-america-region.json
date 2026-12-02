@@ -1,0 +1,95 @@
+{
+ "amount_single_country_usd": 15092625.0,
+ "country": "South America Region",
+ "data_date": "2026-11-29",
+ "documents": 17,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 6940707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "CARE Zika Response in Ecuador and Peru"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2026,
+   "title": "Gender-based Violence Services"
+  },
+  {
+   "amount_usd": 2249738.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 661043.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2015,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 650000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Strengthening the Amazon Cooperation Treaty Organization Activity"
+  },
+  {
+   "amount_usd": 434910.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2015,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 151398.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2014,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 150000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2023,
+   "title": "Protection and Assistance"
+  },
+  {
+   "amount_usd": 131934.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2013,
+   "title": "Administrative Costs"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 68,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-america-region/",
+ "projects": 83,
+ "single_country_amount_by_first_fy_usd": {
+  "2012": 792977.0,
+  "2013": 634993.0,
+  "2014": 124210.0,
+  "2016": 6940707.0,
+  "2017": 650000.0,
+  "2018": 50000.0,
+  "2021": 2249738.0,
+  "2023": 3150000.0,
+  "2024": 500000.0
+ }
+}

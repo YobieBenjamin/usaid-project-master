@@ -1,0 +1,116 @@
+{
+ "amount_single_country_usd": 1069008840.0,
+ "country": "Armenia",
+ "data_date": "2026-11-29",
+ "documents": 249,
+ "first_year": 1994,
+ "iso3": "ARM",
+ "largest_projects": [
+  {
+   "amount_usd": 74938303.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2016,
+   "title": "ARM SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 46673229.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2016,
+   "title": "SOCIAL TRANSITIONS"
+  },
+  {
+   "amount_usd": 45267000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 39710000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "REDUCED HUMAN SUFFERING AND CRISIS IMPACT"
+  },
+  {
+   "amount_usd": 37923828.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "ARM SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 32390000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 31334399.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "ARM SO 1.5 ENERGY"
+  },
+  {
+   "amount_usd": 27578000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 25636942.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "Assistance For the Independent States Of the Former Soviet Union"
+  },
+  {
+   "amount_usd": 20704583.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Strengthening Electoral Processes and Political Accountability"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 697,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/armenia/",
+ "projects": 1236,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 78730000.0,
+  "1995": 51523000.0,
+  "1999": 84309309.0,
+  "2000": 84438000.0,
+  "2001": 282376298.0,
+  "2002": 43583390.0,
+  "2003": 9581631.0,
+  "2004": 33997660.0,
+  "2005": 10523395.0,
+  "2006": 1278625.0,
+  "2007": 12026572.0,
+  "2008": 2570115.0,
+  "2009": 14373967.0,
+  "2010": 25686078.0,
+  "2011": 29193084.0,
+  "2012": 16944254.0,
+  "2013": 15753634.0,
+  "2014": 23667404.0,
+  "2015": 37045840.0,
+  "2016": 3394892.0,
+  "2017": 7888312.0,
+  "2018": 32396683.0,
+  "2019": 25688902.0,
+  "2020": 10782404.0,
+  "2021": 14516041.0,
+  "2022": 28521057.0,
+  "2023": 58111484.0,
+  "2024": 16206809.0,
+  "2025": 13900000.0,
+  "unknown": 0.0
+ }
+}

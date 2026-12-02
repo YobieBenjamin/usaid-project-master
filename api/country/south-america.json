@@ -1,0 +1,14 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "South America",
+ "data_date": "2026-11-29",
+ "documents": 1,
+ "first_year": 1985,
+ "iso3": null,
+ "largest_projects": [],
+ "last_year": 1995,
+ "multi_country_projects": 71,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-america/",
+ "projects": 71,
+ "single_country_amount_by_first_fy_usd": {}
+}

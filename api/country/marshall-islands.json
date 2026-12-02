@@ -1,0 +1,92 @@
+{
+ "amount_single_country_usd": 4193854.0,
+ "country": "Marshall Islands",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2007,
+ "iso3": "MHL",
+ "largest_projects": [
+  {
+   "amount_usd": 2047433.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2018,
+   "title": "Program to provide WASH-focused and supplemental food assistance interventions that will meet priorities expressed throught the RMI Immediate and Near-Term Drought Response Plan"
+  },
+  {
+   "amount_usd": 1600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Community Resilience"
+  },
+  {
+   "amount_usd": 486797.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2018,
+   "title": "USAID/OFDA PSC FOR FSM & RMI"
+  },
+  {
+   "amount_usd": 38535.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 14133.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2015,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 6956.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Crisis Assistance and Recovery"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 138,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/marshall-islands/",
+ "projects": 148,
+ "single_country_amount_by_first_fy_usd": {
+  "2009": 38535.0,
+  "2010": 6956.0,
+  "2014": 500930.0,
+  "2016": 2047433.0,
+  "2023": 1600000.0,
+  "unknown": 0.0
+ }
+}

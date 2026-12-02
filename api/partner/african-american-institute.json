@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 55258676.0,
+  "2002": 73982233.0,
+  "2003": 0.0,
+  "2004": 3209360.0,
+  "2005": 1300000.0,
+  "2006": 3548203.0,
+  "2008": 3314652.0,
+  "2009": 850000.0,
+  "2011": 313598.0,
+  "2015": 6527.0
+ },
+ "amount_usd": 141783249.0,
+ "countries": {
+  "Africa Regional": 6,
+  "Burundi": 1,
+  "Caribbean Region": 1,
+  "Congo PR [formerly Congo]": 1,
+  "Guinea": 1,
+  "Kenya": 3,
+  "Latin America and Caribbean Region": 1,
+  "Malawi": 1,
+  "Mozambique": 10,
+  "Namibia": 2,
+  "Niger": 1,
+  "REDSO/ESA": 1,
+  "Senegal": 1,
+  "South Africa": 2,
+  "Sub-Saharan Africa Region": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2018,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/african-american-institute/",
+ "partner": "African American Institute",
+ "projects": 37,
+ "see_also": []
+}

@@ -1,0 +1,59 @@
+{
+ "amount_single_country_usd": 12231200.0,
+ "country": "South East Asia Region",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2004,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 4532700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 3590400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 1921200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Ocean Freight of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 1764200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Direct Support Cost"
+  },
+  {
+   "amount_usd": 360700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Indirect Support Cost"
+  },
+  {
+   "amount_usd": 62000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "ITSH Freight Cost of USAID Title II Food Aid for Other Direct Costs"
+  }
+ ],
+ "last_year": 2015,
+ "multi_country_projects": 4,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-east-asia-region/",
+ "projects": 10,
+ "single_country_amount_by_first_fy_usd": {
+  "2005": 12231200.0
+ }
+}

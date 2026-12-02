@@ -1,0 +1,130 @@
+{
+ "amount_single_country_usd": 1551849421.0,
+ "country": "Chad",
+ "data_date": "2026-11-29",
+ "documents": 1573,
+ "first_year": 1960,
+ "iso3": "TCD",
+ "largest_projects": [
+  {
+   "amount_usd": 106535100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2014,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 93076800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 60560915.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 58049015.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Assistance to Crisis-affected People"
+  },
+  {
+   "amount_usd": 43246100.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Inland Freight Cost of USAID Title II Food Aid for Displaced Persons"
+  },
+  {
+   "amount_usd": 38292302.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2020,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 36000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Food and Nutrition Assistance"
+  },
+  {
+   "amount_usd": 30700000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2021,
+   "title": "Public International Organization Grant to WFP for Emergency Food Security Program (EFSP) in Chad"
+  },
+  {
+   "amount_usd": 27799500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Commodity Cost of USAID Title II Food Aid for Displaced Persons"
+  },
+  {
+   "amount_usd": 26545043.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2019,
+   "title": "Title II Emergency Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 340,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/chad/",
+ "projects": 953,
+ "single_country_amount_by_first_fy_usd": {
+  "1982": 5682000.0,
+  "1984": 6500000.0,
+  "1985": 40883000.0,
+  "1986": 7000000.0,
+  "1987": 5000000.0,
+  "1988": 18982000.0,
+  "1989": 11400000.0,
+  "1990": 2850000.0,
+  "1991": 4876000.0,
+  "1992": 12998600.0,
+  "1993": 3500000.0,
+  "1994": 8424700.0,
+  "1995": 3376200.0,
+  "1996": 4795000.0,
+  "1997": 5757400.0,
+  "1998": 1029000.0,
+  "1999": 4042300.0,
+  "2000": 4610000.0,
+  "2001": 3525069.0,
+  "2002": 3637601.0,
+  "2003": 3948800.0,
+  "2004": 13157000.0,
+  "2005": 21691500.0,
+  "2006": 22162200.0,
+  "2007": 33526200.0,
+  "2008": 52585700.0,
+  "2009": 116118198.0,
+  "2010": 81699976.0,
+  "2011": 68055060.0,
+  "2012": 80773991.0,
+  "2013": 111315853.0,
+  "2014": 19112720.0,
+  "2015": 104533018.0,
+  "2016": 6365053.0,
+  "2017": 34977346.0,
+  "2018": 90200256.0,
+  "2019": 69114775.0,
+  "2020": 72214336.0,
+  "2021": 58141470.0,
+  "2022": 65928155.0,
+  "2023": 47405508.0,
+  "2024": 161664577.0,
+  "2025": 58288859.0,
+  "unknown": 0.0
+ }
+}

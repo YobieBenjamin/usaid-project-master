@@ -1,0 +1,104 @@
+{
+ "amount_usd": 8102120.0,
+ "countries": {
+  "165": 1,
+  "611": 1,
+  "615": 1,
+  "621": 1,
+  "669": 1,
+  "696": 1,
+  "Bangladesh": 1,
+  "Colombia": 3,
+  "Ecuador": 2,
+  "Ghana": 3,
+  "Israel": 2,
+  "Pakistan": 4,
+  "Paraguay": 3,
+  "South Africa": 2,
+  "United States": 80
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "largest_projects": [
+  {
+   "amount_usd": 8102120.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2022,
+   "title": "Global Climate Change (GCC) Monitoring & Evaluation (M&E) Task Order"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "1-YR COLOR PHOTOCOPIER MAINT SERV (CANON IRC4080), SERV INCLUDES LABOR, PARTS, CYLINDER & 6 ANNUAL PREVENTIVE VISITS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "24-HOUR GUARD SERVICES AT THE MISSION DIRECTORS RESIDENCE (MONDAY THROUGH SUNDAY). O/A MAY 18/09 TO O/A JUN 30/09"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "ACCESS EQUIPMENT PICKUP"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "ANTIME SMARTBENEFITS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "AV SEATING/INSTALLATION"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "AV SHIPMENT TO EGYPT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "AVIATION SERVICES FOR THE USAID MISSION PAKISTAN"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "AVIATION SUPPORT SERVICES FOR THE MISSION"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "BADGING SUPPLIES"
+  }
+ ],
+ "last_fy": 2022,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/services-basic/",
+ "projects": 104,
+ "projects_by_first_fy": {
+  "2008": 4,
+  "2009": 8,
+  "2010": 21,
+  "2011": 71
+ },
+ "sector": "SERVICES (BASIC)"
+}

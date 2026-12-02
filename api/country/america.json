@@ -1,0 +1,24 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "America",
+ "data_date": "2026-11-29",
+ "documents": 146,
+ "first_year": 1975,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Digital Strategy Developmental Evaluation"
+  }
+ ],
+ "last_year": 2000,
+ "multi_country_projects": 168,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/america/",
+ "projects": 169,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

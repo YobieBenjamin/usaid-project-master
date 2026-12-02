@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "1980": 32500000.0,
+  "2005": 34897403.0,
+  "2010": 1470260.0,
+  "2012": 35255390.0,
+  "2013": 282303.0,
+  "2015": 4665664.0,
+  "2016": 20547661.0,
+  "2017": 935849.0,
+  "2019": 2912168.0,
+  "2021": 10252562.0,
+  "2023": 226855.0,
+  "2024": 69.0
+ },
+ "amount_usd": 143946184.0,
+ "countries": {
+  "Africa Regional": 1,
+  "Argentina": 1,
+  "Brazil": 1,
+  "Chile": 1,
+  "Costa Rica": 1,
+  "Development Support": 1,
+  "Djibouti": 1,
+  "Dominican Republic": 2,
+  "Egypt": 5,
+  "India": 2,
+  "Indonesia": 2,
+  "Pakistan": 3,
+  "Panama": 2,
+  "Technical Assistance": 4,
+  "World": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/massachusetts-institute-of-technology/",
+ "partner": "Massachusetts Institute of Technology",
+ "projects": 29,
+ "see_also": []
+}

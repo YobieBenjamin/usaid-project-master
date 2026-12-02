@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Development Support",
+ "data_date": "2026-11-29",
+ "documents": 14265,
+ "first_year": 1960,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ACCELERATED DELIVERY SYSTEMS SUPPORT (ADSS); SEMIANNUAL REPORT, OCT. 1, 1979-MAR. 31, 1980"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract no. DPE-5932-C-00-3061-00 with the University of Hawaii for the MEDEX support project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. DAN-5055-C-00-5113-00 to International Science and Technology Institute to provide program support and technical assistance to US institutions cooperating in AID's overseas development work"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. DAN-5433-G-SS-4059-00 to National Academy of Sciences for support of a workshop on `common property resources and environmental management systems : institutional approaches and alternatives in developing countries'"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID/CDC International health initiative"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Africa Bureau evaluation review project, volume 2"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Americares"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Antischistosomal drug testing"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Applied diarrheal disease research [ADDR]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Aquaculture research and support"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 214,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/development-support/",
+ "projects": 283,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

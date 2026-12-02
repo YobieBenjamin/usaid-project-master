@@ -1,0 +1,23 @@
+{
+ "amount_by_first_fy": {
+  "2005": 15119400.0,
+  "2006": 14865200.0,
+  "2007": 11540300.0,
+  "2008": 11335600.0,
+  "2009": 16768900.0,
+  "2010": 22510900.0,
+  "2011": 11686700.0
+ },
+ "amount_usd": 103827000.0,
+ "countries": {
+  "Guatemala": 70
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "last_fy": 2011,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/self-help-and-resource-exchange/",
+ "partner": "Self-Help and Resource Exchange",
+ "projects": 70,
+ "see_also": []
+}

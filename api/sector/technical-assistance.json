@@ -1,0 +1,111 @@
+{
+ "amount_usd": 20885753150.0,
+ "countries": {
+  "Afghanistan": 50,
+  "Colombia": 55,
+  "Egypt": 64,
+  "El Salvador": 47,
+  "Georgia": 47,
+  "Guatemala": 52,
+  "Indonesia": 86,
+  "Jordan": 115,
+  "Kenya": 53,
+  "Mozambique": 47,
+  "Nigeria": 76,
+  "Pakistan": 55,
+  "Philippines": 50,
+  "United States": 348,
+  "World": 87
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "largest_projects": [
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 1059242267.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 458774426.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2021,
+   "title": "Support Which Implements Fast Transition II (SWIFT II) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 369870740.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "BRDG Task Order 2: SO4 Governance"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 351003054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Cuba Democracy and Contingency Planning Program (CDCPP)"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 306522768.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/technical-assistance/",
+ "projects": 1318,
+ "projects_by_first_fy": {
+  "2002": 1,
+  "2003": 6,
+  "2004": 16,
+  "2005": 22,
+  "2006": 22,
+  "2007": 28,
+  "2008": 701,
+  "2009": 147,
+  "2010": 154,
+  "2011": 208,
+  "2012": 13
+ },
+ "sector": "TECHNICAL ASSISTANCE"
+}

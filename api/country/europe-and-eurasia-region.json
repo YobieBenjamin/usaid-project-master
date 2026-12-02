@@ -1,0 +1,76 @@
+{
+ "amount_single_country_usd": 124428533.0,
+ "country": "Europe and Eurasia Region",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 75536000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: Eurasia (FSA)"
+  },
+  {
+   "amount_usd": 48662000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Eurasia Regional (FSA)"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Eurasia Regional (ESF)"
+  },
+  {
+   "amount_usd": 12685.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Support for Rule of Law"
+  },
+  {
+   "amount_usd": 8795.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Support for Elections"
+  },
+  {
+   "amount_usd": 4939.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Support for Independent Media"
+  },
+  {
+   "amount_usd": 3099.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2010,
+   "title": "Infectious Diseases Prevention"
+  },
+  {
+   "amount_usd": 1015.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "OE TRUSFUNDS COR"
+  }
+ ],
+ "last_year": 2022,
+ "multi_country_projects": 15,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/europe-and-eurasia-region/",
+ "projects": 23,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 75536000.0,
+  "2000": 48862000.0,
+  "2001": 27434.0,
+  "2006": 3099.0
+ }
+}

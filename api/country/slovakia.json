@@ -1,0 +1,98 @@
+{
+ "amount_single_country_usd": 45079481.95,
+ "country": "Slovakia",
+ "data_date": "2026-11-29",
+ "documents": 1,
+ "first_year": 1995,
+ "iso3": "SVK",
+ "largest_projects": [
+  {
+   "amount_usd": 6025000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "CROSS-CUTTING/SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 5622000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "REDUCED ENVIRONMENTAL RISKS TO PUBLIC HEALTH"
+  },
+  {
+   "amount_usd": 4639000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCR.,BETTER-INFORMED CIT. PART. IN POL. AND ECON."
+  },
+  {
+   "amount_usd": 4348000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASED TRANSFER OF STATE-OWNED ASSETS TO THE PR"
+  },
+  {
+   "amount_usd": 3346000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE EFFECTIVE, RESPONSIBLE, AND ACCOUNTABLE LOCAL"
+  },
+  {
+   "amount_usd": 2432069.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2009,
+   "title": "SLK SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 2325000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 1800828.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2002,
+   "last_fy": 2007,
+   "title": "SLK SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 1340272.95,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 1253000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 27,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/slovakia/",
+ "projects": 83,
+ "single_country_amount_by_first_fy_usd": {
+  "1995": 27599000.0,
+  "1999": 3000272.95,
+  "2000": 2731000.0,
+  "2001": 6995720.0,
+  "2002": 3750321.0,
+  "2003": 254848.0,
+  "2004": 248320.0,
+  "2005": 0.0,
+  "2006": 0.0,
+  "2009": 0.0,
+  "2016": 500000.0,
+  "unknown": 0.0
+ }
+}

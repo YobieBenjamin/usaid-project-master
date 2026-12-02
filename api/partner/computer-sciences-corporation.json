@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 66462566.0,
+  "2002": 29893785.0,
+  "2004": 5004249.0,
+  "2006": 88135373.0,
+  "2007": 1862024.0,
+  "2008": 84441696.0,
+  "2009": 2106500.0,
+  "2012": 268176.0,
+  "2013": 257579903.0,
+  "2014": 8036661.0
+ },
+ "amount_usd": 543790933.0,
+ "countries": {
+  "Asia": 7,
+  "DR Congo": 6,
+  "Dominican Republic": 10,
+  "Ecuador": 7,
+  "Guatemala": 6,
+  "Guyana": 6,
+  "Haiti": 12,
+  "Honduras": 6,
+  "Jamaica": 16,
+  "Jordan": 7,
+  "Latin America and Caribbean Region": 11,
+  "Middle East and North Africa Region": 7,
+  "Mozambique": 6,
+  "Namibia": 5,
+  "World": 31
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/computer-sciences-corporation/",
+ "partner": "Computer Sciences Corporation",
+ "projects": 111,
+ "see_also": []
+}

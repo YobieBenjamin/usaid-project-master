@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "1980": 13100000.0,
+  "1981": 299408000.0,
+  "1983": 203650000.0,
+  "1984": 31900000.0,
+  "1985": 166000000.0,
+  "1987": 5730000.0,
+  "1989": 8402000.0,
+  "1992": 7074000.0,
+  "1996": 37110000.0
+ },
+ "amount_usd": 772374000.0,
+ "countries": {
+  "Asia Regional": 9,
+  "Bangladesh": 7,
+  "Development Support": 6,
+  "Ecuador": 4,
+  "Egypt": 11,
+  "India": 7,
+  "Indonesia": 9,
+  "Near East Regional": 48,
+  "Pakistan": 6,
+  "Philippines": 6,
+  "Private and Development Cooperation": 5,
+  "Sri Lanka": 7,
+  "Thailand": 9,
+  "Tunisia": 5,
+  "Yemen": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-asia-and-near-east/",
+ "partner": "USAID. Bur. for Asia and Near East",
+ "projects": 84,
+ "see_also": []
+}

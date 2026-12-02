@@ -1,0 +1,38 @@
+{
+ "amount_by_first_fy": {
+  "2004": 23725996.0,
+  "2005": 3246035.0,
+  "2006": 123843485.0,
+  "2008": 254730499.0,
+  "2009": 23876001.0,
+  "2010": 152771124.0,
+  "2011": 16000000.0,
+  "2012": 0.0
+ },
+ "amount_usd": 598193140.0,
+ "countries": {
+  "Asia Region": 2,
+  "Colombia": 6,
+  "Ecuador": 3,
+  "Haiti": 8,
+  "Indonesia": 2,
+  "Iraq": 6,
+  "Kazakhstan": 2,
+  "Latin America and Caribbean Region": 3,
+  "Pakistan": 7,
+  "Philippines": 3,
+  "South Africa": 7,
+  "Sri Lanka": 5,
+  "Sudan": 8,
+  "United States": 3,
+  "Zimbabwe": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-organization-for-migration/",
+ "partner": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+ "projects": 87,
+ "see_also": []
+}

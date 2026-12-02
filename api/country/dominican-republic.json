@@ -1,0 +1,136 @@
+{
+ "amount_single_country_usd": 1157717077.0,
+ "country": "Dominican Republic",
+ "data_date": "2026-11-29",
+ "documents": 10439,
+ "first_year": 1963,
+ "iso3": "DOM",
+ "largest_projects": [
+  {
+   "amount_usd": 100194000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1990,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 75000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1984,
+   "title": "CBI LOAN"
+  },
+  {
+   "amount_usd": 40882893.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2015,
+   "title": "Health and Population"
+  },
+  {
+   "amount_usd": 40000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "PRIV. ENTERPRISE SECTOR DEV."
+  },
+  {
+   "amount_usd": 29000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 25988922.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2023,
+   "title": "Alerta Joven"
+  },
+  {
+   "amount_usd": 23422864.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "PEPFAR HIV Response"
+  },
+  {
+   "amount_usd": 22301000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 22207556.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Criminal Justice System Strengthened"
+  },
+  {
+   "amount_usd": 21587990.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2013,
+   "title": "Democracy and Improving Governance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1109,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dominican-republic/",
+ "projects": 2103,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 15464000.0,
+  "1976": 15000000.0,
+  "1978": 13500000.0,
+  "1979": 10000000.0,
+  "1980": 24000000.0,
+  "1981": 19950000.0,
+  "1982": 131480000.0,
+  "1983": 43116000.0,
+  "1984": 28486000.0,
+  "1985": 124285000.0,
+  "1986": 57973000.0,
+  "1987": 23718000.0,
+  "1988": 23265000.0,
+  "1989": 14067000.0,
+  "1990": 7214000.0,
+  "1991": 3262000.0,
+  "1992": 24809700.0,
+  "1993": 15827700.0,
+  "1994": 15568900.0,
+  "1995": 13034500.0,
+  "1996": 23999000.0,
+  "1997": 6054000.0,
+  "1999": 68055100.0,
+  "2000": 13704500.0,
+  "2001": 27203184.0,
+  "2002": 53412962.0,
+  "2003": 37543953.0,
+  "2004": 19290627.0,
+  "2005": 9648117.0,
+  "2006": 4494416.0,
+  "2007": 4592330.0,
+  "2008": 8889561.0,
+  "2009": 6515100.0,
+  "2010": 4481432.0,
+  "2011": 3683208.0,
+  "2012": 30979686.0,
+  "2013": 8096749.0,
+  "2014": 4259080.0,
+  "2015": 59416700.0,
+  "2016": 6892510.0,
+  "2017": 4592510.0,
+  "2018": 4975428.0,
+  "2019": 28277492.0,
+  "2020": 1019800.0,
+  "2021": 10060065.0,
+  "2022": 39814047.0,
+  "2023": 25701724.0,
+  "2024": 15092878.0,
+  "2025": 2950118.0,
+  "unknown": 0.0
+ }
+}

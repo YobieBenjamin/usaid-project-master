@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "2001": 448267538.0,
+  "2002": 466616710.0,
+  "2003": 7188506.0,
+  "2005": 40755861.0,
+  "2007": 2439983.0,
+  "2010": 19363781.0,
+  "2020": 29670166.0
+ },
+ "amount_usd": 1014302545.0,
+ "countries": {
+  "Asia": 1,
+  "Bangladesh": 2,
+  "Benin": 1,
+  "Bolivia": 1,
+  "Brazil": 1,
+  "Cambodia": 1,
+  "Ghana": 2,
+  "Haiti": 2,
+  "Indonesia": 2,
+  "Kenya": 4,
+  "Madagascar": 2,
+  "Sub-Saharan Africa Region": 7,
+  "United States": 2,
+  "World": 10,
+  "Zimbabwe": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/population-reference-bureau/",
+ "partner": "Population Reference Bureau",
+ "projects": 28,
+ "see_also": []
+}

@@ -1,0 +1,92 @@
+{
+ "amount_single_country_usd": 5846394.0,
+ "country": "Italy",
+ "data_date": "2026-11-29",
+ "documents": 3199,
+ "first_year": 1970,
+ "iso3": "ITA",
+ "largest_projects": [
+  {
+   "amount_usd": 4000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2024,
+   "title": "Discrete Activities In Service Of Mitigating The Impact Of COVID-19 On Vulnerable Populations In Northern Italy"
+  },
+  {
+   "amount_usd": 1846394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "COVID-19 Assistance"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2011-04-12-001- NFIS AND PASSENGERS TO BEN"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "3,500 ROLLS OF PLASTIC SHEETING."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "30,720 HYGIENE KITS. DESTINATION ITALY. 15,360 HYGIENE KITS. DESTINATION DUBAI. 1,920 HYGIENE KITS. DESTINATION MIAMI."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "72,000 JERRY CANS TO OFDA WAREHOUSES IN ITALY 1,200 JERRY CANS TO THE OFDA WAREHOUSE IN MIAMI, FLORIDA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "CONTRACT FOR THE TRANSPORT OF 32 WATER BLADDERS FROM THE MANUFACTURER TO THE 3 USAID/OFDA WAREHOUSES."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "GRANTEE WILL PROVIED PROGRAM SUPPORT, PROCURE BOOKS AND COMPUTERS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Grant by the United States of America to the American - Italian Children's Foundation for American Center for Children, Rome, Italy"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Grant by the United States of America to the Johns Hopkins University, School of Advanced International Studies for the Bolonga [i.e. Bologna] Center, Italy"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 32,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/italy/",
+ "projects": 56,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2020": 5846394.0,
+  "unknown": 0.0
+ }
+}

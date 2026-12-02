@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Pitcairn",
+ "data_date": "2026-11-29",
+ "documents": 1001,
+ "first_year": 1996,
+ "iso3": "PCN",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "BRIDGE project : mid-term evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Comprehensive evaluation of quality education through supporting teaching (QUEST), (project no. 612-0267)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "DRG learning, evaluation, and research (DRG-LER) activity : impact evaluation of USAID/Malawi local government accountability and performance (LGAP) activity : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of postabortion care service delivery in Malawi"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Malawi teacher professional development support (MTPDS) program : final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the helping babies breathe (HBB) initiative scale-up in Malawi"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of DAP no-cost extension : (health and nutrition) -- transfer authorization award no. FFP-A-00-04-00066 (i.e. FFP-A-00-04-00066-00)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the Malawi dairy development alliance, Land O?Lakes Malawi : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the community-based therapeutic care institutionalization in Malawi (CTCIM)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the community-based therapeutic care institutionalization in Malawi (CTCIM)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 62,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/pitcairn/",
+ "projects": 85,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

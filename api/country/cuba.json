@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 132022280.0,
+ "country": "Cuba",
+ "data_date": "2026-11-29",
+ "documents": 30,
+ "first_year": 1998,
+ "iso3": "CUB",
+ "largest_projects": [
+  {
+   "amount_usd": 40638335.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2017,
+   "title": "CIVIL SOCIETY DEVELOPED THROUGH INFORMATION DISSEMINATION"
+  },
+  {
+   "amount_usd": 15414749.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 4017069.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2016,
+   "title": "CIVIL SOCIETY DEVELOPED THROUGH INFORMATION DISSEMINATION"
+  },
+  {
+   "amount_usd": 3200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2015,
+   "title": "Civic Participation"
+  },
+  {
+   "amount_usd": 2997466.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2019,
+   "title": "Humanitarian Assistance to Cuba"
+  },
+  {
+   "amount_usd": 2825060.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2017,
+   "title": "Digital Democracy"
+  },
+  {
+   "amount_usd": 2819528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2024,
+   "title": "Independent Media and Free Flow of Information"
+  },
+  {
+   "amount_usd": 2752859.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2018,
+   "title": "Digital Democracy"
+  },
+  {
+   "amount_usd": 2372739.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2021,
+   "title": "Advancing Human Rights and Democratic Values - Bacardi Family Foundation"
+  },
+  {
+   "amount_usd": 2288849.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2021,
+   "title": "Humanitarian Assistance to Cuba"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 162,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cuba/",
+ "projects": 298,
+ "single_country_amount_by_first_fy_usd": {
+  "1998": 2509000.0,
+  "2000": 3444000.0,
+  "2001": 40638335.0,
+  "2002": 749273.0,
+  "2003": 4017069.0,
+  "2004": 574604.0,
+  "2005": 1031583.0,
+  "2006": 31139.0,
+  "2007": 1631663.0,
+  "2008": 17165925.0,
+  "2009": 2027591.0,
+  "2010": 250000.0,
+  "2011": 0.0,
+  "2012": 8613341.0,
+  "2014": 17840.0,
+  "2015": 3200020.0,
+  "2016": 4967915.0,
+  "2017": 769166.0,
+  "2018": 6704973.0,
+  "2019": 9157994.0,
+  "2020": 5593415.0,
+  "2021": 2065752.0,
+  "2022": 9309828.0,
+  "2023": 4115517.0,
+  "2024": 2912623.0,
+  "2025": 523714.0,
+  "unknown": 0.0
+ }
+}

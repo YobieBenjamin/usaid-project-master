@@ -1,0 +1,54 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Gibraltar",
+ "data_date": "2026-11-29",
+ "documents": 2,
+ "first_year": 2008,
+ "iso3": "GIB",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "FINANCE THE PROCUREMENT OF ONE 2008 TOYOTA COROLLA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Palestinian community assistance program : final performance evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "THE PURPOSE OF THIS PURCHASE ORDER IS TO PROCURE A TOYOTA LAND CRUISER PRADO GS (1 QTY), SPARE PARTS SERVICE PACKAGE (1 QTY)."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS PURCHASE ORDER IS TWO PROCURE FIVE TOYOTA LAND CRUISERS FOR THE OFFICE OF FOREIGN DISASTER ASSISTANCE. THE VEHICLES WILL BE USED TO ASSIST FIELD STAFF IN COMPLETING THEIR WORK."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "TO PROCURE TOYOTA LAND CRUISER PRADO TX, 5 DOOR, 7-SEATER FOR OE AND DGTAS::72 1000::TAS"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 1,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/gibraltar/",
+ "projects": 6,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "unknown": 0.0
+ }
+}

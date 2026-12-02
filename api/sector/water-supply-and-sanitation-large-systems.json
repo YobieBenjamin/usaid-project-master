@@ -1,0 +1,124 @@
+{
+ "amount_usd": 981068000.0,
+ "countries": {
+  "Burkina Faso": 2,
+  "Dominican Republic": 2,
+  "Ecuador": 2,
+  "Egypt": 11,
+  "El Salvador": 4,
+  "Guatemala": 3,
+  "Haiti": 2,
+  "Honduras": 2,
+  "Jordan": 8,
+  "Palestine": 4,
+  "Panama": 2,
+  "Peru": 3,
+  "Regional Programs": 4,
+  "Togo": 3,
+  "Yemen": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1975,
+ "largest_projects": [
+  {
+   "amount_usd": 108700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "SEWERAGE, CAIRO"
+  },
+  {
+   "amount_usd": 90000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "ALEXANDRIA WASTE WATER SYSTEM EXPANSION II"
+  },
+  {
+   "amount_usd": 87005000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "ALEXANDRIA WASTEWATER SYSTEMS"
+  },
+  {
+   "amount_usd": 81967000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "WATER RESOURCES (MUNICIPAL SERVICES)"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 60000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 54911000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 39159000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "SEVERAGE,CAIRO"
+  },
+  {
+   "amount_usd": 39100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "WASTEWATER SYSTEMS EXPANSION,ALEXAN"
+  },
+  {
+   "amount_usd": 31000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1976,
+   "last_fy": 1976,
+   "title": "PVC PIPE DRAINAGE"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/water-supply-and-sanitation-large-systems/",
+ "projects": 59,
+ "projects_by_first_fy": {
+  "1975": 1,
+  "1976": 1,
+  "1977": 1,
+  "1978": 2,
+  "1979": 2,
+  "1980": 4,
+  "1981": 6,
+  "1982": 4,
+  "1983": 2,
+  "1984": 2,
+  "1985": 11,
+  "1986": 1,
+  "1987": 2,
+  "1989": 1,
+  "1990": 2,
+  "1991": 3,
+  "1993": 2,
+  "1994": 2,
+  "1995": 2,
+  "1996": 3,
+  "1997": 1,
+  "1998": 1,
+  "1999": 2,
+  "2000": 1
+ },
+ "sector": "Water supply and sanitation - large systems"
+}

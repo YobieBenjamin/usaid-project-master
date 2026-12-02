@@ -1,0 +1,114 @@
+{
+ "amount_single_country_usd": 199943413.18,
+ "country": "Belarus",
+ "data_date": "2026-11-29",
+ "documents": 219,
+ "first_year": 1994,
+ "iso3": "BLR",
+ "largest_projects": [
+  {
+   "amount_usd": 31105807.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "OTI SWIFT 5"
+  },
+  {
+   "amount_usd": 25547204.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Increasing Political Participation in Belarus Activity"
+  },
+  {
+   "amount_usd": 20962326.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2016,
+   "title": "BEL SO 2.1 CITIZEN PARTICIPATION"
+  },
+  {
+   "amount_usd": 16551439.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2024,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 14851000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100011  ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 11355000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "The Media Activity in Belarus"
+  },
+  {
+   "amount_usd": 8950000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "Civil Society Support"
+  },
+  {
+   "amount_usd": 6956746.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2015,
+   "title": "Community Services to Vulnerable Groups"
+  },
+  {
+   "amount_usd": 6192000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 4002571.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Political Processes Activity"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 438,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/belarus/",
+ "projects": 562,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 23222000.0,
+  "1995": 2263000.0,
+  "1999": 12392000.18,
+  "2000": 8720000.0,
+  "2001": 23386608.0,
+  "2002": 98523.0,
+  "2003": 93878.0,
+  "2004": 1500.0,
+  "2005": 7311308.0,
+  "2006": 118216.0,
+  "2007": 2014171.0,
+  "2008": 0.0,
+  "2009": 300000.0,
+  "2010": 1175000.0,
+  "2011": 17481308.0,
+  "2012": 1644658.0,
+  "2013": 8699687.0,
+  "2014": 4816759.0,
+  "2015": 550000.0,
+  "2016": 2469000.0,
+  "2018": 310608.0,
+  "2019": 36902204.0,
+  "2020": 279778.0,
+  "2021": 8950000.0,
+  "2022": 31105807.0,
+  "2023": 631426.0,
+  "2024": 5005974.0,
+  "unknown": 0.0
+ }
+}

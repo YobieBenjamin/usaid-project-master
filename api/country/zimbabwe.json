@@ -1,0 +1,130 @@
+{
+ "amount_single_country_usd": 3106428916.0,
+ "country": "Zimbabwe",
+ "data_date": "2026-11-29",
+ "documents": 6626,
+ "first_year": 1963,
+ "iso3": "ZWE",
+ "largest_projects": [
+  {
+   "amount_usd": 157206999.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "Strengthening Private Sector Services"
+  },
+  {
+   "amount_usd": 99088438.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Going the Last Mile for HIV Control"
+  },
+  {
+   "amount_usd": 98734818.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Title II Development Program"
+  },
+  {
+   "amount_usd": 90523300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Target, Accelerate and Sustain Quality Care (TASQC) for HIV epidemic control program."
+  },
+  {
+   "amount_usd": 80312900.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 71575138.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Title II Development Program"
+  },
+  {
+   "amount_usd": 69826143.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Families and Communities for Elimination of Pediatric HIV (FACE-Pediatric HIV)"
+  },
+  {
+   "amount_usd": 65441845.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2021,
+   "title": "2007 Single Year Assistance Programs (SYAP)"
+  },
+  {
+   "amount_usd": 59296344.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "Zimbabwe HIV Care and Treatment (HCT) Mechanism"
+  },
+  {
+   "amount_usd": 52400000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2020,
+   "title": "Title II -  Zimbabwe for lean season assistance activities"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1142,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/zimbabwe/",
+ "projects": 2288,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 22000000.0,
+  "1981": 24280000.0,
+  "1982": 83500000.0,
+  "1983": 70700000.0,
+  "1984": 25000000.0,
+  "1985": 36780000.0,
+  "1986": 7000000.0,
+  "1989": 5000000.0,
+  "1990": 4755000.0,
+  "1991": 7000000.0,
+  "1992": 28455000.0,
+  "1993": 17715000.0,
+  "1994": 15747000.0,
+  "1995": 17655000.0,
+  "1996": 10261000.0,
+  "1997": 5400000.0,
+  "1998": 4065000.0,
+  "1999": 8800000.0,
+  "2000": 13422000.0,
+  "2001": 55417198.0,
+  "2002": 46596003.0,
+  "2003": 7979398.0,
+  "2004": 10659758.0,
+  "2005": 11974365.0,
+  "2006": 2163078.0,
+  "2007": 140943061.0,
+  "2008": 126078516.0,
+  "2009": 214970965.0,
+  "2010": 255354074.0,
+  "2011": 44150287.0,
+  "2012": 153958524.0,
+  "2013": 67002800.0,
+  "2014": 24299862.0,
+  "2015": 192708899.0,
+  "2016": 70414180.0,
+  "2017": 104553026.0,
+  "2018": 92414451.0,
+  "2019": 218396068.0,
+  "2020": 410711445.0,
+  "2021": 193085131.0,
+  "2022": 140718823.0,
+  "2023": 58770376.0,
+  "2024": 55573628.0,
+  "unknown": 0.0
+ }
+}

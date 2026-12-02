@@ -1,0 +1,114 @@
+{
+ "amount_usd": 561688000.0,
+ "countries": {
+  "Africa": 8,
+  "America": 2,
+  "Armenia": 2,
+  "Asia": 2,
+  "Bilateral": 12,
+  "Bolivia": 3,
+  "El Salvador": 6,
+  "Guatemala": 3,
+  "Liberia": 3,
+  "Nicaragua": 3,
+  "Peru": 8,
+  "Regional Programs": 16,
+  "South Africa": 6,
+  "West Indies": 3,
+  "unspecified": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1974,
+ "largest_projects": [
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 63396000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100012  NIS EXCHANGES AND TRAINING PROJECT"
+  },
+  {
+   "amount_usd": 51500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6740301  SO. AFR COM. OUTREACH & LEADERSHIP DEVEL"
+  },
+  {
+   "amount_usd": 37608000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100007  DEMOCRATIC PLURALISM INITIATIVE"
+  },
+  {
+   "amount_usd": 28000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "TRANSFORMED EDUCATION SYSTEM"
+  },
+  {
+   "amount_usd": 16485000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100007  DEMOCRATIC PLURALISM INITIATIVE"
+  },
+  {
+   "amount_usd": 15200000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6740312  SHELTER AND URBAN DEVELOPMENT SUPPORT"
+  },
+  {
+   "amount_usd": 13788000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "GIRLS'AND WOMEN'S EDUCATION"
+  },
+  {
+   "amount_usd": 12440000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "IMPROVING THE QUALITY AND EFFICIENCY OF BASIC EDUC"
+  },
+  {
+   "amount_usd": 11555000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100012  NIS EXCHANGES AND TRAINING PROJECT"
+  }
+ ],
+ "last_fy": 1998,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/education-policy-and-administrative-management/",
+ "projects": 105,
+ "projects_by_first_fy": {
+  "1974": 1,
+  "1975": 1,
+  "1984": 3,
+  "1986": 1,
+  "1987": 1,
+  "1990": 2,
+  "1991": 1,
+  "1992": 6,
+  "1993": 1,
+  "1994": 76,
+  "1995": 1,
+  "1996": 5,
+  "1997": 3,
+  "1998": 3
+ },
+ "sector": "Education policy and administrative management"
+}

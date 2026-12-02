@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "2002": 243724.0,
+  "2004": 29340258.0,
+  "2005": 19455786.0,
+  "2006": 492585.0,
+  "2007": 14255090.0,
+  "2008": 18480013.0,
+  "2009": 0.0,
+  "2010": 1878904.0,
+  "2011": 597554.0,
+  "2012": 6601365.0,
+  "2019": 490000.0,
+  "2020": 9251152.0
+ },
+ "amount_usd": 101086431.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Botswana": 1,
+  "Cambodia": 6,
+  "Côte d'Ivoire": 1,
+  "Georgia": 1,
+  "India": 3,
+  "Jamaica": 1,
+  "Nigeria": 1,
+  "United States": 2,
+  "World": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hope-worldwide/",
+ "partner": "Hope Worldwide",
+ "projects": 25,
+ "see_also": []
+}

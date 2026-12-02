@@ -1,0 +1,124 @@
+{
+ "amount_single_country_usd": 814172289.0,
+ "country": "Mexico",
+ "data_date": "2026-11-29",
+ "documents": 9527,
+ "first_year": 1963,
+ "iso3": "MEX",
+ "largest_projects": [
+  {
+   "amount_usd": 30042301.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2019,
+   "title": "Mexico Reduced Emission from Deforestation and Degradation (M-REDD)"
+  },
+  {
+   "amount_usd": 29050089.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2026,
+   "title": "Improving Effectiveness of State-Level Justice Institutions in Mexico"
+  },
+  {
+   "amount_usd": 25550052.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Sustainable Prosperous Communities"
+  },
+  {
+   "amount_usd": 24360923.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Human Rights Accountability Activity (HRAA)"
+  },
+  {
+   "amount_usd": 23963556.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "Together to Prevent Violence (JPV)"
+  },
+  {
+   "amount_usd": 22287274.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2019,
+   "title": "Mexico Competitiveness Program II (MCP II)"
+  },
+  {
+   "amount_usd": 21846504.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "MORE DEMOCRATIC PROCESSES ADOPTED IN KEY GOV. INSTITUTIONS"
+  },
+  {
+   "amount_usd": 19500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1996,
+   "title": "MEXICO NATURE CONSERVATION FUND"
+  },
+  {
+   "amount_usd": 19497854.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Violence Prevention and Reduction Activity (Prevencion y Reduccion de la Violencia) (PREVI) Activity"
+  },
+  {
+   "amount_usd": 19050850.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "Mexico Low Emissions Development (MLED) Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 813,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mexico/",
+ "projects": 1395,
+ "single_country_amount_by_first_fy_usd": {
+  "1985": 550000.0,
+  "1988": 400000.0,
+  "1990": 536000.0,
+  "1992": 4852900.0,
+  "1993": 4038900.0,
+  "1994": 5878800.0,
+  "1995": 8337200.0,
+  "1996": 19500000.0,
+  "1997": 2700000.0,
+  "1998": 3060000.0,
+  "1999": 10432150.0,
+  "2000": 18164000.0,
+  "2001": 47740898.0,
+  "2002": 18040019.0,
+  "2003": 31895545.0,
+  "2004": 42689490.0,
+  "2005": 10723011.0,
+  "2006": 10987424.0,
+  "2007": 11820074.0,
+  "2008": 19655409.0,
+  "2009": 18771443.0,
+  "2010": 13537721.0,
+  "2011": 57609346.0,
+  "2012": 16635601.0,
+  "2013": 39002808.0,
+  "2014": 3949660.0,
+  "2015": 57239285.0,
+  "2016": 43771093.0,
+  "2017": 12722720.0,
+  "2018": 34071328.0,
+  "2019": 20815034.0,
+  "2020": 87040339.0,
+  "2021": 73926134.0,
+  "2022": 52897957.0,
+  "2023": 2800000.0,
+  "2024": 2965000.0,
+  "2025": 4415000.0,
+  "unknown": 0.0
+ }
+}

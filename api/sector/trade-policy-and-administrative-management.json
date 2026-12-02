@@ -1,0 +1,114 @@
+{
+ "amount_usd": 382251000.0,
+ "countries": {
+  "Africa": 7,
+  "America": 4,
+  "Asia": 3,
+  "Bilateral": 12,
+  "Bolivia": 6,
+  "Costa Rica": 3,
+  "Dominican Republic": 5,
+  "Egypt": 3,
+  "Ghana": 3,
+  "Guinea": 3,
+  "Honduras": 11,
+  "Jamaica": 6,
+  "Regional Programs": 20,
+  "Uganda": 4,
+  "unspecified": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1983,
+ "largest_projects": [
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "COMMODITY IMPORT PROGRAM FY 93"
+  },
+  {
+   "amount_usd": 21500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "NON TRADITIONAL EXPORTS"
+  },
+  {
+   "amount_usd": 18595000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "REGIONAL POLICY DIALOGUE"
+  },
+  {
+   "amount_usd": 10500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "641T604  TRADE AND INVESTMENT PROGRAM (NPA)"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "PROM. OF PRIV. MARKETING"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "TRADE AND INVESTMENT II"
+  },
+  {
+   "amount_usd": 9500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "EXPORT DEV & SERVICES"
+  },
+  {
+   "amount_usd": 8000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6170113  AG NON-TRADITIONAL EXPORT (NPA)"
+  },
+  {
+   "amount_usd": 7755000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "REGIONAL NGO"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-policy-and-administrative-management/",
+ "projects": 110,
+ "projects_by_first_fy": {
+  "1983": 1,
+  "1984": 4,
+  "1985": 4,
+  "1986": 9,
+  "1987": 3,
+  "1990": 3,
+  "1992": 9,
+  "1993": 7,
+  "1994": 55,
+  "1995": 3,
+  "1996": 5,
+  "1997": 1,
+  "1998": 5,
+  "1999": 1
+ },
+ "sector": "Trade policy and administrative management"
+}

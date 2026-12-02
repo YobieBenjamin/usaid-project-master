@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 497341117.0,
+  "2002": 250739601.0,
+  "2003": 19276248.0,
+  "2004": 95732671.0,
+  "2005": 219097706.0,
+  "2006": 13363225.0,
+  "2007": 8851904.0,
+  "2010": 225827120.0,
+  "2020": 48720901.0,
+  "2024": 1995735.0
+ },
+ "amount_usd": 1380946228.0,
+ "countries": {
+  "Brazil": 3,
+  "Cambodia": 5,
+  "DR Congo": 3,
+  "Djibouti": 3,
+  "Dominican Republic": 3,
+  "Eurasia Region": 4,
+  "Indonesia": 4,
+  "Kazakhstan": 3,
+  "Latin America and Caribbean Region": 3,
+  "Malawi": 4,
+  "Mozambique": 3,
+  "Namibia": 3,
+  "Nigeria": 5,
+  "Sub-Saharan Africa Region": 6,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/kncv-tuberculosis-foundation/",
+ "partner": "KNCV Tuberculosis Foundation",
+ "projects": 39,
+ "see_also": []
+}

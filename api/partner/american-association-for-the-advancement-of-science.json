@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "1980": 1000000.0,
+  "2001": 1267028181.0,
+  "2002": 596094325.0,
+  "2003": 27781295.0,
+  "2004": 53098671.0,
+  "2005": 24006003.0,
+  "2006": 35926203.0,
+  "2012": 241602.0,
+  "2014": 74375.0,
+  "2018": 89031.0,
+  "2020": 11246151.0
+ },
+ "amount_usd": 2016585837.0,
+ "countries": {
+  "Asia": 7,
+  "Asia Region": 1,
+  "Bangladesh": 3,
+  "Development Support": 2,
+  "Eastern Europe Region": 4,
+  "Egypt": 2,
+  "Eurasia Region": 7,
+  "Indonesia": 2,
+  "Latin America and Caribbean Region": 5,
+  "Middle East and North Africa Region": 10,
+  "Nepal": 2,
+  "Sub-Saharan Africa Region": 8,
+  "Technical Assistance": 2,
+  "World": 44,
+  "Yemen": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-association-for-the-advancement-of-science/",
+ "partner": "American Association for the Advancement of Science",
+ "projects": 78,
+ "see_also": []
+}

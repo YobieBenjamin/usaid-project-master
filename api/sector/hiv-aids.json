@@ -1,0 +1,126 @@
+{
+ "amount_usd": 114220190592.0,
+ "countries": {
+  "Ethiopia": 400,
+  "Ghana": 205,
+  "Haiti": 216,
+  "Kenya": 475,
+  "Malawi": 260,
+  "Mozambique": 538,
+  "Namibia": 190,
+  "Nigeria": 450,
+  "Rwanda": 209,
+  "South Africa": 495,
+  "Sub-Saharan Africa Region": 246,
+  "Tanzania": 377,
+  "Uganda": 393,
+  "World": 814,
+  "Zambia": 317
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 14666543530.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)"
+  },
+  {
+   "amount_usd": 9587440149.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2017,
+   "title": "Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)"
+  },
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 2523863593.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Malaria Task Order"
+  },
+  {
+   "amount_usd": 816088161.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Family Planning/Reproductive Health (PRH) Task Order"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 635511491.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2024,
+   "title": "Contributions to Joint United Nations Programme on HIV/AIDS (UNAIDS III) - multilateral"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/hiv-aids/",
+ "projects": 4661,
+ "projects_by_first_fy": {
+  "2001": 178,
+  "2002": 130,
+  "2003": 120,
+  "2004": 125,
+  "2005": 182,
+  "2006": 200,
+  "2007": 387,
+  "2008": 373,
+  "2009": 276,
+  "2010": 224,
+  "2011": 263,
+  "2012": 205,
+  "2013": 443,
+  "2014": 273,
+  "2015": 167,
+  "2016": 141,
+  "2017": 101,
+  "2018": 117,
+  "2019": 121,
+  "2020": 151,
+  "2021": 120,
+  "2022": 144,
+  "2023": 106,
+  "2024": 78,
+  "2025": 35,
+  "2026": 1
+ },
+ "sector": "HIV/AIDS"
+}

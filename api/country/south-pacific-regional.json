@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "South Pacific Regional",
+ "data_date": "2026-11-29",
+ "documents": 201,
+ "first_year": 1978,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Grant project agreement between the United States of America, acting through the Agency for International Development (AID) and Fiji School of Medicine, Government of Fiji"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Pacific Islands marine resources (879-0020)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Project paper : South Pacific PVO co-financing project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Regional family planning project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Regional private enterprise development - project (879-0003)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Review of the SPC tuna and billfish assessment programme"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "SP (South Pacific) child survival support project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Satellite communications interregional project 931-E014 : education technology"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "South Pacific Commission health education materials and advisory services"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "South Pacific development support training"
+  }
+ ],
+ "last_year": 1996,
+ "multi_country_projects": 6,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-pacific-regional/",
+ "projects": 21,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

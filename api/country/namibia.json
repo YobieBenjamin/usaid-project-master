@@ -1,0 +1,122 @@
+{
+ "amount_single_country_usd": 448981892.0,
+ "country": "Namibia",
+ "data_date": "2026-11-29",
+ "documents": 229,
+ "first_year": 1977,
+ "iso3": "NAM",
+ "largest_projects": [
+  {
+   "amount_usd": 43541878.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "DREAMS/Twagamenwa Activity in Namibia"
+  },
+  {
+   "amount_usd": 39680659.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2016,
+   "title": "Namibia Capacity Building for Country Owned HIV/AIDS Services"
+  },
+  {
+   "amount_usd": 31655472.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2025,
+   "title": "Namibia Adherence and Retention Project (NARP)"
+  },
+  {
+   "amount_usd": 28142413.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2017,
+   "title": "Reduced Spread and Impact of HIV/AIDS"
+  },
+  {
+   "amount_usd": 20985782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Scaling up Access For Expanded Voluntary Medical Male Circumcision Services (SAFE) Activity"
+  },
+  {
+   "amount_usd": 17700000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Reducing HIV Vulnerability: Integrated Child and Youth Health- Namibia (REACH) Activity"
+  },
+  {
+   "amount_usd": 16500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "PRIMARY EDUCATION"
+  },
+  {
+   "amount_usd": 12498399.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Key Populations - Strengthening Technical Assistance and Response for Sustainable HIV Prevention and Treatment (KP-STAR)"
+  },
+  {
+   "amount_usd": 11750000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "BASIC EDUCATION FOR CHILDREN"
+  },
+  {
+   "amount_usd": 10388509.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2009,
+   "title": "Natural Res.ource Management - SO3"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 749,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/namibia/",
+ "projects": 1258,
+ "single_country_amount_by_first_fy_usd": {
+  "1990": 530000.0,
+  "1991": 16500000.0,
+  "1992": 11333000.0,
+  "1994": 12800000.0,
+  "1995": 6800000.0,
+  "1996": 10000000.0,
+  "1997": 5998000.0,
+  "1998": 3350000.0,
+  "1999": 8650000.0,
+  "2000": 11671500.0,
+  "2001": 27333227.0,
+  "2002": 14499087.0,
+  "2003": 5404643.0,
+  "2004": 46944459.0,
+  "2005": 3852960.0,
+  "2006": 11191159.0,
+  "2007": 1162477.0,
+  "2008": 6039719.0,
+  "2009": 44781600.0,
+  "2010": 90596.0,
+  "2011": 19648545.0,
+  "2012": 12501319.0,
+  "2013": 34027961.0,
+  "2014": 5508654.0,
+  "2015": 60813.0,
+  "2016": 5743.0,
+  "2017": 6084001.0,
+  "2018": 45043532.0,
+  "2019": 8752037.0,
+  "2020": 33697943.0,
+  "2021": 2049427.0,
+  "2022": 981326.0,
+  "2023": 26660095.0,
+  "2024": 5027069.0,
+  "2025": 1000.0,
+  "unknown": 0.0
+ }
+}

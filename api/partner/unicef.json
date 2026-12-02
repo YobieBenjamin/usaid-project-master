@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2007": 505196861.0,
+  "2008": 0.0,
+  "2009": 39877704.0,
+  "2010": 50297129.0,
+  "2011": 38504088.0
+ },
+ "amount_usd": 633875782.0,
+ "countries": {
+  "Afghanistan": 3,
+  "Angola": 3,
+  "Côte d'Ivoire": 4,
+  "DR Congo": 7,
+  "Ethiopia": 5,
+  "Indonesia": 4,
+  "Laos": 4,
+  "Liberia": 4,
+  "Mongolia": 4,
+  "Niger": 4,
+  "Pakistan": 9,
+  "Sudan": 7,
+  "United States": 11,
+  "Yemen": 4,
+  "Zimbabwe": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2007,
+ "last_fy": 2023,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unicef/",
+ "partner": "UNICEF",
+ "projects": 73,
+ "see_also": []
+}

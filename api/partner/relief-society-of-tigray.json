@@ -1,0 +1,32 @@
+{
+ "amount_by_first_fy": {
+  "2001": 77783942.0,
+  "2002": 25510200.0,
+  "2003": 19362100.0,
+  "2004": 28246807.0,
+  "2005": 280899300.0,
+  "2006": 66273200.0,
+  "2007": 48307135.0,
+  "2008": 309121908.0,
+  "2009": 91092800.0,
+  "2010": 30806400.0,
+  "2011": 165570533.0,
+  "2012": 61696700.0,
+  "2016": 207577705.0
+ },
+ "amount_usd": 1412248730.0,
+ "countries": {
+  "Ethiopia": 130,
+  "Saint-Martin": 1,
+  "United States": 1,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2023,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/relief-society-of-tigray/",
+ "partner": "Relief Society of Tigray",
+ "projects": 130,
+ "see_also": []
+}

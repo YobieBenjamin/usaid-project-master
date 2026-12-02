@@ -1,0 +1,121 @@
+{
+ "amount_usd": 3195554155.0,
+ "countries": {
+  "Chad": 12,
+  "Eastern Africa Region": 17,
+  "Egypt": 18,
+  "Kenya": 21,
+  "Mali": 21,
+  "Mauritania": 15,
+  "Middle East and North Africa Region": 16,
+  "Morocco": 13,
+  "Niger": 14,
+  "Nigeria": 15,
+  "Philippines": 14,
+  "Somalia": 11,
+  "Sub-Saharan Africa Region": 22,
+  "West Africa Region": 75,
+  "World": 36
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "largest_projects": [
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 242055105.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "UNICEF PIO"
+  },
+  {
+   "amount_usd": 204774738.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2020,
+   "title": "Peru and Andean Trade Capacity Building (PATCB) Program"
+  },
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 129490059.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+  },
+  {
+   "amount_usd": 125150673.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "Encourage Global Anticorruption and Good Governance Efforts (ENGAGE) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 97374055.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Regional Community Connections Project in the Central Asian Republics"
+  },
+  {
+   "amount_usd": 72517212.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Middle East Economic Growth"
+  },
+  {
+   "amount_usd": 68327000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2020,
+   "title": "USDA PASA for staff"
+  },
+  {
+   "amount_usd": 59003005.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Peace Through Development II (PDev II)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/counter-terrorism/",
+ "projects": 223,
+ "projects_by_first_fy": {
+  "2003": 1,
+  "2005": 3,
+  "2006": 4,
+  "2007": 12,
+  "2008": 24,
+  "2009": 11,
+  "2010": 11,
+  "2011": 15,
+  "2012": 8,
+  "2013": 40,
+  "2014": 19,
+  "2015": 12,
+  "2016": 9,
+  "2017": 9,
+  "2018": 12,
+  "2019": 7,
+  "2020": 7,
+  "2021": 4,
+  "2022": 6,
+  "2023": 5,
+  "2024": 4
+ },
+ "sector": "Counter-Terrorism"
+}

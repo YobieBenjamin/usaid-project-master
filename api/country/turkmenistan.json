@@ -1,0 +1,107 @@
+{
+ "amount_single_country_usd": 83196518.0,
+ "country": "Turkmenistan",
+ "data_date": "2026-11-29",
+ "documents": 134,
+ "first_year": 1994,
+ "iso3": "TKM",
+ "largest_projects": [
+  {
+   "amount_usd": 8171951.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "TKM SO 3.2 HEALTH"
+  },
+  {
+   "amount_usd": 6797000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100003  ENVIRONMENTAL POLICY AND TECHNOLOGY"
+  },
+  {
+   "amount_usd": 6048788.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2026,
+   "title": "Governance Support Program"
+  },
+  {
+   "amount_usd": 6000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100011  ENTERPRISE FUNDS"
+  },
+  {
+   "amount_usd": 4402000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 3839001.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 3230000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "YOUTH DEVELOPMENT ACTIVITY"
+  },
+  {
+   "amount_usd": 3175000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2022,
+   "title": "Enriching Youth for Tomorrow"
+  },
+  {
+   "amount_usd": 2900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 2612870.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "Assistance For the Independent States Of the Former Soviet Union"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 426,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/turkmenistan/",
+ "projects": 540,
+ "single_country_amount_by_first_fy_usd": {
+  "1994": 16602000.0,
+  "1995": 4383000.0,
+  "1999": 11256001.0,
+  "2000": 6777000.0,
+  "2001": 18650104.0,
+  "2002": 4020912.0,
+  "2003": 254674.0,
+  "2004": 12876.0,
+  "2005": 53556.0,
+  "2007": 147452.0,
+  "2008": 1123239.0,
+  "2009": 1260248.0,
+  "2010": 316000.0,
+  "2011": 0.0,
+  "2012": 3792822.0,
+  "2013": 135840.0,
+  "2015": 6748642.0,
+  "2017": 3175000.0,
+  "2021": 3230000.0,
+  "2024": 1257152.0,
+  "unknown": 0.0
+ }
+}

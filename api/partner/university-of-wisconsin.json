@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 48413615.0,
+  "2002": 100908409.0,
+  "2003": 286840.0,
+  "2004": 104248611.0,
+  "2005": 799250.0,
+  "2006": 9870539.0,
+  "2007": 219724.0,
+  "2008": 6999325.0,
+  "2009": 279389.0,
+  "2011": 3058095.0,
+  "2013": 175414.0,
+  "2018": 4079268.0,
+  "2022": 2452404.0
+ },
+ "amount_usd": 281790883.0,
+ "countries": {
+  "Albania": 1,
+  "Eastern Europe Region": 1,
+  "Ethiopia": 1,
+  "Eurasia Region": 1,
+  "India": 2,
+  "Kazakhstan": 1,
+  "Latin America and Caribbean Region": 2,
+  "Malawi": 1,
+  "Middle East and North Africa Region": 5,
+  "Nicaragua": 1,
+  "Rwanda": 2,
+  "United States": 2,
+  "World": 18,
+  "Zimbabwe": 1
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-wisconsin/",
+ "partner": "University of Wisconsin",
+ "projects": 31,
+ "see_also": []
+}

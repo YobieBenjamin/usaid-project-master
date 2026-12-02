@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "114",
+ "data_date": "2026-11-29",
+ "documents": 799,
+ "first_year": 1997,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation : Georgian Federation of Professional Accountants and Auditors (GFPAA) train-the -trainer program for Association of Chartered Certified Accountants (ACCA) training, testing and certification"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of USAID/Georgia's judicial administration and management reform (JAMR) project : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Georgia land market development program : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Georgia public administration reform program : final evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact evaluation study : AED/Georgia -- global training for development project : task order no. FAO-I-02-96-90018-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact evaluation study : AED/Georgia -- global training for development project : task order no. FAO-I-02-96-90018-00"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term performance evaluation of USAID/Georgia judicial independence and legal empowerment project (JILEP) : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term performance evaluation of political party strengthening in Georgia (PPSG) and parliamentary strengthening project (PSP)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term performance evaluation of the USAID/zrda activity in Georgia"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Performance evaluation of the Georgia education management project (EMP)"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 42,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/114/",
+ "projects": 54,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

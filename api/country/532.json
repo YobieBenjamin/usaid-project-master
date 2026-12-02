@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "532",
+ "data_date": "2026-11-29",
+ "documents": 691,
+ "first_year": 1984,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Jamaica adolescent reproductive health activity 2000-2007"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of the USAID/Jamaica social enterprise boost initiative"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of the combating corruption and strengthening integrity in Jamaica activity"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final report : combatting corruption in Jamaica final performance evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Midterm performance evaluation of the USAID/Jamaica basic education project : in support of the Jamaica education transformation project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Midterm performance evaluation of the USAID/Jamaica basic education project : in support of the Jamaica education transformation project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "New Horizons for primary schools in Jamaica : inputs, outcomes and impact"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "The Hurricane Ivan social sector infrastructure repair and reconstruction project (HISSIRR) : contract no. 532-C-00-05-00007-00 -- mid-term evaluation, November 2004-February 2005"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/Jamaica : community empowerment and transformation (COMET) program : final evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Westmoreland adolescent reproductive health : an evaluation of youth.now's peer educator/peer link intervention"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 27,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/532/",
+ "projects": 37,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

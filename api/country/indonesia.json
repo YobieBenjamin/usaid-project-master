@@ -1,0 +1,139 @@
+{
+ "amount_single_country_usd": 4112095305.0,
+ "country": "Indonesia",
+ "data_date": "2026-11-29",
+ "documents": 13831,
+ "first_year": 1959,
+ "iso3": "IDN",
+ "largest_projects": [
+  {
+   "amount_usd": 118778029.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2009,
+   "title": "HEALTH OF WOMEN & CHILDREN IMPROVED"
+  },
+  {
+   "amount_usd": 114252327.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2013,
+   "title": "Infrastructure program for 65 miles of road construction in five noncontiguous sections"
+  },
+  {
+   "amount_usd": 94361259.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2019,
+   "title": "Grant to World Bank for PNPM Support Facility Trust Fund"
+  },
+  {
+   "amount_usd": 87446221.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "Prioritizing Reform, Innovation, Opportunitites for Reaching Indonesia's Teachers, Administrators and Students (PRIORITAS)"
+  },
+  {
+   "amount_usd": 77927321.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2014,
+   "title": "Improved Quality of Teaching and Learning program"
+  },
+  {
+   "amount_usd": 77003089.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2011,
+   "title": "Tsunami Reconstruction"
+  },
+  {
+   "amount_usd": 72259167.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2011,
+   "title": "Tsunami Reconstruction"
+  },
+  {
+   "amount_usd": 65112985.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "DEMOCRATIC REFORMS SUSTAINED AND DEEPENED"
+  },
+  {
+   "amount_usd": 64918421.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2015,
+   "title": "Higher Quality Basic Human Services Utilized"
+  },
+  {
+   "amount_usd": 62301850.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2019,
+   "title": "DECENTRALIZED AND PARTICIPATORY LOCAL GOVERNMENT"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1556,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/indonesia/",
+ "projects": 3274,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 69300000.0,
+  "1974": 36550000.0,
+  "1975": 52500000.0,
+  "1976": 24100000.0,
+  "1977": 50050000.0,
+  "1978": 114700000.0,
+  "1979": 64950000.0,
+  "1980": 72257000.0,
+  "1981": 70931000.0,
+  "1982": 31200000.0,
+  "1983": 63517000.0,
+  "1984": 62675000.0,
+  "1985": 146823000.0,
+  "1986": 55078000.0,
+  "1987": 65165000.0,
+  "1988": 4712000.0,
+  "1989": 24612000.0,
+  "1990": 20511000.0,
+  "1991": 41675000.0,
+  "1992": 63892800.0,
+  "1993": 27986600.0,
+  "1994": 23557300.0,
+  "1995": 58734400.0,
+  "1996": 55346000.0,
+  "1998": 68519900.0,
+  "1999": 126177100.0,
+  "2000": 122882800.0,
+  "2001": 399032911.0,
+  "2002": 54424421.0,
+  "2003": 45142095.0,
+  "2004": 13195223.0,
+  "2005": 448515875.0,
+  "2006": 133413127.0,
+  "2007": 156241888.0,
+  "2008": 64009831.0,
+  "2009": 2045875.0,
+  "2010": 175422193.0,
+  "2011": 113503752.0,
+  "2012": 152933474.0,
+  "2013": 42065969.0,
+  "2014": 34744825.0,
+  "2015": 22947955.0,
+  "2016": 153583965.0,
+  "2017": 54135537.0,
+  "2018": 37594198.0,
+  "2019": 92799306.0,
+  "2020": 25158103.0,
+  "2021": 120567248.0,
+  "2022": 85183252.0,
+  "2023": 52930767.0,
+  "2024": 13351563.0,
+  "2025": 749052.0,
+  "unknown": 0.0
+ }
+}

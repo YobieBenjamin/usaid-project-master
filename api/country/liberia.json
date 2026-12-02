@@ -1,0 +1,134 @@
+{
+ "amount_single_country_usd": 2916004408.0,
+ "country": "Liberia",
+ "data_date": "2026-11-29",
+ "documents": 1791,
+ "first_year": 1961,
+ "iso3": "LBR",
+ "largest_projects": [
+  {
+   "amount_usd": 85000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1987,
+   "title": "PROGRAMME ASSISTANCE"
+  },
+  {
+   "amount_usd": 75147354.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "Clinical and Non-Clinical Management of Ebola Treatment Units (CNMETU)"
+  },
+  {
+   "amount_usd": 72788000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1987,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 71554647.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2019,
+   "title": "Food and Enterprise Development (FED) Program"
+  },
+  {
+   "amount_usd": 66964179.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2022,
+   "title": "Liberia Teacher Training Program II"
+  },
+  {
+   "amount_usd": 61236572.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2012,
+   "title": "Community Revitalization & Re-Intergation"
+  },
+  {
+   "amount_usd": 49573672.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2026,
+   "title": "USAID Miscellaneous Goods, Services, and Operations Maintanence"
+  },
+  {
+   "amount_usd": 48443183.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Governance and Economic Management Support (GEMS)"
+  },
+  {
+   "amount_usd": 40060405.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2018,
+   "title": "Ministry of Health and Social Welfare Fixed Amount Reimbursement Agreement"
+  },
+  {
+   "amount_usd": 39398781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2024,
+   "title": "Advancing Youth Project"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1191,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/liberia/",
+ "projects": 2683,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 12900000.0,
+  "1975": 4000000.0,
+  "1977": 11800000.0,
+  "1980": 90862000.0,
+  "1981": 15186000.0,
+  "1982": 57389000.0,
+  "1983": 84897000.0,
+  "1984": 44669000.0,
+  "1985": 17668000.0,
+  "1986": 7257000.0,
+  "1987": 14066000.0,
+  "1988": 756000.0,
+  "1989": 1450000.0,
+  "1992": 53213100.0,
+  "1993": 48901100.0,
+  "1994": 60092500.0,
+  "1995": 51642900.0,
+  "1996": 75813500.0,
+  "1997": 37032600.0,
+  "1998": 36598200.0,
+  "1999": 34666000.0,
+  "2000": 14170800.0,
+  "2001": 12271082.0,
+  "2002": 24051976.0,
+  "2003": 18709707.0,
+  "2004": 86782147.0,
+  "2005": 47155430.0,
+  "2006": 56273821.0,
+  "2007": 49188894.0,
+  "2008": 30426326.0,
+  "2009": 24019864.0,
+  "2010": 113239017.0,
+  "2011": 208945754.0,
+  "2012": 94765400.0,
+  "2013": 105634511.0,
+  "2014": 116100948.0,
+  "2015": 476358732.0,
+  "2016": 206529103.0,
+  "2017": 90692884.0,
+  "2018": 13620005.0,
+  "2019": 17611749.0,
+  "2020": 59865268.0,
+  "2021": 103334715.0,
+  "2022": 93591015.0,
+  "2023": 72150458.0,
+  "2024": 19654627.0,
+  "2025": 275.0,
+  "unknown": 0.0
+ }
+}

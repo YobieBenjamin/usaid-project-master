@@ -1,0 +1,109 @@
+{
+ "amount_single_country_usd": 191091061.0,
+ "country": "Eastern Africa Region",
+ "data_date": "2026-11-29",
+ "documents": 227,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 23559146.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "USAID Assistance Agreement with East African Community (EAC)"
+  },
+  {
+   "amount_usd": 21761856.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2026,
+   "title": "Trade and Competitiveness Activity (TCA)"
+  },
+  {
+   "amount_usd": 15346345.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Regional Integration and Stronger Economies (RISE) IDIQ"
+  },
+  {
+   "amount_usd": 13500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2025,
+   "title": "Cross-Border Health Integrated Partnership Project (CB-HIPP)"
+  },
+  {
+   "amount_usd": 8987844.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "RIGO System Strengthening"
+  },
+  {
+   "amount_usd": 6732932.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2020,
+   "title": "Support COMESA"
+  },
+  {
+   "amount_usd": 5730001.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2020,
+   "title": "Support to African Union - Interafrican Bureau for Animal Resources (AU-IBAR)"
+  },
+  {
+   "amount_usd": 5415229.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Food, Nutrition, Security and Agricultural Trade Facilitation Activity"
+  },
+  {
+   "amount_usd": 4900000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "Conserving Natural Capital and Enhancing Collaborative Management of Transboundary Resources in East Africa (CONNECT)"
+  },
+  {
+   "amount_usd": 4741751.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "Regional Agriculture and Market Systems (RAMS) Task Order #01"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 363,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-africa-region/",
+ "projects": 519,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 1049351.0,
+  "2002": 0.0,
+  "2003": 951081.0,
+  "2004": 770000.0,
+  "2005": 212350.0,
+  "2007": 8695049.0,
+  "2008": 1729345.0,
+  "2009": 7296107.0,
+  "2010": 24427173.0,
+  "2011": 372265.0,
+  "2012": 8681900.0,
+  "2013": 12268811.0,
+  "2014": 17415965.0,
+  "2015": 10019478.0,
+  "2016": 1140810.0,
+  "2017": 2447470.0,
+  "2018": 3562320.0,
+  "2019": 21196623.0,
+  "2020": 8021984.0,
+  "2021": 14644963.0,
+  "2022": 42967010.0,
+  "2023": 421007.0,
+  "2025": 2799999.0
+ }
+}

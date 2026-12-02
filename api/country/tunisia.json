@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 710997562.0,
+ "country": "Tunisia",
+ "data_date": "2026-11-29",
+ "documents": 7689,
+ "first_year": 1963,
+ "iso3": "TUN",
+ "largest_projects": [
+  {
+   "amount_usd": 100000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 100000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2024,
+   "title": "Grant to the Tunisian-American Enterprise Fund"
+  },
+  {
+   "amount_usd": 77602104.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Business Reform and Competitiveness Project II (BRCP II)"
+  },
+  {
+   "amount_usd": 57425000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2026,
+   "title": "Tunisia Resilience and Community Empowerment (TRACE)"
+  },
+  {
+   "amount_usd": 51811669.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Tunisia Accountable Governance Activity (TADAEEM)"
+  },
+  {
+   "amount_usd": 31391000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "EDUCATION/TRAINING"
+  },
+  {
+   "amount_usd": 24523379.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Political Transition Process"
+  },
+  {
+   "amount_usd": 22499996.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Visit Tunisia"
+  },
+  {
+   "amount_usd": 20640657.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2018,
+   "title": "Business Reform & Competitiveness Project (BRCP)"
+  },
+  {
+   "amount_usd": 20363000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1990,
+   "title": "GENERAL IMPORTS"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 466,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tunisia/",
+ "projects": 612,
+ "single_country_amount_by_first_fy_usd": {
+  "1977": 6630000.0,
+  "1978": 9500000.0,
+  "1979": 4750000.0,
+  "1980": 19717000.0,
+  "1981": 16990000.0,
+  "1982": 1500000.0,
+  "1983": 3636000.0,
+  "1984": 40000.0,
+  "1985": 39379000.0,
+  "1986": 18624000.0,
+  "1987": 23991000.0,
+  "1988": 1928000.0,
+  "1989": 5762000.0,
+  "1992": 3241000.0,
+  "1993": 3611000.0,
+  "1994": 985000.0,
+  "1997": 2944000.0,
+  "2001": 100000.0,
+  "2002": 26701.0,
+  "2003": 0.0,
+  "2011": 0.0,
+  "2012": 100131897.0,
+  "2013": 120785788.0,
+  "2014": 131209.0,
+  "2016": 21597466.0,
+  "2017": 148229898.0,
+  "2018": 57586757.0,
+  "2019": 1999226.0,
+  "2020": 43429789.0,
+  "2021": 24200388.0,
+  "2022": 2300000.0,
+  "2023": 27250000.0,
+  "2025": 443.0,
+  "unknown": 0.0
+ }
+}

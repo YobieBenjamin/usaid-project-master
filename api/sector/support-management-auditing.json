@@ -1,0 +1,104 @@
+{
+ "amount_usd": 98350.0,
+ "countries": {
+  "167": 1,
+  "522": 1,
+  "621": 1,
+  "641": 1,
+  "Afghanistan": 11,
+  "Azerbaijan": 1,
+  "Barbados": 1,
+  "Bosnia and Herzegovina": 1,
+  "El Salvador Guatemala Latin America": 1,
+  "Ethiopia": 1,
+  "Ghana": 2,
+  "Kenya": 4,
+  "Pakistan": 8,
+  "Sri Lanka": 4,
+  "United States": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2009,
+ "largest_projects": [
+  {
+   "amount_usd": 98350.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2013,
+   "title": "Final Evaluation of LOKAL"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "AUDIT OF USAID RESOURCES MANAGED BY CSDS INC."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "AUDIT OF USAID RESOURCES MANAGED BY PRICEATERHOUSECOOPERS  (PWC"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "AUDIT ON THE MINISTRY OF EDUCATION IMPLEMENTATION LETTERS NO.3,8,11,12 AND 13"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2012,
+   "title": "Administration and Oversight"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "BDO TO PROVIDE FINANCIAL SERVICES AND  FINANCIAL AUDITS AS STATED IN THE SOW"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "BEING PROCUREMENT FOR AUDIT SERVICES FOR AN AGENCY CONTRACTED CLOSE-OUT AUDIT OF THE AGRICULTURAL CONSULTATIVE FORUM  $25,550.00"
+  }
+ ],
+ "last_fy": 2013,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-auditing/",
+ "projects": 52,
+ "projects_by_first_fy": {
+  "2009": 1,
+  "2010": 12,
+  "2011": 2,
+  "2012": 37
+ },
+ "sector": "SUPPORT- MANAGEMENT: AUDITING"
+}

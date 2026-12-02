@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "2001": 119885635.0,
+  "2002": 19502010.0,
+  "2003": 5768932.0,
+  "2004": 25002114.0,
+  "2005": 80000.0,
+  "2006": 898579.0,
+  "2007": 95003.0,
+  "2008": 0.0,
+  "2010": 1519826.0
+ },
+ "amount_usd": 172752099.0,
+ "countries": {
+  "Albania": 2,
+  "Armenia": 4,
+  "Asia": 1,
+  "Brazil": 2,
+  "Central and Eastern Europe Region": 2,
+  "Croatia": 1,
+  "Eastern Europe Region": 5,
+  "Eurasia Region": 3,
+  "India": 2,
+  "Jordan": 2,
+  "Mexico": 1,
+  "Middle East and North Africa Region": 1,
+  "Moldova": 2,
+  "North Macedonia": 1,
+  "World": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2018,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/alliance-to-save-energy/",
+ "partner": "Alliance to Save Energy",
+ "projects": 33,
+ "see_also": []
+}

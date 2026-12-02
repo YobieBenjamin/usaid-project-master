@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 125140443.0,
+ "country": "Gambia",
+ "data_date": "2026-11-29",
+ "documents": 5977,
+ "first_year": 1970,
+ "iso3": "GMB",
+ "largest_projects": [
+  {
+   "amount_usd": 8300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 6320000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "FINANCIAL & PRIVATE ENTERPRISE DEV.("
+  },
+  {
+   "amount_usd": 6050000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL RESEARCH"
+  },
+  {
+   "amount_usd": 5634024.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "USAID PROMOTING RIGHTS AND JUSTICE (PRJ) IN THE GAMBIA"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "FINANCIAL SERVICES"
+  },
+  {
+   "amount_usd": 4785000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "PRIVATE ENTERPRISE"
+  },
+  {
+   "amount_usd": 4700000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "AG AND NATURAL RESOURCES (PA)"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "AG AND NATURAL RESOURCES (NPA)"
+  },
+  {
+   "amount_usd": 3960000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "AGR. RESRCH.& DIVERSIFICATION"
+  },
+  {
+   "amount_usd": 3506000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "AGRICULTURAL RESEARCH & DIVERSIFIC."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 92,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/gambia/",
+ "projects": 332,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 3830000.0,
+  "1981": 3936000.0,
+  "1982": 3065000.0,
+  "1983": 2093000.0,
+  "1984": 3697000.0,
+  "1985": 6090000.0,
+  "1986": 3960000.0,
+  "1987": 10523000.0,
+  "1988": 6874000.0,
+  "1989": 300000.0,
+  "1990": 3506000.0,
+  "1991": 9785000.0,
+  "1992": 18893700.0,
+  "1993": 3614900.0,
+  "1994": 8676200.0,
+  "1995": 3645900.0,
+  "1996": 2964300.0,
+  "1997": 1863700.0,
+  "1998": 2114300.0,
+  "1999": 4445100.0,
+  "2000": 5220400.0,
+  "2001": 82136.0,
+  "2002": 142113.0,
+  "2003": 1204600.0,
+  "2004": 485000.0,
+  "2006": 2614460.0,
+  "2008": 468596.0,
+  "2009": 33201.0,
+  "2011": 4413.0,
+  "2015": 384400.0,
+  "2019": 2410000.0,
+  "2021": 5634024.0,
+  "2025": 2580000.0,
+  "unknown": 0.0
+ }
+}

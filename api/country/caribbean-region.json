@@ -1,0 +1,112 @@
+{
+ "amount_single_country_usd": 111936614.0,
+ "country": "Caribbean Region",
+ "data_date": "2026-11-29",
+ "documents": 61,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 18875775.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2016,
+   "title": "More secure lives & livelihoods for people in Grenada and ot"
+  },
+  {
+   "amount_usd": 16884732.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2014,
+   "title": "IMPROVED BUSINESS ENVIRONMENT TO MEET INT'L. STANDARDS"
+  },
+  {
+   "amount_usd": 7000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Caribbean Regional (ESF)"
+  },
+  {
+   "amount_usd": 5852855.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2014,
+   "title": "INCREASED EFFICIENCY AND FAIRNESS OF LEGAL SYSTEMS"
+  },
+  {
+   "amount_usd": 5489846.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2019,
+   "title": "The Trinidad and Tobago Juvenille Court Project"
+  },
+  {
+   "amount_usd": 4777903.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2019,
+   "title": "Program for Building Regional Climate Change Capacity in the Caribbean"
+  },
+  {
+   "amount_usd": 4453557.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2019,
+   "title": "HIV/AIDS"
+  },
+  {
+   "amount_usd": 3939527.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2007,
+   "title": "ENHANCED CARIBBEAN RESPONSE TO THE HIV/AIDS CRISIS"
+  },
+  {
+   "amount_usd": 3081099.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2009,
+   "title": "ENHANCED CARIBBEAN RESPONSE TO THE HIV/AIDS CRISIS"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Humanitarian Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 292,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/caribbean-region/",
+ "projects": 401,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 1300000.0,
+  "2000": 7642000.0,
+  "2001": 1662412.0,
+  "2002": 3942229.0,
+  "2003": 27743541.0,
+  "2004": 3901562.0,
+  "2005": 26891551.0,
+  "2006": 354550.0,
+  "2007": 1368158.0,
+  "2008": 9084909.0,
+  "2009": 1375900.0,
+  "2010": 1881211.0,
+  "2011": 1139684.0,
+  "2012": 2812246.0,
+  "2013": 386706.0,
+  "2014": 11418079.0,
+  "2015": 598848.0,
+  "2016": 2162363.0,
+  "2017": 586492.0,
+  "2018": 372691.0,
+  "2019": 1537569.0,
+  "2020": 398884.0,
+  "2021": 3211529.0,
+  "2022": 0.0,
+  "2024": 33500.0,
+  "2025": 130000.0
+ }
+}

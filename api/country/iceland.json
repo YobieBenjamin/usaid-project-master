@@ -1,0 +1,75 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Iceland",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2008,
+ "iso3": "ISL",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "CONTRACTOR WILL PROVIDE THE FOLLOWING SHAREPOINT FOR THE USE OF THE MISSION:  A) MS SHAREPOINT SRV 2010, MFG#: 76P-01222, QUANTITY: 1  CONTRACT: CDW-G GSA SCHEDULE GS-35F-0195J - UNIT PRICE $ 3374.53."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "GRANT AWARDED TO ASSIST WITH THE PURCHASE, REPLACEMENT AND/OR EXPANSION OF OUTDATED OR OBSOLEGE EQUIPMENT AS PART OF ONGOING EQUIPMENT ACQUISITION PL"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "GRANT WAS AWARDED TO ASSIT WITH UPGRADING DATED MEDICAL ANDNON-MEDICAL EQUIPMENT FOR SEVERAL DEPARTMENTS AT NAZARETH HOSPITAL."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "GRANTEE REQUESTED ASSISTANCE WITH THE PURCHASE OF STATE-OF-THE-ART RADIOLOGY AND NUCLEAR MEDICINE EQUIPMENT FOR THE HADASSAH UNIVERSITY MEDICAL CENTE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "MAJOR RENOVATION OF THE SURGICAL OPERATING CENTER AT THE SHAARE ZEDEK MEDICAL CENTER  CONSISTING OFUNDERGROUND OPERATING THEATRES  A PRE-OP UNIT  FAM"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "PROCUREMENT OF SCIENTIFIC EQUIPMENT OTHER ESSENTIAL RESOURCES SUCH AS LIBRARY JOURNALS, BOTH ELECTRONIC AND PAPER, FOR THREE PROGRAMS THAT PARTICULAR"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "PURCHASE OF STATE-OF-THE-ART MEDICAL EQUIPMENT FOR USE AT HEBREW UNIVERSITY'S INSTITUTE FOR MEDICAL RESEARCH ON ITS EIN KEREM CAMPUS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "PURCHASE STATE-OF-THE-ART MEDICAL EQUIPMENT FOR THE CENTER FOR AIDS AND RELATED INFECTIOUS DISEASES."
+  }
+ ],
+ "last_year": 2012,
+ "multi_country_projects": 2,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/iceland/",
+ "projects": 10,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2012": 0.0
+ }
+}

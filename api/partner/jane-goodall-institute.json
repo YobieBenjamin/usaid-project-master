@@ -1,0 +1,29 @@
+{
+ "amount_by_first_fy": {
+  "2003": 325000.0,
+  "2005": 638824.0,
+  "2006": 39222681.0,
+  "2007": 3691022.0,
+  "2008": 7742297.0,
+  "2009": 7187262.0,
+  "2010": 10942293.0,
+  "2018": 984668.0,
+  "2019": 19975884.0,
+  "2023": 15693673.0
+ },
+ "amount_usd": 106403604.0,
+ "countries": {
+  "Guinea": 1,
+  "Sierra Leone": 1,
+  "Sub-Saharan Africa Region": 1,
+  "Tanzania": 25
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/jane-goodall-institute/",
+ "partner": "Jane Goodall Institute",
+ "projects": 29,
+ "see_also": []
+}

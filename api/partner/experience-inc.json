@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "1973": 252000000.0,
+  "1974": 15464000.0,
+  "1978": 10000000.0,
+  "1979": 24000000.0,
+  "1981": 14098000.0,
+  "1982": 3311000.0,
+  "1983": 3438000.0,
+  "1984": 74625000.0,
+  "1985": 8507000.0,
+  "1986": 27355000.0,
+  "1987": 1000000.0,
+  "1989": 8612000.0,
+  "1997": 4208000.0
+ },
+ "amount_usd": 446618000.0,
+ "countries": {
+  "Africa Regional": 9,
+  "Bangladesh": 2,
+  "Bolivia": 7,
+  "Cameroon": 3,
+  "DR Congo": 3,
+  "Development Support": 3,
+  "Dominican Republic": 4,
+  "Guatemala": 3,
+  "Haiti": 3,
+  "Honduras": 8,
+  "Pakistan": 4,
+  "Panama": 3,
+  "Peru": 3,
+  "Philippines": 5,
+  "Sahel Regional": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/experience-inc/",
+ "partner": "Experience, Inc.",
+ "projects": 46,
+ "see_also": []
+}

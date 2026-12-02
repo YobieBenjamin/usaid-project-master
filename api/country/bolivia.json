@@ -1,0 +1,135 @@
+{
+ "amount_single_country_usd": 1681653168.0,
+ "country": "Bolivia",
+ "data_date": "2026-11-29",
+ "documents": 9824,
+ "first_year": 1962,
+ "iso3": "BOL",
+ "largest_projects": [
+  {
+   "amount_usd": 106000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "ECONOMIC RECOVERY"
+  },
+  {
+   "amount_usd": 66840000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "MULTI-SECTOR AID"
+  },
+  {
+   "amount_usd": 52528000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1985,
+   "title": "DISASTER RECOVERY"
+  },
+  {
+   "amount_usd": 49962000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1990,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 48253000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 40917601.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "Unilateral-Improve Qual.&Incre"
+  },
+  {
+   "amount_usd": 33691074.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2009,
+   "title": "Improved Health of Bolivians, Contributing to their Quality"
+  },
+  {
+   "amount_usd": 31338000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "COCHABAMBA REGIONAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 29000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1997,
+   "title": "ECONOMIC RECOVERY 1996"
+  },
+  {
+   "amount_usd": 21380001.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 407,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bolivia/",
+ "projects": 2166,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 26300000.0,
+  "1974": 79103000.0,
+  "1975": 13578000.0,
+  "1976": 8500000.0,
+  "1977": 23200000.0,
+  "1978": 28300000.0,
+  "1979": 10000000.0,
+  "1981": 1546000.0,
+  "1982": 13797000.0,
+  "1983": 59608000.0,
+  "1984": 21736000.0,
+  "1985": 8656000.0,
+  "1986": 77989000.0,
+  "1987": 83209000.0,
+  "1988": 58772000.0,
+  "1989": 10319000.0,
+  "1990": 2901000.0,
+  "1991": 12531000.0,
+  "1992": 207034600.0,
+  "1993": 33096200.0,
+  "1994": 71503700.0,
+  "1995": 53053500.0,
+  "1996": 121621400.0,
+  "1997": 21823200.0,
+  "1998": 24142400.0,
+  "1999": 72459701.0,
+  "2000": 93858800.0,
+  "2001": 124923500.0,
+  "2002": 30178182.0,
+  "2003": 62952969.0,
+  "2004": 39346912.0,
+  "2005": 65979799.0,
+  "2006": 34217470.0,
+  "2007": 46968492.0,
+  "2008": 6781731.0,
+  "2009": 801464.0,
+  "2010": 1387996.0,
+  "2011": 13990127.0,
+  "2012": 4801868.0,
+  "2013": 493973.0,
+  "2015": 92684.0,
+  "2016": 600000.0,
+  "2018": 500000.0,
+  "2019": 1350000.0,
+  "2020": 6002500.0,
+  "2021": 950000.0,
+  "2023": 600000.0,
+  "2024": 95000.0,
+  "unknown": 0.0
+ }
+}

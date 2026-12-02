@@ -1,0 +1,111 @@
+{
+ "amount_single_country_usd": 777016742.0,
+ "country": "Southern Africa Region",
+ "data_date": "2026-11-29",
+ "documents": 91,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 44869300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2007,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 41949400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 38323400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 32391266.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Resilient Waters activity"
+  },
+  {
+   "amount_usd": 29673800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2004,
+   "title": "Commodity Cost of USAID Title II Food Aid for Displaced Persons"
+  },
+  {
+   "amount_usd": 27123800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2006,
+   "title": "Commodity Cost of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 22799300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2005,
+   "title": "Ocean Freight of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 22350200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2003,
+   "title": "Ocean Freight of USAID Title II Food Aid for Drought Affected"
+  },
+  {
+   "amount_usd": 21149700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2007,
+   "title": "Ocean Freight of USAID Title II Food Aid for Other Emergency"
+  },
+  {
+   "amount_usd": 20817400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2004,
+   "title": "Commodity Cost of USAID Title II Food Aid for Drought Affected"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 318,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southern-africa-region/",
+ "projects": 506,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 41689946.0,
+  "2002": 45583608.0,
+  "2003": 150277503.0,
+  "2004": 115083739.0,
+  "2005": 99185067.0,
+  "2006": 111506788.0,
+  "2007": 92408861.0,
+  "2008": 3054182.0,
+  "2009": 331259.0,
+  "2010": 1533630.0,
+  "2011": 2446.0,
+  "2012": 177922.0,
+  "2013": 270577.0,
+  "2014": 2998191.0,
+  "2015": 1663379.0,
+  "2016": 22482423.0,
+  "2017": 23435454.0,
+  "2018": 50213786.0,
+  "2019": 1858800.0,
+  "2020": 2384380.0,
+  "2021": 1507090.0,
+  "2022": 48570.0,
+  "2023": 2599940.0,
+  "2024": 6717201.0,
+  "2025": 2000.0
+ }
+}

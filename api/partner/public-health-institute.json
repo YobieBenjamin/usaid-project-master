@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 871736548.0,
+  "2002": 868939715.0,
+  "2003": 187816931.0,
+  "2004": 106385588.0,
+  "2005": 45928508.0,
+  "2006": 139831240.0,
+  "2007": 229438.0,
+  "2008": 1297000.0,
+  "2011": 240449467.0,
+  "2015": 0.0,
+  "2016": 3895784.0,
+  "2018": 0.0,
+  "2021": 0.0
+ },
+ "amount_usd": 2466510219.0,
+ "countries": {
+  "Armenia": 4,
+  "Asia": 4,
+  "Ethiopia": 5,
+  "Latin America and Caribbean Region": 7,
+  "Malawi": 4,
+  "Mali": 4,
+  "Middle East and North Africa Region": 5,
+  "Namibia": 6,
+  "Nepal": 4,
+  "Rwanda": 5,
+  "South Africa": 4,
+  "Sub-Saharan Africa Region": 7,
+  "Tanzania": 4,
+  "World": 15,
+  "Zambia": 7
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/public-health-institute/",
+ "partner": "Public Health Institute",
+ "projects": 73,
+ "see_also": []
+}

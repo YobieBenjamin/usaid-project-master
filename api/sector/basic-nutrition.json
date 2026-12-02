@@ -1,0 +1,118 @@
+{
+ "amount_usd": 1276906125.0,
+ "countries": {
+  "Africa": 11,
+  "Bilateral": 45,
+  "Bolivia": 6,
+  "Cambodia": 5,
+  "Development Support": 5,
+  "Guatemala": 7,
+  "Haiti": 6,
+  "India": 7,
+  "Indonesia": 7,
+  "Mozambique": 5,
+  "Nicaragua": 5,
+  "Peru": 11,
+  "Regional Programs": 20,
+  "Uganda": 6,
+  "unspecified": 45
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "largest_projects": [
+  {
+   "amount_usd": 136647000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 48775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 48343999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 45267000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 30493999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 27813000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "Incr'd Use Of Key Maternal Health/Nutrition Interventions"
+  },
+  {
+   "amount_usd": 24902000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 24228000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 23786000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "MACRO MEASURE/DHS"
+  },
+  {
+   "amount_usd": 22222000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "5210241  ENHANCING FOOD SECURITY"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-nutrition/",
+ "projects": 222,
+ "projects_by_first_fy": {
+  "1976": 2,
+  "1978": 1,
+  "1982": 5,
+  "1983": 3,
+  "1984": 2,
+  "1985": 6,
+  "1986": 1,
+  "1990": 1,
+  "1991": 1,
+  "1992": 2,
+  "1993": 2,
+  "1994": 50,
+  "1995": 1,
+  "1996": 12,
+  "1997": 2,
+  "1998": 2,
+  "1999": 42,
+  "2000": 87
+ },
+ "sector": "BASIC NUTRITION"
+}

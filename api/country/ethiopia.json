@@ -1,0 +1,124 @@
+{
+ "amount_single_country_usd": 15154532683.0,
+ "country": "Ethiopia",
+ "data_date": "2026-11-29",
+ "documents": 5582,
+ "first_year": 1960,
+ "iso3": "ETH",
+ "largest_projects": [
+  {
+   "amount_usd": 1185115794.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 485755288.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 355382684.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 299214731.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 268196431.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 265668053.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 207577705.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "TPSNP 4"
+  },
+  {
+   "amount_usd": 200369673.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 196660805.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Resilience Food Security Activity"
+  },
+  {
+   "amount_usd": 184350000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "Ethiopia Development Food Assistance Interim Country Strategic Planning Support"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1875,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ethiopia/",
+ "projects": 5486,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 15000000.0,
+  "1975": 7200000.0,
+  "1991": 2940000.0,
+  "1992": 180012600.0,
+  "1993": 84104800.0,
+  "1994": 99517700.0,
+  "1995": 86072400.0,
+  "1996": 126453800.0,
+  "1997": 42357700.0,
+  "1998": 74091500.0,
+  "1999": 182005900.0,
+  "2000": 290948400.0,
+  "2001": 219623563.0,
+  "2002": 130342754.0,
+  "2003": 347588344.0,
+  "2004": 310770973.0,
+  "2005": 584554848.0,
+  "2006": 176473739.0,
+  "2007": 220580229.0,
+  "2008": 724019201.0,
+  "2009": 537356801.0,
+  "2010": 445696434.0,
+  "2011": 500162013.0,
+  "2012": 1757699537.0,
+  "2013": 211158055.0,
+  "2014": 101293194.0,
+  "2015": 373310277.0,
+  "2016": 669867427.0,
+  "2017": 693165666.0,
+  "2018": 240540445.0,
+  "2019": 383995320.0,
+  "2020": 756079146.0,
+  "2021": 1226009456.0,
+  "2022": 1831215309.0,
+  "2023": 920824147.0,
+  "2024": 544915794.0,
+  "2025": 56585211.0,
+  "unknown": 0.0
+ }
+}

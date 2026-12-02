@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "1996": 7667000.0,
+  "2001": 30120831.0,
+  "2003": 1268441.0,
+  "2007": 3268587.0,
+  "2008": 25930118.0,
+  "2010": 769975.0,
+  "2011": 1197833.0,
+  "2013": 3575924.0,
+  "2015": 0.0,
+  "2016": 22878067.0,
+  "2017": 250000.0,
+  "2022": 8494.0,
+  "2024": 5705114.0
+ },
+ "amount_usd": 102640384.0,
+ "countries": {
+  "698": 1,
+  "Africa": 1,
+  "Africa Regional": 6,
+  "Bilateral": 2,
+  "Burkina Faso": 3,
+  "Caribbean Regional": 1,
+  "Chad": 5,
+  "Costa Rica": 1,
+  "Sahel Regional": 6,
+  "Senegal": 4,
+  "Sub-Saharan Africa Region": 3,
+  "Sudan": 2,
+  "West Africa Region": 24,
+  "World": 3,
+  "unspecified": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1996,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/permanent-interstate-committee-for-drought-control-in-the-sahel/",
+ "partner": "Permanent Interstate Committee for Drought Control in the Sahel",
+ "projects": 35,
+ "see_also": []
+}

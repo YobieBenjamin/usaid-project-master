@@ -1,0 +1,123 @@
+{
+ "amount_usd": 20128407910.0,
+ "countries": {
+  "Afghanistan": 77,
+  "Asia": 69,
+  "Asia Region": 51,
+  "Eastern Europe Region": 72,
+  "Egypt": 51,
+  "Ethiopia": 49,
+  "Eurasia Region": 53,
+  "Haiti": 53,
+  "Jordan": 64,
+  "Latin America and Caribbean Region": 49,
+  "Middle East and North Africa Region": 75,
+  "Palestine": 47,
+  "Sub-Saharan Africa Region": 100,
+  "West Africa Region": 49,
+  "World": 230
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1997,
+ "largest_projects": [
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 1371991195.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Afghanistan Reconstruction Trust Fund (ARTF) I"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 351003054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Cuba Democracy and Contingency Planning Program (CDCPP)"
+  },
+  {
+   "amount_usd": 325500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2005,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 316697828.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2017,
+   "title": "Maternal and Child Health Integrated Program (MCHIP)"
+  },
+  {
+   "amount_usd": 306582786.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2016,
+   "title": "Implementing AIDS Prevention and Care (IMPACT) Project"
+  },
+  {
+   "amount_usd": 306522768.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
+  },
+  {
+   "amount_usd": 294000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Cash Transfer"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-assistance/",
+ "projects": 1298,
+ "projects_by_first_fy": {
+  "1997": 1,
+  "2001": 228,
+  "2002": 169,
+  "2003": 119,
+  "2004": 120,
+  "2005": 108,
+  "2006": 120,
+  "2007": 59,
+  "2008": 49,
+  "2009": 37,
+  "2010": 45,
+  "2011": 50,
+  "2012": 24,
+  "2013": 70,
+  "2014": 25,
+  "2015": 37,
+  "2016": 20,
+  "2017": 7,
+  "2018": 3,
+  "2019": 2,
+  "2020": 3,
+  "2025": 1,
+  "2026": 1
+ },
+ "sector": "Social Assistance"
+}

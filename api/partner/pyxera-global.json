@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 75358492.0,
+  "2002": 127087793.0,
+  "2004": 580000.0,
+  "2006": 7579735.0,
+  "2008": 1065816.0,
+  "2009": 2142514.0,
+  "2011": 705991.0,
+  "2013": 9123737.0,
+  "2014": 1999157.0,
+  "2020": 29059575.0,
+  "2022": 928145.0
+ },
+ "amount_usd": 255630955.0,
+ "countries": {
+  "Belarus": 2,
+  "Bulgaria": 3,
+  "Caribbean Region": 1,
+  "Central America Region": 1,
+  "Central and Eastern Europe Region": 1,
+  "Dominican Republic": 1,
+  "Eastern Europe Region": 3,
+  "Jamaica": 4,
+  "Kazakhstan": 2,
+  "Kyrgyzstan": 2,
+  "Russia": 2,
+  "Tajikistan": 2,
+  "Turkmenistan": 2,
+  "Uzbekistan": 2,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pyxera-global/",
+ "partner": "Pyxera Global",
+ "projects": 29,
+ "see_also": []
+}

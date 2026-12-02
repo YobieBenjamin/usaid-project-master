@@ -1,0 +1,133 @@
+{
+ "amount_single_country_usd": 778845709.0,
+ "country": "Guinea",
+ "data_date": "2026-11-29",
+ "documents": 4572,
+ "first_year": 1963,
+ "iso3": "GIN",
+ "largest_projects": [
+  {
+   "amount_usd": 40587233.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2023,
+   "title": "Stop Palu +"
+  },
+  {
+   "amount_usd": 40390997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Health Service Delivery"
+  },
+  {
+   "amount_usd": 37631788.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2018,
+   "title": "QUALITY BASIC EDUCATION PROVIDED TO A GREATER PERCEN"
+  },
+  {
+   "amount_usd": 28749041.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Guinea Local Health System Strengthening (GLHSS)"
+  },
+  {
+   "amount_usd": 25450000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1989,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 24914990.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2018,
+   "title": "INCREASED USE OF SUSTAINABLE NATURAL RESOURCE MANAGE"
+  },
+  {
+   "amount_usd": 21608341.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "INCR. USE OF ESSENTIAL FP/MCH & STI/AIDS-PREVENTION"
+  },
+  {
+   "amount_usd": 21596539.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2019,
+   "title": "Stop Palu"
+  },
+  {
+   "amount_usd": 19626849.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "Support to Ebola Response and Recovery in Guinea"
+  },
+  {
+   "amount_usd": 15449479.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Support for The Electoral Processess (STEP) in Guinea"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 958,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guinea/",
+ "projects": 1735,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 5200000.0,
+  "1981": 2800000.0,
+  "1982": 1102000.0,
+  "1983": 3000000.0,
+  "1984": 1650000.0,
+  "1985": 26031000.0,
+  "1986": 11715000.0,
+  "1987": 935000.0,
+  "1988": 4800000.0,
+  "1989": 2540000.0,
+  "1990": 11500000.0,
+  "1991": 28052000.0,
+  "1992": 44516700.0,
+  "1993": 4581200.0,
+  "1994": 18438000.0,
+  "1995": 16454300.0,
+  "1996": 15485500.0,
+  "1997": 18476800.0,
+  "1998": 4576700.0,
+  "1999": 24947858.0,
+  "2000": 32928100.0,
+  "2001": 102091969.0,
+  "2002": 6926892.0,
+  "2003": 13635013.0,
+  "2004": 16761090.0,
+  "2005": 11489254.0,
+  "2006": 9560722.0,
+  "2007": 6105897.0,
+  "2008": 14052460.0,
+  "2009": 4794905.0,
+  "2010": 25345.0,
+  "2011": 309452.0,
+  "2012": 5380017.0,
+  "2013": 28500050.0,
+  "2014": 7840655.0,
+  "2015": 83909294.0,
+  "2016": 53511473.0,
+  "2017": 22439347.0,
+  "2018": 40752519.0,
+  "2019": 6118295.0,
+  "2020": 2123260.0,
+  "2021": 1950675.0,
+  "2022": 2032440.0,
+  "2023": 54004533.0,
+  "2024": 4799295.0,
+  "2025": 699.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 193854463.0,
+  "2002": 204141192.0,
+  "2003": 62657865.0,
+  "2004": 46403129.0,
+  "2005": 24253868.0,
+  "2006": 1003792.0,
+  "2007": 10649992.0,
+  "2008": 7828.0,
+  "2009": 6250.0,
+  "2010": 35715.0,
+  "2013": 157272.0,
+  "2014": 138700.0
+ },
+ "amount_usd": 543310066.0,
+ "countries": {
+  "DR Congo": 3,
+  "Ghana": 4,
+  "Guinea": 5,
+  "Kazakhstan": 5,
+  "Kenya": 8,
+  "Kyrgyzstan": 6,
+  "Latin America and Caribbean Region": 4,
+  "Malawi": 6,
+  "Mali": 6,
+  "Mozambique": 5,
+  "Senegal": 10,
+  "South Sudan": 4,
+  "Sudan": 6,
+  "Uzbekistan": 4,
+  "World": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/embassy-products-and-logistics/",
+ "partner": "Embassy Products & Logistics",
+ "projects": 75,
+ "see_also": []
+}

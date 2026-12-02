@@ -1,0 +1,134 @@
+{
+ "amount_single_country_usd": 2424794207.0,
+ "country": "Mali",
+ "data_date": "2026-11-29",
+ "documents": 7751,
+ "first_year": 1963,
+ "iso3": "MLI",
+ "largest_projects": [
+  {
+   "amount_usd": 61249102.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Household and Community Health Activity (Keneya Nieta)"
+  },
+  {
+   "amount_usd": 54445487.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "High Impact Health Service Delivery (HIHS)"
+  },
+  {
+   "amount_usd": 52200523.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 51909219.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Mali Health Systems Strengthening, Governance and Finance Activity (HSS)"
+  },
+  {
+   "amount_usd": 42817329.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2022,
+   "title": "Increased Use of High Impact Health Services"
+  },
+  {
+   "amount_usd": 40771907.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2023,
+   "title": "Title II - CARE Mali FY15 Development Food Aid Program, Harande"
+  },
+  {
+   "amount_usd": 36781600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 36400900.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2014,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 34995634.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2023,
+   "title": "Social and Behavior Change Communications (SBCC) and Social Marketing (SM) Activity"
+  },
+  {
+   "amount_usd": 30000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2016,
+   "title": "Mali Out-of School Youth Project (PAJE-Nieta)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1423,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mali/",
+ "projects": 3137,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 9000000.0,
+  "1980": 10280000.0,
+  "1981": 8275000.0,
+  "1982": 5170000.0,
+  "1983": 8220000.0,
+  "1984": 2379000.0,
+  "1985": 36590000.0,
+  "1986": 2923000.0,
+  "1987": 15225000.0,
+  "1988": 13811000.0,
+  "1989": 35155000.0,
+  "1990": 16071000.0,
+  "1991": 16250000.0,
+  "1992": 40578200.0,
+  "1993": 10434500.0,
+  "1994": 34423400.0,
+  "1995": 27782000.0,
+  "1996": 58190000.0,
+  "1997": 4537300.0,
+  "1998": 36872200.0,
+  "1999": 40073720.0,
+  "2000": 43880700.0,
+  "2001": 62541007.0,
+  "2002": 13260645.0,
+  "2003": 105877528.0,
+  "2004": 50937021.0,
+  "2005": 9724608.0,
+  "2006": 8677993.0,
+  "2007": 35582514.0,
+  "2008": 11321039.0,
+  "2009": 65535773.0,
+  "2010": 61150340.0,
+  "2011": 21423616.0,
+  "2012": 32648317.0,
+  "2013": 142319322.0,
+  "2014": 54328962.0,
+  "2015": 236426438.0,
+  "2016": 160777603.0,
+  "2017": 28147034.0,
+  "2018": 123197646.0,
+  "2019": 59903683.0,
+  "2020": 181578469.0,
+  "2021": 165022123.0,
+  "2022": 107963636.0,
+  "2023": 88594484.0,
+  "2024": 121033386.0,
+  "2025": 700000.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "amount_single_country_usd": 1725804346.0,
+ "country": "Nicaragua",
+ "data_date": "2026-11-29",
+ "documents": 1919,
+ "first_year": 1960,
+ "iso3": "NIC",
+ "largest_projects": [
+  {
+   "amount_usd": 178903000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 162500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 94108000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 80000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "ECONOMIC STABILIZATION AND RECOVERY"
+  },
+  {
+   "amount_usd": 59717000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "HUMANITARIAN AID"
+  },
+  {
+   "amount_usd": 55900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "LAND SETTLE./COMPENSATION"
+  },
+  {
+   "amount_usd": 55000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1980,
+   "title": "EMERGENCY RECOVERY PROG."
+  },
+  {
+   "amount_usd": 40000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "524K605  ECONOIMC RECOVERY & DEVELOPMENT I"
+  },
+  {
+   "amount_usd": 30000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1975,
+   "title": "URBAN RECONSTRUCTION"
+  },
+  {
+   "amount_usd": 29927086.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2024,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 904,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nicaragua/",
+ "projects": 1940,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 15000000.0,
+  "1974": 45000000.0,
+  "1975": 14000000.0,
+  "1976": 5000000.0,
+  "1978": 10500000.0,
+  "1980": 71125000.0,
+  "1981": 8574000.0,
+  "1982": 9252000.0,
+  "1989": 5000000.0,
+  "1990": 297155000.0,
+  "1991": 186400000.0,
+  "1992": 72718800.0,
+  "1993": 118512300.0,
+  "1994": 80792500.0,
+  "1995": 27636500.0,
+  "1996": 42985500.0,
+  "1997": 4285300.0,
+  "1998": 29679000.0,
+  "1999": 172994300.0,
+  "2000": 35222200.0,
+  "2001": 68225462.0,
+  "2002": 29081294.0,
+  "2003": 22601527.0,
+  "2004": 33563328.0,
+  "2005": 33933414.0,
+  "2006": 57793831.0,
+  "2007": 17547924.0,
+  "2008": 13359151.0,
+  "2009": 1896173.0,
+  "2010": 65169939.0,
+  "2011": 5717537.0,
+  "2012": 3524549.0,
+  "2013": 15616772.0,
+  "2014": 12180378.0,
+  "2015": 20859773.0,
+  "2016": 998763.0,
+  "2017": 20532329.0,
+  "2018": 233358.0,
+  "2019": 12413034.0,
+  "2020": 9671992.0,
+  "2021": 10578076.0,
+  "2022": 5545909.0,
+  "2023": 4100000.0,
+  "2024": 7715000.0,
+  "2025": 1112433.0,
+  "unknown": 0.0
+ }
+}

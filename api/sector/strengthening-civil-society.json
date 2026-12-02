@@ -1,0 +1,121 @@
+{
+ "amount_usd": 3940312972.25,
+ "countries": {
+  "Africa": 44,
+  "America": 16,
+  "Asia": 18,
+  "Bilateral": 41,
+  "Bolivia": 14,
+  "Cambodia": 15,
+  "El Salvador": 26,
+  "Guatemala": 23,
+  "Haiti": 15,
+  "Indonesia": 18,
+  "Peru": 19,
+  "Regional Programs": 93,
+  "South Africa": 16,
+  "South of Sahara": 29,
+  "unspecified": 41
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "largest_projects": [
+  {
+   "amount_usd": 593426000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 360000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1990,
+   "title": "COMMUNITY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 157406000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "DEMOCRATIC PLURALISM INITIATIVES"
+  },
+  {
+   "amount_usd": 133500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "COMMUNITY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 124918000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "INCREASED ECONOMIC OPPORTUNITIES FOR JORDANIANS"
+  },
+  {
+   "amount_usd": 69337000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 63396000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100012  NIS EXCHANGES AND TRAINING PROJECT"
+  },
+  {
+   "amount_usd": 52074000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "FOSTER MORE EFFECTIVE AND RESPONSIVE DEMOCRATIC IN"
+  },
+  {
+   "amount_usd": 51500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6740301  SO. AFR COM. OUTREACH & LEADERSHIP DEVEL"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/strengthening-civil-society/",
+ "projects": 618,
+ "projects_by_first_fy": {
+  "1980": 1,
+  "1981": 3,
+  "1982": 5,
+  "1983": 4,
+  "1984": 5,
+  "1985": 9,
+  "1986": 7,
+  "1987": 6,
+  "1988": 5,
+  "1989": 18,
+  "1990": 9,
+  "1991": 4,
+  "1992": 33,
+  "1993": 10,
+  "1994": 89,
+  "1995": 37,
+  "1996": 73,
+  "1997": 31,
+  "1998": 28,
+  "1999": 86,
+  "2000": 155
+ },
+ "sector": "STRENGTHENING CIVIL SOCIETY"
+}

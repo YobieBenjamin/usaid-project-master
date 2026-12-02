@@ -1,0 +1,109 @@
+{
+ "amount_usd": 2654782722.0,
+ "countries": {
+  "Afghanistan": 9,
+  "Brazil": 10,
+  "Ethiopia": 11,
+  "Ghana": 10,
+  "Indonesia": 12,
+  "Jordan": 12,
+  "Kenya": 11,
+  "Liberia": 11,
+  "Morocco": 12,
+  "Nicaragua": 11,
+  "Pakistan": 16,
+  "Sudan": 17,
+  "Uganda": 10,
+  "United States": 139,
+  "World": 16
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "largest_projects": [
+  {
+   "amount_usd": 458774426.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2021,
+   "title": "Support Which Implements Fast Transition II (SWIFT II) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 206358704.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "SEGIR MACRO II - Task Order 3"
+  },
+  {
+   "amount_usd": 196066879.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "USAID DO3 - OTI Pakistan Transition Initiative Project"
+  },
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 136196619.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "ACCESO"
+  },
+  {
+   "amount_usd": 116997184.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Accelerated Skills Acquisition Program (ASAP)"
+  },
+  {
+   "amount_usd": 91387852.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2023,
+   "title": "The Integrated Development and Conservation in the Bolivian Amazon project"
+  },
+  {
+   "amount_usd": 81758661.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Support to the HIV/AIDS Response in Zambia (SHARe II)"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/program-management-support-services/",
+ "projects": 301,
+ "projects_by_first_fy": {
+  "2003": 2,
+  "2004": 2,
+  "2005": 3,
+  "2006": 2,
+  "2007": 1,
+  "2008": 57,
+  "2009": 53,
+  "2010": 65,
+  "2011": 116
+ },
+ "sector": "PROGRAM MANAGEMENT/SUPPORT SERVICES"
+}

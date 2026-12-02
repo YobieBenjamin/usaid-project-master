@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2002": 7409462.0,
+  "2003": 145579036.0,
+  "2004": 5720453.0,
+  "2006": 31665812.0,
+  "2007": 392336.0,
+  "2008": 888238.0,
+  "2009": 7028763.0,
+  "2010": 12820695.0,
+  "2011": 7426313.0,
+  "2012": 8367322.0,
+  "2013": 37607378.0,
+  "2014": 10080926.0,
+  "2015": 7518939.0,
+  "2016": 8724604.0,
+  "2017": 5063249.0,
+  "2020": 3865308.0,
+  "2022": 130000.0,
+  "2023": 4178.0
+ },
+ "amount_usd": 300293012.0,
+ "countries": {
+  "Afghanistan": 4,
+  "Pakistan": 96,
+  "Philippines": 1,
+  "South Sudan": 3,
+  "Sudan": 1,
+  "World": 2,
+  "Zambia": 1
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-pakistan/",
+ "partner": "Unspecified Vendors - Pakistan",
+ "projects": 96,
+ "see_also": []
+}

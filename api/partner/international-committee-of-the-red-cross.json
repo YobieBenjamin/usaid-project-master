@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "1993": 570000.0,
+  "1997": 633000.0,
+  "1998": 275000.0,
+  "2001": 37145006.0,
+  "2002": 133108649.0,
+  "2003": 40827927.0,
+  "2005": 111982198.0,
+  "2006": 20081668.0,
+  "2007": 5533443.0,
+  "2010": 13961030.0,
+  "2016": 6263.0,
+  "2019": 4900000.0
+ },
+ "amount_usd": 369024184.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Angola": 5,
+  "Botswana": 1,
+  "Burundi": 3,
+  "Colombia": 1,
+  "Congo Republic": 1,
+  "Côte d'Ivoire": 1,
+  "DR Congo": 3,
+  "Ethiopia": 7,
+  "Guinea": 2,
+  "Pakistan": 2,
+  "Palestine": 2,
+  "Sub-Saharan Africa Region": 4,
+  "Sudan": 9,
+  "World": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1993,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-committee-of-the-red-cross/",
+ "partner": "International Committee of the Red Cross",
+ "projects": 42,
+ "see_also": []
+}

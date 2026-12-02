@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "641",
+ "data_date": "2026-11-29",
+ "documents": 675,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ADRA/Ghana's food security program (PL 480 Title II) : FFP-A-00-02-00015-0 [i.e. FFP-A-00-02-00015-00] -- FY 2002-FY-2006 : impact evaluation -- final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Assessment of the trade and investment program for competitive export (TIPCEE)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Ex-post evaluation of the water access, sanitation, and hygiene for urban poor (WASH-UP) activity in Ghana"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation : natural resource conservation and historic preservation project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of Ghana transition and persistence (TAP) project 2010-2013"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the Ghana community teachers program"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of USAID/Ghana's partnership for accountable governance in education (PAGE) project : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final performance evaluation of the agriculture development and value chain enhancement II activity"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Fisheries and coastal management capacity building support project final performance evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Ghana Local government decentralization program (LOGODEP) : final performance evaluation report"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 40,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/641/",
+ "projects": 62,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

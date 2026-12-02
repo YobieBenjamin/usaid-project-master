@@ -1,0 +1,125 @@
+{
+ "amount_usd": 62326212654.0,
+ "countries": {
+  "Afghanistan": 201,
+  "Eastern Europe Region": 166,
+  "El Salvador": 180,
+  "Ethiopia": 132,
+  "Guatemala": 124,
+  "Haiti": 163,
+  "Indonesia": 134,
+  "Kenya": 153,
+  "Liberia": 168,
+  "Mali": 135,
+  "Nigeria": 127,
+  "Pakistan": 163,
+  "Sub-Saharan Africa Region": 172,
+  "Ukraine": 160,
+  "World": 507
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 1371991195.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Afghanistan Reconstruction Trust Fund (ARTF) I"
+  },
+  {
+   "amount_usd": 922167626.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Energy Security Project (ESP)"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 838152000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Cash Transfer 2000"
+  },
+  {
+   "amount_usd": 591692261.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2020,
+   "title": "Efficiency and Accountability of Government"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/good-governance/",
+ "projects": 4099,
+ "projects_by_first_fy": {
+  "2001": 305,
+  "2002": 212,
+  "2003": 141,
+  "2004": 167,
+  "2005": 228,
+  "2006": 245,
+  "2007": 308,
+  "2008": 273,
+  "2009": 177,
+  "2010": 150,
+  "2011": 138,
+  "2012": 132,
+  "2013": 248,
+  "2014": 157,
+  "2015": 132,
+  "2016": 130,
+  "2017": 116,
+  "2018": 145,
+  "2019": 102,
+  "2020": 113,
+  "2021": 114,
+  "2022": 136,
+  "2023": 105,
+  "2024": 94,
+  "2025": 31
+ },
+ "sector": "Good Governance"
+}

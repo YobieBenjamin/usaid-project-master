@@ -1,0 +1,31 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "905",
+ "data_date": "2026-11-29",
+ "documents": 88,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of PFID/NP, AEG-A-00-04-00012-00 : Partnerships in Food Industry Development/Natural Products (PFID/NP)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Policy reform lessons learned : ten years of environmentally related policy reform activities in developing countries -- executive summary"
+  }
+ ],
+ "last_year": 2016,
+ "multi_country_projects": 6,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/905/",
+ "projects": 8,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

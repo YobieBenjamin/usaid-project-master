@@ -1,0 +1,105 @@
+{
+ "amount_single_country_usd": 344440535.0,
+ "country": "Kosovo",
+ "data_date": "2026-11-29",
+ "documents": 180,
+ "first_year": 1999,
+ "iso3": "XKX",
+ "largest_projects": [
+  {
+   "amount_usd": 16478811.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Export Led Growth Activity"
+  },
+  {
+   "amount_usd": 16429898.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2021,
+   "title": "Transformational Leadership Scholarships and Partnerships"
+  },
+  {
+   "amount_usd": 14345362.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2021,
+   "title": "Empower Private Sector"
+  },
+  {
+   "amount_usd": 13253892.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "AGRO"
+  },
+  {
+   "amount_usd": 13157572.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2023,
+   "title": "Partnerships for Development"
+  },
+  {
+   "amount_usd": 12965002.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "Transparent, Effective and Accountable Municipalities (TEAM)"
+  },
+  {
+   "amount_usd": 12726621.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Commercial Justice Activity in Kosovo"
+  },
+  {
+   "amount_usd": 12322757.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "KosovoTransparent, Effective, and Accountable Municipalities (TEAM); Municipal Integrity Activity"
+  },
+  {
+   "amount_usd": 11987975.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Energy Sector Strengthening"
+  },
+  {
+   "amount_usd": 11706165.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2020,
+   "title": "REpower(Promoting Clean Energy and Improving Private Sector Investment in a Modern Energy System)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 630,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kosovo/",
+ "projects": 852,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 673639.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2012": 2458784.0,
+  "2013": 20620734.0,
+  "2014": 77394969.0,
+  "2015": 17769143.0,
+  "2016": 20305515.0,
+  "2017": 25068074.0,
+  "2018": 10425159.0,
+  "2019": 32850608.0,
+  "2020": 29811212.0,
+  "2021": 24996836.0,
+  "2022": 45487863.0,
+  "2023": 31774257.0,
+  "2024": 89996.0,
+  "2025": 4713746.0,
+  "unknown": 0.0
+ }
+}

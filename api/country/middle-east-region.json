@@ -1,0 +1,68 @@
+{
+ "amount_single_country_usd": 6366724.0,
+ "country": "Middle East Region",
+ "data_date": "2026-11-29",
+ "documents": 3,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 1958077.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2021,
+   "title": "Improving Water and Sanitation in the Middle East and North Africa Region program"
+  },
+  {
+   "amount_usd": 1871798.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2020,
+   "title": "Madame President project"
+  },
+  {
+   "amount_usd": 1300000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2014,
+   "title": "Grant with Middle East Regional Technical Assistance Center (METAC)"
+  },
+  {
+   "amount_usd": 950462.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2018,
+   "title": "Water Supply and Sanitation"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2017,
+   "title": "Anti-Corruption Reforms"
+  },
+  {
+   "amount_usd": 86387.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "EXPLORE MENA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2014,
+   "last_fy": 2014,
+   "title": "USAID Advisory and Assistance Services"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 34,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/middle-east-region/",
+ "projects": 41,
+ "single_country_amount_by_first_fy_usd": {
+  "2013": 6280337.0,
+  "2014": 0.0,
+  "2023": 86387.0
+ }
+}

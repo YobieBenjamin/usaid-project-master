@@ -1,0 +1,115 @@
+{
+ "amount_usd": 3005676960.45,
+ "countries": {
+  "Africa": 20,
+  "Asia": 9,
+  "Bangladesh": 7,
+  "Bilateral": 40,
+  "Egypt": 13,
+  "El Salvador": 6,
+  "Georgia": 6,
+  "Ghana": 7,
+  "Jamaica": 7,
+  "Kazakhstan": 8,
+  "Kyrgyzstan": 7,
+  "Madagascar": 7,
+  "Regional Programs": 43,
+  "South of Sahara": 11,
+  "unspecified": 40
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1983,
+ "largest_projects": [
+  {
+   "amount_usd": 593426000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1996,
+   "title": "AIR POLLUTION:POLICY REFORM"
+  },
+  {
+   "amount_usd": 180000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "SECTOR POLICY REFORM III"
+  },
+  {
+   "amount_usd": 125000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 69337000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 66603000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "MICROENTERPRISE INNOVATION PROJECT"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INDIGENOUS BUSINESS DEVELOPMENT AND OWNERSHIP"
+  },
+  {
+   "amount_usd": 49176000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 48343999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/business-support-services-and-institutions-x/",
+ "projects": 322,
+ "projects_by_first_fy": {
+  "1983": 1,
+  "1984": 1,
+  "1986": 1,
+  "1987": 1,
+  "1988": 1,
+  "1989": 1,
+  "1992": 6,
+  "1993": 2,
+  "1994": 106,
+  "1995": 7,
+  "1996": 23,
+  "1997": 4,
+  "1998": 9,
+  "1999": 123,
+  "2000": 36
+ },
+ "sector": "Business support services and institutions"
+}

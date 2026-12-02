@@ -1,0 +1,125 @@
+{
+ "amount_usd": 45185731927.0,
+ "countries": {
+  "Afghanistan": 120,
+  "Egypt": 116,
+  "Ethiopia": 154,
+  "Ghana": 123,
+  "Jordan": 183,
+  "Kenya": 106,
+  "Liberia": 117,
+  "Malawi": 113,
+  "Mali": 148,
+  "Nigeria": 114,
+  "Pakistan": 132,
+  "Sub-Saharan Africa Region": 145,
+  "Tanzania": 111,
+  "Uganda": 108,
+  "World": 285
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2700000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 1371991195.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Afghanistan Reconstruction Trust Fund (ARTF) I"
+  },
+  {
+   "amount_usd": 927500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2024,
+   "title": "Global Partnership for Education (GPE) - Program Contribution"
+  },
+  {
+   "amount_usd": 845100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2023,
+   "title": "Cash Transfer to Government of Jordan"
+  },
+  {
+   "amount_usd": 845100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Cash Transfer to Government of Jordan"
+  },
+  {
+   "amount_usd": 845100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Cash Transfer to the Government of Jordan"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 494213753.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2026,
+   "title": "Breakthrough-ACTION"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-education/",
+ "projects": 2372,
+ "projects_by_first_fy": {
+  "2001": 82,
+  "2002": 72,
+  "2003": 76,
+  "2004": 89,
+  "2005": 98,
+  "2006": 89,
+  "2007": 166,
+  "2008": 168,
+  "2009": 145,
+  "2010": 111,
+  "2011": 98,
+  "2012": 104,
+  "2013": 181,
+  "2014": 115,
+  "2015": 126,
+  "2016": 83,
+  "2017": 69,
+  "2018": 80,
+  "2019": 66,
+  "2020": 64,
+  "2021": 78,
+  "2022": 76,
+  "2023": 69,
+  "2024": 43,
+  "2025": 24
+ },
+ "sector": "Basic Education"
+}

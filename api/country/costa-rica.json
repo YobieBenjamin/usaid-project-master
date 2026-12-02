@@ -1,0 +1,131 @@
+{
+ "amount_single_country_usd": 1025288466.0,
+ "country": "Costa Rica",
+ "data_date": "2026-11-29",
+ "documents": 9297,
+ "first_year": 1960,
+ "iso3": "CRI",
+ "largest_projects": [
+  {
+   "amount_usd": 576332000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1990,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 66000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1991,
+   "title": "SECTORS NOT SPECIFIED"
+  },
+  {
+   "amount_usd": 55520000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "ECO. STAB. & RECOVERY"
+  },
+  {
+   "amount_usd": 38212000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "PUBLIC ADMINISTRATION"
+  },
+  {
+   "amount_usd": 19490000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1983,
+   "title": "CASH TRANSFER"
+  },
+  {
+   "amount_usd": 18750000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1985,
+   "title": "PRIVATE SECTOR INVESTMENTS"
+  },
+  {
+   "amount_usd": 14762000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "PEACE SCHOLARSHIPS"
+  },
+  {
+   "amount_usd": 14200000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "AGR. RURAL DEV. & NUTR."
+  },
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "TRADE AND INVESTMENT II"
+  },
+  {
+   "amount_usd": 9800000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1979,
+   "title": "NAT. RESOURCES CONSERV."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 434,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/costa-rica/",
+ "projects": 746,
+ "single_country_amount_by_first_fy_usd": {
+  "1974": 7900000.0,
+  "1975": 66000000.0,
+  "1977": 5500000.0,
+  "1978": 5500000.0,
+  "1979": 17550000.0,
+  "1980": 9750000.0,
+  "1981": 10000000.0,
+  "1982": 83556000.0,
+  "1983": 81729000.0,
+  "1984": 25950000.0,
+  "1985": 587043000.0,
+  "1986": 9439000.0,
+  "1987": 35466000.0,
+  "1988": 3400000.0,
+  "1989": 11639000.0,
+  "1990": 5100000.0,
+  "1991": 10864000.0,
+  "1992": 22701600.0,
+  "1993": 2022100.0,
+  "1994": 4246700.0,
+  "1995": 3709200.0,
+  "1996": 269800.0,
+  "2001": 0.0,
+  "2002": 135028.0,
+  "2003": 144570.0,
+  "2004": 87054.0,
+  "2005": 1307121.0,
+  "2006": 134681.0,
+  "2007": 2120747.0,
+  "2008": 205960.0,
+  "2009": 118111.0,
+  "2010": 939242.0,
+  "2011": 819146.0,
+  "2012": 826171.0,
+  "2013": 441501.0,
+  "2014": 1136012.0,
+  "2015": 826896.0,
+  "2016": 260621.0,
+  "2017": 2154194.0,
+  "2018": 595674.0,
+  "2019": 1601772.0,
+  "2020": 519750.0,
+  "2021": 600000.0,
+  "2023": 978815.0,
+  "unknown": 0.0
+ }
+}

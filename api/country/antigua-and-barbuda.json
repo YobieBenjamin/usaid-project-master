@@ -1,0 +1,62 @@
+{
+ "amount_single_country_usd": 17698781.0,
+ "country": "Antigua and Barbuda",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 1983,
+ "iso3": "ATG",
+ "largest_projects": [
+  {
+   "amount_usd": 9695000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "WATER SUPPLY"
+  },
+  {
+   "amount_usd": 8000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "FINANCIAL SERVICES"
+  },
+  {
+   "amount_usd": 3781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2016,
+   "title": "Attend the annual meeting Onchocerciasis Elimination Program (OEPA)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE FINANCIAL SUPPORT FOR A PROGRAM ENTITLED  READINESS TO RESPOND   INCREASED DISASTER PREPAREDNESS CAPACITY THR"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 10,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/antigua-and-barbuda/",
+ "projects": 16,
+ "single_country_amount_by_first_fy_usd": {
+  "1983": 17695000.0,
+  "2009": 0.0,
+  "2016": 3781.0,
+  "unknown": 0.0
+ }
+}

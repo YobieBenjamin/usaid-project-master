@@ -1,0 +1,1078 @@
+# USAID Project Explorer
+
+> Free, open database of United States Agency for International Development (USAID) projects since 1947, merged
+> and deduplicated from ForeignAssistance.gov, AidData, USAspending.gov, USAID IATI data and the Development
+> Experience Clearinghouse, with archived document locations. Data of 2026-11-29.
+
+## Key figures (generated from the data)
+
+- Projects: 135,601; with a dollar amount: 74,934
+- Sum of project amounts (nominal U.S. dollars): $583B
+- Projects with a country: 129,090; documents: 74,350
+- Pages: 355 countries and regions, 137 sectors, 54 fiscal years, 488 implementing partners
+
+## How to cite
+
+Yobie Benjamin, USAID Project Explorer (data of 2026-11-29), https://yobiebenjamin.github.io/usaid-project-master/. Each page carries its own citation line.
+Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/).
+
+## Read before quoting a number
+
+- Amounts are nominal U.S. dollars from one basis per project (obligations or commitments, shown with it).
+- Projects in several countries are counted at their full value in each country; do not add country totals.
+- The historical country summary (obligations by fiscal year) and project amounts are different measures.
+
+## Pages and JSON (static, no JavaScript needed)
+
+- Hub: https://yobiebenjamin.github.io/usaid-project-master/usaid/   ·  machine index: https://yobiebenjamin.github.io/usaid-project-master/api/index.json
+- country: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/<country>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/country/<country>.json
+- sector: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/<sector>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/sector/<sector>.json
+- year: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/<fiscal-year>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/year/<fiscal-year>.json
+- partner: https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/<partner>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/partner/<partner>.json
+- methodology: https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/methodology.json
+- Full data: https://yobiebenjamin.github.io/usaid-project-master/results/usaid_projects.csv.gz, https://yobiebenjamin.github.io/usaid-project-master/results/usaid_projects.parquet, https://yobiebenjamin.github.io/usaid-project-master/results/usaid_by_country.csv
+- Sitemap: https://yobiebenjamin.github.io/usaid-project-master/sitemap.xml
+- Interactive app (search, filters, SQL): https://yobiebenjamin.github.io/usaid-project-master/
+
+## All pages
+
+- USAID projects, country by country: https://yobiebenjamin.github.io/usaid-project-master/usaid/
+- Countries and regions: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/
+- USAID in 1000: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/1000/
+- USAID in 111: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/111/
+- USAID in 114: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/114/
+- USAID in 115: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/115/
+- USAID in 117: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/117/
+- USAID in 118: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/118/
+- USAID in 119: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/119/
+- USAID in 165: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/165/
+- USAID in 167: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/167/
+- USAID in 168: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/168/
+- USAID in 169: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/169/
+- USAID in 182: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/182/
+- USAID in 183: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/183/
+- USAID in 263: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/263/
+- USAID in 267: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/267/
+- USAID in 278: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/278/
+- USAID in 279: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/279/
+- USAID in 294: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/294/
+- USAID in 367: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/367/
+- USAID in 383: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/383/
+- USAID in 386: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/386/
+- USAID in 391: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/391/
+- USAID in 439: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/439/
+- USAID in 472: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/472/
+- USAID in 482: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/482/
+- USAID in 486: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/486/
+- USAID in 493: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/493/
+- USAID in 497: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/497/
+- USAID in 511: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/511/
+- USAID in 514: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/514/
+- USAID in 517: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/517/
+- USAID in 518: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/518/
+- USAID in 519: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/519/
+- USAID in 521: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/521/
+- USAID in 522: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/522/
+- USAID in 523: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/523/
+- USAID in 526: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/526/
+- USAID in 527: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/527/
+- USAID in 532: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/532/
+- USAID in 596: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/596/
+- USAID in 603: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/603/
+- USAID in 611: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/611/
+- USAID in 613: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/613/
+- USAID in 615: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/615/
+- USAID in 617: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/617/
+- USAID in 621: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/621/
+- USAID in 623: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/623/
+- USAID in 631: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/631/
+- USAID in 633: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/633/
+- USAID in 636: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/636/
+- USAID in 641: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/641/
+- USAID in 649: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/649/
+- USAID in 650: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/650/
+- USAID in 656: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/656/
+- USAID in 664: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/664/
+- USAID in 667: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/667/
+- USAID in 668: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/668/
+- USAID in 669: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/669/
+- USAID in 673: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/673/
+- USAID in 675: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/675/
+- USAID in 680: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/680/
+- USAID in 681: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/681/
+- USAID in 683: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/683/
+- USAID in 685: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/685/
+- USAID in 687: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/687/
+- USAID in 695: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/695/
+- USAID in 696: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/696/
+- USAID in 698: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/698/
+- USAID in 905: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/905/
+- USAID in 936: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/936/
+- USAID in 962: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/962/
+- USAID in 963: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/963/
+- USAID in Afghanistan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/afghanistan/
+- USAID in Africa Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/africa-regional/
+- USAID in Africa South Of Sahara East West: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/africa-south-of-sahara-east-west/
+- USAID in Africa: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/africa/
+- USAID in AID Administrator: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/aid-administrator/
+- USAID in Albania: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/albania/
+- USAID in Algeria: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/algeria/
+- USAID in America: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/america/
+- USAID in Andean Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/andean-regional/
+- USAID in Angola: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/angola/
+- USAID in Anguilla: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/anguilla/
+- USAID in Antigua and Barbuda: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/antigua-and-barbuda/
+- USAID in Area Development Office - Niamey: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/area-development-office-niamey/
+- USAID in Argentina: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/argentina/
+- USAID in Armenia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/armenia/
+- USAID in Asia Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/asia-region/
+- USAID in Asia Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/asia-regional/
+- USAID in Asia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/asia/
+- USAID in Australia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/australia/
+- USAID in Azerbaijan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/azerbaijan/
+- USAID in Bahamas: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bahamas/
+- USAID in Bahrain: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bahrain/
+- USAID in Bangladesh India: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bangladesh-india/
+- USAID in Bangladesh: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bangladesh/
+- USAID in Barbados: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/barbados/
+- USAID in Belarus: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/belarus/
+- USAID in Belgium: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/belgium/
+- USAID in Belize: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/belize/
+- USAID in Benin: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/benin/
+- USAID in Bermuda: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bermuda/
+- USAID in Bhutan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bhutan/
+- USAID in Bilateral: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bilateral/
+- USAID in Bolivia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bolivia/
+- USAID in Bosnia and Herzegovina: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bosnia-and-herzegovina/
+- USAID in Botswana: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/botswana/
+- USAID in Brazil: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/brazil/
+- USAID in Brunei Darussalam: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/brunei-darussalam/
+- USAID in Bulgaria: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bulgaria/
+- USAID in Burkina Faso: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/burkina-faso/
+- USAID in Burundi: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/burundi/
+- USAID in Côte d'Ivoire: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/c-te-d-ivoire/
+- USAID in Cabo Verde: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cabo-verde/
+- USAID in Cambodia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cambodia/
+- USAID in Cameroon: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cameroon/
+- USAID in Canada: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/canada/
+- USAID in Caribbean Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/caribbean-region/
+- USAID in Caribbean Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/caribbean-regional/
+- USAID in Central African Republic: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-african-republic-x/
+- USAID in CENTRAL AFRICAN REPUBLIC: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-african-republic/
+- USAID in Central America and Caribbean Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-and-caribbean-region/
+- USAID in Central America Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-region/
+- USAID in Central America Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-regional/
+- USAID in Central and Eastern Europe Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-and-eastern-europe-region/
+- USAID in Chad: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/chad/
+- USAID in Chile: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/chile/
+- USAID in China, Republic of (Taiwan): https://yobiebenjamin.github.io/usaid-project-master/usaid/country/china-republic-of-taiwan/
+- USAID in China: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/china/
+- USAID in Colombia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/colombia/
+- USAID in Comoros: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/comoros/
+- USAID in Congo PR [formerly Congo]: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/congo-pr-formerly-congo/
+- USAID in Congo Republic: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/congo-republic/
+- USAID in Costa Rica: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/costa-rica/
+- USAID in Croatia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/croatia/
+- USAID in Ctr for Population, Health & Nutrition: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ctr-for-population-health-and-nutrition/
+- USAID in Cuba: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cuba/
+- USAID in Cyprus: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cyprus/
+- USAID in Czechia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/czechia/
+- USAID in DEMOCRATIC REPUBLIC OF THE: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/democratic-republic-of-the/
+- USAID in Democratic Republic of: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/democratic-republic-of/
+- USAID in Development Support: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/development-support/
+- USAID in Djibouti: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/djibouti/
+- USAID in Dominica: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dominica/
+- USAID in Dominican Republic: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dominican-republic/
+- USAID in DR Congo: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dr-congo/
+- USAID in East Africa (Regional Dev Office): https://yobiebenjamin.github.io/usaid-project-master/usaid/country/east-africa-regional-dev-office/
+- USAID in Eastern Africa Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-africa-region/
+- USAID in Eastern Asia Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-asia-region/
+- USAID in Eastern Europe Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-europe-region/
+- USAID in Ecuador: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ecuador/
+- USAID in Egypt: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/egypt/
+- USAID in El Salvador: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/el-salvador/
+- USAID in Equatorial Guinea: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/equatorial-guinea/
+- USAID in Eritrea: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eritrea/
+- USAID in Estonia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/estonia/
+- USAID in Eswatini: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eswatini/
+- USAID in Ethiopia Kenya Liberia Mozambique Nigeria Senegal South Sudan Uganda Zambia Africa Of Sahara East: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ethiopia-kenya-liberia-mozambique-nigeria-senegal-south-sudan-uganda-zambia-afri/
+- USAID in Ethiopia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ethiopia/
+- USAID in Eurasia Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eurasia-region/
+- USAID in Europe and Eurasia Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/europe-and-eurasia-region/
+- USAID in Europe Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/europe-region/
+- USAID in Far East Asia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/far-east-asia/
+- USAID in Fed. Sts.: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/fed-sts/
+- USAID in Federated States of: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/federated-states-of/
+- USAID in Fiji: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/fiji/
+- USAID in France: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/france/
+- USAID in FYR: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/fyr/
+- USAID in Gabon: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/gabon/
+- USAID in Gambia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/gambia/
+- USAID in Georgia Central And Eastern Europe: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/georgia-central-and-eastern-europe/
+- USAID in Georgia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/georgia/
+- USAID in Germany: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/germany/
+- USAID in Ghana: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ghana/
+- USAID in Gibraltar: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/gibraltar/
+- USAID in Greece: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/greece/
+- USAID in Grenada Dominica Eastern Caribbean Dominican Republic Barbados Antigua And Barbuda Saint Vincent The Grenadines Lucia Kitts Nevis Latin America: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/grenada-dominica-eastern-caribbean-dominican-republic-barbados-antigua-and-barbu/
+- USAID in Grenada: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/grenada/
+- USAID in Guatemala: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guatemala/
+- USAID in Guernsey: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guernsey/
+- USAID in Guinea-Bissau: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guinea-bissau/
+- USAID in Guinea: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guinea/
+- USAID in Guyana: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guyana/
+- USAID in Haiti: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/haiti/
+- USAID in Honduras: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/honduras/
+- USAID in Hong Kong: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/hong-kong/
+- USAID in Hungary: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/hungary/
+- USAID in Iceland: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/iceland/
+- USAID in India: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/india/
+- USAID in Indonesia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/indonesia/
+- USAID in Iran: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/iran/
+- USAID in Iraq: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/iraq/
+- USAID in Ireland: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ireland/
+- USAID in Israel: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/israel/
+- USAID in Italy: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/italy/
+- USAID in Jamaica: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/jamaica/
+- USAID in Japan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/japan/
+- USAID in Jordan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/jordan/
+- USAID in Kazakhstan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kazakhstan/
+- USAID in Kenya Somalia Africa South Of Sahara: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kenya-somalia-africa-south-of-sahara/
+- USAID in Kenya: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kenya/
+- USAID in Kiribati: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kiribati/
+- USAID in Kosovo: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kosovo/
+- USAID in Kyrgyzstan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kyrgyzstan/
+- USAID in Laos: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/laos/
+- USAID in Latin America and Caribbean Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latin-america-and-caribbean-region/
+- USAID in Latin America: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latin-america/
+- USAID in Latin American Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latin-american-regional/
+- USAID in Latvia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latvia/
+- USAID in Lebanon: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lebanon/
+- USAID in Lesotho: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lesotho/
+- USAID in Liberia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/liberia/
+- USAID in Libya: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/libya/
+- USAID in Liechtenstein: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/liechtenstein/
+- USAID in Lithuania: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lithuania/
+- USAID in Luxembourg: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/luxembourg/
+- USAID in Madagascar: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/madagascar/
+- USAID in Malawi: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/malawi/
+- USAID in Malaysia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/malaysia/
+- USAID in Maldives: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/maldives/
+- USAID in Mali: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mali/
+- USAID in Malta: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/malta/
+- USAID in Marshall Islands: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/marshall-islands/
+- USAID in Mauritania: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mauritania/
+- USAID in Mauritius: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mauritius/
+- USAID in Mexico: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mexico/
+- USAID in Micronesia, Fed. Sts.: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/micronesia-fed-sts/
+- USAID in Middle East and North Africa Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/middle-east-and-north-africa-region/
+- USAID in Middle East Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/middle-east-region/
+- USAID in Middle East: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/middle-east/
+- USAID in Moldova: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/moldova/
+- USAID in Monaco: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/monaco/
+- USAID in Mongolia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mongolia/
+- USAID in Montenegro Serbia Central And Eastern Europe: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/montenegro-serbia-central-and-eastern-europe/
+- USAID in Montenegro: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/montenegro/
+- USAID in Morocco: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/morocco/
+- USAID in Mozambique: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mozambique/
+- USAID in Myanmar: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/myanmar/
+- USAID in Namibia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/namibia/
+- USAID in Nauru: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nauru/
+- USAID in Near East Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/near-east-regional/
+- USAID in Nepal: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nepal/
+- USAID in Netherlands: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/netherlands/
+- USAID in New Zealand: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/new-zealand/
+- USAID in Nicaragua Latin America Central: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nicaragua-latin-america-central/
+- USAID in Nicaragua: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nicaragua/
+- USAID in Niger: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/niger/
+- USAID in Nigeria: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nigeria/
+- USAID in Niue: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/niue/
+- USAID in North & Central America: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/north-and-central-america/
+- USAID in North Korea: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/north-korea/
+- USAID in North Macedonia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/north-macedonia/
+- USAID in NORTH: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/north/
+- USAID in Northern Mariana Islands: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/northern-mariana-islands/
+- USAID in Oceania Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/oceania-region/
+- USAID in Oceania: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/oceania/
+- USAID in Oman: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/oman/
+- USAID in Pakistan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/pakistan/
+- USAID in Palau: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/palau/
+- USAID in Palestine: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/palestine/
+- USAID in Panama: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/panama/
+- USAID in Papua New Guinea: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/papua-new-guinea/
+- USAID in Paraguay: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/paraguay/
+- USAID in Peru Andean Region Latin America: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/peru-andean-region-latin-america/
+- USAID in Peru: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/peru/
+- USAID in Philippines: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/philippines/
+- USAID in Pitcairn: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/pitcairn/
+- USAID in Poland: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/poland/
+- USAID in Population and Humanitarian Assistance: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/population-and-humanitarian-assistance/
+- USAID in Portugal: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/portugal/
+- USAID in Private and Development Cooperation: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/private-and-development-cooperation/
+- USAID in Private Enterprise: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/private-enterprise/
+- USAID in Program and Policy Coordination: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/program-and-policy-coordination/
+- USAID in Puerto Rico: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/puerto-rico/
+- USAID in Qatar: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/qatar/
+- USAID in REDSO/ESA: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/redso-esa/
+- USAID in Regional Programs: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/regional-programs/
+- USAID in regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/regional/
+- USAID in Republic of: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/republic-of/
+- USAID in Romania: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/romania/
+- USAID in Russia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/russia/
+- USAID in Rwanda: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/rwanda/
+- USAID in Sahel Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sahel-regional/
+- USAID in Saint-Martin: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/saint-martin/
+- USAID in Samoa: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/samoa/
+- USAID in San Marino: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/san-marino/
+- USAID in Sao Tome and Principe: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sao-tome-and-principe/
+- USAID in Saudi Arabia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/saudi-arabia/
+- USAID in Senegal: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/senegal/
+- USAID in Serbia and Montenegro (former): https://yobiebenjamin.github.io/usaid-project-master/usaid/country/serbia-and-montenegro-former/
+- USAID in Serbia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/serbia/
+- USAID in Seychelles: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/seychelles/
+- USAID in Sierra Leone: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sierra-leone/
+- USAID in Singapore: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/singapore/
+- USAID in Slovakia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/slovakia/
+- USAID in Slovenia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/slovenia/
+- USAID in Solomon Islands: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/solomon-islands/
+- USAID in Somalia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/somalia/
+- USAID in South Africa: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-africa/
+- USAID in South America Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-america-region/
+- USAID in South America: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-america/
+- USAID in South & Central Asia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-and-central-asia/
+- USAID in South East Asia Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-east-asia-region/
+- USAID in South Korea: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-korea/
+- USAID in South of Sahara: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-of-sahara/
+- USAID in South Pacific Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-pacific-regional/
+- USAID in South Sudan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-sudan/
+- USAID in Southeast Asia Indonesia Philippines: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southeast-asia-indonesia-philippines/
+- USAID in Southeast Asia Indonesia Singapore: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southeast-asia-indonesia-singapore/
+- USAID in Southern Africa Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southern-africa-region/
+- USAID in Southern Africa Regional: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southern-africa-regional/
+- USAID in Southern Asia Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southern-asia-region/
+- USAID in Spain: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/spain/
+- USAID in Sri Lanka: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sri-lanka/
+- USAID in St. Helena: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/st-helena/
+- USAID in St. Kitts and Nevis: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/st-kitts-and-nevis/
+- USAID in St. Vincent and the Grenadines: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/st-vincent-and-the-grenadines/
+- USAID in STATE OF: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/state-of/
+- USAID in Sub-Saharan Africa Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sub-saharan-africa-region/
+- USAID in Sudan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/sudan/
+- USAID in Suriname: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/suriname/
+- USAID in Switzerland: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/switzerland/
+- USAID in Syria: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/syria/
+- USAID in Türkiye: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/t-rkiye/
+- USAID in Taiwan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/taiwan/
+- USAID in Tajikistan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tajikistan/
+- USAID in Tanzania: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tanzania/
+- USAID in Technical Assistance: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/technical-assistance/
+- USAID in Thailand: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/thailand/
+- USAID in Timor-Leste: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/timor-leste/
+- USAID in Togo: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/togo/
+- USAID in Tonga: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tonga/
+- USAID in Trinidad and Tobago: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/trinidad-and-tobago/
+- USAID in Tunisia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tunisia/
+- USAID in Turkmenistan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/turkmenistan/
+- USAID in Uganda: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uganda/
+- USAID in Ukraine: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ukraine/
+- USAID in United Arab Emirates: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/united-arab-emirates/
+- USAID in United Kingdom: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/united-kingdom/
+- USAID in United States: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/united-states/
+- USAID in unspecified: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/unspecified/
+- USAID in Uruguay: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uruguay/
+- USAID in Uzbekistan: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uzbekistan/
+- USAID in Vanuatu: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/vanuatu/
+- USAID in Venezuela: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/venezuela/
+- USAID in Vietnam (South), Republic of: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/vietnam-south-republic-of/
+- USAID in Vietnam: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/vietnam/
+- USAID in West Africa Region: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/west-africa-region/
+- USAID in WEST AFRICA REGIONAL: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/west-africa-regional/
+- USAID in West Indies: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/west-indies/
+- USAID in World: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/world/
+- USAID in Yemen: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/yemen/
+- USAID in Yugoslavia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/yugoslavia/
+- USAID in Zambia: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/zambia/
+- USAID in Zimbabwe: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/zimbabwe/
+- Methodology: https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/
+- Implementing partners: https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/
+- Abt Associates (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/abt-associates/
+- ABT GLOBAL LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/abt-global-llc/
+- Academy for Educational Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/academy-for-educational-development/
+- ACDI/VOCA (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/acdi-voca/
+- ACF International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/acf-international/
+- Advanced Engineering Associates International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/advanced-engineering-associates-international/
+- Advanced Information Network Systems (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/advanced-information-network-systems/
+- Adventist Development and Relief Agency International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/adventist-development-and-relief-agency-international/
+- AECOM Technology Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/aecom-technology-corporation/
+- AES Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/aes-corporation/
+- African American Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/african-american-institute/
+- African Wildlife Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/african-wildlife-foundation/
+- Africare (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/africare/
+- Aga Khan Development Network (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/aga-khan-development-network/
+- Agency for Technical Cooperation and Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/agency-for-technical-cooperation-and-development/
+- Agility International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/agility-international/
+- Agricultural Cooperative Development International (ACDI) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/agricultural-cooperative-development-international-acdi/
+- Agriculture Cooperative Development International/Volunteers in Overseas Cooperative Assistance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/agriculture-cooperative-development-international-volunteers-in-overseas-coopera/
+- Aid to Artisans (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/aid-to-artisans/
+- Air Serv International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/air-serv-international/
+- Alliance to Save Energy (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/alliance-to-save-energy/
+- American Association for the Advancement of Science (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-association-for-the-advancement-of-science/
+- American Bar Association (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-bar-association/
+- American Committee for Shaare Zedek Medical Center in Jerusalem (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-committee-for-shaare-zedek-medical-center-in-jerusalem/
+- American Council on Education (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-council-on-education/
+- American Hotel Register Company (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-hotel-register-company/
+- American Institutes for Research (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-institutes-for-research/
+- American International Health Alliance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-international-health-alliance/
+- American Near East Refugee Aid (ANERA) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-near-east-refugee-aid-anera/
+- American Public Health Association. International Health Programs (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-public-health-association-international-health-programs/
+- American Public Health Association (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-public-health-association/
+- American Red Cross (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-red-cross/
+- American Refugee Committee International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-refugee-committee-international/
+- American University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-university/
+- Amex International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/amex-international/
+- AmidEast (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/amideast/
+- Amref Health Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/amref-health-africa/
+- APPLE INC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/apple-inc/
+- Arthur D. Little, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/arthur-d-little-inc/
+- Asia Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/asia-foundation/
+- Asociacion Benefica PRISMA (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/asociacion-benefica-prisma/
+- Associates in Rural Development, Inc. (ARD) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/associates-in-rural-development-inc-ard/
+- AT&T Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/at-and-t-inc/
+- Bankworld Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/bankworld-inc/
+- BearingPoint (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/bearingpoint/
+- Bechtel Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/bechtel-corporation/
+- Berger Group Holdings (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/berger-group-holdings/
+- Booz Allen Hamilton (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/booz-allen-hamilton/
+- Boston University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/boston-university/
+- Camp Dresser and McKee, Inc. (CDM) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/camp-dresser-and-mckee-inc-cdm/
+- CARANA Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/carana-corporation/
+- Cardno Limited (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cardno-limited/
+- CARE International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/care-international/
+- Caritas Internationalis (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/caritas-internationalis/
+- Carter Center (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/carter-center/
+- Casals and Associates (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/casals-and-associates/
+- Catholic Relief Services (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/catholic-relief-services/
+- CDM Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cdm-corporation/
+- CDW Government (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cdw-government/
+- Center for Human Services (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/center-for-human-services/
+- Center for International Private Enterprise (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/center-for-international-private-enterprise/
+- CGIAR (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cgiar/
+- CH2M HILL (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ch2m-hill/
+- Chapel Hill (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/chapel-hill/
+- Checchi and Co. Consulting, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/checchi-and-co-consulting-inc/
+- Checchi and Company Consulting (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/checchi-and-company-consulting/
+- Chemonics International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/chemonics-international/
+- ChildFund International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/childfund-international/
+- Church and Faith Based - Non United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/church-and-faith-based-non-united-states-redacted/
+- Church and Faith Based - United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/church-and-faith-based-united-states-other/
+- Church and Faith Based - United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/church-and-faith-based-united-states-redacted/
+- Church World Service (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/church-world-service/
+- Citigroup (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/citigroup/
+- Citizens Network for Foreign Affairs (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/citizens-network-for-foreign-affairs/
+- Colorado State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/colorado-state-university/
+- Columbia University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/columbia-university/
+- Computer Sciences Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/computer-sciences-corporation/
+- Concern Worldwide U.S. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/concern-worldwide-u-s/
+- Conservation International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/conservation-international/
+- Consortium for Elections and Political Process Strengthening (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/consortium-for-elections-and-political-process-strengthening/
+- Consortium for International Development (CID) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/consortium-for-international-development-cid/
+- COOPERATIVE FOR ASSISTANCE AND RELIEF EVERYWHERE (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cooperative-for-assistance-and-relief-everywhere/
+- COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cooperative-league-of-the-united-states-of-america-the/
+- CORE International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/core-international/
+- Cornell University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cornell-university/
+- Counterpart International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/counterpart-international/
+- Creative Associates International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/creative-associates-international/
+- DAI GLOBAL LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dai-global-llc/
+- Danish Refugee Council (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/danish-refugee-council/
+- DELOITTE CONSULTING LLP (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/deloitte-consulting-llp/
+- Deloitte, Haskins and Sells (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/deloitte-haskins-and-sells/
+- Deloitte (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/deloitte/
+- Democracy International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/democracy-international/
+- Development Alternatives (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/development-alternatives/
+- Development & Training Services, Inc. (dTS) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/development-and-training-services-inc-dts/
+- Development Associates, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/development-associates-inc/
+- Development Associates International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/development-associates-international/
+- Development Infostructure Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/development-infostructure-inc/
+- Devres, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/devres-inc/
+- DevTech Systems (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/devtech-systems/
+- Dexis Consulting Group (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dexis-consulting-group/
+- DHL International GmbH (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dhl-international-gmbh/
+- DKW Communications (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dkw-communications/
+- DLT SOLUTIONS (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dlt-solutions/
+- DOMESTIC AWARDEES (UNDISCLOSED) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/domestic-awardees-undisclosed/
+- Drexel Heritage Furniture Industries Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/drexel-heritage-furniture-industries-inc/
+- DT Global (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dt-global/
+- East-West Management Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/east-west-management-institute/
+- ECODIT (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ecodit/
+- Edesia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/edesia/
+- Education Development Center (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/education-development-center/
+- Elizabeth Glaser Pediatric AIDS Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/elizabeth-glaser-pediatric-aids-foundation/
+- Embassy Products & Logistics (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/embassy-products-and-logistics/
+- EnCompass (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/encompass/
+- EngenderHealth (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/engenderhealth/
+- Enterprise - Non United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/enterprise-non-united-states-other/
+- Enterprise - Non United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/enterprise-non-united-states-redacted/
+- Enterprise - United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/enterprise-united-states-other/
+- Enterprise - United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/enterprise-united-states-redacted/
+- ePlus (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/eplus/
+- Ernst & Young (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ernst-and-young/
+- Eurasia Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/eurasia-foundation/
+- European Bank for Reconstruction and Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/european-bank-for-reconstruction-and-development/
+- Experience, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/experience-inc/
+- FAMILY HEALTH INTERNATIONAL (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/family-health-international/
+- FHI 360 (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-360/
+- FHI DEVELOPMENT 360 LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-development-360-llc/
+- Financial Markets International Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/financial-markets-international-inc/
+- Financial Services Volunteer Corps (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/financial-services-volunteer-corps/
+- Fintrac (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fintrac/
+- Florida International University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/florida-international-university/
+- Food and Agriculture Organisation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-and-agriculture-organisation/
+- FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-and-agriculture-organization-of-the-united-nations/
+- Food for the Hungry International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-for-the-hungry-international/
+- Food for the Hungry US (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-for-the-hungry-us/
+- FOOD FOR THE HUNGRY (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/food-for-the-hungry/
+- Foundation for International Community Assistance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/foundation-for-international-community-assistance/
+- Freedom House (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/freedom-house/
+- Futures Group Global (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/futures-group-global/
+- Georgetown University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/georgetown-university/
+- GIMCO USA (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/gimco-usa/
+- Global Communities (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/global-communities/
+- GOVCONNECTION INC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/govconnection-inc/
+- Government - Country Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-country-other/
+- Government of Egypt (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-egypt/
+- Government of Ethiopia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-ethiopia/
+- Government of Ghana (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-ghana/
+- Government of Guinea (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-guinea/
+- Government of Honduras (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-honduras/
+- Government of Indonesia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-indonesia/
+- Government of Israel (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-israel/
+- Government of Jordan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-jordan/
+- Government of Kazakhstan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-kazakhstan/
+- Government of Kenya (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-kenya/
+- Government of Mali (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-mali/
+- Government of Mozambique (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-mozambique/
+- Government of Nepal (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-nepal/
+- Government of Pakistan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-pakistan/
+- Government of Peru (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-peru/
+- Government of Senegal (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-senegal/
+- Government of South Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-south-africa/
+- Government of Tanzania (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-tanzania/
+- Government of Uganda (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-uganda/
+- Government of United Kingdom - DFID (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-united-kingdom-dfid/
+- Government of Zambia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-zambia/
+- GPC FOREIGN CONTRACTOR CONSOLIDATED REPORTING (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/gpc-foreign-contractor-consolidated-reporting/
+- Habitat for Humanity International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/habitat-for-humanity-international/
+- Hadassah (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hadassah/
+- Handicap International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/handicap-international/
+- Harvard University. Harvard Institute for International Development (HIID) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/harvard-university-harvard-institute-for-international-development-hiid/
+- Harvard University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/harvard-university/
+- HealthRight International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/healthright-international/
+- Helen Keller International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/helen-keller-international/
+- Hewlett-Packard Company (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hewlett-packard-company/
+- Hope Worldwide (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hope-worldwide/
+- Hyatt Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hyatt-corporation/
+- IBI International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ibi-international/
+- IMA World Health (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ima-world-health/
+- Indiana University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/indiana-university/
+- Institute for Development Anthropology, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/institute-for-development-anthropology-inc/
+- Institute for International Education (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/institute-for-international-education/
+- Institute For Sustainable Communities (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/institute-for-sustainable-communities/
+- InterAction (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/interaction/
+- INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-bank-for-reconstruction-and-development/
+- International Business and Technical Consultants, Inc. (IBTCI) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-business-and-technical-consultants-inc-ibtci/
+- International Business Machines Corp. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-business-machines-corp/
+- International Center for Research on Women (ICRW) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-center-for-research-on-women-icrw/
+- International City/County Management Association (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-city-county-management-association/
+- International Committee of the Red Cross (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-committee-of-the-red-cross/
+- International Development Group (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-development-group/
+- International Emergency (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-emergency/
+- International Executive Service Corps (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-executive-service-corps/
+- International Federation of Red Cross and Red Crescent Societies (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-federation-of-red-cross-and-red-crescent-societies/
+- International Fertilizer Development Center (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-fertilizer-development-center/
+- International Finance Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-finance-corporation/
+- International Fleet Sales Inc (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-fleet-sales-inc/
+- International Food Policy Research Institute (IFPRI) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-food-policy-research-institute-ifpri/
+- International Foundation for Education and Self-Help (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-foundation-for-education-and-self-help/
+- International Foundation for Electoral Systems (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-foundation-for-electoral-systems/
+- International Institute of Tropical Agriculture (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-institute-of-tropical-agriculture/
+- International Medical Corps (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-medical-corps/
+- International Organisation for Migration (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-organisation-for-migration/
+- INTERNATIONAL ORGANIZATION FOR MIGRATION (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-organization-for-migration/
+- International Orthodox Christian Charities (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-orthodox-christian-charities/
+- International Relief and Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-relief-and-development/
+- International Republican Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-republican-institute/
+- International Rescue Committee (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-rescue-committee/
+- International Research and Exchanges Board (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-research-and-exchanges-board/
+- International Resources Group Ltd. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-resources-group-ltd/
+- International Science and Technology Institute, Inc. (ISTI) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-science-and-technology-institute-inc-isti/
+- International Union for the Conservation of Nature (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-union-for-the-conservation-of-nature/
+- International Youth Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-youth-foundation/
+- InterNews (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/internews/
+- IntraHealth International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/intrahealth-international/
+- Invitational Travelers - USAID (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/invitational-travelers-usaid/
+- IRIS Center (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/iris-center/
+- IT Shows Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/it-shows-inc/
+- Jane Goodall Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/jane-goodall-institute/
+- JBS International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/jbs-international/
+- Jhpiego Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/jhpiego-corporation/
+- John Snow, Inc. (JSI) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/john-snow-inc-jsi/
+- Johns Hopkins University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/johns-hopkins-university/
+- JSI Research & Training Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/jsi-research-and-training-institute/
+- Juarez & Associates (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/juarez-and-associates/
+- Kaizen Company (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/kaizen-company/
+- KNCV Tuberculosis Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/kncv-tuberculosis-foundation/
+- KPMG International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/kpmg-international/
+- Land O'Lakes Venture37 (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/land-o-lakes-venture37/
+- Lebanese American University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/lebanese-american-university/
+- Louis Berger International, Inc. (LBII) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/louis-berger-international-inc-lbii/
+- Lutheran World Relief (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/lutheran-world-relief/
+- Macro International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/macro-international/
+- Management Concepts (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/management-concepts/
+- Management Sciences for Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/management-sciences-for-development/
+- Management Sciences for Health (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/management-sciences-for-health/
+- Management Systems International, Inc. (MSI) 8588 USAID. Mission to Pakistan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/management-systems-international-inc-msi-8588-usaid-mission-to-pakistan/
+- Management Systems International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/management-systems-international/
+- Massachusetts Institute of Technology (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/massachusetts-institute-of-technology/
+- MEDAIR (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/medair/
+- MEDICAL EMERGENCY RELIEF INTERNATIONAL (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/medical-emergency-relief-international/
+- Mendez England and Associates (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/mendez-england-and-associates/
+- Mercy Corps (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/mercy-corps/
+- Michigan State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/michigan-state-university/
+- Mitchell Group (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/mitchell-group/
+- Multilateral Organizations - Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/multilateral-organizations-other/
+- Multilateral Organizations - Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/multilateral-organizations-redacted/
+- Multilateral - United Nations Organization Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/multilateral-united-nations-organization-redacted/
+- MWH Global (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/mwh-global/
+- Nathan Associates Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/nathan-associates-inc/
+- National Academy of Sciences (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-academy-of-sciences/
+- National Association of Regulatory Utility Commissioners (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-association-of-regulatory-utility-commissioners/
+- National Center for State Courts (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-center-for-state-courts/
+- National Cooperative Business Association CLUSA (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-cooperative-business-association-clusa/
+- National Democratic Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-democratic-institute/
+- National Rural Electric Cooperative Association (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-rural-electric-cooperative-association/
+- Nexant (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/nexant/
+- NGO - International Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ngo-international-redacted/
+- NGO - Non United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ngo-non-united-states-other/
+- NGO - Non United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ngo-non-united-states-redacted/
+- NGO - United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ngo-united-states-other/
+- NGO - United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ngo-united-states-redacted/
+- NORC at the University of Chicago (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norc-at-the-university-of-chicago/
+- North Carolina State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/north-carolina-state-university/
+- Norwegian People's Aid (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norwegian-people-s-aid/
+- Norwegian Refugee Council (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norwegian-refugee-council/
+- Nova International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/nova-international/
+- Ohio State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ohio-state-university/
+- Open System Sciences (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/open-system-sciences/
+- Opportunities Industrialization Centers International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/opportunities-industrialization-centers-international/
+- Opportunity International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/opportunity-international/
+- Oregon State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/oregon-state-university/
+- Organisation for Economic Co-operation and Development (Contributions to special funds for Technical Co-operation Activities Only) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/organisation-for-economic-co-operation-and-development-contributions-to-special/
+- Organisation of American States (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/organisation-of-american-states/
+- Organization for Security and Cooperation in Europe (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/organization-for-security-and-cooperation-in-europe/
+- Oxfam International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/oxfam-international/
+- Pact World (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pact-world/
+- Pan-American Development Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pan-american-development-foundation/
+- Pan-American Health Organisation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pan-american-health-organisation/
+- Partners for Democratic Change International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/partners-for-democratic-change-international/
+- Partners of the Americas (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/partners-of-the-americas/
+- Pathfinder International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pathfinder-international/
+- Permanent Interstate Committee for Drought Control in the Sahel (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/permanent-interstate-committee-for-drought-control-in-the-sahel/
+- Personal Services Contractors - USAID (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/personal-services-contractors-usaid/
+- Plan International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/plan-international/
+- PM Consulting Group (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pm-consulting-group/
+- Population Council (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/population-council/
+- Population Reference Bureau (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/population-reference-bureau/
+- Population Services International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/population-services-international/
+- Practical Concepts Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/practical-concepts-inc/
+- Pragma Corp. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pragma-corp/
+- Premiere Urgence - Aide Medicale Internationale (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/premiere-urgence-aide-medicale-internationale/
+- Price Waterhouse (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/price-waterhouse/
+- PricewaterhouseCoopers International Limited (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pricewaterhousecoopers-international-limited/
+- Project Concern International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/project-concern-international/
+- Project HOPE (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/project-hope/
+- Public Health Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/public-health-institute/
+- Purdue University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/purdue-university/
+- Pyxera Global (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pyxera-global/
+- Q2 Impact (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/q2-impact/
+- QED Group, LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/qed-group-llc/
+- Rainforest Alliance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/rainforest-alliance/
+- Relief International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/relief-international/
+- Relief Society of Tigray (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/relief-society-of-tigray/
+- Renco SpA (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/renco-spa/
+- RESEARCH TRIANGLE INSTITUTE (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/research-triangle-institute/
+- Robert R. Nathan Associates, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/robert-r-nathan-associates-inc/
+- Ronco Consulting Corp. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ronco-consulting-corp/
+- RTI International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/rti-international/
+- Salesian Missions (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/salesian-missions/
+- Samaritan's Purse (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/samaritan-s-purse/
+- Save the Children Federation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/save-the-children-federation/
+- Scientific and Cultural Organisation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/scientific-and-cultural-organisation/
+- Search for Common Ground (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/search-for-common-ground/
+- SEGURA Consulting LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/segura-consulting-llc/
+- Self-Help and Resource Exchange (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/self-help-and-resource-exchange/
+- Sesame Workshop (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/sesame-workshop/
+- Small Enterprise Assistance Funds (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/small-enterprise-assistance-funds/
+- Social Impact, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/social-impact-inc/
+- Society for Family Health (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/society-for-family-health/
+- Solidarites International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/solidarites-international/
+- Solidarity Center (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/solidarity-center/
+- Square One Armoring Services Co. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/square-one-armoring-services-co/
+- SRA International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/sra-international/
+- SSG Advisors (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ssg-advisors/
+- State University of New York (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/state-university-of-new-york/
+- Tai Pedro & Associates PC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/tai-pedro-and-associates-pc/
+- Technoserve (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/technoserve/
+- Tetra Tech (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/tetra-tech/
+- Texas A&M University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/texas-a-and-m-university/
+- Texas Agrilife Research (Texas A&M) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/texas-agrilife-research-texas-a-and-m/
+- The International Center for Not-for-Profit Law (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/the-international-center-for-not-for-profit-law/
+- The Nature Conservancy (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/the-nature-conservancy/
+- The Regents of the University of California (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/the-regents-of-the-university-of-california/
+- The Tearfund (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/the-tearfund/
+- Training Resources Group (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/training-resources-group/
+- Transparency International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/transparency-international/
+- Tufts University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/tufts-university/
+- Tulane University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/tulane-university/
+- U.S. Agency for International Development (USAID) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-agency-for-international-development-usaid/
+- U.S. Chamber of Commerce (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-chamber-of-commerce/
+- U.S. Dept. of Agriculture (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-dept-of-agriculture/
+- U.S. Dept. of Commerce. Bur. of the Census (BUCEN). International Statistical Programs Center (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-dept-of-commerce-bur-of-the-census-bucen-international-statistical-programs/
+- U.S. Energy Association (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-energy-association/
+- UNICEF (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unicef/
+- United Methodist Committee on Relief (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-methodist-committee-on-relief/
+- United Nations Children's Fund (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-children-s-fund/
+- UNITED NATIONS CHILDRENS FUND (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-childrens-fund/
+- United Nations Development Programme (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-development-programme/
+- United Nations Educational (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-educational/
+- United Nations Entity for Gender Equality and the Empowerment of Women (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-entity-for-gender-equality-and-the-empowerment-of-women/
+- UNITED NATIONS INTERNATIONAL CHILDREN AND EDU (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-international-children-and-edu/
+- United Nations Office for Project Services (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-office-for-project-services/
+- United Nations Office of Co-ordination of Humanitarian Affairs (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-office-of-co-ordination-of-humanitarian-affairs/
+- United Nations Organisation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-organisation/
+- United Nations Population Fund (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-population-fund/
+- UNITED NATIONS WORLD FOOD PROGRAMME (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-world-food-programme/
+- University of Arizona (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-arizona/
+- University of California at Davis (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-california-at-davis/
+- University of Florida (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-florida/
+- University of Georgia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-georgia/
+- University of Maryland (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-maryland/
+- University of Michigan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-michigan/
+- University of North Carolina (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-north-carolina/
+- University of Rhode Island (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-rhode-island/
+- University of Wisconsin (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-wisconsin/
+- University Research Co. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-research-co/
+- University/Research Institute - Non United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-research-institute-non-united-states-other/
+- University/Research Institute - United States Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-research-institute-united-states-other/
+- University/Research Institute - United States Redacted (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-research-institute-united-states-redacted/
+- University System of Maryland (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-system-of-maryland/
+- Unspecified Vendors - Afghanistan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-afghanistan/
+- Unspecified Vendors - Bosnia and Herzegovina (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-bosnia-and-herzegovina/
+- Unspecified Vendors - Cambodia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-cambodia/
+- Unspecified Vendors - Country Other (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-country-other/
+- Unspecified Vendors - Ethiopia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-ethiopia/
+- Unspecified Vendors - Ghana (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-ghana/
+- Unspecified Vendors - Haiti (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-haiti/
+- Unspecified Vendors - Indonesia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-indonesia/
+- Unspecified Vendors - Jordan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-jordan/
+- Unspecified Vendors - Kazakhstan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-kazakhstan/
+- Unspecified Vendors - Kenya (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-kenya/
+- Unspecified Vendors - Liberia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-liberia/
+- Unspecified Vendors - Mozambique (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-mozambique/
+- Unspecified Vendors - Nepal (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-nepal/
+- Unspecified Vendors - Pakistan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-pakistan/
+- Unspecified Vendors - Philippines (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-philippines/
+- Unspecified Vendors - Senegal (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-senegal/
+- Unspecified Vendors - South Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-south-africa/
+- Unspecified Vendors - Uganda (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-uganda/
+- Unspecified Vendors - West Bank/Gaza (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-west-bank-gaza/
+- Unspecified Vendors - Zambia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-zambia/
+- Urban Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/urban-institute/
+- USAID. Bur. for Africa. Ofc. of Regional Affairs (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-ofc-of-regional-affairs/
+- USAID. Bur. for Africa. Ofc. of Technical Resources (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-ofc-of-technical-resources/
+- USAID. Bur. for Africa. Regional Economic Development Services Ofc. (REDSO) West and Central Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-regional-economic-development-services-ofc-redso-west-and-c/
+- USAID. Bur. for Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa/
+- USAID. Bur. for Asia and Near East (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-asia-and-near-east/
+- USAID. Bur. for Development Support. Ofc. of Agriculture (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-development-support-ofc-of-agriculture/
+- USAID. Bur. for Development Support. Ofc. of Rural Development and Development Administration (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-development-support-ofc-of-rural-development-and-development-admin/
+- USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Food for Peace (FFP) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-food-for-peace-ffp/
+- USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Program Policy and Management (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-program-policy-and/
+- USAID. Bur. for Food for Peace and Voluntary Assistance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance/
+- USAID. Bur. for Latin America and the Caribbean. Ofc. of Development Resources (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-latin-america-and-the-caribbean-ofc-of-development-resources/
+- USAID. Bur. for Latin America and the Caribbean. Regional Ofc. for Central American Programs (ROCAP) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-latin-america-and-the-caribbean-regional-ofc-for-central-american/
+- USAID. Bur. for Latin America and the Caribbean (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-latin-america-and-the-caribbean/
+- USAID. Bur. for Near East (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-near-east/
+- USAID. Bur. for Private Enterprise. Ofc. of Housing and Urban Programs (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-private-enterprise-ofc-of-housing-and-urban-programs/
+- USAID. Bur. for Private Enterprise. Ofc. of Project Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-private-enterprise-ofc-of-project-development/
+- USAID. Bur. for Private Enterprise (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-private-enterprise/
+- USAID. Bur. for Program and Policy Coordination. Center for Development Information and Evaluation (CDIE) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-program-and-policy-coordination-center-for-development-information/
+- USAID. Bur. for Program and Policy Coordination. Ofc. of Evaluation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-program-and-policy-coordination-ofc-of-evaluation/
+- USAID. Bur. for Program and Policy Coordination. Ofc. of Women in Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-program-and-policy-coordination-ofc-of-women-in-development/
+- USAID. Bur. for Program and Policy Coordination (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-program-and-policy-coordination/
+- USAID. Bur. for Science and Technology. Ofc. of Agriculture (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-agriculture/
+- USAID. Bur. for Science and Technology. Ofc. of Education (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-education/
+- USAID. Bur. for Science and Technology. Ofc. of Energy (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-energy/
+- USAID. Bur. for Science and Technology. Ofc. of Health (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-health/
+- USAID. Bur. for Science and Technology. Ofc. of Multisectoral Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-multisectoral-development/
+- USAID. Bur. for Science and Technology. Ofc. of Nutrition (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-nutrition/
+- USAID. Bur. for Science and Technology. Ofc. of Population (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-population/
+- USAID. Bur. for Science and Technology. Ofc. of Rural and Institutional Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-rural-and-institutional-development/
+- USAID. Bur. for Science and Technology (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology/
+- USAID. Mission to Bangladesh (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-bangladesh/
+- USAID. Mission to Bolivia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-bolivia/
+- USAID. Mission to Cape Verde (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-cape-verde/
+- USAID. Mission to Colombia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-colombia/
+- USAID. Mission to Costa Rica (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-costa-rica/
+- USAID. Mission to Dominican Republic (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-dominican-republic/
+- USAID. Mission to Ecuador (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-ecuador/
+- USAID. Mission to Egypt (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-egypt/
+- USAID. Mission to El Salvador (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-el-salvador/
+- USAID. Mission to Guatemala (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-guatemala/
+- USAID. Mission to Haiti (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-haiti/
+- USAID. Mission to Honduras (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-honduras/
+- USAID. Mission to India (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-india/
+- USAID. Mission to Indonesia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-indonesia/
+- USAID. Mission to Jamaica (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-jamaica/
+- USAID. Mission to Jordan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-jordan/
+- USAID. Mission to Kenya (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-kenya/
+- USAID. Mission to Mali (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-mali/
+- USAID. Mission to Morocco (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-morocco/
+- USAID. Mission to Nepal (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-nepal/
+- USAID. Mission to Nicaragua (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-nicaragua/
+- USAID. Mission to Niger (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-niger/
+- USAID. Mission to Pakistan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-pakistan/
+- USAID. Mission to Peru (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-peru/
+- USAID. Mission to Philippines (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-philippines/
+- USAID. Mission to Senegal (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-senegal/
+- USAID. Mission to Sri Lanka (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-sri-lanka/
+- USAID. Mission to Sudan (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-sudan/
+- USAID. Mission to Thailand (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-thailand/
+- USAID. Mission to Turkey (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-turkey/
+- USAID. Mission to Upper Volta (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-upper-volta/
+- USAID. Mission to Vietnam (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-vietnam/
+- USAID. Mission to Zimbabwe (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-zimbabwe/
+- USAID. Ofc. of the Auditor General. Area Auditor General. East Asia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-east-asia/
+- USAID. Ofc. of the Auditor General. Area Auditor General. Latin America (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-latin-america/
+- USAID. Ofc. of the Auditor General. Area Auditor General. Near East (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-near-east/
+- USAID. Ofc. of the Auditor General. Area Auditor General (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit. Cairo (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit-cairo/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit. Dakar (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit-dakar/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit. Latin America (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit-latin-am/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit. Manila (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit-manila/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit. Nairobi (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit-nairobi/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit. Tegucigalpa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit-teguciga/
+- USAID. Ofc. of the Inspector General. Regional Inspector General for Audit (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-inspector-general-regional-inspector-general-for-audit/
+- Virginia Polytechnic Institute and State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/virginia-polytechnic-institute-and-state-university/
+- Volunteers for Economic Growth Alliance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/volunteers-for-economic-growth-alliance/
+- WASHINGTON METROPOLITAN AREA TRANSIT AUTHORITY (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/washington-metropolitan-area-transit-authority/
+- Washington State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/washington-state-university/
+- Weidemann Associates Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/weidemann-associates-inc/
+- Wildlife Conservation Society (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/wildlife-conservation-society/
+- Winrock International. Institute for Agricultural Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/winrock-international-institute-for-agricultural-development/
+- Winrock International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/winrock-international/
+- World Bank Group (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-bank-group/
+- World Bank (IBRD) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-bank-ibrd/
+- World Concern Development Organization (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-concern-development-organization/
+- World Council of Credit Unions (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-council-of-credit-unions/
+- World Education (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-education/
+- World Food Program (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-food-program/
+- World Health Organisation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-health-organisation/
+- WORLD HEALTH ORGANIZATION (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-health-organization/
+- World Learning (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-learning/
+- World Relief Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-relief-corporation/
+- World Resources Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-resources-institute/
+- World Vision (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-vision/
+- World Wildlife Fund (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-wildlife-fund/
+- Xerox Corporation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/xerox-corporation/
+- Sectors and categories: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/
+- USAID projects: ADP ACQUISITION SUP SVCS (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/adp-acquisition-sup-svcs/
+- USAID projects: AGRICULTURAL DEVELOPMENT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-development/
+- USAID projects: Agricultural education/training: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-education-training/
+- USAID projects: Agricultural policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-policy-and-administrative-management/
+- USAID projects: Agricultural research: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-research/
+- USAID projects: Agricultural services: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-services/
+- USAID projects: Agricultural water resources: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-water-resources/
+- USAID projects: Agriculture: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agriculture/
+- USAID projects: AIR FREIGHT (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/air-freight/
+- USAID projects: and Systems: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/and-systems/
+- USAID projects: Assistance and Solutions: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/assistance-and-solutions/
+- USAID projects: Basic Education: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-education/
+- USAID projects: BASIC HEALTH CARE: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-health-care/
+- USAID projects: Basic health infrastructure: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-health-infrastructure/
+- USAID projects: Basic life skills for youth and adults: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-life-skills-for-youth-and-adults/
+- USAID projects: BASIC NUTRITION: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-nutrition/
+- USAID projects: Bio-diversity: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/bio-diversity/
+- USAID projects: Business support services and institutions: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/business-support-services-and-institutions-x/
+- USAID projects: BUSINESS SUPPORT SERVICES & INSTITUTIONS: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/business-support-services-and-institutions/
+- USAID projects: Civil Society: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/civil-society/
+- USAID projects: Clean Productive Environment: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/clean-productive-environment/
+- USAID projects: COMMUNICATIONS SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/communications-services/
+- USAID projects: Conflict Mitigation and Reconciliation: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/conflict-mitigation-and-reconciliation/
+- USAID projects: COOPERATIVE DEVELOPMENT PROGRAM (CDP): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/cooperative-development-program-cdp/
+- USAID projects: Counter-Narcotics: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/counter-narcotics/
+- USAID projects: Counter-Terrorism: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/counter-terrorism/
+- USAID projects: Direct Administrative Costs: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/direct-administrative-costs/
+- USAID projects: Disaster Readiness: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/disaster-readiness/
+- USAID projects: ECONOMIC AND DEVELOPMENT POLICY/PLANNING: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/economic-and-development-policy-planning/
+- USAID projects: Economic Opportunity: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/economic-opportunity/
+- USAID projects: Education facilities and training: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/education-facilities-and-training/
+- USAID projects: Education policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/education-policy-and-administrative-management/
+- USAID projects: EDUCATION/TRAINING- OTHER (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/education-training-other/
+- USAID projects: EDUCATIONAL SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/educational-services/
+- USAID projects: Emergency food aid: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/emergency-food-aid/
+- USAID projects: Employment policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/employment-policy-and-administrative-management/
+- USAID projects: ENERGY POLICY AND ADMIN. MANAGEMENT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/energy-policy-and-admin-management/
+- USAID projects: Energy policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/energy-policy-and-administrative-management/
+- USAID projects: ENGINEERING AND TECHNICAL SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/engineering-and-technical-services/
+- USAID projects: ENVIRONMENTAL POLICY AND ADMIN. MGMT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/environmental-policy-and-admin-mgmt/
+- USAID projects: Environmental policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/environmental-policy-and-administrative-management/
+- USAID projects: Family Planning and Reproductive Health: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/family-planning-and-reproductive-health/
+- USAID projects: FAMILY PLANNING: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/family-planning/
+- USAID projects: FINANCIAL POLICY & ADMIN. MANAGEMENT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-policy-and-admin-management/
+- USAID projects: Financial policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-policy-and-administrative-management/
+- USAID projects: Financial Sector: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-sector/
+- USAID projects: FINANCIAL SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-services/
+- USAID projects: FOOD FOR PEACE DEVELOPMENT ASSISTANCE PROGRAM (DAP): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/food-for-peace-development-assistance-program-dap/
+- USAID projects: FOOD FOR PEACE EMERGENCY PROGRAM (EP) (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/food-for-peace-emergency-program-ep/
+- USAID projects: Food security programmes/food aid: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/food-security-programmes-food-aid/
+- USAID projects: FOREIGN ASSISTANCE TO AMERICAN SCHOOLS AND HOSPITALS ABROAD (ASHA): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/foreign-assistance-to-american-schools-and-hospitals-abroad-asha/
+- USAID projects: Forestry development: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/forestry-development/
+- USAID projects: Forestry policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/forestry-policy-and-administrative-management/
+- USAID projects: GENERAL BUDGET SUPPORT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/general-budget-support/
+- USAID projects: GLOBAL DEVELOPMENT ALLIANCE: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/global-development-alliance/
+- USAID projects: Good Governance: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/good-governance/
+- USAID projects: GOVERNMENT ADMINISTRATION: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/government-administration/
+- USAID projects: HEALTH POLICY & ADMIN. MANAGEMENT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/health-policy-and-admin-management/
+- USAID projects: Health policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/health-policy-and-administrative-management/
+- USAID projects: HIGHER EDUCATION: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/higher-education/
+- USAID projects: HIV/AIDS: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/hiv-aids/
+- USAID projects: Industrial development: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/industrial-development/
+- USAID projects: Infectious & Parasitic disease control: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/infectious-and-parasitic-disease-control/
+- USAID projects: INFECTIOUS DISEASE CONTROL: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/infectious-disease-control/
+- USAID projects: Infrastructure: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/infrastructure/
+- USAID projects: IT AND TELECOM- SYSTEM ACQUISITION SUPPORT (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/it-and-telecom-system-acquisition-support/
+- USAID projects: Legal and judicial development: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/legal-and-judicial-development/
+- USAID projects: LOGISTICS SUPPORT SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/logistics-support-services/
+- USAID projects: Macroeconomic Foundation for Growth: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/macroeconomic-foundation-for-growth/
+- USAID projects: Malaria: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/malaria/
+- USAID projects: Material relief assistance and services: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/material-relief-assistance-and-services/
+- USAID projects: Maternal and Child Health: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/maternal-and-child-health/
+- USAID projects: Medical services: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/medical-services/
+- USAID projects: MGT SVCS/CONTRACT & PROCUREMENT SUP (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/mgt-svcs-contract-and-procurement-sup/
+- USAID projects: MISCELLANEOUS ITEMS (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/miscellaneous-items/
+- USAID projects: Monitoring and Evaluation: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/monitoring-and-evaluation/
+- USAID projects: Multisector aid: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/multisector-aid/
+- USAID projects: Natural Resources and Biodiversity: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/natural-resources-and-biodiversity/
+- USAID projects: NON-GOVERNMENTAL ORGANIZATION STRENGTHENING (NGO): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/non-governmental-organization-strengthening-ngo/
+- USAID projects: Nutrition: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/nutrition/
+- USAID projects: OFFICE FURNITURE (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/office-furniture/
+- USAID projects: OTHER ADMINISTRATIVE SUPPORT SVCS (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-administrative-support-svcs/
+- USAID projects: OTHER ED & TRNG SVCS (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-ed-and-trng-svcs/
+- USAID projects: OTHER MANAGEMENT SUPPORT SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-management-support-services/
+- USAID projects: OTHER PROFESSIONAL SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-professional-services/
+- USAID projects: Other Public Health Threats: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-public-health-threats/
+- USAID projects: Pandemic Influenza and Other Emerging Threats (PIOET): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/pandemic-influenza-and-other-emerging-threats-pioet/
+- USAID projects: PERSONAL SERVICES CONTRACTS (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/personal-services-contracts/
+- USAID projects: Policies: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/policies/
+- USAID projects: Political Competition and Consensus-Building: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/political-competition-and-consensus-building/
+- USAID projects: Population policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/population-policy-and-administrative-management/
+- USAID projects: PRIMARY EDUCATION: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/primary-education/
+- USAID projects: Private Sector Competitiveness: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/private-sector-competitiveness/
+- USAID projects: PRIVATISATION: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/privatisation/
+- USAID projects: PROGRAM EVALUATION SERVICES: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/program-evaluation-services/
+- USAID projects: PROGRAM MANAGEMENT/SUPPORT SERVICES (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/program-management-support-services/
+- USAID projects: Protection: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/protection/
+- USAID projects: purpose unspecified or does not fit under any other applicable codes: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/purpose-unspecified-or-does-not-fit-under-any-other-applicable-codes/
+- USAID projects: purpose: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/purpose/
+- USAID projects: R&D- DEFENSE OTHER: SERVICES (MANAGEMENT/SUPPORT) (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/r-and-d-defense-other-services-management-support/
+- USAID projects: Regulations: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/regulations/
+- USAID projects: REPRODUCTIVE HEALTH CARE: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/reproductive-health-care/
+- USAID projects: Road transport: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/road-transport/
+- USAID projects: Rule of Law and Human Rights: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/rule-of-law-and-human-rights/
+- USAID projects: Rural development: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/rural-development/
+- USAID projects: SECTORS NOT SPECIFIED: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/sectors-not-specified/
+- USAID projects: SERVICES (BASIC) (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/services-basic/
+- USAID projects: SERVICES (MANAGEMENT/SUPPORT) (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/services-management-support/
+- USAID projects: Social Assistance: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-assistance/
+- USAID projects: Social Services: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-services/
+- USAID projects: Social/ welfare services: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-welfare-services/
+- USAID projects: Stabilization Operations and Security Sector Reform: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/stabilization-operations-and-security-sector-reform/
+- USAID projects: STD CONTROL INCLUDING HIV/AIDS: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/std-control-including-hiv-aids/
+- USAID projects: STRENGTHENING CIVIL SOCIETY: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/strengthening-civil-society/
+- USAID projects: SUPPORT- ADMINISTRATIVE: OTHER (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-administrative-other/
+- USAID projects: SUPPORT- MANAGEMENT: AUDITING (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-auditing/
+- USAID projects: SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-contract-procurement-acquisition-support/
+- USAID projects: SUPPORT- MANAGEMENT: LOGISTICS SUPPORT (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-logistics-support/
+- USAID projects: SUPPORT- MANAGEMENT: OTHER: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-management-other/
+- USAID projects: SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-engineering-technical/
+- USAID projects: SUPPORT- PROFESSIONAL: OTHER: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-other/
+- USAID projects: SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-personal-services-contracts/
+- USAID projects: SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-program-evaluation-review-development/
+- USAID projects: SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-program-management-support/
+- USAID projects: TECHNICAL ASSISTANCE (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/technical-assistance/
+- USAID projects: Trade and Investment: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-and-investment/
+- USAID projects: TRADE POLICY AND ADMIN. MANAGEMENT: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-policy-and-admin-management/
+- USAID projects: Trade policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-policy-and-administrative-management/
+- USAID projects: TRAINING/CURRICULUM DEVELOPMENT (USAspending product/service category): https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/training-curriculum-development/
+- USAID projects: Transnational Crime: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/transnational-crime/
+- USAID projects: Tuberculosis: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/tuberculosis/
+- USAID projects: Urban development and management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/urban-development-and-management/
+- USAID projects: USAID FOREIGN ASSISTANCE FOR PROGRAMS OVERSEAS: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/usaid-foreign-assistance-for-programs-overseas/
+- USAID projects: Vocational training: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/vocational-training/
+- USAID projects: Water resources policy and administrative management: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/water-resources-policy-and-administrative-management/
+- USAID projects: Water supply and sanitation - large systems: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/water-supply-and-sanitation-large-systems/
+- USAID projects: Water Supply and Sanitation: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/water-supply-and-sanitation/
+- Fiscal years: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/
+- USAID projects starting in fiscal year 1973: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1973/
+- USAID projects starting in fiscal year 1974: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1974/
+- USAID projects starting in fiscal year 1975: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1975/
+- USAID projects starting in fiscal year 1976: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1976/
+- USAID projects starting in fiscal year 1977: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1977/
+- USAID projects starting in fiscal year 1978: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1978/
+- USAID projects starting in fiscal year 1979: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1979/
+- USAID projects starting in fiscal year 1980: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1980/
+- USAID projects starting in fiscal year 1981: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1981/
+- USAID projects starting in fiscal year 1982: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1982/
+- USAID projects starting in fiscal year 1983: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1983/
+- USAID projects starting in fiscal year 1984: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1984/
+- USAID projects starting in fiscal year 1985: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1985/
+- USAID projects starting in fiscal year 1986: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1986/
+- USAID projects starting in fiscal year 1987: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1987/
+- USAID projects starting in fiscal year 1988: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1988/
+- USAID projects starting in fiscal year 1989: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1989/
+- USAID projects starting in fiscal year 1990: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1990/
+- USAID projects starting in fiscal year 1991: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1991/
+- USAID projects starting in fiscal year 1992: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1992/
+- USAID projects starting in fiscal year 1993: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1993/
+- USAID projects starting in fiscal year 1994: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1994/
+- USAID projects starting in fiscal year 1995: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1995/
+- USAID projects starting in fiscal year 1996: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1996/
+- USAID projects starting in fiscal year 1997: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1997/
+- USAID projects starting in fiscal year 1998: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1998/
+- USAID projects starting in fiscal year 1999: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1999/
+- USAID projects starting in fiscal year 2000: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2000/
+- USAID projects starting in fiscal year 2001: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2001/
+- USAID projects starting in fiscal year 2002: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2002/
+- USAID projects starting in fiscal year 2003: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2003/
+- USAID projects starting in fiscal year 2004: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2004/
+- USAID projects starting in fiscal year 2005: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2005/
+- USAID projects starting in fiscal year 2006: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2006/
+- USAID projects starting in fiscal year 2007: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2007/
+- USAID projects starting in fiscal year 2008: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2008/
+- USAID projects starting in fiscal year 2009: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2009/
+- USAID projects starting in fiscal year 2010: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2010/
+- USAID projects starting in fiscal year 2011: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2011/
+- USAID projects starting in fiscal year 2012: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2012/
+- USAID projects starting in fiscal year 2013: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2013/
+- USAID projects starting in fiscal year 2014: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2014/
+- USAID projects starting in fiscal year 2015: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2015/
+- USAID projects starting in fiscal year 2016: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2016/
+- USAID projects starting in fiscal year 2017: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2017/
+- USAID projects starting in fiscal year 2018: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2018/
+- USAID projects starting in fiscal year 2019: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2019/
+- USAID projects starting in fiscal year 2020: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2020/
+- USAID projects starting in fiscal year 2021: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2021/
+- USAID projects starting in fiscal year 2022: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2022/
+- USAID projects starting in fiscal year 2023: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2023/
+- USAID projects starting in fiscal year 2024: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2024/
+- USAID projects starting in fiscal year 2025: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2025/
+- USAID projects starting in fiscal year 2026: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2026/

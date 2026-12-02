@@ -1,0 +1,135 @@
+{
+ "amount_single_country_usd": 3099125769.0,
+ "country": "Zambia",
+ "data_date": "2026-11-29",
+ "documents": 6608,
+ "first_year": 1963,
+ "iso3": "ZMB",
+ "largest_projects": [
+  {
+   "amount_usd": 213003798.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2025,
+   "title": "USAID DISCOVER-Health Project"
+  },
+  {
+   "amount_usd": 153725246.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "USAID/PEPFAR SAFE: Supporting an AIDS-Free Era (SAFE)"
+  },
+  {
+   "amount_usd": 104332130.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2021,
+   "title": "Improved Health of Zambians"
+  },
+  {
+   "amount_usd": 93094642.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "Zambia Prevention, Care, and Treatment II Bridge (ZPCT II Bridge)"
+  },
+  {
+   "amount_usd": 92071608.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "INCREASED USE OF INT. CHILD & REPR. HEALTH & HIV/"
+  },
+  {
+   "amount_usd": 86378851.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "USAID MECH"
+  },
+  {
+   "amount_usd": 78386464.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2023,
+   "title": "USAID/Zambia Community HIV Prevention Project (Z-CHPP)"
+  },
+  {
+   "amount_usd": 76742030.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Zambia Integrated Health"
+  },
+  {
+   "amount_usd": 75052108.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2020,
+   "title": "Community Based Prevention Initiative For Orphans and Vulnerable Children,"
+  },
+  {
+   "amount_usd": 66588835.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2026,
+   "title": "Scaling Up Nutrition Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1176,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/zambia/",
+ "projects": 2415,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 5000000.0,
+  "1976": 20000000.0,
+  "1978": 50000000.0,
+  "1980": 55785000.0,
+  "1981": 15510000.0,
+  "1982": 3221000.0,
+  "1983": 15483000.0,
+  "1984": 26129000.0,
+  "1985": 41896000.0,
+  "1986": 19149000.0,
+  "1987": 16756000.0,
+  "1988": 16100000.0,
+  "1990": 4884000.0,
+  "1991": 20081000.0,
+  "1992": 55919100.0,
+  "1993": 5000000.0,
+  "1994": 18850000.0,
+  "1995": 27590000.0,
+  "1996": 29255000.0,
+  "1997": 4597900.0,
+  "1998": 3867900.0,
+  "1999": 28055400.0,
+  "2000": 33639100.0,
+  "2001": 128859772.0,
+  "2002": 23716359.0,
+  "2003": 2102393.0,
+  "2004": 59783495.0,
+  "2005": 210483216.0,
+  "2006": 44403686.0,
+  "2007": 21754650.0,
+  "2008": 47702735.0,
+  "2009": 53820897.0,
+  "2010": 85386067.0,
+  "2011": 21974324.0,
+  "2012": 96787911.0,
+  "2013": 115509221.0,
+  "2014": 112475433.0,
+  "2015": 98478375.0,
+  "2016": 384116853.0,
+  "2017": 208035550.0,
+  "2018": 24217945.0,
+  "2019": 156743277.0,
+  "2020": 186885539.0,
+  "2021": 243594591.0,
+  "2022": 101775001.0,
+  "2023": 127764139.0,
+  "2024": 25436524.0,
+  "2025": 549416.0,
+  "unknown": 0.0
+ }
+}

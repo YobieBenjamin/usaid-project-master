@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 266565660.0,
+  "2002": 17666315.0,
+  "2004": 130782911.0,
+  "2005": 266358.0,
+  "2006": 22708150.0,
+  "2007": 56936251.0,
+  "2008": 28249009.0,
+  "2009": 10699753.0,
+  "2010": 3705057.0,
+  "2012": 2230892.0,
+  "2013": 68331.0
+ },
+ "amount_usd": 539878687.0,
+ "countries": {
+  "Asia Region": 9,
+  "Bangladesh": 4,
+  "Ethiopia": 5,
+  "Georgia": 5,
+  "Indonesia": 3,
+  "Latin America and Caribbean Region": 8,
+  "Nicaragua": 3,
+  "Pakistan": 3,
+  "Peru": 5,
+  "Senegal": 8,
+  "Sub-Saharan Africa Region": 4,
+  "Turkmenistan": 3,
+  "World": 16,
+  "Zambia": 4,
+  "Zimbabwe": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2021,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/weidemann-associates-inc/",
+ "partner": "Weidemann Associates Inc.",
+ "projects": 82,
+ "see_also": []
+}

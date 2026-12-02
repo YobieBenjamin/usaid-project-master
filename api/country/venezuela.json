@@ -1,0 +1,110 @@
+{
+ "amount_single_country_usd": 590218468.0,
+ "country": "Venezuela",
+ "data_date": "2026-11-29",
+ "documents": 475,
+ "first_year": 1963,
+ "iso3": "VEN",
+ "largest_projects": [
+  {
+   "amount_usd": 172718437.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 53341200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2024,
+   "title": "Civil Society Strengthening, Venezuela Participation Project"
+  },
+  {
+   "amount_usd": 31000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Health System Strengthening"
+  },
+  {
+   "amount_usd": 25513199.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Humanitarian Food Assistance"
+  },
+  {
+   "amount_usd": 18500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 18000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2023,
+   "title": "Emergency support to vulnerable migrants."
+  },
+  {
+   "amount_usd": 15700000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Institutional Communications Capacity and Systems Building of the NCID"
+  },
+  {
+   "amount_usd": 15286675.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "ARP - Monitoring African Food and Agricultural Policies (MAFAP)"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Award to provide food assistance, nutrition, and WASH support"
+  },
+  {
+   "amount_usd": 14629169.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Advancing Democracy in Venezuela - Civil Society Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 351,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/venezuela/",
+ "projects": 552,
+ "single_country_amount_by_first_fy_usd": {
+  "2003": 1625500.0,
+  "2004": 911167.0,
+  "2005": 3035402.0,
+  "2006": 657497.0,
+  "2007": 510253.0,
+  "2008": 82431.0,
+  "2009": 465053.0,
+  "2010": 88108.0,
+  "2011": 266305.0,
+  "2012": 4526081.0,
+  "2013": 329482.0,
+  "2014": 64430179.0,
+  "2015": 15286675.0,
+  "2016": 2921864.0,
+  "2017": 302066.0,
+  "2018": 21183201.0,
+  "2019": 26876343.0,
+  "2020": 78013977.0,
+  "2021": 254454506.0,
+  "2022": 13000000.0,
+  "2023": 50080151.0,
+  "2024": 50880419.0,
+  "2025": 291808.0,
+  "unknown": 0.0
+ }
+}

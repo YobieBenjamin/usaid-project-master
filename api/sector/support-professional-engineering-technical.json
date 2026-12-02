@@ -1,0 +1,107 @@
+{
+ "amount_usd": 1069548315.0,
+ "countries": {
+  "Afghanistan": 9,
+  "Egypt": 5,
+  "Ethiopia": 7,
+  "Georgia": 6,
+  "Haiti": 11,
+  "Indonesia": 14,
+  "Jordan": 6,
+  "Kazakhstan": 7,
+  "Kosovo": 5,
+  "Lebanon": 5,
+  "Pakistan": 6,
+  "South Africa": 6,
+  "Tanzania": 8,
+  "United States": 29,
+  "World": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 196066879.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "USAID DO3 - OTI Pakistan Transition Initiative Project"
+  },
+  {
+   "amount_usd": 136404922.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 121455782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2025,
+   "title": "Engineering Quality and Logistic Support (EQUALS)"
+  },
+  {
+   "amount_usd": 109728416.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Empower Pakistan: Energy Policy"
+  },
+  {
+   "amount_usd": 91387852.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2023,
+   "title": "The Integrated Development and Conservation in the Bolivian Amazon project"
+  },
+  {
+   "amount_usd": 87613310.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "Reconstruction of Infrastructure Damage due to Tropical Storm Ida"
+  },
+  {
+   "amount_usd": 54844387.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Architectural and Engineering (A&E) services to the USAID/Mozambique Health Infrastructure Development Program (\"HIDP\")"
+  },
+  {
+   "amount_usd": 45892711.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2024,
+   "title": "Lebanon's Industry Value Chain Development - LIVCD"
+  },
+  {
+   "amount_usd": 45304443.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "HIV/AIDS Sexual Prevention Program"
+  },
+  {
+   "amount_usd": 32111222.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2021,
+   "title": "Competitiveness Project"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-engineering-technical/",
+ "projects": 100,
+ "projects_by_first_fy": {
+  "2006": 2,
+  "2007": 1,
+  "2008": 10,
+  "2009": 3,
+  "2010": 4,
+  "2011": 5,
+  "2012": 75
+ },
+ "sector": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL"
+}

@@ -1,0 +1,52 @@
+{
+ "amount_single_country_usd": 11085155.0,
+ "country": "Central America and Caribbean Region",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2001,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 9253670.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Central American & the Caribbean Emergency Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 1017886.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "RURAL ECONOMY RECOVERS FROM MITCH"
+  },
+  {
+   "amount_usd": 493070.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "CRITICAL HURRICANE RECONSTRUCTION NEEDS MET"
+  },
+  {
+   "amount_usd": 235473.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "RECONSTRUCTION AND RECOVERY IN MITCH-AFFECTED AREAS"
+  },
+  {
+   "amount_usd": 85056.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "IMPROVED REGIONAL CAPACITY TO MITIGATE EFFECTS OF DISASTERS"
+  }
+ ],
+ "last_year": 2014,
+ "multi_country_projects": 25,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-and-caribbean-region/",
+ "projects": 30,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 11085155.0
+ }
+}

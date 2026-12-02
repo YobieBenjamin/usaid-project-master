@@ -1,0 +1,45 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "623",
+ "data_date": "2026-11-29",
+ "documents": 28,
+ "first_year": 1996,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Agricultural Enabling Environment"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Conflict management projects in East Africa : a review of five evaluations of USAID-funded projects"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of USAID/East Africa support to the Association for Strengthening Agricultural Research in Eastern and Central Africa (ASARECA) : revised final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "The USAID/OTI community-focused reintegration programs in the Democratic Republic of Congo and Burundi : final evaluation"
+  }
+ ],
+ "last_year": 2019,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/623/",
+ "projects": 11,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

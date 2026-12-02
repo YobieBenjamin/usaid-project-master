@@ -1,0 +1,38 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Southeast Asia Indonesia Singapore",
+ "data_date": "2026-11-29",
+ "documents": 15,
+ "first_year": 2007,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "APEC U.S. TATF mid-term contractor evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "APEC U.S. TATF mid-term contractor evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "APEC U.S. TATF mid-term contractor evaluation"
+  }
+ ],
+ "last_year": 2020,
+ "multi_country_projects": 4,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southeast-asia-indonesia-singapore/",
+ "projects": 7,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

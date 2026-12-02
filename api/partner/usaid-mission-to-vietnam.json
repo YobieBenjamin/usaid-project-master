@@ -1,0 +1,19 @@
+{
+ "amount_by_first_fy": {
+  "1974": 110113000.0
+ },
+ "amount_usd": 110113000.0,
+ "countries": {
+  "Asia Regional": 1,
+  "Philippines": 1,
+  "Vietnam (South), Republic of": 63
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1974,
+ "last_fy": 1993,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-vietnam/",
+ "partner": "USAID. Mission to Vietnam",
+ "projects": 65,
+ "see_also": []
+}

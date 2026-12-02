@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 176682733.0,
+  "2002": 2327803.0,
+  "2004": 5580803.0,
+  "2005": 21153505.0,
+  "2008": 0.0,
+  "2009": 1505421.0,
+  "2010": 30084.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "2013": 429264.0,
+  "2014": 336709.0,
+  "2015": 0.0
+ },
+ "amount_usd": 208046322.0,
+ "countries": {
+  "Armenia": 2,
+  "Azerbaijan": 3,
+  "Bolivia": 2,
+  "Dominican Republic": 3,
+  "Eritrea": 2,
+  "Georgia": 3,
+  "Kazakhstan": 7,
+  "Madagascar": 3,
+  "Nigeria": 10,
+  "North Macedonia": 2,
+  "Palestine": 5,
+  "Peru": 2,
+  "Philippines": 2,
+  "Russia": 2,
+  "United States": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2021,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-fleet-sales-inc/",
+ "partner": "International Fleet Sales Inc",
+ "projects": 34,
+ "see_also": []
+}

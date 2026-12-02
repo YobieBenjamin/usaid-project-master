@@ -1,0 +1,29 @@
+{
+ "amount_by_first_fy": {
+  "2001": 6361093.0,
+  "2002": 132187560.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "2013": 64132300.0,
+  "2018": 6285556.0,
+  "2025": 1964386.0
+ },
+ "amount_usd": 210930895.0,
+ "countries": {
+  "Eastern Europe Region": 1,
+  "Eurasia Region": 1,
+  "United States": 31,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/washington-metropolitan-area-transit-authority/",
+ "partner": "WASHINGTON METROPOLITAN AREA TRANSIT AUTHORITY",
+ "projects": 37,
+ "see_also": []
+}

@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2008": 0.0,
+  "2009": 10000000.0,
+  "2010": 324070417.0,
+  "2011": 25277816.0,
+  "2012": 0.0
+ },
+ "amount_usd": 359348233.0,
+ "countries": {
+  "Chad": 3,
+  "Côte d'Ivoire": 4,
+  "Ethiopia": 24,
+  "Haiti": 3,
+  "Italy": 10,
+  "Kenya": 4,
+  "Liberia": 3,
+  "Mozambique": 5,
+  "Niger": 4,
+  "Pakistan": 12,
+  "Somalia": 4,
+  "Sudan": 34,
+  "United States": 23,
+  "World": 5,
+  "Zambia": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2008,
+ "last_fy": 2019,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/united-nations-world-food-programme/",
+ "partner": "UNITED NATIONS WORLD FOOD PROGRAMME",
+ "projects": 172,
+ "see_also": []
+}

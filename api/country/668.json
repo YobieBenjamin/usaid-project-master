@@ -1,0 +1,31 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "668",
+ "data_date": "2026-11-29",
+ "documents": 184,
+ "first_year": 2005,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Assessment of USAID/South Sudan?s viable support to transition and stability (VISTAS)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Gender equity through education (GEE) : end of project performance evaluation report"
+  }
+ ],
+ "last_year": 2022,
+ "multi_country_projects": 7,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/668/",
+ "projects": 9,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

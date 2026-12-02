@@ -1,0 +1,117 @@
+{
+ "amount_usd": 1342216007.13,
+ "countries": {
+  "Africa": 24,
+  "America": 7,
+  "Asia": 14,
+  "Bilateral": 47,
+  "Ecuador": 9,
+  "El Salvador": 9,
+  "Honduras": 10,
+  "Indonesia": 10,
+  "Jamaica": 8,
+  "Madagascar": 8,
+  "North & Central America": 8,
+  "Regional Programs": 70,
+  "South of Sahara": 10,
+  "regional": 8,
+  "unspecified": 47
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1981,
+ "largest_projects": [
+  {
+   "amount_usd": 69337000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 48343999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 44132000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "US-ASIA ENVIRONMENTAL PARTNERSHIP"
+  },
+  {
+   "amount_usd": 36180000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ENVIRONMENTAL POLICY & TECHNOLOGY"
+  },
+  {
+   "amount_usd": 36000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 33462000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100003  ENVIRONMENTAL POLICY AND TECHNOLOGY"
+  },
+  {
+   "amount_usd": 31000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "KNOWLEDGE/EFF APPL/POL FOR ENV MGT"
+  },
+  {
+   "amount_usd": 28785000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "POLICY ANALYSIS RESEARCH & TECH SUPPORT"
+  },
+  {
+   "amount_usd": 21235000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/environmental-policy-and-administrative-management/",
+ "projects": 298,
+ "projects_by_first_fy": {
+  "1981": 1,
+  "1982": 1,
+  "1983": 3,
+  "1984": 1,
+  "1986": 3,
+  "1987": 2,
+  "1988": 1,
+  "1990": 1,
+  "1992": 6,
+  "1993": 10,
+  "1994": 125,
+  "1995": 7,
+  "1996": 29,
+  "1997": 5,
+  "1998": 11,
+  "1999": 57,
+  "2000": 35
+ },
+ "sector": "Environmental policy and administrative management"
+}

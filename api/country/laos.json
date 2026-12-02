@@ -1,0 +1,113 @@
+{
+ "amount_single_country_usd": 222623095.0,
+ "country": "Laos",
+ "data_date": "2026-11-29",
+ "documents": 282,
+ "first_year": 1960,
+ "iso3": "LAO",
+ "largest_projects": [
+  {
+   "amount_usd": 30000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "USAID Learn to Read"
+  },
+  {
+   "amount_usd": 21440043.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Child Health and Nutrition Activity"
+  },
+  {
+   "amount_usd": 13050000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1974,
+   "title": "FOREIGN EXCH. OPER. FUND"
+  },
+  {
+   "amount_usd": 12000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2026,
+   "title": "USAID Laos Microenterprise Activity"
+  },
+  {
+   "amount_usd": 11468205.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Laos Energy Security (LES)"
+  },
+  {
+   "amount_usd": 10807142.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2025,
+   "title": "Laos Business Environment Task Order"
+  },
+  {
+   "amount_usd": 10400000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "Strengthening Capacity and Effectiveness of Peoples Assemblies System (STEPS) Activity"
+  },
+  {
+   "amount_usd": 10330000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Laos CTIP"
+  },
+  {
+   "amount_usd": 8800000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2022,
+   "title": "USAID Nurture: Improving Community Sanitation and Nutritional Status in Key Vulnerable Areas in Laos"
+  },
+  {
+   "amount_usd": 8500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "USAID Legal Aid Support"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 466,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/laos/",
+ "projects": 594,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 16100000.0,
+  "1974": 18050000.0,
+  "1992": 1345100.0,
+  "1998": 300000.0,
+  "1999": 3100000.0,
+  "2000": 1783000.0,
+  "2001": 548370.0,
+  "2002": 1773196.0,
+  "2003": 1571955.0,
+  "2004": 7073.0,
+  "2008": 3900.0,
+  "2009": 0.0,
+  "2010": 2137900.0,
+  "2011": 2118137.0,
+  "2012": 22011.0,
+  "2014": 2655125.0,
+  "2015": 675000.0,
+  "2016": 8800000.0,
+  "2017": 10330000.0,
+  "2018": 51549895.0,
+  "2019": 15787482.0,
+  "2020": 14268205.0,
+  "2021": 31840043.0,
+  "2022": 10956348.0,
+  "2023": 19700000.0,
+  "2024": 7200355.0,
+  "unknown": 0.0
+ }
+}

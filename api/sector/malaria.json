@@ -1,0 +1,124 @@
+{
+ "amount_usd": 49753199687.0,
+ "countries": {
+  "Benin": 138,
+  "Ethiopia": 160,
+  "Ghana": 133,
+  "Kenya": 156,
+  "Liberia": 130,
+  "Malawi": 146,
+  "Mali": 135,
+  "Mozambique": 166,
+  "Nigeria": 151,
+  "Senegal": 144,
+  "Sub-Saharan Africa Region": 124,
+  "Tanzania": 191,
+  "Uganda": 179,
+  "World": 340,
+  "Zambia": 136
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "largest_projects": [
+  {
+   "amount_usd": 6397482781.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - HIV/AIDS Task Order"
+  },
+  {
+   "amount_usd": 3964888707.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2022,
+   "title": "Supply Chain Management System (SCMS) - Task Order 2"
+  },
+  {
+   "amount_usd": 2777115782.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2025,
+   "title": "Deliver Project for Malaria"
+  },
+  {
+   "amount_usd": 2523863593.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Malaria Task Order"
+  },
+  {
+   "amount_usd": 817862602.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "CGIAR Fund grant with the World Bank."
+  },
+  {
+   "amount_usd": 816088161.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Family Planning/Reproductive Health (PRH) Task Order"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 632109916.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2024,
+   "title": "PMI VectorLink Project"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 509539555.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2024,
+   "title": "KEMSA Medical Commodities Project (MCP)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/malaria/",
+ "projects": 1000,
+ "projects_by_first_fy": {
+  "2002": 1,
+  "2003": 3,
+  "2004": 5,
+  "2005": 13,
+  "2006": 21,
+  "2007": 94,
+  "2008": 93,
+  "2009": 91,
+  "2010": 49,
+  "2011": 48,
+  "2012": 43,
+  "2013": 75,
+  "2014": 55,
+  "2015": 42,
+  "2016": 53,
+  "2017": 36,
+  "2018": 52,
+  "2019": 24,
+  "2020": 43,
+  "2021": 38,
+  "2022": 42,
+  "2023": 35,
+  "2024": 31,
+  "2025": 13
+ },
+ "sector": "Malaria"
+}

@@ -1,0 +1,29 @@
+{
+ "amount_by_country_usd": {
+  "Bangladesh": 155343000.0,
+  "Bolivia": 23200000.0,
+  "Costa Rica": 5500000.0,
+  "Egypt": 581012000.0,
+  "Guatemala": 8600000.0,
+  "Indonesia": 50050000.0,
+  "Israel": 520000000.0,
+  "Jamaica": 23076000.0,
+  "Jordan": 20500000.0,
+  "Kenya": 20700000.0,
+  "Liberia": 11800000.0,
+  "Panama": 16623000.0,
+  "Peru": 15000000.0,
+  "Philippines": 10250000.0,
+  "Sri Lanka": 44198000.0,
+  "Syria": 114700000.0,
+  "Thailand": 7500000.0,
+  "Tunisia": 6630000.0
+ },
+ "amount_multi_country_usd": 49190000.0,
+ "amount_no_country_usd": 0.0,
+ "amount_usd": 1683872000.0,
+ "data_date": "2026-11-29",
+ "fiscal_year": 1977,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1977/",
+ "projects_starting": 48
+}

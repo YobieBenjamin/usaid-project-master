@@ -1,0 +1,91 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "United Kingdom",
+ "data_date": "2026-11-29",
+ "documents": 2,
+ "first_year": 1977,
+ "iso3": "GBR",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "Conflict Mitigation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Grant by the United States of America to New England College, Henniker, New Hampshire for New England College, Arundel, England"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2011,
+   "title": "HERMANMILLER DESK CHAIRS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "HUMANITARIAN ASSISTANCE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "ITEMIZER III REPAIR"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "NO COST EXTENSION OF PIO GRANT."
+  }
+ ],
+ "last_year": 2020,
+ "multi_country_projects": 5,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/united-kingdom/",
+ "projects": 31,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "unknown": 0.0
+ }
+}

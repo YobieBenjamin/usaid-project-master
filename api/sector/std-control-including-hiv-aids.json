@@ -1,0 +1,114 @@
+{
+ "amount_usd": 1669863521.18,
+ "countries": {
+  "Africa": 22,
+  "Bilateral": 26,
+  "Bolivia": 10,
+  "Dominican Republic": 10,
+  "Ghana": 10,
+  "Jamaica": 13,
+  "Kenya": 9,
+  "Malawi": 11,
+  "Philippines": 9,
+  "Regional Programs": 43,
+  "South Africa": 9,
+  "South of Sahara": 13,
+  "Zambia": 12,
+  "Zimbabwe": 12,
+  "unspecified": 26
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1986,
+ "largest_projects": [
+  {
+   "amount_usd": 71062000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASED USE OF PROVEN INTERVENTIONS TO REDUCE HI"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 56808000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1997,
+   "title": "AIDS TECHNICAL SUPPORT"
+  },
+  {
+   "amount_usd": 55753000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "AIDS PREVENTION AND CONTROL PROGRAM"
+  },
+  {
+   "amount_usd": 51500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6740301  SO. AFR COM. OUTREACH & LEADERSHIP DEVEL"
+  },
+  {
+   "amount_usd": 49176000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 40363000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "9365972  AIDS TECHNICAL SUPPORT"
+  },
+  {
+   "amount_usd": 37000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 36850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 30493999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/std-control-including-hiv-aids/",
+ "projects": 308,
+ "projects_by_first_fy": {
+  "1986": 1,
+  "1988": 5,
+  "1989": 2,
+  "1990": 8,
+  "1991": 6,
+  "1992": 14,
+  "1993": 7,
+  "1994": 47,
+  "1995": 9,
+  "1996": 20,
+  "1997": 9,
+  "1998": 4,
+  "1999": 49,
+  "2000": 127
+ },
+ "sector": "STD CONTROL INCLUDING HIV/AIDS"
+}

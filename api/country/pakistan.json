@@ -1,0 +1,135 @@
+{
+ "amount_single_country_usd": 10130719188.0,
+ "country": "Pakistan",
+ "data_date": "2026-11-29",
+ "documents": 11156,
+ "first_year": 1960,
+ "iso3": "PAK",
+ "largest_projects": [
+  {
+   "amount_usd": 600000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "Pakistan Emergency Economic Assistance"
+  },
+  {
+   "amount_usd": 400000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2006,
+   "title": "PAKISTAN EMERGENCY ECONOMIC ASSISTANCE"
+  },
+  {
+   "amount_usd": 294000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 271300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "RURAL ELECTRIFICATION"
+  },
+  {
+   "amount_usd": 265973304.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2025,
+   "title": "FATA Infrastructure Project (FIP)"
+  },
+  {
+   "amount_usd": 200000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2007,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 190000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Social Assistance"
+  },
+  {
+   "amount_usd": 169767774.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2024,
+   "title": "Mangla Dam Rehabilitation Project"
+  },
+  {
+   "amount_usd": 167937674.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "PERSI II - IOM (Pakistan Transition Initiative)"
+  },
+  {
+   "amount_usd": 147049642.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2013,
+   "title": "Pakistn Emergency Food and Shelter Program (EFSP) - Flooding"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1408,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/pakistan/",
+ "projects": 3263,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 88291000.0,
+  "1974": 145800000.0,
+  "1975": 97699000.0,
+  "1976": 81500000.0,
+  "1981": 1200000.0,
+  "1982": 426500000.0,
+  "1983": 116300000.0,
+  "1984": 280900000.0,
+  "1985": 374761000.0,
+  "1986": 206600000.0,
+  "1987": 141500000.0,
+  "1988": 76500000.0,
+  "1989": 199320000.0,
+  "1990": 89100000.0,
+  "1991": 6500000.0,
+  "1992": 229700.0,
+  "1994": 7108000.0,
+  "1995": 14621000.0,
+  "1996": 3993000.0,
+  "1997": 4817400.0,
+  "1998": 16221500.0,
+  "1999": 9062700.0,
+  "2000": 49516700.0,
+  "2001": 7397593.0,
+  "2002": 608628511.0,
+  "2003": 182254853.0,
+  "2004": 55135395.0,
+  "2005": 514831660.0,
+  "2006": 111983893.0,
+  "2007": 310377992.0,
+  "2008": 512873776.0,
+  "2009": 218198202.0,
+  "2010": 981473787.0,
+  "2011": 766352110.0,
+  "2012": 411119044.0,
+  "2013": 808339866.0,
+  "2014": 198414005.0,
+  "2015": 829928459.0,
+  "2016": 252430286.0,
+  "2017": 279481306.0,
+  "2018": 233829596.0,
+  "2019": 52751088.0,
+  "2020": 49524644.0,
+  "2021": 74027843.0,
+  "2022": 168141861.0,
+  "2023": 27027943.0,
+  "2024": 29687165.0,
+  "2025": 8467310.0,
+  "unknown": 0.0
+ }
+}

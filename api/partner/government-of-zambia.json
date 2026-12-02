@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 123258812.0,
+  "2002": 159949.0,
+  "2003": 0.0,
+  "2004": 11492.0,
+  "2005": 19116411.0,
+  "2006": 7681850.0,
+  "2008": 2834381.0,
+  "2009": 12438686.0,
+  "2010": 386512.0,
+  "2012": 6593350.0,
+  "2013": 36302775.0,
+  "2014": 646804.0,
+  "2015": 177505.0,
+  "2016": 395000.0,
+  "2017": 163500.0,
+  "2018": 385690.0,
+  "2019": 1821515.0,
+  "2020": 1678.0,
+  "2021": 6288663.0
+ },
+ "amount_usd": 218664573.0,
+ "countries": {
+  "Botswana": 1,
+  "Eswatini": 1,
+  "Namibia": 1,
+  "South Africa": 1,
+  "World": 1,
+  "Zambia": 46
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/government-of-zambia/",
+ "partner": "Government of Zambia",
+ "projects": 48,
+ "see_also": []
+}

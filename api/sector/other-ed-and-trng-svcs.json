@@ -1,0 +1,105 @@
+{
+ "amount_usd": 485097959.0,
+ "countries": {
+  "Egypt": 4,
+  "Georgia": 11,
+  "Haiti": 5,
+  "Iraq": 4,
+  "Jordan": 6,
+  "Kazakhstan": 8,
+  "Kenya": 6,
+  "Lebanon": 6,
+  "Nepal": 5,
+  "Pakistan": 6,
+  "Peru": 8,
+  "Thailand": 6,
+  "Ukraine": 6,
+  "United States": 30,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 207231297.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2024,
+   "title": "Quick Response Technical Activities to Support Water Sector Programs Globally"
+  },
+  {
+   "amount_usd": 82578320.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "Evaluation of the Environmental Governance Project Phase 2 Project (EcoGov)"
+  },
+  {
+   "amount_usd": 76041016.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "Initiative for Conservation in the Andean Amazon (ICAA)"
+  },
+  {
+   "amount_usd": 65236075.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "The Early Grade Reading Assessment (EGRA) Plus: Liberia Program (2008-2011)"
+  },
+  {
+   "amount_usd": 40460563.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Sustainable Water and Sanitation in Africa (SUWASA)"
+  },
+  {
+   "amount_usd": 7650691.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2020,
+   "title": "Quick Response Technical Assistance under WATER II IQC"
+  },
+  {
+   "amount_usd": 5899997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2015,
+   "title": "Pakistan Participant Training Services"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2011 OIG SENIOR MANAGEMENT OFF-SITE RETREAT TO BE HELD: JANUARY 25 - 27, 2011 AIRLIE CONFERENCE CENTER 6809 AIRLIE ROAD WARRENTON, VA 20187"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "5-DAY ON-SITE SEMINAR ON PFA TRAINING - TASK ORDER # RLA-I-107-05-00017-00TAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "5-DAY SEMINAR ON PROGRAMMING FOREIGN ASSISTANCE- TASK ORDER #RLA-I-00-98-00017-00TAS::72 1000::TAS"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-ed-and-trng-svcs/",
+ "projects": 102,
+ "projects_by_first_fy": {
+  "2004": 5,
+  "2008": 18,
+  "2009": 14,
+  "2010": 21,
+  "2011": 44
+ },
+ "sector": "OTHER ED & TRNG SVCS"
+}

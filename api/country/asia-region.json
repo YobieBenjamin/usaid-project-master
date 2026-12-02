@@ -1,0 +1,109 @@
+{
+ "amount_single_country_usd": 222091453.0,
+ "country": "Asia Region",
+ "data_date": "2026-11-29",
+ "documents": 97,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 43139000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Asia/Near East Regional (DA)"
+  },
+  {
+   "amount_usd": 30328000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Asia/Near East Regional (ESF)"
+  },
+  {
+   "amount_usd": 14210270.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: AERA (DA)"
+  },
+  {
+   "amount_usd": 13964573.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: US-AEP (DA)"
+  },
+  {
+   "amount_usd": 10181000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: Asia/Near East Regional (CSD)"
+  },
+  {
+   "amount_usd": 9924010.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2011,
+   "title": "Increased Effective Regional Response to HIV/AIDs & Other In"
+  },
+  {
+   "amount_usd": 9688000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program:  Asia/Near East (ESF)"
+  },
+  {
+   "amount_usd": 9200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program: AERA (CSD)"
+  },
+  {
+   "amount_usd": 7343258.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2018,
+   "title": "ASIA Snow Leopard Conservation"
+  },
+  {
+   "amount_usd": 7000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2024,
+   "title": "Public International Organization Grant to IOM - Legal base and systems; Sustained resources; Learning and accountability"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 519,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/asia-region/",
+ "projects": 659,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 61431503.0,
+  "2000": 84448000.0,
+  "2004": 2720687.0,
+  "2005": 4752232.0,
+  "2006": 10686107.0,
+  "2007": 5033163.0,
+  "2008": 4561539.0,
+  "2009": 1305575.0,
+  "2010": 1188202.0,
+  "2011": 569548.0,
+  "2012": 8541794.0,
+  "2013": 1003962.0,
+  "2014": 677977.0,
+  "2015": 0.0,
+  "2017": 831784.0,
+  "2018": 7000000.0,
+  "2019": 7426774.0,
+  "2020": 149805.0,
+  "2021": 5445145.0,
+  "2022": 900011.0,
+  "2023": 2261334.0,
+  "2024": 8547437.0,
+  "2025": 2608874.0
+ }
+}

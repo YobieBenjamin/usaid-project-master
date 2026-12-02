@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "1976": 46394000.0,
+  "1980": 169606000.0,
+  "1981": 94228000.0,
+  "1982": 319789000.0,
+  "1983": 12603000.0,
+  "1984": 1797000.0,
+  "1985": 40098000.0,
+  "1986": 19305000.0,
+  "1988": 15785000.0,
+  "1989": 14500000.0,
+  "1996": 186571000.0,
+  "1997": 5078000.0
+ },
+ "amount_usd": 925754000.0,
+ "countries": {
+  "Bangladesh": 20,
+  "Brazil": 15,
+  "Colombia": 18,
+  "Development Support": 50,
+  "Egypt": 19,
+  "Ghana": 19,
+  "Indonesia": 19,
+  "Kenya": 21,
+  "Mexico": 15,
+  "Nepal": 18,
+  "Nigeria": 19,
+  "Philippines": 19,
+  "Population and Humanitarian Assistance": 39,
+  "Senegal": 16,
+  "Thailand": 21
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-population/",
+ "partner": "USAID. Bur. for Science and Technology. Ofc. of Population",
+ "projects": 119,
+ "see_also": []
+}

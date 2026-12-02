@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the USAID project database is built: sources, merging, checks</title>
+<meta name="description" content="Sources, record matching, amounts, documents and validation of the USAID Project Explorer database, with the figures of the current build.">
+<link rel="canonical" href="https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:site_name" content="USAID Project Explorer">
+<meta property="og:title" content="How the USAID project database is built: sources, merging, checks"><meta property="og:description" content="Sources, record matching, amounts, documents and validation of the USAID Project Explorer database, with the figures of the current build.">
+<meta property="og:url" content="https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/"><meta property="og:image" content="https://yobiebenjamin.github.io/usaid-project-master/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How the USAID project database is built: sources, merging, checks">
+<meta name="twitter:description" content="Sources, record matching, amounts, documents and validation of the USAID Project Explorer database, with the figures of the current build."><meta name="twitter:image" content="https://yobiebenjamin.github.io/usaid-project-master/share.png">
+<meta name="google-site-verification" content="KRT-7FP6Qz6htYLT1qXCXxuu1oAs7x5mjJsnX5-mTEY">
+<meta name="msvalidate.01" content="5F2EC4CAA6B3BBF92830F53FD00F09BD">
+<link rel="stylesheet" href="../../findability.css">
+<link rel="alternate" type="application/json" href="../../api/methodology.json">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://yobiebenjamin.github.io/usaid-project-master/","name":"Home","position":1},{"@type":"ListItem","item":"https://yobiebenjamin.github.io/usaid-project-master/usaid/","name":"USAID data","position":2},{"@type":"ListItem","item":"https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/","name":"Methodology","position":3}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../../">USAID Project Explorer</a><nav aria-label="Sections"><a href="../../usaid/">USAID data</a> <a href="../../usaid/country/">Countries</a> <a href="../../usaid/sector/">Sectors</a> <a href="../../usaid/year/">Years</a> <a href="../../usaid/partner/">Partners</a> <a href="../../usaid/methodology/">Methodology</a> <a href="../../index.html">Search app</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../usaid/">USAID data</a></li><li aria-current="page">Methodology</li></ol></nav>
+<h1>Methodology</h1>
+<p class="summary">How the database is built: 204,731 source records from 4 public sources are merged into 135,601 projects, then checked before publishing.</p>
+<p>Projects are merged across sources by award and activity numbers, legacy project numbers and, where those are missing, by title, country and years; each project lists its sources and match method.</p>
+<p>Amounts are nominal U.S. dollars. A project&#x27;s amount comes from one basis (shown with it): ForeignAssistance.gov obligations, USAspending.gov obligations, AidData commitments or IATI figures, in that order.</p>
+<p>Projects in several countries are counted at their full value in each; country pages show single-country amounts separately.</p>
+<p>Documents come from the Development Experience Clearinghouse metadata, with archived PDF locations from the Internet Archive.</p>
+<p>The file usaid_historical_country_totals holds ForeignAssistance.gov rows that could not be attributed to a project (activities with no identifier spread over many countries, such as the 1949-1998 grant and loan summaries, plus redacted and administrative rows). It is a residual, not a country&#x27;s total obligations, so the pages do not report it as one.</p>
+<p>Every build is checked before publishing; REPORT.md lists the checks and the sources that were unavailable.</p>
+<p class="app"><a href="../../index.html#tab=about">Explore this in the interactive app →</a></p>
+<h2>Current build</h2><div class="scroll"><table><caption>Current build</caption><thead><tr><th scope="col">Measure</th><th scope="col" class=num>Value</th></tr></thead><tbody><tr><td>fa source</td><td>ForeignAssistance.gov official S3</td></tr><tr><td>fa transaction rows</td><td>3,095,568</td></tr><tr><td>sources unavailable this run</td><td>USAspending partial (missing 1 files)</td></tr><tr><td>source records total</td><td>204,731</td></tr><tr><td>source records fa</td><td>109,491</td></tr><tr><td>source records aiddata31</td><td>10,389</td></tr><tr><td>source records usas</td><td>28,277</td></tr><tr><td>source records iati</td><td>56,574</td></tr><tr><td>dec documents</td><td>74,350</td></tr><tr><td>projects</td><td>135,601</td></tr><tr><td>projects with amount</td><td>74,934</td></tr><tr><td>total project amount usd</td><td>$583B</td></tr><tr><td>projects with country</td><td>129,090</td></tr><tr><td>projects with beneficiary info</td><td>34,455</td></tr><tr><td>hub identifiers not merged</td><td>363</td></tr><tr><td>fuzzy links</td><td>1,700</td></tr><tr><td>wayback pdfs indexed</td><td>234,940</td></tr><tr><td>docs linked to projects</td><td>56,859</td></tr><tr><td>docs with pdf located</td><td>68,647</td></tr><tr><td>historical summary rows</td><td>45,692</td></tr></tbody></table></div>
+<h2>Sources</h2><ul class="links"><li><a href="https://foreignassistance.gov/" rel="noopener">ForeignAssistance.gov</a></li><li><a href="https://www.aiddata.org/data" rel="noopener">AidData</a></li><li><a href="https://www.usaspending.gov/" rel="noopener">USAspending.gov</a></li><li><a href="https://yobiebenjamin.github.io/usaid-project-master/results/REPORT.md" rel="noopener">Build report (REPORT.md)</a></li></ul>
+<h2>Cite this page</h2><p class="cite">Yobie Benjamin, USAID Project Explorer, “Methodology” (data of 2026-11-29), https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/. Built from ForeignAssistance.gov, AidData, USAspending.gov, USAID IATI data and the Development Experience Clearinghouse.</p>
+<p class="meta">Last updated 2026-11-29 (date of the data). Data: <a href="../../api/methodology.json">this page as JSON</a> · <a href="../../results/usaid_projects.csv.gz">all projects (CSV)</a> · <a href="../../results/usaid_by_country.csv">by country (CSV)</a> · <a href="../../results/usaid_historical_country_totals.csv">historical country totals (CSV)</a>.</p>
+</main>
+<footer class="wrap"><p>Yobie Benjamin | yobie AT ieee DOT org | linkedin.com/in/yobie · <a href="https://github.com/YobieBenjamin/usaid-project-master" rel="noopener">source and method</a> · An independent research database, not an official source: check figures against the linked records.</p></footer>
+</body>
+</html>

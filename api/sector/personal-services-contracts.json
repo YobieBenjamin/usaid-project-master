@@ -1,0 +1,105 @@
+{
+ "amount_usd": 658420844.0,
+ "countries": {
+  "Bangladesh": 68,
+  "Bosnia and Herzegovina": 93,
+  "Georgia": 110,
+  "Guatemala": 109,
+  "Haiti": 100,
+  "Honduras": 117,
+  "Hungary": 73,
+  "Iraq": 200,
+  "Israel": 119,
+  "Jordan": 145,
+  "Kazakhstan": 237,
+  "Mozambique": 206,
+  "Nigeria": 82,
+  "Rwanda": 94,
+  "United States": 533
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2007,
+ "largest_projects": [
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 185362678.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Food, Agribusiness and Rural Markets (FARM)"
+  },
+  {
+   "amount_usd": 109728416.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Empower Pakistan: Energy Policy"
+  },
+  {
+   "amount_usd": 187830.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2016,
+   "title": "Development Assistance Fund"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "(1)  TO EMPLOY A USPSC OFFSHORE HIRE AS SUPERVISORY EXECUTIVE OFFICER FOR ONE YEAR; (2)  THE TOTAL ESTIMATED CONTRACT COST IS $177,858; (3)  THE TOTAL OBLIGATED AMOUNT IS $177,858.TAS::72 1037::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "(1) TO EMPLOY A USPSC OFFSHORE HIRE TO SERVE AS CONTRACTING SPECIALIST FOR ONE YEAR; (2) THE TOTAL OBLIGATED AMOUNT IS $159,181; (3) THE TOTAL ESTIMATED CONTRACT COST IS $159,181.TAS::72 1021::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2010,
+   "title": "(1) TO EMPLOY A USPSC TO SERVE AS SENIOR ENVIRONMENT ADVISOR FOR ONE YEAR; (2) THE TOTAL ESTIMATED CONTRACT COST IS $175,808 (3) THE TOTAL OBLIGATED AMOUNT IS $48,326TAS::72 1021::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2011,
+   "title": "-  EXTENSION OF CONTRACT COMPLETION DATE; -  INCREASE TOTAL ESTIMATED COST; -  INCREASE TOTAL SUB-OBLIGATED AMOUNT;"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "- THIS AWARD IS FOR THE CONTRACTOR TO PERFORM PERSONAL SERVICES AS EXECUTIVE OFFICER FOR USAID/GUINEA & SIERRA LEONE"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2010,
+   "title": "06-SEC/OE FUNDS INVESTIGATION-0091"
+  }
+ ],
+ "last_fy": 2023,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/personal-services-contracts/",
+ "projects": 3474,
+ "projects_by_first_fy": {
+  "2007": 1,
+  "2008": 1743,
+  "2009": 768,
+  "2010": 505,
+  "2011": 457
+ },
+ "sector": "PERSONAL SERVICES CONTRACTS"
+}

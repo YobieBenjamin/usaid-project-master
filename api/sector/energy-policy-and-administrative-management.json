@@ -1,0 +1,121 @@
+{
+ "amount_usd": 998695376.82,
+ "countries": {
+  "Africa": 6,
+  "Asia": 5,
+  "Bilateral": 20,
+  "Brazil": 4,
+  "Dominican Republic": 7,
+  "Egypt": 8,
+  "India": 9,
+  "Indonesia": 5,
+  "Morocco": 8,
+  "Nepal": 6,
+  "Pakistan": 8,
+  "Regional Programs": 21,
+  "Russia": 5,
+  "Sudan": 6,
+  "unspecified": 20
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "largest_projects": [
+  {
+   "amount_usd": 173857000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ENERGY EFFICIENCY & MARKET REFORM"
+  },
+  {
+   "amount_usd": 140000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "POWER SECTOR SUPPORT PGM"
+  },
+  {
+   "amount_usd": 66256000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "A MORE ECONOMICALLY AND ENVIRONMENTALLY SOUND ENER"
+  },
+  {
+   "amount_usd": 39378000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100002  ENERGY EFFICIENCY & MARKET REFORM"
+  },
+  {
+   "amount_usd": 24000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1976,
+   "last_fy": 1976,
+   "title": "ENERGY CONTROL CENTRE"
+  },
+  {
+   "amount_usd": 23000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1988,
+   "title": "ENERGY PLANNING & DEV."
+  },
+  {
+   "amount_usd": 20000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "ENERGY COMMODITIES & EQMT"
+  },
+  {
+   "amount_usd": 18646000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100002  ENERGY EFFICIENCY & MARKET REFORM"
+  },
+  {
+   "amount_usd": 18318000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 18000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/energy-policy-and-administrative-management/",
+ "projects": 145,
+ "projects_by_first_fy": {
+  "1976": 1,
+  "1978": 2,
+  "1980": 15,
+  "1981": 2,
+  "1982": 6,
+  "1983": 4,
+  "1984": 7,
+  "1985": 5,
+  "1986": 10,
+  "1987": 3,
+  "1988": 3,
+  "1989": 1,
+  "1991": 1,
+  "1992": 3,
+  "1993": 2,
+  "1994": 31,
+  "1995": 2,
+  "1996": 5,
+  "1997": 1,
+  "1999": 17,
+  "2000": 24
+ },
+ "sector": "Energy policy and administrative management"
+}

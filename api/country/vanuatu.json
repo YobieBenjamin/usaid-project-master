@@ -1,0 +1,94 @@
+{
+ "amount_single_country_usd": 11164213.0,
+ "country": "Vanuatu",
+ "data_date": "2026-11-29",
+ "documents": 3,
+ "first_year": 1986,
+ "iso3": "VUT",
+ "largest_projects": [
+  {
+   "amount_usd": 1870000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Disaster Response Preparedness"
+  },
+  {
+   "amount_usd": 1800000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 1749999.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2019,
+   "title": "RMMP and WASH Intervention by FRC in Vanuatu"
+  },
+  {
+   "amount_usd": 1250000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2016,
+   "title": "Algeria Emergency Food and Shelter Program (EFSP) - Tropical Cyclone Pam EMOP"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 998319.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2021,
+   "title": "USAID/OFDA Grant for Vanuatu"
+  },
+  {
+   "amount_usd": 750000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 395895.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "Capacity Building, Preparedness, and Planning"
+  },
+  {
+   "amount_usd": 250000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2025,
+   "title": "Vanuatu Earthquake Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 13,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/vanuatu/",
+ "projects": 36,
+ "single_country_amount_by_first_fy_usd": {
+  "2011": 395895.0,
+  "2015": 2849999.0,
+  "2016": 998319.0,
+  "2021": 1870000.0,
+  "2023": 3000000.0,
+  "2024": 1800000.0,
+  "2025": 250000.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 167991304.0,
+  "2002": 95141886.0,
+  "2004": 10833565.0,
+  "2006": 16163795.0,
+  "2007": 11342672.0,
+  "2008": 1401564.0,
+  "2009": 150000.0,
+  "2010": 0.0,
+  "2011": 1654633.0,
+  "2012": 1324439.0,
+  "2013": 0.0
+ },
+ "amount_usd": 306003858.0,
+ "countries": {
+  "Albania": 2,
+  "Armenia": 1,
+  "Azerbaijan": 3,
+  "Eastern Europe Region": 1,
+  "Eurasia Region": 1,
+  "Georgia": 1,
+  "India": 3,
+  "Jordan": 2,
+  "Kazakhstan": 1,
+  "Kyrgyzstan": 1,
+  "Palestine": 1,
+  "Rwanda": 1,
+  "Sub-Saharan Africa Region": 7,
+  "United States": 2,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2020,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/bankworld-inc/",
+ "partner": "Bankworld Inc.",
+ "projects": 31,
+ "see_also": []
+}

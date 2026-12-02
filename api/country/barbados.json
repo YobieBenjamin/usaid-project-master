@@ -1,0 +1,94 @@
+{
+ "amount_single_country_usd": 7230752.0,
+ "country": "Barbados",
+ "data_date": "2026-11-29",
+ "documents": 34,
+ "first_year": 1983,
+ "iso3": "BRB",
+ "largest_projects": [
+  {
+   "amount_usd": 7000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "CBI ECONOMIC ADJUSTMENT"
+  },
+  {
+   "amount_usd": 191714.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2011,
+   "title": "FY06 OFDA Admin & Residence Support Costs"
+  },
+  {
+   "amount_usd": 34445.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2007,
+   "title": "OFDA/CRIT NEEDS MET OF TARGETED VULNERABLE GRPS IN EMRGNCIES"
+  },
+  {
+   "amount_usd": 4593.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2016,
+   "title": "Support the Caribbean Regional HIV Program."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Administration and Oversight"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Clean Productive Environment"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2009,
+   "title": "FOREIGN ASSISTANCE PROGRAM"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "FSNPSC AS ADMINISTRATIVE ASSISTANT - BARBADOS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "FSNPSC AS DEVELOPMENT PROGRAM ASSISTANT"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 24,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/barbados/",
+ "projects": 46,
+ "single_country_amount_by_first_fy_usd": {
+  "1983": 7000000.0,
+  "2006": 226159.0,
+  "2008": 0.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "2016": 4593.0,
+  "unknown": 0.0
+ }
+}

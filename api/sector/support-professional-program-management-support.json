@@ -1,0 +1,109 @@
+{
+ "amount_usd": 2634972810.0,
+ "countries": {
+  "Afghanistan": 25,
+  "Cambodia": 10,
+  "Ethiopia": 12,
+  "Georgia": 10,
+  "Ghana": 29,
+  "India": 10,
+  "Indonesia": 16,
+  "Kenya": 12,
+  "Liberia": 30,
+  "Malawi": 13,
+  "Namibia": 13,
+  "Pakistan": 16,
+  "Uganda": 11,
+  "United States": 125,
+  "World": 20
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 206358704.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "SEGIR MACRO II - Task Order 3"
+  },
+  {
+   "amount_usd": 196066879.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2024,
+   "title": "USAID DO3 - OTI Pakistan Transition Initiative Project"
+  },
+  {
+   "amount_usd": 192769930.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Reintegration and Stabilization in the East and North (RISEN)"
+  },
+  {
+   "amount_usd": 136196619.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "ACCESO"
+  },
+  {
+   "amount_usd": 109728416.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Empower Pakistan: Energy Policy"
+  },
+  {
+   "amount_usd": 91387852.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2023,
+   "title": "The Integrated Development and Conservation in the Bolivian Amazon project"
+  },
+  {
+   "amount_usd": 83541386.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Strengthening Democratic Local Governance (SDLG)"
+  },
+  {
+   "amount_usd": 81758661.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Support to the HIV/AIDS Response in Zambia (SHARe II)"
+  }
+ ],
+ "last_fy": 2025,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/support-professional-program-management-support/",
+ "projects": 609,
+ "projects_by_first_fy": {
+  "2004": 2,
+  "2005": 1,
+  "2006": 1,
+  "2007": 1,
+  "2008": 14,
+  "2009": 21,
+  "2010": 39,
+  "2011": 55,
+  "2012": 475
+ },
+ "sector": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+}

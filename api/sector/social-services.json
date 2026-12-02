@@ -1,0 +1,117 @@
+{
+ "amount_usd": 15705461045.0,
+ "countries": {
+  "Burkina Faso": 222,
+  "Chad": 148,
+  "DR Congo": 124,
+  "Ethiopia": 184,
+  "Ghana": 152,
+  "Guatemala": 151,
+  "Haiti": 193,
+  "India": 129,
+  "Kenya": 157,
+  "Madagascar": 181,
+  "Malawi": 172,
+  "Mali": 114,
+  "Niger": 171,
+  "Rwanda": 189,
+  "Uganda": 239
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 371219447.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "Challenge Tuberculosis (TB)"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 316697828.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2017,
+   "title": "Maternal and Child Health Integrated Program (MCHIP)"
+  },
+  {
+   "amount_usd": 287926608.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "WHO Umbrella Grant"
+  },
+  {
+   "amount_usd": 263439399.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2017,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 255835324.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2017,
+   "title": "Centers for Disease Control and Prevention IAA Agreement II"
+  },
+  {
+   "amount_usd": 251498390.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "Advancing Partners and Community-based Family Planning"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-services/",
+ "projects": 3845,
+ "projects_by_first_fy": {
+  "2001": 344,
+  "2002": 315,
+  "2003": 299,
+  "2004": 289,
+  "2005": 317,
+  "2006": 256,
+  "2007": 312,
+  "2008": 306,
+  "2009": 259,
+  "2010": 365,
+  "2011": 354,
+  "2012": 302,
+  "2013": 38,
+  "2014": 40,
+  "2015": 29,
+  "2016": 19,
+  "2019": 1
+ },
+ "sector": "Social Services"
+}

@@ -1,0 +1,38 @@
+{
+ "amount_by_first_fy": {
+  "2001": 50399659.0,
+  "2002": 4500000.0,
+  "2004": 29340258.0,
+  "2005": 19056140.0,
+  "2007": 9550000.0,
+  "2008": 4277061.0,
+  "2010": 3060783.0,
+  "2011": 1600000.0,
+  "2012": 6601365.0,
+  "2014": 1000000.0,
+  "2015": 747585.0,
+  "2016": 1568356.0,
+  "2017": 1100000.0,
+  "2018": 661306.0,
+  "2019": 1816615.0,
+  "2020": 2500211.0,
+  "2023": 507000.0
+ },
+ "amount_usd": 138286339.0,
+ "countries": {
+  "Georgia": 1,
+  "Iceland": 1,
+  "Israel": 10,
+  "Palestine": 1,
+  "United States": 1,
+  "World": 14
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/hadassah/",
+ "partner": "Hadassah",
+ "projects": 25,
+ "see_also": []
+}

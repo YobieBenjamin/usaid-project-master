@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2004": 13095717.0,
+  "2005": 4107217.0,
+  "2006": 91287048.0,
+  "2007": 1062801.0,
+  "2008": 3440833.0,
+  "2009": 14966367.0,
+  "2010": 653504.0,
+  "2011": 13040.0,
+  "2012": 4518352.0,
+  "2013": 11386005.0,
+  "2014": 23916.0,
+  "2015": 3247.0
+ },
+ "amount_usd": 144558047.0,
+ "countries": {
+  "Benin": 4,
+  "El Salvador": 9,
+  "Guatemala": 6,
+  "Honduras": 4,
+  "Kazakhstan": 4,
+  "Kyrgyzstan": 5,
+  "Mali": 6,
+  "Mexico": 7,
+  "Mozambique": 5,
+  "Namibia": 4,
+  "Nicaragua": 5,
+  "Paraguay": 8,
+  "Tanzania": 5,
+  "World": 18,
+  "Zambia": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/advanced-information-network-systems/",
+ "partner": "Advanced Information Network Systems",
+ "projects": 82,
+ "see_also": []
+}

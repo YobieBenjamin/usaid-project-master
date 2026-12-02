@@ -1,0 +1,98 @@
+{
+ "amount_single_country_usd": 72954473.0,
+ "country": "Oceania Region",
+ "data_date": "2026-11-29",
+ "documents": 8,
+ "first_year": 1999,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 14000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Regional Program:  South Pacific Fisheries (ESF)"
+  },
+  {
+   "amount_usd": 14000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "USAID Regional Program: South Pacific Fisheries (ESF)"
+  },
+  {
+   "amount_usd": 4500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "Humanitarian Assistance Logistics Support"
+  },
+  {
+   "amount_usd": 4446854.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Melanesian Youth Climate Corps (MYCC) Support"
+  },
+  {
+   "amount_usd": 3444488.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Pacific Coastal Fisheries Management and Compliance (PCFMC) activity"
+  },
+  {
+   "amount_usd": 3088333.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "Hygiene Promotion COVID19 Activity"
+  },
+  {
+   "amount_usd": 2961897.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Submarine Cable ECHO"
+  },
+  {
+   "amount_usd": 2600000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2026,
+   "title": "Emergency Health Support"
+  },
+  {
+   "amount_usd": 2450000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 2400000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2026,
+   "title": "Humanitarian Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 85,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/oceania-region/",
+ "projects": 114,
+ "single_country_amount_by_first_fy_usd": {
+  "1999": 14000000.0,
+  "2000": 14000000.0,
+  "2003": 352174.0,
+  "2013": 34775.0,
+  "2014": 159993.0,
+  "2019": 1613140.0,
+  "2020": 15413623.0,
+  "2021": 5444488.0,
+  "2022": 2244785.0,
+  "2023": 9044154.0,
+  "2024": 10647341.0,
+  "2025": 0.0
+ }
+}

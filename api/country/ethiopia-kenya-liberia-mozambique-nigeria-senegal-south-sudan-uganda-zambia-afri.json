@@ -1,0 +1,38 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Ethiopia Kenya Liberia Mozambique Nigeria Senegal South Sudan Uganda Zambia Africa Of Sahara East",
+ "data_date": "2026-11-29",
+ "documents": 9,
+ "first_year": 2012,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/Washington mid-term performance evaluation of the sustainable water and sanitation in Africa (SUWASA) project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/Washington mid-term performance evaluation of the sustainable water and sanitation in Africa (SUWASA) project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USAID/Washington mid-term performance evaluation of the sustainable water and sanitation in Africa (SUWASA) project"
+  }
+ ],
+ "last_year": 2013,
+ "multi_country_projects": 2,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ethiopia-kenya-liberia-mozambique-nigeria-senegal-south-sudan-uganda-zambia-afri/",
+ "projects": 5,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

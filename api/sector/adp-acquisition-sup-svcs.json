@@ -1,0 +1,105 @@
+{
+ "amount_usd": 177971208.0,
+ "countries": {
+  "Afghanistan": 4,
+  "Albania": 2,
+  "Asia Region": 2,
+  "Bangladesh": 2,
+  "Belarus": 2,
+  "Benin": 3,
+  "Brazil": 2,
+  "Colombia": 2,
+  "Guinea": 11,
+  "North Macedonia": 8,
+  "Pakistan": 3,
+  "Palestine": 3,
+  "Sudan": 5,
+  "United States": 141,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 74062073.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2019,
+   "title": "PRIME 3.2 IT infrastructure services (CSC)"
+  },
+  {
+   "amount_usd": 45933153.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2015,
+   "title": "Phoenix Systems Support Task Order"
+  },
+  {
+   "amount_usd": 36542849.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Program Support"
+  },
+  {
+   "amount_usd": 17433133.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2015,
+   "title": "Agreement with CDW-G under the Department of State BPA that will produce a USAID ELA for the specified Microsoft product"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "Acquisition Support Contract"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "(2) PHYSICAL NETSCALERS AND FOR ONE (1) YEAR OF MAINTENANCE."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "5 DAY VMWARE-VSPHERE 4 TRAINING TRAINING CAMP"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "ACQUISITION OF INTERNET SERVICES FOR MIISION NEEDS."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "AMENDING TO CREATE SEPARATE LINE ITEMS IN REQUISITON."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "ANNUAL INTERNET PROVIDER IN BELARUS"
+  }
+ ],
+ "last_fy": 2020,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/adp-acquisition-sup-svcs/",
+ "projects": 171,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 49,
+  "2009": 25,
+  "2010": 37,
+  "2011": 59
+ },
+ "sector": "ADP ACQUISITION SUP SVCS"
+}

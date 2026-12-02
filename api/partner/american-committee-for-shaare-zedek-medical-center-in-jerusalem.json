@@ -1,0 +1,36 @@
+{
+ "amount_by_first_fy": {
+  "2001": 2627961.0,
+  "2002": 14554813.0,
+  "2004": 29340258.0,
+  "2005": 19056140.0,
+  "2007": 22125275.0,
+  "2008": 4277061.0,
+  "2010": 1960783.0,
+  "2011": 500000.0,
+  "2012": 7301365.0,
+  "2014": 700000.0,
+  "2015": 1150455.0,
+  "2016": 975000.0,
+  "2017": 942701.0,
+  "2018": 8865606.0,
+  "2019": 4019865.0,
+  "2021": 5939000.0,
+  "2022": 1359000.0,
+  "2023": 59046.0
+ },
+ "amount_usd": 125754329.0,
+ "countries": {
+  "Georgia": 1,
+  "Israel": 12,
+  "World": 16
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-committee-for-shaare-zedek-medical-center-in-jerusalem/",
+ "partner": "American Committee for Shaare Zedek Medical Center in Jerusalem",
+ "projects": 27,
+ "see_also": []
+}

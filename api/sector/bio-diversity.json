@@ -1,0 +1,114 @@
+{
+ "amount_usd": 621811571.0,
+ "countries": {
+  "Africa": 6,
+  "Bilateral": 11,
+  "Bolivia": 6,
+  "Ecuador": 9,
+  "Indonesia": 6,
+  "Jamaica": 7,
+  "Kenya": 7,
+  "Madagascar": 7,
+  "Mexico": 8,
+  "North & Central America": 7,
+  "Peru": 6,
+  "Regional Programs": 21,
+  "Uganda": 7,
+  "regional": 7,
+  "unspecified": 11
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "largest_projects": [
+  {
+   "amount_usd": 74900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1991,
+   "title": "NATURAL RESOURCES MANAGEMENT"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 48343999.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 24490000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "CONSERVATION OF BIOLOGICAL DIVERSITY"
+  },
+  {
+   "amount_usd": 15497538.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1993,
+   "title": "NATURAL RESOURCES MANAGEMENT"
+  },
+  {
+   "amount_usd": 13614000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 13157000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "PARKS IN PERIL"
+  },
+  {
+   "amount_usd": 12250000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "BIODIVERSITY CONSERVATION"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/bio-diversity/",
+ "projects": 131,
+ "projects_by_first_fy": {
+  "1982": 1,
+  "1983": 1,
+  "1984": 1,
+  "1990": 6,
+  "1991": 8,
+  "1992": 3,
+  "1993": 2,
+  "1994": 2,
+  "1995": 3,
+  "1996": 8,
+  "1997": 2,
+  "1998": 3,
+  "1999": 33,
+  "2000": 58
+ },
+ "sector": "Bio-diversity"
+}

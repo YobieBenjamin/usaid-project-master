@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 20704858.0,
+  "2002": 91875369.0,
+  "2006": 859.0,
+  "2007": 86315.0,
+  "2008": 71571.0,
+  "2009": 57036.0,
+  "2010": 1024982.0,
+  "2011": 148168.0,
+  "2012": 1499398.0,
+  "2013": 14551103.0,
+  "2014": 8581584.0,
+  "2017": 2480.0
+ },
+ "amount_usd": 138603723.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Asia Region": 1,
+  "Federated States of": 6,
+  "Fiji": 6,
+  "Marshall Islands": 4,
+  "Micronesia, Fed. Sts.": 6,
+  "Mongolia": 5,
+  "Oceania Region": 10,
+  "Palau": 4,
+  "Papua New Guinea": 10,
+  "Philippines": 47,
+  "Solomon Islands": 3,
+  "South Sudan": 3,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/unspecified-vendors-philippines/",
+ "partner": "Unspecified Vendors - Philippines",
+ "projects": 48,
+ "see_also": []
+}

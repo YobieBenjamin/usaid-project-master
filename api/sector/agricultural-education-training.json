@@ -1,0 +1,118 @@
+{
+ "amount_usd": 454315000.0,
+ "countries": {
+  "Africa": 7,
+  "America": 3,
+  "Bilateral": 16,
+  "Burundi": 3,
+  "Cameroon": 4,
+  "Dominican Republic": 3,
+  "Egypt": 3,
+  "Indonesia": 9,
+  "Jamaica": 3,
+  "Kenya": 3,
+  "Mali": 5,
+  "Regional Programs": 17,
+  "South America": 4,
+  "Zambia": 5,
+  "unspecified": 16
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "largest_projects": [
+  {
+   "amount_usd": 31660000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "AGR.-RELATED EDUCATION"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "93641118 CGIAR"
+  },
+  {
+   "amount_usd": 19150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "2940159  WEST BANK DEVELOPMENT PROGRAM"
+  },
+  {
+   "amount_usd": 18983000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1991,
+   "title": "AGRONOMIC INSTITUTE"
+  },
+  {
+   "amount_usd": 18340000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6560217  MOZAMBIQUE - PVO SUPPORT PROGRAM"
+  },
+  {
+   "amount_usd": 15832000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "9380158  MATCHING GRANTS TO PVOS"
+  },
+  {
+   "amount_usd": 10016000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1987,
+   "title": "AGR.-RELATED EDUCATION"
+  },
+  {
+   "amount_usd": 9810000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "AGRICULTURAL EXTENSION"
+  },
+  {
+   "amount_usd": 9620000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "AGRICULTURAL EDUCATION"
+  },
+  {
+   "amount_usd": 9525000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1988,
+   "title": "AGR.-RELATED EDUCATION"
+  }
+ ],
+ "last_fy": 1999,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/agricultural-education-training/",
+ "projects": 118,
+ "projects_by_first_fy": {
+  "1976": 2,
+  "1977": 1,
+  "1979": 1,
+  "1980": 7,
+  "1981": 6,
+  "1982": 16,
+  "1983": 1,
+  "1984": 5,
+  "1985": 18,
+  "1986": 7,
+  "1987": 7,
+  "1988": 3,
+  "1989": 1,
+  "1990": 5,
+  "1991": 1,
+  "1992": 1,
+  "1994": 35,
+  "1995": 1
+ },
+ "sector": "Agricultural education/training"
+}

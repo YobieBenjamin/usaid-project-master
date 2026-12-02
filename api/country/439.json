@@ -1,0 +1,52 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "439",
+ "data_date": "2026-11-29",
+ "documents": 64,
+ "first_year": 2017,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Decentralized evaluation : endline evaluation of USDA local regional procurement project in Nalae District, Luang Namtha Province in Lao PDR [FY 16-19]"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "McGovern-Dole international food for education FY 2016 LEAPS II project in Lao PDR baseline evaluation"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "USDA McGovern-Dole FY17 baseline study in Laos final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA]  FY 2017 food for progress creating linkages for expanded agricultural networks (CLEAN) project in Lao PDR."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "[USDA] Mid-term evaluation of McGovern-Dole-supported school feeding programme in Lao PDR September 2015 - September 2016 : evaluation report"
+  }
+ ],
+ "last_year": 2020,
+ "multi_country_projects": 2,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/439/",
+ "projects": 7,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

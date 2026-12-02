@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 233729955.0,
+  "2002": 136610297.0,
+  "2003": 91224817.0,
+  "2005": 13085585.0,
+  "2006": 3996149.0,
+  "2007": 2143453.0,
+  "2009": 628211.0,
+  "2010": 0.0,
+  "2011": 1249178.0,
+  "2012": 6803305.0,
+  "2013": 200000.0,
+  "2014": 39646089.0,
+  "2015": 9532500.0
+ },
+ "amount_usd": 538849539.0,
+ "countries": {
+  "Bulgaria": 2,
+  "Colombia": 2,
+  "Croatia": 2,
+  "Eastern Europe Region": 9,
+  "India": 2,
+  "Kazakhstan": 3,
+  "Kyrgyzstan": 2,
+  "Latin America and Caribbean Region": 3,
+  "Montenegro": 2,
+  "North Macedonia": 3,
+  "Peru": 4,
+  "Serbia": 3,
+  "Sub-Saharan Africa Region": 5,
+  "Tajikistan": 2,
+  "Uzbekistan": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/small-enterprise-assistance-funds/",
+ "partner": "Small Enterprise Assistance Funds",
+ "projects": 54,
+ "see_also": []
+}

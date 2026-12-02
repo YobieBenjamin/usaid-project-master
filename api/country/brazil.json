@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 333294331.0,
+ "country": "Brazil",
+ "data_date": "2026-11-29",
+ "documents": 9310,
+ "first_year": 1957,
+ "iso3": "BRA",
+ "largest_projects": [
+  {
+   "amount_usd": 18425566.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2015,
+   "title": "Natural Ecosystems Sustained"
+  },
+  {
+   "amount_usd": 17607372.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2015,
+   "title": "Transmission of Selected Communicable Diseases Reduced"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "MANUFACTURING"
+  },
+  {
+   "amount_usd": 14870352.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2022,
+   "title": "USFS Inter-agency agreement (IAA)"
+  },
+  {
+   "amount_usd": 14360000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "INTEGRATED ENVIRONMENTAL MANAGEMENT(GCC)"
+  },
+  {
+   "amount_usd": 13500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Food Assistance for Migrants"
+  },
+  {
+   "amount_usd": 11200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2023,
+   "title": "Emergency assistance to Venezuelan migrants for WASH and Shelter/Settlements."
+  },
+  {
+   "amount_usd": 10274731.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2005,
+   "title": "PROGRAMS TO PREVENT TRANSMISSION OF HIV AND CONTROL TB"
+  },
+  {
+   "amount_usd": 8005225.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2015,
+   "title": "Training and Employability Skills and Opportunities"
+  },
+  {
+   "amount_usd": 7600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1973,
+   "title": "HEALTH"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 518,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/brazil/",
+ "projects": 968,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 22600000.0,
+  "1974": 31000.0,
+  "1992": 1495500.0,
+  "1993": 2286000.0,
+  "1995": 5781000.0,
+  "1996": 16716000.0,
+  "1999": 13444000.0,
+  "2000": 12653000.0,
+  "2001": 24841279.0,
+  "2002": 1465526.0,
+  "2003": 50569945.0,
+  "2004": 9358690.0,
+  "2005": 5250805.0,
+  "2006": 3356211.0,
+  "2007": 4183005.0,
+  "2008": 12755622.0,
+  "2009": 18437029.0,
+  "2010": 2680681.0,
+  "2011": 14028932.0,
+  "2012": 2299801.0,
+  "2013": 1084168.0,
+  "2014": 893945.0,
+  "2015": 15010352.0,
+  "2016": 5572947.0,
+  "2017": 13346501.0,
+  "2018": 1925502.0,
+  "2019": 12892987.0,
+  "2020": 18667328.0,
+  "2021": 20511793.0,
+  "2022": 2500000.0,
+  "2023": 3006550.0,
+  "2024": 13648232.0,
+  "2025": 0.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "amount_usd": 665517558.0,
+ "countries": {
+  "Afghanistan": 4,
+  "Eritrea": 4,
+  "Ethiopia": 34,
+  "Guatemala": 11,
+  "Haiti": 20,
+  "Italy": 6,
+  "Kenya": 6,
+  "Nicaragua": 4,
+  "Niger": 7,
+  "Pakistan": 6,
+  "Sierra Leone": 13,
+  "Somalia": 10,
+  "Sudan": 38,
+  "United States": 62,
+  "Zimbabwe": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "largest_projects": [
+  {
+   "amount_usd": 147049642.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2013,
+   "title": "Pakistn Emergency Food and Shelter Program (EFSP) - Flooding"
+  },
+  {
+   "amount_usd": 65441845.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2021,
+   "title": "2007 Single Year Assistance Programs (SYAP)"
+  },
+  {
+   "amount_usd": 48690562.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Joint Emergency Operation Partnership (JEOP) - Ethiopia JEOP relief consortium (202e)"
+  },
+  {
+   "amount_usd": 39795470.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2014,
+   "title": "Afghanistan Emergency Food and Shelter Program (EFSP) - 2011 Award"
+  },
+  {
+   "amount_usd": 34835059.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2017,
+   "title": "Title II - Promoting Recovery in Zimbabwe Project (PRIZE)"
+  },
+  {
+   "amount_usd": 34792593.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2020,
+   "title": "USAID Title II Development Program"
+  },
+  {
+   "amount_usd": 33926619.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2014,
+   "title": "Haiti Emergency Food and Shelter Program (EFSP) - 2010 Award"
+  },
+  {
+   "amount_usd": 24990768.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2014,
+   "title": "Somalia Emergency Food and Shelter Program (EFSP) Award"
+  },
+  {
+   "amount_usd": 24980423.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2013,
+   "title": "Somalia RUTF Emergency Food Security Program"
+  },
+  {
+   "amount_usd": 20401709.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2016,
+   "title": "Title II - Produce, package, and warehouse shelf stable prepackaged foods"
+  }
+ ],
+ "last_fy": 2022,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/food-for-peace-emergency-program-ep/",
+ "projects": 340,
+ "projects_by_first_fy": {
+  "2003": 1,
+  "2005": 2,
+  "2007": 2,
+  "2008": 105,
+  "2009": 72,
+  "2010": 117,
+  "2011": 41
+ },
+ "sector": "FOOD FOR PEACE EMERGENCY PROGRAM (EP)"
+}

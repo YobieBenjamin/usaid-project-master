@@ -1,0 +1,103 @@
+{
+ "amount_single_country_usd": 9251655.0,
+ "country": "Comoros",
+ "data_date": "2026-11-29",
+ "documents": 4,
+ "first_year": 1983,
+ "iso3": "COM",
+ "largest_projects": [
+  {
+   "amount_usd": 4120000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "AGRICULTURE"
+  },
+  {
+   "amount_usd": 1261756.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Electrify and Grow Comoros Activity"
+  },
+  {
+   "amount_usd": 780000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "CARE (PUO)"
+  },
+  {
+   "amount_usd": 554700.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "Commodity Value for  Rice, bagged / Approximate Number of people fed: 24800. / Metric Tons: 2320."
+  },
+  {
+   "amount_usd": 517492.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Empowerment, Engagement and Expression through Civic Education (E3CE)"
+  },
+  {
+   "amount_usd": 430000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "AGRICULTURAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 420300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "Total Freight for  Rice, bagged / Approximate Number of people fed: 24800. / Metric Tons: 2320."
+  },
+  {
+   "amount_usd": 339200.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Commodity Value for  Rice, bagged / Metric Tons: 1150."
+  },
+  {
+   "amount_usd": 258300.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "Commodity Value for  Rice, bagged / Approximate Number of people fed: 50000. / Metric Tons: 700."
+  },
+  {
+   "amount_usd": 143800.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "Total Freight for  Rice, bagged / Metric Tons: 1150."
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 27,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/comoros/",
+ "projects": 80,
+ "single_country_amount_by_first_fy_usd": {
+  "1984": 780000.0,
+  "1985": 4120000.0,
+  "1989": 430000.0,
+  "1992": 414700.0,
+  "1993": 483000.0,
+  "1995": 975000.0,
+  "2001": 3000.0,
+  "2002": 0.0,
+  "2006": 34197.0,
+  "2008": 0.0,
+  "2009": 50321.0,
+  "2012": 48620.0,
+  "2014": 46037.0,
+  "2023": 517492.0,
+  "2024": 1345514.0,
+  "2025": 3774.0,
+  "unknown": 0.0
+ }
+}

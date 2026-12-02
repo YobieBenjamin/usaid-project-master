@@ -1,0 +1,106 @@
+{
+ "amount_usd": 177971208.0,
+ "countries": {
+  "Afghanistan": 5,
+  "Albania": 2,
+  "Asia Region": 2,
+  "Bangladesh": 2,
+  "Benin": 2,
+  "Brazil": 2,
+  "Colombia": 2,
+  "El Salvador": 2,
+  "Ethiopia": 2,
+  "Haiti": 2,
+  "North Macedonia": 4,
+  "Pakistan": 3,
+  "Palestine": 3,
+  "United States": 51,
+  "World": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2006,
+ "largest_projects": [
+  {
+   "amount_usd": 74062073.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2019,
+   "title": "PRIME 3.2 IT infrastructure services (CSC)"
+  },
+  {
+   "amount_usd": 45933153.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2015,
+   "title": "Phoenix Systems Support Task Order"
+  },
+  {
+   "amount_usd": 36542849.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Program Support"
+  },
+  {
+   "amount_usd": 17433133.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2015,
+   "title": "Agreement with CDW-G under the Department of State BPA that will produce a USAID ELA for the specified Microsoft product"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "Acquisition Support Contract"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "ARCGIS EDITOR LICENSE PUCHASE FOR CIO/KM"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "ARCGIS SERVER MAINTENANCE RENEWAL"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "ASIS, INC. - ANALYTICAL SUPPORT FOR FINANCIAL SYSTEMS WORK IN THE BUREAU FOR MANAGEMENT, OFFICE OF THE CHIEF FINANCIAL OFFICER, FINANCIAL SYSTEMS DIVISION (M/CFO/FS)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "Administrative Costs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "BASIC TASK ORDER WITH FUNDING IN THE AMOUNT OF 3,200,555.41TAS::72 1000::TAS"
+  }
+ ],
+ "last_fy": 2020,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/it-and-telecom-system-acquisition-support/",
+ "projects": 58,
+ "projects_by_first_fy": {
+  "2006": 1,
+  "2008": 12,
+  "2009": 1,
+  "2010": 6,
+  "2011": 12,
+  "2012": 26
+ },
+ "sector": "IT AND TELECOM- SYSTEM ACQUISITION SUPPORT"
+}

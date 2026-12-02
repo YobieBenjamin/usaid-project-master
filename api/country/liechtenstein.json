@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Liechtenstein",
+ "data_date": "2026-11-29",
+ "documents": 10,
+ "first_year": 1996,
+ "iso3": "LIE",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "DEOBLIGATION TO CLOSE AWARD"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the GER and Gobi initiatives"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the GER and Gobi initiatives"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the GER and Gobi initiatives"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Evaluation of the Ulaanbaatar school buildings thermo-technical retrofitting project : final report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "MODIFY PROGRAM DESCRIPTION, EXTEND GRANT, ADD STANDARD PROVISIONS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "SMALL GRANT TO WOMEN'S CAMPAIGN INTERNATIONAL FOR GENDER ASSESSMENT"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "THE PURPOSE OF THIS GRANT IS TO PROVIDE FINANCIAL SUPPORT TOWARD A PROGRAM ENTITLED \"GBV LEGAL AID SUPPORT IN MARGIBI AND MONTSERRADO COUNTRIES\" IN L"
+  }
+ ],
+ "last_year": 2023,
+ "multi_country_projects": 17,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/liechtenstein/",
+ "projects": 29,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "unknown": 0.0
+ }
+}

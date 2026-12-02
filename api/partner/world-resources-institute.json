@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 74334401.0,
+  "2002": 17511066.0,
+  "2003": 42728492.0,
+  "2004": 33012280.0,
+  "2005": 29411276.0,
+  "2006": 13832845.0,
+  "2008": 276992.0,
+  "2009": 6446908.0,
+  "2011": 350000.0,
+  "2013": 6997524.0,
+  "2014": 12485433.0,
+  "2020": 18685896.0,
+  "2021": 8471973.0
+ },
+ "amount_usd": 264545086.0,
+ "countries": {
+  "Asia": 2,
+  "Botswana": 1,
+  "Brazil": 2,
+  "CENTRAL AFRICAN REPUBLIC": 1,
+  "Colombia": 1,
+  "DR Congo": 1,
+  "Ghana": 1,
+  "India": 3,
+  "Latin America and Caribbean Region": 2,
+  "Middle East and North Africa Region": 2,
+  "Sub-Saharan Africa Region": 8,
+  "Tanzania": 2,
+  "Uganda": 2,
+  "United States": 3,
+  "World": 15
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-resources-institute/",
+ "partner": "World Resources Institute",
+ "projects": 36,
+ "see_also": []
+}

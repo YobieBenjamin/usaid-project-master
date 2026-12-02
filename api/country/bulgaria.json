@@ -1,0 +1,110 @@
+{
+ "amount_single_country_usd": 331251238.78,
+ "country": "Bulgaria",
+ "data_date": "2026-11-29",
+ "documents": 11,
+ "first_year": 1991,
+ "iso3": "BGR",
+ "largest_projects": [
+  {
+   "amount_usd": 37537980.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2015,
+   "title": "BUL SO 1.3 PRIVATE ENTERPRISE GROWTH"
+  },
+  {
+   "amount_usd": 27996999.97,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 25048876.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "BUL SO 2.2 RULE OF LAW"
+  },
+  {
+   "amount_usd": 18425974.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "BUL SO 2.3 LOCAL GOVERNMENT"
+  },
+  {
+   "amount_usd": 17538000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "ACCELERATED DEVELOPMENT AND GROWTH OF PRIVATE ENTE"
+  },
+  {
+   "amount_usd": 16070212.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2006,
+   "title": "BUL SO 1.4 FINANCIAL SECTOR"
+  },
+  {
+   "amount_usd": 14372000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "CROSS-CUTTING PROGRAMS AND SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 11000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "CROSS-CUTTING"
+  },
+  {
+   "amount_usd": 11000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "CROSS-CUTTING"
+  },
+  {
+   "amount_usd": 10821645.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2008,
+   "title": "BUL SO 2.1 CITIZEN PARTICIPATION"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 117,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bulgaria/",
+ "projects": 318,
+ "single_country_amount_by_first_fy_usd": {
+  "1991": 10000000.0,
+  "1995": 37388000.0,
+  "1997": 4734000.0,
+  "1998": 5685400.0,
+  "1999": 55149946.79,
+  "2000": 58766000.0,
+  "2001": 138096192.0,
+  "2002": 12650390.0,
+  "2003": 1465898.0,
+  "2004": 785545.0,
+  "2005": 2118701.0,
+  "2006": 0.0,
+  "2007": 2456.0,
+  "2008": 43512.0,
+  "2009": 295804.0,
+  "2010": 599174.0,
+  "2011": 400000.0,
+  "2012": 429000.0,
+  "2014": 600000.0,
+  "2016": 490000.0,
+  "2017": 550000.0,
+  "2020": 721160.0,
+  "2022": 280060.0,
+  "unknown": 0.0
+ }
+}

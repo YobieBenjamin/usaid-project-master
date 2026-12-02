@@ -1,0 +1,131 @@
+{
+ "amount_single_country_usd": 805820594.0,
+ "country": "Ecuador",
+ "data_date": "2026-11-29",
+ "documents": 11085,
+ "first_year": 1960,
+ "iso3": "ECU",
+ "largest_projects": [
+  {
+   "amount_usd": 52031000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1989,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 35000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2022,
+   "title": "Emergency Program"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2023,
+   "title": "Emergency Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 23402500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "SWIFT 5 IDIQ"
+  },
+  {
+   "amount_usd": 23000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2021,
+   "title": "New FY2019 emergency assistance award in Ecuador"
+  },
+  {
+   "amount_usd": 22094251.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "Rule of Law and Democracy Support"
+  },
+  {
+   "amount_usd": 19197379.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "INCREASED ECONOMIC OPPORTUNITIES FOR THE POOR"
+  },
+  {
+   "amount_usd": 18000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Humanitarian Food Assistance"
+  },
+  {
+   "amount_usd": 15000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Emergency food assistance"
+  },
+  {
+   "amount_usd": 14945952.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "IMPROVED SOC/ECON CONDITIONS INHABITANTS PERU-ECUADOR BORDER"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 592,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ecuador/",
+ "projects": 1388,
+ "single_country_amount_by_first_fy_usd": {
+  "1981": 7900000.0,
+  "1982": 45230000.0,
+  "1983": 19372000.0,
+  "1984": 11866000.0,
+  "1985": 98785000.0,
+  "1986": 15169000.0,
+  "1987": 16391000.0,
+  "1988": 9186000.0,
+  "1989": 17632000.0,
+  "1990": 5785000.0,
+  "1991": 3171000.0,
+  "1992": 28250300.0,
+  "1993": 5700000.0,
+  "1994": 12550500.0,
+  "1995": 8282900.0,
+  "1996": 13324800.0,
+  "1997": 4785000.0,
+  "1999": 16189000.0,
+  "2000": 17769000.0,
+  "2001": 84246473.0,
+  "2002": 21663779.0,
+  "2003": 11078213.0,
+  "2004": 7023664.0,
+  "2005": 1401347.0,
+  "2006": 2604289.0,
+  "2007": 4202488.0,
+  "2008": 9264833.0,
+  "2009": 3901118.0,
+  "2010": 13073534.0,
+  "2011": 6671942.0,
+  "2012": 4143482.0,
+  "2013": 9197958.0,
+  "2014": 4689495.0,
+  "2015": 6428397.0,
+  "2016": 3988313.0,
+  "2017": 360874.0,
+  "2018": 8011129.0,
+  "2019": 24384942.0,
+  "2020": 56070199.0,
+  "2021": 39349990.0,
+  "2022": 31329311.0,
+  "2023": 60645183.0,
+  "2024": 16174676.0,
+  "2025": 18576465.0,
+  "unknown": 0.0
+ }
+}

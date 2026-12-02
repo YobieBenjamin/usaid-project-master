@@ -1,0 +1,126 @@
+{
+ "amount_usd": 30507369015.0,
+ "countries": {
+  "Afghanistan": 144,
+  "Eastern Europe Region": 83,
+  "Egypt": 69,
+  "Eurasia Region": 87,
+  "Georgia": 79,
+  "Haiti": 72,
+  "India": 75,
+  "Indonesia": 57,
+  "Liberia": 106,
+  "Pakistan": 104,
+  "Philippines": 75,
+  "Sub-Saharan Africa Region": 148,
+  "Ukraine": 71,
+  "West Africa Region": 59,
+  "World": 295
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 2290478271.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2017,
+   "title": "Restore economically critical infrastructure"
+  },
+  {
+   "amount_usd": 1371991195.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2012,
+   "title": "Afghanistan Reconstruction Trust Fund (ARTF) I"
+  },
+  {
+   "amount_usd": 1059242267.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2022,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 922167626.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Energy Security Project (ESP)"
+  },
+  {
+   "amount_usd": 868466394.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank"
+  },
+  {
+   "amount_usd": 733603611.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2025,
+   "title": "World Health Organization Consolidated Grant"
+  },
+  {
+   "amount_usd": 653360063.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2017,
+   "title": "Infrastructure"
+  },
+  {
+   "amount_usd": 556732528.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2026,
+   "title": "Maternal and Child Survival Program (MCSP - formerly RMNCH)"
+  },
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 456250000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2026,
+   "title": "UNDP Stabilization Project"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/infrastructure/",
+ "projects": 1346,
+ "projects_by_first_fy": {
+  "2001": 100,
+  "2002": 51,
+  "2003": 43,
+  "2004": 50,
+  "2005": 37,
+  "2006": 32,
+  "2007": 97,
+  "2008": 94,
+  "2009": 51,
+  "2010": 59,
+  "2011": 50,
+  "2012": 61,
+  "2013": 136,
+  "2014": 69,
+  "2015": 47,
+  "2016": 53,
+  "2017": 44,
+  "2018": 42,
+  "2019": 55,
+  "2020": 35,
+  "2021": 43,
+  "2022": 36,
+  "2023": 27,
+  "2024": 25,
+  "2025": 8,
+  "2026": 1
+ },
+ "sector": "Infrastructure"
+}

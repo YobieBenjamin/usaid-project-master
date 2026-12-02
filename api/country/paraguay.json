@@ -1,0 +1,126 @@
+{
+ "amount_single_country_usd": 233615892.0,
+ "country": "Paraguay",
+ "data_date": "2026-11-29",
+ "documents": 2568,
+ "first_year": 1961,
+ "iso3": "PRY",
+ "largest_projects": [
+  {
+   "amount_usd": 30428699.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2016,
+   "title": "KEY DEMOCRATIC GOVERNANCE PRACTICES INSTITUTED"
+  },
+  {
+   "amount_usd": 25866515.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2023,
+   "title": "Democracy and Governance Project"
+  },
+  {
+   "amount_usd": 23510703.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Reduced Impunity and Informality in Paraguy"
+  },
+  {
+   "amount_usd": 12777636.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2025,
+   "title": "Inclusive Value Chains for Rural Development Program"
+  },
+  {
+   "amount_usd": 6534632.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2008,
+   "title": "USE OF VOLUNTARY REPRODUCTIVE HEALTH SERVICES INCREASED"
+  },
+  {
+   "amount_usd": 6485000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "DEMOCRACY SUPPORT"
+  },
+  {
+   "amount_usd": 5303881.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2011,
+   "title": "MANAGEMENT OF GLOBALLY IMPORTANT ECOREGIONS IMPROVED"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1979,
+   "title": "SMALL FARM TECHNOLOGY"
+  },
+  {
+   "amount_usd": 4988060.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2017,
+   "title": "Northern Zone Initiative"
+  },
+  {
+   "amount_usd": 4900000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2024,
+   "title": "COVID-19 Assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 575,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/paraguay/",
+ "projects": 1020,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 3000000.0,
+  "1974": 7000000.0,
+  "1976": 2500000.0,
+  "1979": 5000000.0,
+  "1981": 1223000.0,
+  "1984": 180000.0,
+  "1985": 48000.0,
+  "1992": 200800.0,
+  "1993": 212200.0,
+  "1995": 1409000.0,
+  "1996": 6485000.0,
+  "1997": 1197000.0,
+  "1999": 5994000.0,
+  "2000": 6224000.0,
+  "2001": 48518822.0,
+  "2002": 3027567.0,
+  "2003": 5061865.0,
+  "2004": 2393260.0,
+  "2005": 918899.0,
+  "2006": 24448152.0,
+  "2007": 10557093.0,
+  "2008": 811998.0,
+  "2009": 1152322.0,
+  "2010": 16759481.0,
+  "2011": 2352562.0,
+  "2012": 4261281.0,
+  "2013": 40157831.0,
+  "2014": 1992235.0,
+  "2015": 50000.0,
+  "2016": 599960.0,
+  "2017": 1331916.0,
+  "2018": 67250.0,
+  "2019": 9337574.0,
+  "2020": 1074352.0,
+  "2021": 667870.0,
+  "2022": 9833040.0,
+  "2023": 5310873.0,
+  "2024": 2252853.0,
+  "2025": 3836.0,
+  "unknown": 0.0
+ }
+}

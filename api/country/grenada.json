@@ -1,0 +1,90 @@
+{
+ "amount_single_country_usd": 9449405.0,
+ "country": "Grenada",
+ "data_date": "2026-11-29",
+ "documents": 943,
+ "first_year": 1967,
+ "iso3": "GRD",
+ "largest_projects": [
+  {
+   "amount_usd": 3934000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "RECONSTRUCTION RELIEF"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "GENERAL PURPOSE"
+  },
+  {
+   "amount_usd": 808000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "PROG. DEV./SUPPORT"
+  },
+  {
+   "amount_usd": 560000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "COMMUNITY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "COMMUNITY/SOCIAL SERVICES"
+  },
+  {
+   "amount_usd": 312002.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2007,
+   "title": "OFDA/CRIT NEEDS MET OF TARGETED VULNERABLE GRPS IN EMRGNCIES"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "PUBLIC ADMINISTRATION"
+  },
+  {
+   "amount_usd": 150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "FINANCE, BUSINESS"
+  },
+  {
+   "amount_usd": 50000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2007,
+   "title": "International Disaster and Famine Assistance"
+  },
+  {
+   "amount_usd": 35403.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2005,
+   "title": "OFDA/Disaster Response"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 26,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/grenada/",
+ "projects": 51,
+ "single_country_amount_by_first_fy_usd": {
+  "1985": 9052000.0,
+  "2004": 35403.0,
+  "2005": 362002.0,
+  "unknown": 0.0
+ }
+}

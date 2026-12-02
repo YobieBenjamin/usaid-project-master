@@ -1,0 +1,136 @@
+{
+ "amount_single_country_usd": 1204880734.0,
+ "country": "Jamaica",
+ "data_date": "2026-11-29",
+ "documents": 7103,
+ "first_year": 1963,
+ "iso3": "JAM",
+ "largest_projects": [
+  {
+   "amount_usd": 144350000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1984,
+   "title": "PRODUCTION & EMPLOYMENT"
+  },
+  {
+   "amount_usd": 78000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "PROD. & EMPLOYMENT LOAN"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "CBI LOAN"
+  },
+  {
+   "amount_usd": 42000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1987,
+   "title": "COMMUNITY DEVELOPMENT"
+  },
+  {
+   "amount_usd": 40829000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 39000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "INDUSTRIAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 30000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "HURRICANE RECONSTRUCTION"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "PROD. & EMPLOYMENT"
+  },
+  {
+   "amount_usd": 24000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "POLICY REFORM SUPPORT OF PRIV INVEST"
+  },
+  {
+   "amount_usd": 17684271.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2013,
+   "title": "More secure lives and livelihoods for Jamaicans affected by"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 931,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/jamaica/",
+ "projects": 1742,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 4400000.0,
+  "1974": 11200000.0,
+  "1977": 23076000.0,
+  "1979": 2740000.0,
+  "1980": 7735000.0,
+  "1981": 100765000.0,
+  "1982": 270160000.0,
+  "1983": 44511000.0,
+  "1984": 33055000.0,
+  "1985": 60223000.0,
+  "1986": 101321000.0,
+  "1987": 11915000.0,
+  "1988": 7679000.0,
+  "1989": 86572000.0,
+  "1990": 9248000.0,
+  "1991": 10317000.0,
+  "1992": 65164300.0,
+  "1993": 3469000.0,
+  "1994": 8931000.0,
+  "1995": 9812000.0,
+  "1996": 10687000.0,
+  "1998": 4147000.0,
+  "1999": 10894000.0,
+  "2000": 12939000.0,
+  "2001": 57065259.0,
+  "2002": 5850435.0,
+  "2003": 7733899.0,
+  "2004": 494329.0,
+  "2005": 34403904.0,
+  "2006": 15071648.0,
+  "2007": 666086.0,
+  "2008": 6469083.0,
+  "2009": 8347489.0,
+  "2010": 1103226.0,
+  "2011": 19603053.0,
+  "2012": 7567488.0,
+  "2013": 4075083.0,
+  "2014": 25259504.0,
+  "2015": 10599763.0,
+  "2016": 323.0,
+  "2017": 24026073.0,
+  "2018": 4646664.0,
+  "2019": 13362884.0,
+  "2020": 15861749.0,
+  "2021": 12644734.0,
+  "2022": 10362943.0,
+  "2023": 4177817.0,
+  "2024": 4462031.0,
+  "2025": 64967.0,
+  "unknown": 0.0
+ }
+}

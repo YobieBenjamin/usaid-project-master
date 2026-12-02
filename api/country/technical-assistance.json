@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Technical Assistance",
+ "data_date": "2026-11-29",
+ "documents": 12625,
+ "first_year": 1958,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "211(D) GRANT IN AGRICULTURAL ECONOMICS RELATED TO THE LESS DEVELOPED COUNTRIES - UNIVERSITY OF MINNESOTA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "ADJUNCT TO PROJECT STATEMENT FOR EXTENSION OF BENCHMARK SOILS PROJECT -- UNIVERSITY OF PUERTO RICO (AID/TA-C-1158)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AGRICULTURAL CREDIT FOR SMALL FARMERS : DEVELOPMENT OF A CREDIT INFORMATION SYSTEM"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID assistance to education : a retrospective study"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract amendment no. 1 to Rivkin - Carson Inc. for the feasibility and means of adapting international land-use programming techniques for extensive use in small and intermediate sized cities in developing countries"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract no. AID/ta-C-1455 with World Education, Inc. to support the education for preliterate adults project"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract with Arthur D. Little, Inc. to obtain an overview of energy needs and alternative energy sources in LDCs"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract with Urban Resources Consultants, Inc. to investigate techniques for identifying water/sewer technological usage within the national and local economic bases and determining needs for new or improved technologies"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID contract with the University of Michigan to study the micro-economic aspects of LDC export incentive policies"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID grant no. AID/csd-3295 to Duke University for the project entitled comparative legislative studies"
+  }
+ ],
+ "last_year": 1998,
+ "multi_country_projects": 210,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/technical-assistance/",
+ "projects": 400,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

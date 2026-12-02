@@ -1,0 +1,47 @@
+{
+ "amount_single_country_usd": 94306724.0,
+ "country": "Ireland",
+ "data_date": "2026-11-29",
+ "documents": 3,
+ "first_year": 1986,
+ "iso3": "IRL",
+ "largest_projects": [
+  {
+   "amount_usd": 49836724.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2004,
+   "title": "Economic Support Fund"
+  },
+  {
+   "amount_usd": 44470000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2001,
+   "title": "Economic Support Fund"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "International fund for Ireland and Northern Ireland"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Ireland and the United Kingdom : cash transfer (190-K-601)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 3,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ireland/",
+ "projects": 7,
+ "single_country_amount_by_first_fy_usd": {
+  "2001": 44470000.0,
+  "2003": 49836724.0,
+  "unknown": 0.0
+ }
+}

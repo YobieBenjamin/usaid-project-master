@@ -1,0 +1,93 @@
+{
+ "amount_single_country_usd": 4887442.0,
+ "country": "Fiji",
+ "data_date": "2026-11-29",
+ "documents": 161,
+ "first_year": 1970,
+ "iso3": "FJI",
+ "largest_projects": [
+  {
+   "amount_usd": 1357000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "GENERAL IMPORTS"
+  },
+  {
+   "amount_usd": 1261284.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2020,
+   "title": "USAID/OFDA Grant for Fiji"
+  },
+  {
+   "amount_usd": 920474.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2017,
+   "title": "Emergency Food Security Program (EFSP) for Fiji Cyclone Winston Response"
+  },
+  {
+   "amount_usd": 399684.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2018,
+   "title": "USAID/OFDA Grant for Fiji/Cyclone-2016"
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "MARINE/FRESHWATER RES."
+  },
+  {
+   "amount_usd": 300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "PACIFIC ISLANDS MARINE RESOURCES (FI"
+  },
+  {
+   "amount_usd": 200000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2017,
+   "title": "USAID/OFDA Grant for Fiji/Cyclone-2016"
+  },
+  {
+   "amount_usd": 75000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1987,
+   "title": "MULTI-SECTOR AID"
+  },
+  {
+   "amount_usd": 40000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "DISASTER RELIEF"
+  },
+  {
+   "amount_usd": 34000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "EMERGENCY/DISTRESS RELIEF"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 164,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/fiji/",
+ "projects": 186,
+ "single_country_amount_by_first_fy_usd": {
+  "1986": 1397000.0,
+  "1987": 75000.0,
+  "1989": 34000.0,
+  "1991": 300000.0,
+  "1992": 300000.0,
+  "2016": 2781442.0,
+  "unknown": 0.0
+ }
+}

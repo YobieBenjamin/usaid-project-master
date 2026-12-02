@@ -1,0 +1,119 @@
+{
+ "amount_usd": 1349168001.0,
+ "countries": {
+  "Africa": 9,
+  "America": 5,
+  "Bilateral": 26,
+  "Bolivia": 8,
+  "Cambodia": 5,
+  "Dominican Republic": 9,
+  "Ecuador": 7,
+  "El Salvador": 8,
+  "Guatemala": 7,
+  "Honduras": 8,
+  "Malawi": 6,
+  "Peru": 9,
+  "Regional Programs": 17,
+  "South of Sahara": 9,
+  "unspecified": 26
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1976,
+ "largest_projects": [
+  {
+   "amount_usd": 96392000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "INCREASED USE OF KEY CHILD HEALTH AND NUTRITION IN"
+  },
+  {
+   "amount_usd": 88655000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 79099000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "PROMOTE SMALLER, HEALTHIER, BETTER-EDUCATED FAMILI"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 48775000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 39573000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SUSTAINABLE IMPROVEMENTS IN THE HEALTH OF WOMEN AN"
+  },
+  {
+   "amount_usd": 37437000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "TECHNICAL SUPPORT/CHILD SURVIVAL"
+  },
+  {
+   "amount_usd": 36000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "PRIMARY HEALTH CARE"
+  },
+  {
+   "amount_usd": 35172000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "EQUITY INTEGRATED PRIMARY HEALTH"
+  },
+  {
+   "amount_usd": 29000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-health-care/",
+ "projects": 214,
+ "projects_by_first_fy": {
+  "1976": 1,
+  "1980": 1,
+  "1982": 1,
+  "1983": 3,
+  "1984": 2,
+  "1985": 2,
+  "1986": 3,
+  "1987": 2,
+  "1989": 2,
+  "1990": 1,
+  "1991": 2,
+  "1993": 2,
+  "1994": 1,
+  "1995": 31,
+  "1996": 14,
+  "1997": 3,
+  "1998": 2,
+  "1999": 21,
+  "2000": 120
+ },
+ "sector": "BASIC HEALTH CARE"
+}

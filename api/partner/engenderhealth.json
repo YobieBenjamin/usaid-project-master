@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 98362820.0,
+  "2003": 171044429.0,
+  "2004": 171612071.0,
+  "2005": 100464032.0,
+  "2006": 88113137.0,
+  "2007": 101885298.0,
+  "2008": 74165318.0,
+  "2009": 16463952.0,
+  "2011": 296844.0,
+  "2013": 114807680.0,
+  "2014": 57238666.0,
+  "2020": 70665602.0,
+  "2024": 21140256.0
+ },
+ "amount_usd": 1086260105.0,
+ "countries": {
+  "Azerbaijan": 6,
+  "Bangladesh": 11,
+  "Bolivia": 4,
+  "DR Congo": 5,
+  "Ethiopia": 6,
+  "Ghana": 11,
+  "Guinea": 9,
+  "Kenya": 5,
+  "Mozambique": 5,
+  "Nigeria": 8,
+  "Rwanda": 4,
+  "Sub-Saharan Africa Region": 4,
+  "Tanzania": 9,
+  "Uganda": 5,
+  "World": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/engenderhealth/",
+ "partner": "EngenderHealth",
+ "projects": 85,
+ "see_also": []
+}

@@ -1,0 +1,133 @@
+{
+ "amount_single_country_usd": 1865488587.0,
+ "country": "Senegal",
+ "data_date": "2026-11-29",
+ "documents": 9145,
+ "first_year": 1963,
+ "iso3": "SEN",
+ "largest_projects": [
+  {
+   "amount_usd": 72301693.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Integrated Service Delivery and Healthy Behaviors (ISD-HB)"
+  },
+  {
+   "amount_usd": 71681413.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "All Children Reading program"
+  },
+  {
+   "amount_usd": 65059000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 55109381.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "Increased use of health services in targeted areas"
+  },
+  {
+   "amount_usd": 52026789.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Comprehensive Health Plans Support"
+  },
+  {
+   "amount_usd": 49126757.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2022,
+   "title": "Yaajeende - Agricultural Development Program in Senegal"
+  },
+  {
+   "amount_usd": 39999328.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2023,
+   "title": "Feed the Future Senegal Cultivating Nutrition (Kawolor)"
+  },
+  {
+   "amount_usd": 39531502.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2022,
+   "title": "Community Health (CH) Program Component"
+  },
+  {
+   "amount_usd": 37674324.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Reinforcement de la Littratie au Senegal (RELIS)"
+  },
+  {
+   "amount_usd": 37295737.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "Health Systems Strengthening (HSS) Mechanism"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1408,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/senegal/",
+ "projects": 2691,
+ "single_country_amount_by_first_fy_usd": {
+  "1980": 10978000.0,
+  "1981": 6474000.0,
+  "1982": 19200000.0,
+  "1983": 16558000.0,
+  "1984": 32795000.0,
+  "1985": 37928000.0,
+  "1986": 74151000.0,
+  "1987": 16600000.0,
+  "1988": 15400000.0,
+  "1989": 22129000.0,
+  "1990": 37460000.0,
+  "1991": 4145000.0,
+  "1992": 30070700.0,
+  "1993": 20439000.0,
+  "1994": 30928000.0,
+  "1995": 18992400.0,
+  "1996": 32336800.0,
+  "1997": 2452400.0,
+  "1998": 13950000.0,
+  "1999": 28612085.0,
+  "2000": 24527400.0,
+  "2001": 110214336.0,
+  "2002": 18228662.0,
+  "2003": 23803988.0,
+  "2004": 11745423.0,
+  "2005": 6078567.0,
+  "2006": 73647511.0,
+  "2007": 12216697.0,
+  "2008": 43683771.0,
+  "2009": 26061479.0,
+  "2010": 63105793.0,
+  "2011": 168576549.0,
+  "2012": 28434779.0,
+  "2013": 12099062.0,
+  "2014": 20206800.0,
+  "2015": 35704311.0,
+  "2016": 187270892.0,
+  "2017": 74830810.0,
+  "2018": 87904172.0,
+  "2019": 31617252.0,
+  "2020": 42777239.0,
+  "2021": 74546252.0,
+  "2022": 163683899.0,
+  "2023": 23478059.0,
+  "2024": 24988607.0,
+  "2025": 4456892.0,
+  "unknown": 0.0
+ }
+}

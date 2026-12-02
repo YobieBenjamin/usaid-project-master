@@ -1,0 +1,122 @@
+{
+ "amount_usd": 2909504414.0,
+ "countries": {
+  "Africa": 33,
+  "Bilateral": 45,
+  "Bolivia": 11,
+  "Costa Rica": 13,
+  "Egypt": 14,
+  "El Salvador": 11,
+  "Guatemala": 11,
+  "Haiti": 14,
+  "Honduras": 11,
+  "Jamaica": 13,
+  "Peru": 15,
+  "Philippines": 13,
+  "Regional Programs": 70,
+  "South of Sahara": 15,
+  "unspecified": 45
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 291000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 131000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 94108000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "AID - Central America/Caribbean Disaster Recovery Fund"
+  },
+  {
+   "amount_usd": 72112000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "SPECIAL INITIATIVES, NOT ELSEWHERE CLASSIFIED"
+  },
+  {
+   "amount_usd": 66840000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "MULTI-SECTOR AID"
+  },
+  {
+   "amount_usd": 64290000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "FIELD SUPPORT"
+  },
+  {
+   "amount_usd": 62250000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "ILLICIT CROP PRODUCTION REDUCED"
+  },
+  {
+   "amount_usd": 55000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "MISCELLANEOUS"
+  },
+  {
+   "amount_usd": 49343000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "IMPROVED POLICIES, SUB-SYSTEMS AND CAPACITIES FOR"
+  },
+  {
+   "amount_usd": 47089000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1997,
+   "title": "FIELD SUPPORT G/PHN NON POP: AFRICA"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/multisector-aid/",
+ "projects": 451,
+ "projects_by_first_fy": {
+  "1973": 2,
+  "1975": 1,
+  "1979": 1,
+  "1980": 4,
+  "1981": 4,
+  "1982": 3,
+  "1983": 3,
+  "1984": 4,
+  "1985": 2,
+  "1986": 5,
+  "1987": 47,
+  "1988": 2,
+  "1991": 7,
+  "1992": 21,
+  "1993": 27,
+  "1994": 76,
+  "1995": 68,
+  "1996": 29,
+  "1997": 15,
+  "1998": 9,
+  "1999": 15,
+  "2000": 106
+ },
+ "sector": "Multisector aid"
+}

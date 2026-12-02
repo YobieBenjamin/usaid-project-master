@@ -1,0 +1,119 @@
+{
+ "amount_usd": 3189585000.0,
+ "countries": {
+  "Africa": 20,
+  "America": 7,
+  "Armenia": 8,
+  "Asia": 11,
+  "Bilateral": 22,
+  "Dominican Republic": 8,
+  "Ecuador": 7,
+  "El Salvador": 9,
+  "Indonesia": 13,
+  "Kazakhstan": 9,
+  "Mali": 9,
+  "Philippines": 9,
+  "Regional Programs": 43,
+  "South of Sahara": 8,
+  "unspecified": 22
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1977,
+ "largest_projects": [
+  {
+   "amount_usd": 731761000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "ACCELERATED PRIVATE SECTOR-LED EXPORT ORIENTED ECO"
+  },
+  {
+   "amount_usd": 246950000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 194450000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "ECONOMIC RESTRUCTURING"
+  },
+  {
+   "amount_usd": 162500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 125000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ECONOMIC SUPPORT FUND"
+  },
+  {
+   "amount_usd": 106000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "ECONOMIC RECOVERY"
+  },
+  {
+   "amount_usd": 80000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "ECONOMIC STABILIZATION AND RECOVERY"
+  },
+  {
+   "amount_usd": 78021000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1995,
+   "last_fy": 1995,
+   "title": "MORE ECONOMICALLY SOUND AND ENVIRONMENTALLY SUSTAI"
+  },
+  {
+   "amount_usd": 65257000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "GROWTH THROUGH GLOBALIZATION"
+  },
+  {
+   "amount_usd": 59250000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "ECONOMIC REVITALIZATION PROGRAM"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/economic-and-development-policy-planning/",
+ "projects": 337,
+ "projects_by_first_fy": {
+  "1977": 1,
+  "1980": 1,
+  "1981": 1,
+  "1984": 7,
+  "1985": 1,
+  "1986": 6,
+  "1987": 4,
+  "1989": 1,
+  "1990": 6,
+  "1991": 11,
+  "1992": 18,
+  "1993": 10,
+  "1994": 50,
+  "1995": 64,
+  "1996": 44,
+  "1997": 14,
+  "1998": 9,
+  "1999": 15,
+  "2000": 74
+ },
+ "sector": "ECONOMIC AND DEVELOPMENT POLICY/PLANNING"
+}

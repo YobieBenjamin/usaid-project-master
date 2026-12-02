@@ -1,0 +1,124 @@
+{
+ "amount_usd": 1266618000.0,
+ "countries": {
+  "Africa": 6,
+  "America": 4,
+  "Bangladesh": 5,
+  "Bilateral": 30,
+  "Bolivia": 6,
+  "Costa Rica": 4,
+  "Dominican Republic": 6,
+  "Egypt": 9,
+  "El Salvador": 5,
+  "Jamaica": 5,
+  "Jordan": 5,
+  "Philippines": 5,
+  "Regional Programs": 18,
+  "Uganda": 5,
+  "unspecified": 30
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "largest_projects": [
+  {
+   "amount_usd": 254410000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1991,
+   "title": "INDUSTRIAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 68000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "PRIVATE SECTOR CREDIT"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1981,
+   "title": "MANUFACTURING"
+  },
+  {
+   "amount_usd": 46450000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1978,
+   "last_fy": 1978,
+   "title": "INDUSTRIAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 45267000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "1100001  NIS SPECIAL INITIATIVES"
+  },
+  {
+   "amount_usd": 39000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "INDUSTRIAL DEVELOPMENT"
+  },
+  {
+   "amount_usd": 36000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1984,
+   "title": "RURAL PRIVATE ENTERPRISE"
+  },
+  {
+   "amount_usd": 33000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1979,
+   "title": "POTASH PLANT"
+  },
+  {
+   "amount_usd": 32402000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "FOOD SYSTEMS RESTRUCTURING"
+  },
+  {
+   "amount_usd": 32000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1976,
+   "last_fy": 1976,
+   "title": "IND. DEV. BANK LOAN"
+  }
+ ],
+ "last_fy": 1998,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/industrial-development/",
+ "projects": 185,
+ "projects_by_first_fy": {
+  "1973": 1,
+  "1974": 1,
+  "1975": 2,
+  "1976": 3,
+  "1978": 3,
+  "1979": 2,
+  "1980": 3,
+  "1981": 5,
+  "1982": 16,
+  "1983": 10,
+  "1984": 8,
+  "1985": 2,
+  "1986": 10,
+  "1987": 7,
+  "1988": 4,
+  "1989": 1,
+  "1990": 3,
+  "1991": 3,
+  "1992": 8,
+  "1993": 3,
+  "1994": 85,
+  "1996": 3,
+  "1997": 1,
+  "1998": 1
+ },
+ "sector": "Industrial development"
+}

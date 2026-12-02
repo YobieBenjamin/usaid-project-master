@@ -1,0 +1,47 @@
+{
+ "amount_by_first_fy": {
+  "1982": 245152000.0,
+  "1986": 14485000.0,
+  "1996": 73778000.0,
+  "2005": 499274749.0,
+  "2006": 297439932.0,
+  "2007": 37078858.0,
+  "2008": 326002472.0,
+  "2009": 172438791.0,
+  "2010": 373352652.0,
+  "2011": 600520646.0,
+  "2012": 24335829.0
+ },
+ "amount_usd": 2663858929.0,
+ "countries": {
+  "Bangladesh": 7,
+  "DR Congo": 7,
+  "Development Support": 8,
+  "Ghana": 7,
+  "Haiti": 7,
+  "India": 6,
+  "Kenya": 11,
+  "Mozambique": 7,
+  "Nepal": 6,
+  "Nigeria": 8,
+  "Rwanda": 6,
+  "Senegal": 6,
+  "Tanzania": 8,
+  "Uganda": 7,
+  "United States": 13
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1982,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/family-health-international/",
+ "partner": "FAMILY HEALTH INTERNATIONAL",
+ "projects": 74,
+ "see_also": [
+  {
+   "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/fhi-360/",
+   "partner": "FHI 360",
+   "relation": "its name since 2011"
+  }
+ ]
+}

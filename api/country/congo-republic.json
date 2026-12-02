@@ -1,0 +1,106 @@
+{
+ "amount_single_country_usd": 55614805.0,
+ "country": "Congo Republic",
+ "data_date": "2026-11-29",
+ "documents": 68,
+ "first_year": 1973,
+ "iso3": "COG",
+ "largest_projects": [
+  {
+   "amount_usd": 5909886.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2022,
+   "title": "Humanitarian Food Assistance"
+  },
+  {
+   "amount_usd": 4017289.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2022,
+   "title": "Humanitarian Food Assistance"
+  },
+  {
+   "amount_usd": 3535615.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2020,
+   "title": "Award for WFP Republic of Congo - Assistance to Displaced and Affected Population"
+  },
+  {
+   "amount_usd": 3023594.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2020,
+   "title": "Humanitarian Assistance Activity"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 2800000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Food Assistance"
+  },
+  {
+   "amount_usd": 2750000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2026,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 2683380.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2019,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 2432474.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "Multi-sector relief to IDPs"
+  },
+  {
+   "amount_usd": 2300924.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "Humanitarian Assistance - Ag/FS and Shelter assistance"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 281,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/congo-republic/",
+ "projects": 395,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 408300.0,
+  "1993": 441000.0,
+  "2002": 1149130.0,
+  "2003": 466800.0,
+  "2005": 1106400.0,
+  "2006": 832614.0,
+  "2007": 928800.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 3726100.0,
+  "2012": 398682.0,
+  "2014": 1999357.0,
+  "2018": 8693156.0,
+  "2019": 11155572.0,
+  "2020": 1569034.0,
+  "2021": 4582609.0,
+  "2022": 7609886.0,
+  "2023": 3797365.0,
+  "2024": 6750000.0,
+  "unknown": 0.0
+ }
+}

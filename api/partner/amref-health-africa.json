@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2001": 97066476.0,
+  "2002": 1786236.0,
+  "2003": 3689065.0,
+  "2005": 7933283.0,
+  "2006": 34374832.0,
+  "2007": 880901.0,
+  "2008": 23044531.0,
+  "2009": 0.0,
+  "2010": 407500.0,
+  "2012": 63350475.0,
+  "2014": 300000.0,
+  "2016": 20994492.0,
+  "2017": 43205095.0,
+  "2020": 16663294.0,
+  "2021": 77089410.0,
+  "2022": 20568305.0,
+  "2023": 8797956.0,
+  "2025": 0.0
+ },
+ "amount_usd": 420151851.0,
+ "countries": {
+  "615": 1,
+  "Ethiopia": 4,
+  "Kenya": 16,
+  "Malawi": 1,
+  "Sudan": 3,
+  "Tanzania": 12,
+  "World": 6
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/amref-health-africa/",
+ "partner": "Amref Health Africa",
+ "projects": 43,
+ "see_also": []
+}

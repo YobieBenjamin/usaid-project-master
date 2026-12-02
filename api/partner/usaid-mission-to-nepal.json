@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "1981": 6400000.0,
+  "1982": 6392000.0,
+  "1984": 4350000.0,
+  "1985": 45641000.0,
+  "1986": 17234000.0,
+  "1987": 13879000.0,
+  "1988": 5313000.0,
+  "1989": 9757000.0,
+  "1996": 16066000.0
+ },
+ "amount_usd": 125032000.0,
+ "countries": {
+  "Bangladesh": 4,
+  "Belize": 3,
+  "Bolivia": 5,
+  "Burkina Faso": 3,
+  "Cameroon": 3,
+  "Development Support": 6,
+  "Egypt": 4,
+  "Guatemala": 5,
+  "Indonesia": 4,
+  "Nepal": 54,
+  "Peru": 4,
+  "Philippines": 4,
+  "Sri Lanka": 5,
+  "Thailand": 6,
+  "Tunisia": 5
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1981,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-nepal/",
+ "partner": "USAID. Mission to Nepal",
+ "projects": 56,
+ "see_also": []
+}

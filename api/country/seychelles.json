@@ -1,0 +1,99 @@
+{
+ "amount_single_country_usd": 29059143.0,
+ "country": "Seychelles",
+ "data_date": "2026-11-29",
+ "documents": 125,
+ "first_year": 1979,
+ "iso3": "SYC",
+ "largest_projects": [
+  {
+   "amount_usd": 12089000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1989,
+   "title": "GENERAL IMPORTS"
+  },
+  {
+   "amount_usd": 6291000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1991,
+   "title": "BALANCE-OF-PAYMENT SUPP."
+  },
+  {
+   "amount_usd": 4600000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1993,
+   "title": "SEYCHELLES - NON PROJECT ASST I/NPA"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1982,
+   "title": "AGRICULTURE"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "COMMODITY IMPORT PROGRAM"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1984,
+   "title": "COMMODITY IMPORT PROGRAMME"
+  },
+  {
+   "amount_usd": 16451.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2008,
+   "title": "Development Assistance - Development Assistance"
+  },
+  {
+   "amount_usd": 16302.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2015,
+   "title": "Democracy & Human Rights Fund-Seychelles"
+  },
+  {
+   "amount_usd": 13600.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2014,
+   "title": "98SO 1 D/G:STRENGTHEN CROSS-SECTORAL SYNERGIES BETWEEN D/G"
+  },
+  {
+   "amount_usd": 10000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2015,
+   "title": "Special Self Help-Seychelles"
+  }
+ ],
+ "last_year": 2021,
+ "multi_country_projects": 18,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/seychelles/",
+ "projects": 86,
+ "single_country_amount_by_first_fy_usd": {
+  "1982": 2000000.0,
+  "1983": 2000000.0,
+  "1984": 2000000.0,
+  "1985": 12089000.0,
+  "1990": 6291000.0,
+  "1992": 4600000.0,
+  "2001": 19124.0,
+  "2002": 16451.0,
+  "2006": 26302.0,
+  "2008": 10001.0,
+  "2011": 3098.0,
+  "2013": 4167.0,
+  "unknown": 0.0
+ }
+}

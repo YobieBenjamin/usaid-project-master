@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 361230169.0,
+  "2002": 1864581.0,
+  "2003": 4708686.0,
+  "2004": 129934870.0,
+  "2005": 137717940.0,
+  "2006": 41954847.0,
+  "2007": 17789758.0,
+  "2008": 213808.0,
+  "2009": 648081.0,
+  "2011": 0.0,
+  "2014": 0.0,
+  "2015": 4000.0,
+  "2016": 0.0
+ },
+ "amount_usd": 696066740.0,
+ "countries": {
+  "Afghanistan": 7,
+  "Asia": 1,
+  "Chad": 3,
+  "Congo Republic": 1,
+  "DEMOCRATIC REPUBLIC OF THE": 1,
+  "DR Congo": 23,
+  "Haiti": 2,
+  "Indonesia": 2,
+  "Iraq": 8,
+  "Middle East and North Africa Region": 1,
+  "Mozambique": 30,
+  "Sub-Saharan Africa Region": 1,
+  "Uganda": 3,
+  "World": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2021,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/air-serv-international/",
+ "partner": "Air Serv International",
+ "projects": 67,
+ "see_also": []
+}

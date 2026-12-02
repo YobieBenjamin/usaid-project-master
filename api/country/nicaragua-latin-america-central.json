@@ -1,0 +1,24 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Nicaragua Latin America Central",
+ "data_date": "2026-11-29",
+ "documents": 40,
+ "first_year": 2007,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Mid-term evaluation of the USAID/Nicaragua enterprise and employment (E&E) activity : final report"
+  }
+ ],
+ "last_year": 2022,
+ "multi_country_projects": 5,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nicaragua-latin-america-central/",
+ "projects": 6,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

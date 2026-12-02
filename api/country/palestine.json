@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 6227098135.0,
+ "country": "Palestine",
+ "data_date": "2026-11-29",
+ "documents": 304,
+ "first_year": 1979,
+ "iso3": "PSE",
+ "largest_projects": [
+  {
+   "amount_usd": 695555953.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 200000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 200000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2013,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 150000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 150000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 150000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 148000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2013,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 143892791.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2001,
+   "last_fy": 2012,
+   "title": "Community Services Program"
+  },
+  {
+   "amount_usd": 100000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2015,
+   "title": "Private Sector Debt Payments"
+  },
+  {
+   "amount_usd": 88637088.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2022,
+   "title": "Infrastructure Needs Construction Management Program Phase II - Task Order for Design and construction management services"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 954,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/palestine/",
+ "projects": 1999,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 2178900.0,
+  "1993": 31257900.0,
+  "1994": 57687200.0,
+  "1995": 80262000.0,
+  "1996": 190735000.0,
+  "1998": 2935000.0,
+  "1999": 74500000.0,
+  "2000": 170063000.0,
+  "2001": 288090264.0,
+  "2002": 200889187.0,
+  "2003": 94628994.0,
+  "2004": 31254072.0,
+  "2005": 244534214.0,
+  "2006": 46702842.0,
+  "2007": 172814224.0,
+  "2008": 380321008.0,
+  "2009": 428820330.0,
+  "2010": 261841614.0,
+  "2011": 230328685.0,
+  "2012": 113265039.0,
+  "2013": 769498031.0,
+  "2014": 43463830.0,
+  "2015": 240597601.0,
+  "2016": 293112480.0,
+  "2017": 162422718.0,
+  "2018": 19108307.0,
+  "2019": 2147311.0,
+  "2020": 5925258.0,
+  "2021": 149539117.0,
+  "2022": 179549767.0,
+  "2023": 222403782.0,
+  "2024": 988259313.0,
+  "2025": 47961147.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "amount_single_country_usd": 372617276.0,
+ "country": "Thailand",
+ "data_date": "2026-11-29",
+ "documents": 12629,
+ "first_year": 1958,
+ "iso3": "THA",
+ "largest_projects": [
+  {
+   "amount_usd": 28358103.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2020,
+   "title": "Sapan Project: Strengthening Thai Democracy"
+  },
+  {
+   "amount_usd": 26784000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "SOCIAL SERVICES"
+  },
+  {
+   "amount_usd": 23000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1986,
+   "title": "GENERAL IMPORTS"
+  },
+  {
+   "amount_usd": 18803000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1989,
+   "title": "ENERGY"
+  },
+  {
+   "amount_usd": 18279000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "USAID: Thailand CTIP"
+  },
+  {
+   "amount_usd": 14100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1988,
+   "title": "RURAL INDUST.DEVELOPMENT"
+  },
+  {
+   "amount_usd": 13300000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "USAID Together"
+  },
+  {
+   "amount_usd": 11622081.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2001,
+   "last_fy": 2009,
+   "title": "ACCELERATED ECONOMIC RECOVERY IN ASIA"
+  },
+  {
+   "amount_usd": 11334698.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "ENHANCE Activity"
+  },
+  {
+   "amount_usd": 10100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1985,
+   "title": "SCIENCE & TECHNO."
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 717,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/thailand/",
+ "projects": 1423,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 8325000.0,
+  "1975": 3800000.0,
+  "1976": 2600000.0,
+  "1977": 7500000.0,
+  "1979": 8000000.0,
+  "1980": 28029000.0,
+  "1981": 22880000.0,
+  "1982": 49115000.0,
+  "1983": 7400000.0,
+  "1984": 31705000.0,
+  "1985": 36884000.0,
+  "1986": 19070000.0,
+  "1987": 11350000.0,
+  "1988": 7639000.0,
+  "1989": 5000000.0,
+  "1990": 5177000.0,
+  "1992": 722000.0,
+  "1993": 6429000.0,
+  "1994": 5081000.0,
+  "1996": 1500000.0,
+  "2001": 12234988.0,
+  "2002": 8192297.0,
+  "2003": 425456.0,
+  "2004": 459169.0,
+  "2005": 1420937.0,
+  "2006": 42741.0,
+  "2007": 50000.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 28849937.0,
+  "2011": 729993.0,
+  "2012": 1408189.0,
+  "2015": 490000.0,
+  "2016": 2395418.0,
+  "2017": 18279000.0,
+  "2018": 16753957.0,
+  "2021": 0.0,
+  "2022": 11334698.0,
+  "2023": 800000.0,
+  "2024": 1254.0,
+  "2025": 543242.0,
+  "unknown": 0.0
+ }
+}

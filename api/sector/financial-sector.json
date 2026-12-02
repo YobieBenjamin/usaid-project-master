@@ -1,0 +1,125 @@
+{
+ "amount_usd": 12123672959.0,
+ "countries": {
+  "Afghanistan": 34,
+  "Armenia": 35,
+  "Eastern Europe Region": 69,
+  "Egypt": 41,
+  "Eurasia Region": 44,
+  "Ghana": 32,
+  "Kazakhstan": 32,
+  "Kenya": 31,
+  "Nigeria": 37,
+  "South Africa": 43,
+  "Sub-Saharan Africa Region": 63,
+  "Ukraine": 49,
+  "United States": 35,
+  "World": 186,
+  "Zambia": 32
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 1670388000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2006,
+   "title": "SUPPORT POLICY REFORM FOR FINANCIAL STABILITY"
+  },
+  {
+   "amount_usd": 570083000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2002,
+   "title": "Support Policy Reform for Financial Stability - Cash Transfer"
+  },
+  {
+   "amount_usd": 363141920.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2022,
+   "title": "Microenterprise Access to Banking Services IV"
+  },
+  {
+   "amount_usd": 326209083.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Economic Resilience Activity"
+  },
+  {
+   "amount_usd": 300000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2022,
+   "title": "Egyptian-American Enterprise Fund"
+  },
+  {
+   "amount_usd": 275000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2007,
+   "title": "Cash Transfer"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 222087396.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Private Capital Group for Africa (PCGA)"
+  },
+  {
+   "amount_usd": 206358704.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2023,
+   "title": "SEGIR MACRO II - Task Order 3"
+  },
+  {
+   "amount_usd": 206100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "Cash Transfer"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-sector/",
+ "projects": 686,
+ "projects_by_first_fy": {
+  "2001": 44,
+  "2002": 66,
+  "2003": 16,
+  "2004": 24,
+  "2005": 26,
+  "2006": 23,
+  "2007": 62,
+  "2008": 63,
+  "2009": 34,
+  "2010": 43,
+  "2011": 28,
+  "2012": 34,
+  "2013": 54,
+  "2014": 29,
+  "2015": 25,
+  "2016": 32,
+  "2017": 24,
+  "2018": 13,
+  "2019": 15,
+  "2020": 11,
+  "2021": 4,
+  "2022": 6,
+  "2023": 3,
+  "2024": 6,
+  "2025": 1
+ },
+ "sector": "Financial Sector"
+}

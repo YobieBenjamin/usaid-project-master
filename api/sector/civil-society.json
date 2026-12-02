@@ -1,0 +1,125 @@
+{
+ "amount_usd": 26823676927.0,
+ "countries": {
+  "Afghanistan": 76,
+  "Armenia": 75,
+  "Cambodia": 85,
+  "Eastern Europe Region": 92,
+  "Egypt": 80,
+  "Kazakhstan": 81,
+  "Kenya": 76,
+  "Kyrgyzstan": 105,
+  "Liberia": 80,
+  "Sub-Saharan Africa Region": 87,
+  "Tajikistan": 77,
+  "Tanzania": 80,
+  "Ukraine": 84,
+  "Uzbekistan": 77,
+  "World": 313
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "largest_projects": [
+  {
+   "amount_usd": 472895395.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2023,
+   "title": "UNICEF MCH Umbrella Grant"
+  },
+  {
+   "amount_usd": 458774426.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2021,
+   "title": "Support Which Implements Fast Transition II (SWIFT II) - Indefinite Quantity Contract (IQC)"
+  },
+  {
+   "amount_usd": 370409598.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2026,
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+  },
+  {
+   "amount_usd": 351003054.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2020,
+   "title": "Cuba Democracy and Contingency Planning Program (CDCPP)"
+  },
+  {
+   "amount_usd": 338355909.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Libya Transition Initiative (LTI)"
+  },
+  {
+   "amount_usd": 306582786.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2016,
+   "title": "Implementing AIDS Prevention and Care (IMPACT) Project"
+  },
+  {
+   "amount_usd": 287926608.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "WHO Umbrella Grant"
+  },
+  {
+   "amount_usd": 273112997.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2023,
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+  },
+  {
+   "amount_usd": 251498390.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2021,
+   "title": "Advancing Partners and Community-based Family Planning"
+  },
+  {
+   "amount_usd": 242055105.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "UNICEF PIO"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/civil-society/",
+ "projects": 2343,
+ "projects_by_first_fy": {
+  "2001": 93,
+  "2002": 90,
+  "2003": 53,
+  "2004": 50,
+  "2005": 65,
+  "2006": 80,
+  "2007": 171,
+  "2008": 173,
+  "2009": 111,
+  "2010": 90,
+  "2011": 107,
+  "2012": 91,
+  "2013": 149,
+  "2014": 104,
+  "2015": 93,
+  "2016": 99,
+  "2017": 95,
+  "2018": 90,
+  "2019": 81,
+  "2020": 85,
+  "2021": 93,
+  "2022": 103,
+  "2023": 105,
+  "2024": 63,
+  "2025": 9
+ },
+ "sector": "Civil Society"
+}

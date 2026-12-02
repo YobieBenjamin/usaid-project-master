@@ -1,0 +1,36 @@
+{
+ "amount_by_first_fy": {
+  "2001": 129020509.0,
+  "2002": 5615403.0,
+  "2005": 400000.0,
+  "2007": 17778977.0,
+  "2008": 0.0,
+  "2010": 600000.0,
+  "2011": 8202814.0,
+  "2012": 10439179.0,
+  "2013": 4986772.0,
+  "2014": 4383898.0,
+  "2015": 1300000.0,
+  "2016": 1200000.0,
+  "2017": 2735370.0,
+  "2018": 10371811.0,
+  "2019": 1336183.0,
+  "2020": 1273741.0,
+  "2022": 51661714.0,
+  "2024": 2250000.0
+ },
+ "amount_usd": 253556371.0,
+ "countries": {
+  "Azerbaijan": 1,
+  "Lebanon": 27,
+  "World": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/lebanese-american-university/",
+ "partner": "Lebanese American University",
+ "projects": 28,
+ "see_also": []
+}

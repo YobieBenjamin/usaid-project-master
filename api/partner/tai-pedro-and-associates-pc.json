@@ -1,0 +1,26 @@
+{
+ "amount_by_first_fy": {
+  "2004": 39942835.0,
+  "2006": 15784007.0,
+  "2007": 134552988.0,
+  "2008": 3479364.0,
+  "2009": 27383651.0,
+  "2013": 86004264.0,
+  "2014": 1672434.0
+ },
+ "amount_usd": 308819543.0,
+ "countries": {
+  "Egypt": 1,
+  "Iraq": 1,
+  "Liberia": 1,
+  "World": 33
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/tai-pedro-and-associates-pc/",
+ "partner": "Tai Pedro & Associates PC",
+ "projects": 35,
+ "see_also": []
+}

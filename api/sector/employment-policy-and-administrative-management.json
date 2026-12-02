@@ -1,0 +1,117 @@
+{
+ "amount_usd": 795477710.01,
+ "countries": {
+  "Africa": 10,
+  "Asia": 7,
+  "Bilateral": 12,
+  "Bolivia": 4,
+  "El Salvador": 8,
+  "Haiti": 5,
+  "Jamaica": 6,
+  "Kenya": 4,
+  "Nicaragua": 6,
+  "Panama": 6,
+  "Peru": 5,
+  "Regional Programs": 28,
+  "South Africa": 4,
+  "South America": 8,
+  "unspecified": 12
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1978,
+ "largest_projects": [
+  {
+   "amount_usd": 49176000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 40230000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1980,
+   "last_fy": 1983,
+   "title": "PUBLIC SECTOR EMPLOYMENT"
+  },
+  {
+   "amount_usd": 32390000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 30357000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 29479002.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "ASSISTANCE FOR THE NEW INDEPENDENT STATES"
+  },
+  {
+   "amount_usd": 27996999.97,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
+   "amount_usd": 25000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "PROD. & EMPLOYMENT"
+  },
+  {
+   "amount_usd": 24300000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "6740309  SUPPORT TO TERTIARY EDUCATION"
+  },
+  {
+   "amount_usd": 21235000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 19150000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "2940159  WEST BANK DEVELOPMENT PROGRAM"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/employment-policy-and-administrative-management/",
+ "projects": 136,
+ "projects_by_first_fy": {
+  "1978": 1,
+  "1980": 1,
+  "1981": 2,
+  "1982": 3,
+  "1983": 2,
+  "1984": 1,
+  "1989": 1,
+  "1990": 1,
+  "1992": 3,
+  "1993": 4,
+  "1994": 67,
+  "1995": 3,
+  "1996": 10,
+  "1997": 1,
+  "1998": 1,
+  "1999": 30,
+  "2000": 5
+ },
+ "sector": "Employment policy and administrative management"
+}

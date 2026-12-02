@@ -1,0 +1,34 @@
+{
+ "amount_by_first_fy": {
+  "1974": 110113000.0,
+  "1976": 15000000.0,
+  "1979": 4000000.0,
+  "1983": 16000000.0
+ },
+ "amount_usd": 145113000.0,
+ "countries": {
+  "Africa Regional": 3,
+  "Brazil": 1,
+  "Cameroon": 1,
+  "Caribbean Regional": 1,
+  "Chad": 1,
+  "Colombia": 1,
+  "Development Support": 4,
+  "Indonesia": 3,
+  "Panama": 2,
+  "Philippines": 2,
+  "Population and Humanitarian Assistance": 2,
+  "Senegal": 2,
+  "Sudan": 2,
+  "Tanzania": 2,
+  "Technical Assistance": 2
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1974,
+ "last_fy": 1993,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-dept-of-commerce-bur-of-the-census-bucen-international-statistical-programs/",
+ "partner": "U.S. Dept. of Commerce. Bur. of the Census (BUCEN). International Statistical Programs Center",
+ "projects": 25,
+ "see_also": []
+}

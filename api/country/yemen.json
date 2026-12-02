@@ -1,0 +1,133 @@
+{
+ "amount_single_country_usd": 5638261856.0,
+ "country": "Yemen",
+ "data_date": "2026-11-29",
+ "documents": 3193,
+ "first_year": 1971,
+ "iso3": "YEM",
+ "largest_projects": [
+  {
+   "amount_usd": 479411447.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Food Assistance"
+  },
+  {
+   "amount_usd": 365597761.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2024,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 324348662.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2020,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 227554940.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2019,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 215015646.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2023,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 205658011.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2019,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 183954400.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 173118197.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2024,
+   "last_fy": 2024,
+   "title": "Title II Emergency Program"
+  },
+  {
+   "amount_usd": 146330455.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "USAID Title II Emergency Program"
+  },
+  {
+   "amount_usd": 145050005.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2018,
+   "title": "USAID Title II Emergency Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 717,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/yemen/",
+ "projects": 1396,
+ "single_country_amount_by_first_fy_usd": {
+  "1975": 1350000.0,
+  "1980": 51101000.0,
+  "1981": 36031000.0,
+  "1982": 121727000.0,
+  "1983": 5079000.0,
+  "1984": 9840000.0,
+  "1985": 80000.0,
+  "1986": 7049000.0,
+  "1987": 4410000.0,
+  "1988": 1302000.0,
+  "1989": 7800000.0,
+  "1990": 5300000.0,
+  "1992": 9077000.0,
+  "1993": 4661900.0,
+  "1994": 3000000.0,
+  "1995": 6994000.0,
+  "1996": 1327500.0,
+  "1997": 3925400.0,
+  "1998": 130000.0,
+  "1999": 3115900.0,
+  "2000": 1710600.0,
+  "2001": 587974.0,
+  "2002": 5389900.0,
+  "2003": 6615651.0,
+  "2004": 43410599.0,
+  "2005": 1517022.0,
+  "2006": 2175701.0,
+  "2007": 10742342.0,
+  "2008": 2760527.0,
+  "2009": 2969896.0,
+  "2010": 213897504.0,
+  "2011": 25922173.0,
+  "2012": 84434039.0,
+  "2013": 128397205.0,
+  "2014": 74970518.0,
+  "2015": 254388609.0,
+  "2016": 227130373.0,
+  "2017": 408848396.0,
+  "2018": 599464330.0,
+  "2019": 662786986.0,
+  "2020": 588422919.0,
+  "2021": 857183639.0,
+  "2022": 225324880.0,
+  "2023": 470988683.0,
+  "2024": 421320690.0,
+  "2025": 33600000.0,
+  "unknown": 0.0
+ }
+}

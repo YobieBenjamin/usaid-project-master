@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "2001": 185607698.0,
+  "2002": 61125598.0,
+  "2003": 49931678.0,
+  "2004": 47820880.0,
+  "2005": 2567135.0,
+  "2006": 143126.0,
+  "2007": 33129145.0,
+  "2008": 1400000.0,
+  "2011": 21832189.0,
+  "2012": 23725839.0,
+  "2013": 83078.0,
+  "2017": 1884.0,
+  "2018": 1330731.0
+ },
+ "amount_usd": 428698981.0,
+ "countries": {
+  "Asia": 1,
+  "Azerbaijan": 1,
+  "Bangladesh": 1,
+  "Caribbean Region": 1,
+  "Eastern Europe Region": 4,
+  "Haiti": 4,
+  "Kosovo": 5,
+  "Lebanon": 4,
+  "Mexico": 2,
+  "Mongolia": 4,
+  "Nigeria": 2,
+  "Rwanda": 2,
+  "Serbia": 3,
+  "South Africa": 4,
+  "World": 4
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/national-center-for-state-courts/",
+ "partner": "National Center for State Courts",
+ "projects": 47,
+ "see_also": []
+}

@@ -1,0 +1,35 @@
+# USAID Project Explorer
+
+> Free, open database of United States Agency for International Development (USAID) projects since 1947, merged
+> and deduplicated from ForeignAssistance.gov, AidData, USAspending.gov, USAID IATI data and the Development
+> Experience Clearinghouse, with archived document locations. Data of 2026-11-29.
+
+## Key figures (generated from the data)
+
+- Projects: 135,601; with a dollar amount: 74,934
+- Sum of project amounts (nominal U.S. dollars): $583B
+- Projects with a country: 129,090; documents: 74,350
+- Pages: 355 countries and regions, 137 sectors, 54 fiscal years, 488 implementing partners
+
+## How to cite
+
+Yobie Benjamin, USAID Project Explorer (data of 2026-11-29), https://yobiebenjamin.github.io/usaid-project-master/. Each page carries its own citation line.
+Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/).
+
+## Read before quoting a number
+
+- Amounts are nominal U.S. dollars from one basis per project (obligations or commitments, shown with it).
+- Projects in several countries are counted at their full value in each country; do not add country totals.
+- The historical country summary (obligations by fiscal year) and project amounts are different measures.
+
+## Pages and JSON (static, no JavaScript needed)
+
+- Hub: https://yobiebenjamin.github.io/usaid-project-master/usaid/   ·  machine index: https://yobiebenjamin.github.io/usaid-project-master/api/index.json
+- country: https://yobiebenjamin.github.io/usaid-project-master/usaid/country/<country>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/country/<country>.json
+- sector: https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/<sector>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/sector/<sector>.json
+- year: https://yobiebenjamin.github.io/usaid-project-master/usaid/year/<fiscal-year>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/year/<fiscal-year>.json
+- partner: https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/<partner>/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/partner/<partner>.json
+- methodology: https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/  ·  https://yobiebenjamin.github.io/usaid-project-master/api/methodology.json
+- Full data: https://yobiebenjamin.github.io/usaid-project-master/results/usaid_projects.csv.gz, https://yobiebenjamin.github.io/usaid-project-master/results/usaid_projects.parquet, https://yobiebenjamin.github.io/usaid-project-master/results/usaid_by_country.csv
+- Sitemap: https://yobiebenjamin.github.io/usaid-project-master/sitemap.xml
+- Interactive app (search, filters, SQL): https://yobiebenjamin.github.io/usaid-project-master/

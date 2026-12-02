@@ -1,0 +1,91 @@
+{
+ "amount_single_country_usd": 7185216.0,
+ "country": "Dominica",
+ "data_date": "2026-11-29",
+ "documents": 106,
+ "first_year": 1979,
+ "iso3": "DMA",
+ "largest_projects": [
+  {
+   "amount_usd": 2499998.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2023,
+   "title": "Humanitarian Assistance - Domninica"
+  },
+  {
+   "amount_usd": 1500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2019,
+   "title": "FY 18 WFP Dominica Award"
+  },
+  {
+   "amount_usd": 1222962.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2019,
+   "title": "Hurricane preparedness program for Dominica"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1991,
+   "last_fy": 1991,
+   "title": "BALANCE-OF-PAYMENT SUPP."
+  },
+  {
+   "amount_usd": 627912.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2022,
+   "title": "Emergency Support for Fisheries in Dominica"
+  },
+  {
+   "amount_usd": 100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2017,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 99392.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2017,
+   "title": "USAID/OFDA GRANT FOR DOMINICA FLOODS"
+  },
+  {
+   "amount_usd": 84952.0,
+   "basis": "ForeignAssistance.gov disbursements",
+   "first_fy": 2018,
+   "last_fy": 2022,
+   "title": "Protection, Assistance and Solutions"
+  },
+  {
+   "amount_usd": 50000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2016,
+   "title": "USAID/OFDA MISSION GRANT FOR DOMINICA FLOODS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Disaster Readiness"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 13,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dominica/",
+ "projects": 35,
+ "single_country_amount_by_first_fy_usd": {
+  "1991": 1000000.0,
+  "2015": 149392.0,
+  "2017": 100000.0,
+  "2018": 5935824.0,
+  "unknown": 0.0
+ }
+}

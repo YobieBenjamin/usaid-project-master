@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "1973": 58500000.0,
+  "1975": 8000000.0,
+  "1978": 7500000.0,
+  "1980": 58143000.0,
+  "1981": 37050000.0,
+  "1982": 9434000.0,
+  "1983": 2000000.0,
+  "1984": 24000000.0,
+  "1985": 28657000.0
+ },
+ "amount_usd": 233284000.0,
+ "countries": {
+  "Africa Regional": 8,
+  "Area Development Office - Niamey": 2,
+  "Burkina Faso": 2,
+  "Cabo Verde": 5,
+  "Caribbean Regional": 5,
+  "Colombia": 3,
+  "Egypt": 7,
+  "Laos": 3,
+  "Liberia": 4,
+  "Nicaragua": 4,
+  "Panama": 5,
+  "Population and Humanitarian Assistance": 16,
+  "Sahel Regional": 11,
+  "Senegal": 3,
+  "Togo": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1973,
+ "last_fy": 1991,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general/",
+ "partner": "USAID. Ofc. of the Auditor General. Area Auditor General",
+ "projects": 79,
+ "see_also": []
+}

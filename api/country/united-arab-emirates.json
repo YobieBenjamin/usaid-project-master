@@ -1,0 +1,93 @@
+{
+ "amount_single_country_usd": 15931.0,
+ "country": "United Arab Emirates",
+ "data_date": "2026-11-29",
+ "documents": 0,
+ "first_year": 2005,
+ "iso3": "ARE",
+ "largest_projects": [
+  {
+   "amount_usd": 15931.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2010,
+   "title": "Emergency/Asia & Near East - PSC in Washington"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2008,
+   "title": "1,400 ROLLS OFPLASTIC SHEETING. 10,200 JERRY CANS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2010,
+   "last_fy": 2010,
+   "title": "194,400 EACH TEN LITER WATER CONTAINERS  TAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2011-01-13-002 - TRANSPORT OF 1 LAV KRGYZSTAN TO DUBAI"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2011-04-20-001 - TRANSPORT OF 100 CONCRETE CUTTING SAWS FROM COLUMBUS, OHIO TO THE USAID DUBAI WAREHOUSE."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "2011-06-01-001 - TRANSPORT 4 LCS MIAMI TO DUBAI"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "23,040 DISASTER HYGIENE KITS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "24 WATER BLADDERS IN CRATES"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "24,000 10-LITER WATER CONTAINERS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "24,000 EMPTY JERRY CANS (ON SKIDS)"
+  }
+ ],
+ "last_year": 2024,
+ "multi_country_projects": 19,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/united-arab-emirates/",
+ "projects": 68,
+ "single_country_amount_by_first_fy_usd": {
+  "2005": 15931.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "unknown": 0.0
+ }
+}

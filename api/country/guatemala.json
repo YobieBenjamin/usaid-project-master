@@ -1,0 +1,138 @@
+{
+ "amount_single_country_usd": 2907593052.0,
+ "country": "Guatemala",
+ "data_date": "2026-11-29",
+ "documents": 10743,
+ "first_year": 1960,
+ "iso3": "GTM",
+ "largest_projects": [
+  {
+   "amount_usd": 259175000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 69500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1989,
+   "last_fy": 1989,
+   "title": "PROGRAMME ASSISTANCE"
+  },
+  {
+   "amount_usd": 67129977.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2018,
+   "last_fy": 2025,
+   "title": "Creating Economic Opportunities (CEO) Activity"
+  },
+  {
+   "amount_usd": 60666904.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Fomenting Agricultural Incomes and Resilience (FAIR)"
+  },
+  {
+   "amount_usd": 60641653.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Puentes Project"
+  },
+  {
+   "amount_usd": 49075412.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2025,
+   "title": "Justice and Transparency Project"
+  },
+  {
+   "amount_usd": 44899353.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2022,
+   "title": "USAID Title II Development Program"
+  },
+  {
+   "amount_usd": 41905303.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2023,
+   "title": "Climate, Nature and Communities in Guatemala (CNCG) program"
+  },
+  {
+   "amount_usd": 40978522.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2024,
+   "title": "Security and Justice Sector Reform Project (SJSRP)"
+  },
+  {
+   "amount_usd": 39390500.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2012,
+   "last_fy": 2019,
+   "title": "USAID Title II Development Program"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 1244,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guatemala/",
+ "projects": 3419,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 4680000.0,
+  "1975": 32500000.0,
+  "1976": 8000000.0,
+  "1977": 8600000.0,
+  "1978": 7000000.0,
+  "1979": 17900000.0,
+  "1981": 5500000.0,
+  "1982": 12742000.0,
+  "1983": 23929000.0,
+  "1984": 16652000.0,
+  "1985": 50327000.0,
+  "1986": 313755000.0,
+  "1987": 75376000.0,
+  "1988": 15387000.0,
+  "1989": 93241000.0,
+  "1990": 20502000.0,
+  "1991": 15538000.0,
+  "1992": 54537500.0,
+  "1993": 29332900.0,
+  "1994": 41509700.0,
+  "1995": 33678000.0,
+  "1996": 26833800.0,
+  "1997": 43065400.0,
+  "1998": 13548100.0,
+  "1999": 125955300.0,
+  "2000": 79216200.0,
+  "2001": 129826400.0,
+  "2002": 38542663.0,
+  "2003": 31515657.0,
+  "2004": 40548358.0,
+  "2005": 48750696.0,
+  "2006": 37019024.0,
+  "2007": 32069147.0,
+  "2008": 26489903.0,
+  "2009": 28594368.0,
+  "2010": 59272142.0,
+  "2011": 26332854.0,
+  "2012": 220959025.0,
+  "2013": 42601669.0,
+  "2014": 81868545.0,
+  "2015": 42537314.0,
+  "2016": 78937292.0,
+  "2017": 213761765.0,
+  "2018": 140260023.0,
+  "2019": 8548460.0,
+  "2020": 83986472.0,
+  "2021": 120517889.0,
+  "2022": 63605034.0,
+  "2023": 63547028.0,
+  "2024": 77286618.0,
+  "2025": 908806.0,
+  "unknown": 0.0
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "amount_usd": 334152445.0,
+ "countries": {
+  "263": 2,
+  "Afghanistan": 5,
+  "Azerbaijan": 2,
+  "Bangladesh": 2,
+  "Bosnia and Herzegovina": 2,
+  "DR Congo": 2,
+  "Egypt": 4,
+  "El Salvador": 2,
+  "Georgia": 3,
+  "Indonesia": 4,
+  "Kenya": 3,
+  "Liberia": 3,
+  "Nepal": 8,
+  "Pakistan": 6,
+  "United States": 17
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 116997184.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2020,
+   "title": "Accelerated Skills Acquisition Program (ASAP)"
+  },
+  {
+   "amount_usd": 83541386.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2023,
+   "title": "Strengthening Democratic Local Governance (SDLG)"
+  },
+  {
+   "amount_usd": 63678628.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2021,
+   "title": "Criminal Justice Strengthening Program (CJSP)"
+  },
+  {
+   "amount_usd": 36244487.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2021,
+   "title": "Programme de Bonne Gouvernance (PBG)"
+  },
+  {
+   "amount_usd": 15372450.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2017,
+   "title": "School Community Partnership Serving OVCs in Ethiopia (SCOPSO)"
+  },
+  {
+   "amount_usd": 14564772.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2014,
+   "title": "Education for Income Generation"
+  },
+  {
+   "amount_usd": 3279986.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "Capacity Building and Technical Assistance for Kenya Education Sector Support"
+  },
+  {
+   "amount_usd": 473552.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2013,
+   "title": "El Salvador Higher Education Assessment Report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "AZERI/RUSSIAN LANGUAGE CLASSES FOR USAID AMERICAN EMPLOYEES."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "Administration and Oversight"
+  }
+ ],
+ "last_fy": 2023,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/educational-services/",
+ "projects": 53,
+ "projects_by_first_fy": {
+  "2004": 1,
+  "2006": 1,
+  "2008": 19,
+  "2009": 9,
+  "2010": 7,
+  "2011": 16
+ },
+ "sector": "EDUCATIONAL SERVICES"
+}

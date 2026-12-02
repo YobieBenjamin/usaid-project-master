@@ -1,0 +1,123 @@
+{
+ "amount_single_country_usd": 29582827295.0,
+ "country": "Israel",
+ "data_date": "2026-11-29",
+ "documents": 1503,
+ "first_year": 1966,
+ "iso3": "ISR",
+ "largest_projects": [
+  {
+   "amount_usd": 6696000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1979,
+   "last_fy": 1988,
+   "title": "CASH TRANSFER"
+  },
+  {
+   "amount_usd": 6258840000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1974,
+   "last_fy": 1991,
+   "title": "BUDGET SUPPORT"
+  },
+  {
+   "amount_usd": 1898400000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1986,
+   "last_fy": 1986,
+   "title": "CASH TRANSFERS"
+  },
+  {
+   "amount_usd": 1670388000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2003,
+   "last_fy": 2006,
+   "title": "SUPPORT POLICY REFORM FOR FINANCIAL STABILITY"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "271K634  ISRAELI CASH TRANSFER FY 94"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1997,
+   "title": "ISRAEL CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1996,
+   "title": "ISRAEL CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1998,
+   "last_fy": 1998,
+   "title": "ISRAEL CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "ISRAELI CASH TRANSFER"
+  },
+  {
+   "amount_usd": 1200000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1993,
+   "last_fy": 1993,
+   "title": "ISRAELI CASH TRANSFER FY 93"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 77,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/israel/",
+ "projects": 506,
+ "single_country_amount_by_first_fy_usd": {
+  "1973": 50000000.0,
+  "1974": 6258840000.0,
+  "1976": 495000000.0,
+  "1977": 520000000.0,
+  "1979": 6696000000.0,
+  "1986": 1898400000.0,
+  "1992": 1200000000.0,
+  "1993": 1212473000.0,
+  "1994": 1200000000.0,
+  "1995": 1200000000.0,
+  "1996": 1200000000.0,
+  "1997": 1200000000.0,
+  "1998": 1200000000.0,
+  "1999": 949056000.0,
+  "2000": 840000000.0,
+  "2001": 838152000.0,
+  "2002": 723000000.0,
+  "2003": 1670388000.0,
+  "2004": 892309.0,
+  "2005": 50600000.0,
+  "2006": 507900.0,
+  "2007": 129550000.0,
+  "2008": 1200000.0,
+  "2009": 0.0,
+  "2010": 4500000.0,
+  "2011": 4224877.0,
+  "2012": 3000000.0,
+  "2014": 4580202.0,
+  "2015": 3049585.0,
+  "2016": 3075000.0,
+  "2017": 4599000.0,
+  "2018": 8204300.0,
+  "2019": 2203250.0,
+  "2020": 3702711.0,
+  "2022": 4134000.0,
+  "2023": 3495161.0,
+  "unknown": 0.0
+ }
+}

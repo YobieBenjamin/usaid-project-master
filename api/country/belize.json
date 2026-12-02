@@ -1,0 +1,102 @@
+{
+ "amount_single_country_usd": 107289000.0,
+ "country": "Belize",
+ "data_date": "2026-11-29",
+ "documents": 1940,
+ "first_year": 1971,
+ "iso3": "BLZ",
+ "largest_projects": [
+  {
+   "amount_usd": 14500000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1986,
+   "title": "ECONOMIC SUPPORT"
+  },
+  {
+   "amount_usd": 6718000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "HEALTH, HEALTH SERVICES"
+  },
+  {
+   "amount_usd": 5206000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1989,
+   "title": "ADULT EDUCATION"
+  },
+  {
+   "amount_usd": 5100000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1982,
+   "last_fy": 1987,
+   "title": "CASH TRANSFER"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "COMMERCIAL BANK"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1983,
+   "last_fy": 1983,
+   "title": "RURAL ACCESS ROADS"
+  },
+  {
+   "amount_usd": 4560000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1991,
+   "title": "AGRICULTURE"
+  },
+  {
+   "amount_usd": 2955000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1984,
+   "last_fy": 1991,
+   "title": "EXPORT PROMOTION"
+  },
+  {
+   "amount_usd": 2900000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1987,
+   "last_fy": 1991,
+   "title": "LIVESTOCK"
+  },
+  {
+   "amount_usd": 2579000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1987,
+   "title": "PROGRAMME ASSISTANCE"
+  }
+ ],
+ "last_year": 2023,
+ "multi_country_projects": 26,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/belize/",
+ "projects": 124,
+ "single_country_amount_by_first_fy_usd": {
+  "1982": 5100000.0,
+  "1983": 15233000.0,
+  "1984": 6220000.0,
+  "1985": 38050000.0,
+  "1986": 6663000.0,
+  "1987": 7019000.0,
+  "1988": 6999000.0,
+  "1989": 637000.0,
+  "1990": 3315000.0,
+  "1991": 4036000.0,
+  "1992": 6340000.0,
+  "1993": 2831000.0,
+  "1994": 2197000.0,
+  "1995": 2599000.0,
+  "2002": 50000.0,
+  "unknown": 0.0
+ }
+}

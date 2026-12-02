@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "1996": 865000.0,
+  "2001": 22480263.0,
+  "2002": 3128741.0,
+  "2003": 422347.0,
+  "2004": 2151731.0,
+  "2005": 1842956.0,
+  "2006": 2831854.0,
+  "2007": 43384511.0,
+  "2009": 100.0,
+  "2013": 154677349.0,
+  "2017": 45686067.0,
+  "2021": 6412355.0,
+  "2024": 2567244.0
+ },
+ "amount_usd": 286450518.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Africa": 1,
+  "Africa Regional": 1,
+  "Armenia": 1,
+  "Guinea-Bissau": 1,
+  "Haiti": 1,
+  "Indonesia": 1,
+  "Iraq": 2,
+  "Latin America and Caribbean Region": 1,
+  "Madagascar": 1,
+  "Niger": 1,
+  "Philippines": 1,
+  "Regional Programs": 1,
+  "Sub-Saharan Africa Region": 3,
+  "World": 20
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1996,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/interaction/",
+ "partner": "InterAction",
+ "projects": 28,
+ "see_also": []
+}

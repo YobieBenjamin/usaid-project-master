@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2005": 56796811.0,
+  "2008": 580766962.0,
+  "2009": 21867400.0,
+  "2010": 44947410.0,
+  "2011": 0.0,
+  "2013": 34538026.0,
+  "2015": 9313332.0,
+  "2016": 28994814.0,
+  "2019": 36246492.0,
+  "2020": 6772000.0
+ },
+ "amount_usd": 820243247.0,
+ "countries": {
+  "263": 15,
+  "267": 9,
+  "367": 4,
+  "521": 6,
+  "Afghanistan": 3,
+  "Côte d'Ivoire": 3,
+  "Egypt": 6,
+  "Georgia": 5,
+  "Haiti": 3,
+  "Iraq": 5,
+  "Kenya": 4,
+  "Kenya Somalia Africa South Of Sahara": 8,
+  "Pakistan": 4,
+  "Uganda": 4,
+  "United States": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2005,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/qed-group-llc/",
+ "partner": "QED Group, LLC",
+ "projects": 50,
+ "see_also": []
+}

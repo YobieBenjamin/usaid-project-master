@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "1990": 800000.0,
+  "1992": 66000000.0,
+  "1996": 11632000.0,
+  "2001": 832195019.0,
+  "2002": 115366323.0,
+  "2003": 279676.0,
+  "2004": 2698325.0,
+  "2006": 417488.0,
+  "2007": 13005416.0,
+  "2013": 86004264.0,
+  "2014": 2332283.0,
+  "2023": 2000750.0
+ },
+ "amount_usd": 1132731544.0,
+ "countries": {
+  "Brazil": 6,
+  "Cameroon": 3,
+  "Colombia": 4,
+  "DR Congo": 3,
+  "Development Support": 4,
+  "Egypt": 4,
+  "El Salvador": 3,
+  "Ghana": 3,
+  "Latin American Regional": 6,
+  "Pakistan": 5,
+  "Peru": 8,
+  "Philippines": 4,
+  "Sub-Saharan Africa Region": 5,
+  "Technical Assistance": 9,
+  "World": 16
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1990,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/north-carolina-state-university/",
+ "partner": "North Carolina State University",
+ "projects": 63,
+ "see_also": []
+}

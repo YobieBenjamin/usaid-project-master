@@ -1,0 +1,108 @@
+{
+ "amount_usd": 501689922.0,
+ "countries": {
+  "Afghanistan": 3,
+  "Armenia": 3,
+  "Brazil": 3,
+  "DR Congo": 3,
+  "Dominican Republic": 3,
+  "Egypt": 3,
+  "Ethiopia": 3,
+  "India": 3,
+  "Kenya": 5,
+  "Madagascar": 3,
+  "Nigeria": 4,
+  "Niue": 3,
+  "Russia": 8,
+  "United States": 23,
+  "World": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2004,
+ "largest_projects": [
+  {
+   "amount_usd": 137745241.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2005,
+   "last_fy": 2017,
+   "title": "Contraceptive and Reproductive Health Technology Research and Utilization (CRTU)"
+  },
+  {
+   "amount_usd": 126865271.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2006,
+   "last_fy": 2018,
+   "title": "Global Health Fellows Program"
+  },
+  {
+   "amount_usd": 111310668.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2024,
+   "title": "Partnerships for Enhanced Engagement in Research (PEER) program"
+  },
+  {
+   "amount_usd": 44300000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2022,
+   "title": "Core funds to Global Alliance for TB Drug Development"
+  },
+  {
+   "amount_usd": 19865229.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2019,
+   "title": "Bibliomist - Ukraine Global Libraries Program"
+  },
+  {
+   "amount_usd": 18787212.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2013,
+   "title": "Alliance to Create Opportunities for Rural Development through Agro-Enterprise Relationships (ACORDAR)"
+  },
+  {
+   "amount_usd": 11759799.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2007,
+   "last_fy": 2017,
+   "title": "Energy Regulatory Partnership Program"
+  },
+  {
+   "amount_usd": 6799989.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2011,
+   "title": "Soup Kitchens Support"
+  },
+  {
+   "amount_usd": 6446908.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2009,
+   "last_fy": 2021,
+   "title": "Forest Legality Alliance"
+  },
+  {
+   "amount_usd": 6443203.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2017,
+   "title": "Private Financing Advisory Network (PFAN)"
+  }
+ ],
+ "last_fy": 2024,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/global-development-alliance/",
+ "projects": 56,
+ "projects_by_first_fy": {
+  "2004": 1,
+  "2005": 1,
+  "2006": 1,
+  "2007": 3,
+  "2008": 24,
+  "2009": 9,
+  "2010": 12,
+  "2011": 5
+ },
+ "sector": "GLOBAL DEVELOPMENT ALLIANCE"
+}

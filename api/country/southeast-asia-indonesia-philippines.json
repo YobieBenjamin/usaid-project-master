@@ -1,0 +1,87 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "Southeast Asia Indonesia Philippines",
+ "data_date": "2026-11-29",
+ "documents": 135,
+ "first_year": 2006,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Final evaluation of the U.S. coral triangle initiative (US CTI) program : evaluation report"
+  }
+ ],
+ "last_year": 2023,
+ "multi_country_projects": 5,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southeast-asia-indonesia-philippines/",
+ "projects": 15,
+ "single_country_amount_by_first_fy_usd": {
+  "unknown": 0.0
+ }
+}

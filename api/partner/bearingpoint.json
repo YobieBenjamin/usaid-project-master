@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1420027005.0,
+  "2002": 277517204.0,
+  "2003": 354309724.0,
+  "2004": 531349340.0,
+  "2005": 179329745.0,
+  "2006": 152363169.0,
+  "2007": 96249415.0,
+  "2008": 0.0,
+  "2009": 50500.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2025": 0.0
+ },
+ "amount_usd": 3011196102.0,
+ "countries": {
+  "Albania": 5,
+  "Armenia": 6,
+  "Bosnia and Herzegovina": 5,
+  "Central and Eastern Europe Region": 4,
+  "Croatia": 4,
+  "Eastern Africa Region": 8,
+  "Eastern Europe Region": 15,
+  "Egypt": 5,
+  "Eurasia Region": 8,
+  "Georgia": 10,
+  "India": 5,
+  "Iraq": 8,
+  "Kyrgyzstan": 5,
+  "Sub-Saharan Africa Region": 7,
+  "World": 13
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/bearingpoint/",
+ "partner": "BearingPoint",
+ "projects": 166,
+ "see_also": []
+}

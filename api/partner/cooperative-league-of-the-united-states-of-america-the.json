@@ -1,0 +1,39 @@
+{
+ "amount_by_first_fy": {
+  "1979": 14000000.0,
+  "1981": 15942000.0,
+  "1982": 319000.0,
+  "1990": 1650000.0,
+  "2007": 9049680.0,
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 31299523.0,
+  "2011": 58224478.0
+ },
+ "amount_usd": 130484681.0,
+ "countries": {
+  "486": 1,
+  "517": 1,
+  "685": 1,
+  "Angola": 2,
+  "Asia Regional": 1,
+  "Bolivia": 2,
+  "El Salvador Central America Latin": 1,
+  "Equatorial Guinea": 1,
+  "India": 2,
+  "Indonesia": 2,
+  "Niger": 2,
+  "Population and Humanitarian Assistance": 2,
+  "Rwanda": 2,
+  "Timor-Leste": 3,
+  "United States": 3
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1979,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cooperative-league-of-the-united-states-of-america-the/",
+ "partner": "COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE)",
+ "projects": 33,
+ "see_also": []
+}

@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 235856688.0,
+  "2002": 99435458.0,
+  "2003": 8389545.0,
+  "2004": 236126251.0,
+  "2005": 10323519.0,
+  "2006": 4155219.0,
+  "2007": 29062520.0,
+  "2008": 716180.0,
+  "2017": 24084922.0,
+  "2021": 8805500.0,
+  "2022": 31016500.0
+ },
+ "amount_usd": 687972302.0,
+ "countries": {
+  "Afghanistan": 3,
+  "Albania": 3,
+  "Armenia": 6,
+  "Asia": 5,
+  "Azerbaijan": 5,
+  "Eastern Europe Region": 6,
+  "Eurasia Region": 8,
+  "Georgia": 5,
+  "India": 5,
+  "Indonesia": 3,
+  "Middle East and North Africa Region": 5,
+  "Romania": 5,
+  "Sub-Saharan Africa Region": 4,
+  "Ukraine": 5,
+  "World": 9
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/u-s-energy-association/",
+ "partner": "U.S. Energy Association",
+ "projects": 71,
+ "see_also": []
+}

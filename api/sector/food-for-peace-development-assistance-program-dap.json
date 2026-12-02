@@ -1,0 +1,108 @@
+{
+ "amount_usd": 1438432023.0,
+ "countries": {
+  "Bangladesh": 10,
+  "Burkina Faso": 6,
+  "DR Congo": 7,
+  "Ethiopia": 33,
+  "Guatemala": 23,
+  "Haiti": 10,
+  "Honduras": 12,
+  "India": 6,
+  "Kenya": 9,
+  "Mozambique": 9,
+  "Niger": 7,
+  "Sudan": 10,
+  "Uganda": 10,
+  "United States": 79,
+  "World": 10
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2002,
+ "largest_projects": [
+  {
+   "amount_usd": 240754725.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2011,
+   "title": "CGIAR: Consultative Group on International Agricultural Research"
+  },
+  {
+   "amount_usd": 114570633.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2017,
+   "title": "USAID Title II Program"
+  },
+  {
+   "amount_usd": 91819298.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "USAID Title II Development Program"
+  },
+  {
+   "amount_usd": 73308577.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2020,
+   "title": "Productive Safety Net Program/ Development Food Assistance Program - FHI"
+  },
+  {
+   "amount_usd": 66964179.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2022,
+   "title": "Liberia Teacher Training Program II"
+  },
+  {
+   "amount_usd": 48776816.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2019,
+   "title": "MYAP: Strengthening Household Ability to Respond to Development Opportunities (SHOUHARDO) II"
+  },
+  {
+   "amount_usd": 43712863.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2026,
+   "title": "USAID Title II Program"
+  },
+  {
+   "amount_usd": 39186095.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2011,
+   "last_fy": 2021,
+   "title": "USAID Title II Development Program"
+  },
+  {
+   "amount_usd": 38879286.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2017,
+   "title": "me's Purchase for Progress (P4P)"
+  },
+  {
+   "amount_usd": 36294489.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2010,
+   "last_fy": 2023,
+   "title": "Families Achieving Sustainable Outcomes (FASO)"
+  }
+ ],
+ "last_fy": 2026,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/food-for-peace-development-assistance-program-dap/",
+ "projects": 372,
+ "projects_by_first_fy": {
+  "2002": 1,
+  "2003": 2,
+  "2004": 2,
+  "2007": 10,
+  "2008": 159,
+  "2009": 65,
+  "2010": 105,
+  "2011": 28
+ },
+ "sector": "FOOD FOR PEACE DEVELOPMENT ASSISTANCE PROGRAM (DAP)"
+}

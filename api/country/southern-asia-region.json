@@ -1,0 +1,91 @@
+{
+ "amount_single_country_usd": 9783991.0,
+ "country": "Southern Asia Region",
+ "data_date": "2026-11-29",
+ "documents": 4,
+ "first_year": 2007,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 4500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2022,
+   "title": "OFDA-2014-NSET"
+  },
+  {
+   "amount_usd": 2497601.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2023,
+   "title": "Reduce the impacts of disasters on at-risk communities"
+  },
+  {
+   "amount_usd": 1185000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 540000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2019,
+   "title": "USAID/OFDA Grant for South Asia/Regional"
+  },
+  {
+   "amount_usd": 500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2016,
+   "title": "USAID/OFDA Grant for the Pacific Islands"
+  },
+  {
+   "amount_usd": 162000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2017,
+   "title": "USAID/OFDA Grant for East Asia and Pacific/Regional"
+  },
+  {
+   "amount_usd": 161964.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2018,
+   "title": "Provide funding to UNICEF s EAP Regional Office."
+  },
+  {
+   "amount_usd": 137993.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2014,
+   "title": "Administrative Costs (ICASS)"
+  },
+  {
+   "amount_usd": 99433.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2018,
+   "title": "OFDA-2014-AAH/USA"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2014,
+   "last_fy": 2015,
+   "title": "Administrative Costs (ICASS)"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 30,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/southern-asia-region/",
+ "projects": 40,
+ "single_country_amount_by_first_fy_usd": {
+  "2014": 4737426.0,
+  "2015": 161964.0,
+  "2016": 1202000.0,
+  "2019": 2497601.0,
+  "2023": 1185000.0
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "amount_by_first_fy": {
+  "2001": 878488643.0,
+  "2002": 259962766.0,
+  "2006": 629901.0,
+  "2009": 1749933.0,
+  "2010": 1739935.0
+ },
+ "amount_usd": 1142571178.0,
+ "countries": {
+  "518": 1,
+  "Asia": 1,
+  "Bangladesh": 1,
+  "Benin": 1,
+  "Bolivia": 1,
+  "Ecuador": 1,
+  "Eritrea": 1,
+  "Guatemala": 1,
+  "Honduras": 1,
+  "Jamaica": 1,
+  "Latin America and Caribbean Region": 2,
+  "Malawi": 2,
+  "Niger": 2,
+  "Russia": 3,
+  "World": 8
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2001,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/center-for-human-services/",
+ "partner": "Center for Human Services",
+ "projects": 30,
+ "see_also": []
+}

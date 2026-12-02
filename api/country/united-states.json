@@ -1,0 +1,92 @@
+{
+ "amount_single_country_usd": 0.0,
+ "country": "United States",
+ "data_date": "2026-11-29",
+ "documents": 2712,
+ "first_year": 1963,
+ "iso3": "USA",
+ "largest_projects": [
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "\"THIS IS A FIRM FIXED UNIT PRICE PURCHASE ORDER TO THE TRIBE HOTEL FOR CONFERENCE FACILITIES TO BE HELD ON JUNE 1ST - 15 PAX, JUNE 2ND - 22 PAX AND JUNE 3RD 2012 - 20 PAX FOR THE SUDAN- SOUTH SUDAN ME"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "$13,672.00 PAID TO DONOHOE REALTY FOR UPS BATTERIES FOR SA-44, ROOM 625."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "$145,385 FOR UP TO ONE YEAR OF SERVICES FROM ONE PERSONAL SERVICE CONTRACTOR IN SUPPORT OF EVALUATION, LEARNING, RESEARCH AND PERFORMANCE MONITORING"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2011,
+   "title": "(2) PHYSICAL NETSCALERS AND FOR ONE (1) YEAR OF MAINTENANCE."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2009,
+   "last_fy": 2009,
+   "title": "(CTO-J.KERLEY)-P.O. TO REVITALIZE EVAL.SYS. IN USAID"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- 2 VIDEO PROJECTORS ($3600) - 3 LOGITECH WIRELESS PRESENTER R400 ($200) - FREIGHT COST ($1520)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- APC SYMMETRA RM 6 KVA SCALABLE TO 6KVA+1 QTY:1 ($6000) - FUJITSU SCANSNAP S1500 BUNDLE QTY:15 ($7200) - FUJITSU FI-6770A FBSCAN 90PPM W/VRS QTY:2 ($12400) - HP 9250C DIGITAL SENDER SCANNER QTY:3 ($1"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- CORE ROUTER SPARE CISCO 3845 QTY:1 - CORE SWITCH SPARE CISCO 3560 QTY:1 - DISTRIBUTION SWITCHES 3750 QTY:4 - FREIGHT COST"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- HP COMPAQ 8200 ELITE ULTRA-SLIM PC QTY:40 ($36000) - HP 23 INCH LED MONITOR QTY:40 ($10800) - FREIGHT COST ($18720)"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2012,
+   "last_fy": 2012,
+   "title": "- HP TFT7600 G2 KVM CONSOLE RACKMOUNT KEYBOARD US MONITOR QTY:2 ($3398) - HP SERVER CONSOLE 0X2X8 PORT ANALOG SWITCH QTY:1 ($769) - FREIGHT COST ($1667)"
+  }
+ ],
+ "last_year": 2025,
+ "multi_country_projects": 836,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/united-states/",
+ "projects": 5769,
+ "single_country_amount_by_first_fy_usd": {
+  "2008": 0.0,
+  "2009": 0.0,
+  "2010": 0.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "unknown": 0.0
+ }
+}

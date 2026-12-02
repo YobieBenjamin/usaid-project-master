@@ -1,0 +1,110 @@
+{
+ "amount_usd": 1056349161.0,
+ "countries": {
+  "Africa": 13,
+  "Bangladesh": 4,
+  "Benin": 5,
+  "Bilateral": 17,
+  "Bolivia": 4,
+  "Development Support": 5,
+  "El Salvador": 4,
+  "Indonesia": 5,
+  "Morocco": 5,
+  "Peru": 5,
+  "Regional Programs": 18,
+  "Senegal": 6,
+  "South of Sahara": 8,
+  "Tanzania": 4,
+  "unspecified": 17
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 1980,
+ "largest_projects": [
+  {
+   "amount_usd": 136647000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+  },
+  {
+   "amount_usd": 56708000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1998,
+   "title": "NEW INITIATIVES FOR POPULATION AND HEALTH PROGRAM"
+  },
+  {
+   "amount_usd": 48588000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "WOMEN & MEN VOLUNTARY PRACTICES THAT CONTRIBUTE TO REDUCED FERTILITY"
+  },
+  {
+   "amount_usd": 46175000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "POPULATION COMMUNICATION SERVICE II"
+  },
+  {
+   "amount_usd": 36850000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 33368000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "FAMILY PLANNING SERVICES-PATHFINDER"
+  },
+  {
+   "amount_usd": 31310000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "CONTRACEPTIVE TECHNOLOGY RESEARCH PROJEC"
+  },
+  {
+   "amount_usd": 30083000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "VOLUNTARY SURGICAL CONTRACEPTION PROGRAM"
+  },
+  {
+   "amount_usd": 29183000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1997,
+   "last_fy": 1997,
+   "title": "FIELD SUPPORT G/PHN  POP: AFRICA"
+  },
+  {
+   "amount_usd": 25797000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1996,
+   "last_fy": 1998,
+   "title": "HEALTH & FAMILY PLANNING HIV/AIDS PREVEN"
+  }
+ ],
+ "last_fy": 2000,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/population-policy-and-administrative-management/",
+ "projects": 119,
+ "projects_by_first_fy": {
+  "1980": 1,
+  "1983": 1,
+  "1988": 1,
+  "1990": 1,
+  "1991": 1,
+  "1996": 24,
+  "1997": 10,
+  "1998": 3,
+  "1999": 29,
+  "2000": 48
+ },
+ "sector": "Population policy and administrative management"
+}

@@ -1,0 +1,120 @@
+{
+ "amount_single_country_usd": 43009421862.0,
+ "country": "World",
+ "data_date": "2026-11-29",
+ "documents": 941,
+ "first_year": 1992,
+ "iso3": null,
+ "largest_projects": [
+  {
+   "amount_usd": 14666543530.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2017,
+   "last_fy": 2025,
+   "title": "Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)"
+  },
+  {
+   "amount_usd": 4000000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2021,
+   "title": "Contribution for COVID-19 response"
+  },
+  {
+   "amount_usd": 1500488982.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2024,
+   "title": "Procurement and delivery of 500 million Pfizer vaccine doses"
+  },
+  {
+   "amount_usd": 927500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2013,
+   "last_fy": 2024,
+   "title": "Global Partnership for Education (GPE) - Program Contribution"
+  },
+  {
+   "amount_usd": 850000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2025,
+   "last_fy": 2026,
+   "title": "Private Sponsor Entities Pilot"
+  },
+  {
+   "amount_usd": 566000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2008,
+   "last_fy": 2020,
+   "title": "Payment to the Foreign Service Retirement and Disability Fund"
+  },
+  {
+   "amount_usd": 520633000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2009,
+   "title": "Contributions to Global Alliance for Vaccines and Immunization (GAVI)"
+  },
+  {
+   "amount_usd": 502512000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "USAID Geographic and Central Programs:  Operating Expenses (DA)"
+  },
+  {
+   "amount_usd": 450000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Global Health Security in Development (GHSD)"
+  },
+  {
+   "amount_usd": 328552809.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2002,
+   "last_fy": 2015,
+   "title": "Incr'd Use Of Sust. Response To Reduce Hiv Transmission"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 4092,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/world/",
+ "projects": 7442,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 3066400.0,
+  "1993": 3936700.0,
+  "1994": 792800.0,
+  "1995": 188600.0,
+  "1997": 2293200.0,
+  "1998": 7866300.0,
+  "1999": 2366793237.0,
+  "2000": 1896684000.0,
+  "2001": 1267867868.0,
+  "2002": 1740865868.0,
+  "2003": 201421170.0,
+  "2004": 536954079.0,
+  "2005": 253735195.0,
+  "2006": 179169099.0,
+  "2007": 514428798.0,
+  "2008": 735414692.0,
+  "2009": 176700650.0,
+  "2010": 99794104.0,
+  "2011": 87766128.0,
+  "2012": 229664942.0,
+  "2013": 1632371441.0,
+  "2014": 886664037.0,
+  "2015": 732246070.0,
+  "2016": 842767526.0,
+  "2017": 15420377327.0,
+  "2018": 1295384211.0,
+  "2019": 942262635.0,
+  "2020": 1066755777.0,
+  "2021": 6253754805.0,
+  "2022": 1152802099.0,
+  "2023": 1192478097.0,
+  "2024": 382081489.0,
+  "2025": 898476092.0,
+  "2026": 5596426.0
+ }
+}

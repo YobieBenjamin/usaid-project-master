@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2003": 122270329.0,
+  "2004": 270037332.0,
+  "2005": 1515552222.0,
+  "2006": 1171473054.0,
+  "2007": 866734782.0,
+  "2008": 1729247096.0,
+  "2009": 2359095.0,
+  "2010": 474524246.0,
+  "2011": 624601482.0,
+  "2012": 497461879.0
+ },
+ "amount_usd": 7274261517.0,
+ "countries": {
+  "Afghanistan": 193,
+  "Ethiopia": 43,
+  "Ghana": 54,
+  "Haiti": 54,
+  "Indonesia": 64,
+  "Iraq": 63,
+  "Kazakhstan": 42,
+  "Kenya": 47,
+  "Mozambique": 48,
+  "Nepal": 47,
+  "Pakistan": 63,
+  "Sudan": 45,
+  "Thailand": 52,
+  "Ukraine": 127,
+  "United States": 793
+ },
+ "data_date": "2026-11-29",
+ "first_fy": 2003,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/domestic-awardees-undisclosed/",
+ "partner": "DOMESTIC AWARDEES (UNDISCLOSED)",
+ "projects": 2533,
+ "see_also": []
+}
