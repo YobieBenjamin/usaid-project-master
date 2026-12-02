@@ -25,6 +25,7 @@ import argparse
 import collections
 import csv
 import datetime as dt
+import functools
 import hashlib
 import html
 import io
@@ -38,6 +39,9 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import places  # noqa: E402  (which location names are real places; shared with the findability pages)
 
 csv.field_size_limit(2**31 - 1)
 
@@ -166,7 +170,44 @@ def norm_alnum(s) -> str:
 
 
 def split_multi(s):
+    """Identifier lists (project, award and activity numbers): '|', ';', ',' and newlines separate items."""
     return [p.strip() for p in re.split(r"[|;,\n]", str(s or "")) if p.strip()]
+
+
+def split_names(s):
+    """Partner and sector names: only '|' (how the loaders join distinct values), ';' and newlines separate them.
+    Commas are part of names ('Chemonics International, Inc.', 'Policies, Regulations, and Systems')."""
+    return [p.strip() for p in re.split(r"[|;\n]", str(s or "")) if p.strip()]
+
+
+# location names that can only be fragments of a name split at a comma; the validation fails if one appears
+LOCATION_FRAGMENTS = {"republic of", "democratic republic of", "democratic republic of the", "fyr", "state of",
+                      "fed. sts.", "federated states of", "the", "islamic republic of", "united republic of",
+                      "people's republic of", "rep.", "dem. rep.", "north", "south"}
+
+
+@functools.lru_cache(maxsize=None)        # country_converter's regex search is slow; names repeat a lot
+def _one_place(name: str) -> bool:
+    """True when the whole string names one country, territory, former country or named region."""
+    if places.classify(name):
+        return True
+    iso = _coco().convert(name, to="ISO3", not_found=None) if _coco() else None
+    return isinstance(iso, str) and bool(re.fullmatch(r"[A-Z]{3}", iso))
+
+
+def split_countries(s):
+    """Location names: split like split_names; a comma splits a value only when the whole value is not one place
+    ('Korea, Democratic Republic of', 'Palestine, State of' and 'Macedonia, FYR' stay whole) and every part is a
+    recognized place on its own ('Kenya, Uganda' -> Kenya, Uganda)."""
+    out = []
+    for p in split_names(s):
+        if "," in p and not _one_place(p):
+            parts = [x.strip() for x in p.split(",") if x.strip()]
+            if len(parts) > 1 and all(places.classify(x) for x in parts):
+                out += parts
+                continue
+        out.append(p)
+    return out
 
 
 def legacy_project_key(s):
@@ -240,6 +281,22 @@ def fmt_prj(k: str) -> str:
 
 
 _COCO = None
+
+
+def _coco():
+    """The country_converter instance (None when it is not installed: names then pass through unchanged)."""
+    global _COCO
+    if _COCO is None:
+        try:
+            import logging
+            logging.getLogger("country_converter").setLevel(logging.ERROR)
+            import country_converter as coco
+            _COCO = coco.CountryConverter()
+        except Exception:  # noqa: BLE001
+            _COCO = False
+    return _COCO or None
+
+
 _CTRY_CACHE: dict[str, tuple[str, str]] = {}
 
 
@@ -252,6 +309,11 @@ def country_std(name: str) -> tuple[str, str]:
         return _CTRY_CACHE[name]
     global _COCO
     res = (name, "")
+    known = places.classify(name)       # exact ISO 3166 names and aliases, former countries, named regions
+    if known:
+        res = (known[1], known[2])
+        _CTRY_CACHE[name] = res
+        return res
     if not re.search(r"region|regional|world|global|worldwide|unspecified|multi|bilateral, unallocated|"
                      r"administrator|bureau|central|interregional|program", name, re.I):
         try:
@@ -540,7 +602,7 @@ def load_fa(path: Path, all_agencies=False):
     # "activity" spanning dozens of countries with no project/award number. They are country-year
     # totals, not projects: move them to usaid_historical_country_totals.
     agg_ids = [r["rid"] for r in acts
-               if not keys_from_identifier(r["ids"] or "") and len(split_multi(r["countries"])) >= 15]
+               if not keys_from_identifier(r["ids"] or "") and len(split_countries(r["countries"])) >= 15]
     hist = []
     if agg_ids:
         con.execute("CREATE TEMP TABLE agg_ids(i VARCHAR)")
@@ -570,7 +632,7 @@ def activity(src, rid, title, descr, ids, countries, start, end, fy0, fy1, amoun
     return {"uid": f"{src}:{rid}", "src": src, "rid": str(rid), "title": (title or "").strip(),
             "descr": (descr or "").strip(), "ids": ids or "",
             "keys": sorted(set(keys_from_identifier(ids or ""))),
-            "countries": [c for c in split_multi(countries)] if countries else [],
+            "countries": split_countries(countries) if countries else [],
             "start": to_date(start), "end": to_date(end),
             "fy0": fy0, "fy1": fy1, "amounts": amounts,
             "partners": partners or "", "sectors": sectors or ""}
@@ -1312,8 +1374,8 @@ def build(acts, docs, wayback, meta, hub_limit=25, fuzzy=True):
         descr = first(a["descr"] for a in ars if a["src"] in ("fa", "iati")) or first(a["descr"] for a in ars)
         texts = [title, descr] + [a["descr"] for a in ars][:20] + [d.get("abstract", "") for d in dds][:20]
         groups, counts = extract_beneficiaries(texts)
-        partners = sorted({p for a in ars for p in split_multi(a["partners"])} | {d["institution"] for d in dds if d["institution"]})
-        sectors = sorted({p for a in ars for p in split_multi(a["sectors"])})
+        partners = sorted({p for a in ars for p in split_names(a["partners"])} | {d["institution"] for d in dds if d["institution"]})
+        sectors = sorted({p for a in ars for p in split_names(a["sectors"])})
         pdfs = [d["doc_id"] for d in sorted(dds, key=lambda x: x["year"] or 0) if d["doc_key"] in wayback or d.get("aiddata_pdf")]
 
         p = {
@@ -1439,6 +1501,9 @@ def validate(projects, documents, acts, stats):
     tot = sum(p["project_amount_usd"] for p in projects)
     if abs(tot - stats.get("total_project_amount_usd", tot)) > 1:
         errs.append("amount total mismatch")
+    frag = collections.Counter(c for p in projects for c in p["countries"].split("|") if c.strip().lower() in LOCATION_FRAGMENTS)
+    if frag:
+        errs.append("location name fragments (a name split at a comma): " + ", ".join(f"{k!r} x{v}" for k, v in frag.most_common(5)))
     for p in projects:
         if p["coverage_start"] and p["coverage_end"] and p["coverage_start"] > p["coverage_end"]:
             p["match_method"] += "|flag_inverted_dates"
@@ -1624,6 +1689,24 @@ def selftest() -> int:
         "wayback PDF located": next(d for d in documents if d["doc_id"] == "PN-AAA-001")["pdf_wayback_url"].startswith("https://web.archive.org/web/20200101000000id_/"),
         "country summary built": any(c["iso3"] == "BGD" for c in countries),
         "validation passes": not errs,
+        # names with commas stay whole and map to the right country; true lists are split (split_countries)
+        **{f"location {raw!r} -> {want}": [country_std(c) for c in split_countries(raw)] == want for raw, want in [
+            ("Korea, Democratic Republic of", [("North Korea", "PRK")]),
+            ("Korea, Republic of", [("South Korea", "KOR")]),
+            ("Macedonia, FYR", [("North Macedonia", "MKD")]),
+            ("Palestine, State of", [("Palestine", "PSE")]),
+            ("Micronesia, Fed. Sts.", [("Micronesia, Fed. Sts.", "FSM")]),
+            ("Congo, Democratic Republic of the", [("DR Congo", "COD")]),
+            ("Congo, Republic of", [("Congo Republic", "COG")]),
+            ("Central African Republic", [("Central African Republic", "CAF")]),
+            ("Kenya, Uganda", [("Kenya", "KEN"), ("Uganda", "UGA")]),
+            ("Kenya|Korea, Democratic Republic of", [("Kenya", "KEN"), ("North Korea", "PRK")]),
+            ("Africa, Regional", [("Africa, Regional", "")]),
+        ]},
+        "partner and sector names keep their commas": split_names("Chemonics International, Inc.|Policies, Regulations, and Systems")
+                                                      == ["Chemonics International, Inc.", "Policies, Regulations, and Systems"],
+        "validation fails on a location fragment": any("fragments" in e for e in validate(
+            [dict(projects[0], countries="Republic of|South Korea")] + projects[1:], documents, acts, stats)),
     }
     for k, v in checks.items():
         print(f"  {'PASS' if v else 'FAIL'}  {k}")
