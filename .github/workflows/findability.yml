@@ -9,7 +9,8 @@ on:
             ".github/workflows/findability.yml"]
   workflow_dispatch: {}
 permissions: { contents: write, id-token: write, attestations: write }
-concurrency: { group: build, cancel-in-progress: false }
+# every workflow that pushes to main shares one group, so their publish steps never run at the same time
+concurrency: { group: publish-main, cancel-in-progress: false }
 jobs:
   pages:
     runs-on: ubuntu-latest
@@ -21,20 +22,13 @@ jobs:
       - name: Install duckdb (reads the parquet files)
         run: python -m pip install -q "duckdb>=1.1"
       - name: Structural tests on a scratch copy (block on any problem)
-        run: python tests/findability_test.py
-      - name: Generate, check and commit
         run: |
-          cp findability-manifest.txt findability-manifest.prev 2>/dev/null || : > findability-manifest.prev
-          python findability_pages.py
-          python findability.py check .
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html findability-manifest.txt
-          cut -c67- findability-manifest.txt | xargs -r git add --
-          git add -u -- usaid api 2>/dev/null || true
-          if git commit -q -m "Static pages regenerated from results/"; then
-            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin HEAD && echo "changed=1" >> "$GITHUB_ENV"
-          else echo "pages unchanged"; fi
+          python tests/findability_test.py
+          bash tests/publish_race_test.sh      # publish_git.sh: concurrent publishers, re-runs, conflicts
+      - name: Generate, check, commit and push
+        run: |
+          # commits and pushes as a fast-forward of main; regenerates from the merged state if the build pushed first
+          ./publish_git.sh "Static pages regenerated from results/" "stage_pages"
       - name: Attest the manifest of the generated files
         if: env.changed == '1'
         uses: actions/attest-build-provenance@v2

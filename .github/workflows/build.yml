@@ -15,7 +15,8 @@ permissions:
   contents: write
   id-token: write       # signed build attestations for the published files
   attestations: write
-concurrency: { group: build, cancel-in-progress: false }
+# every workflow that pushes to main shares one group, so their publish steps never run at the same time
+concurrency: { group: publish-main, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest

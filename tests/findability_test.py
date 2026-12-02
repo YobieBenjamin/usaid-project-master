@@ -153,6 +153,12 @@ smp = pages
 txt = " ".join(re.sub(r"<[^>]+>", " ", (tmp / f).read_text()) for f in smp)
 plur = sorted(set(re.findall(r"(?<![\d.,$\u2212-])\b1 (?:are|years|components|editions|records|projects|accounts|lines|agencies|partners)\b(?! \()", txt)))
 ok(f"number agreement on {len(smp)} pages: no '1 are' / '1 years'", not plur, plur)
+# cache-busting: index.html loads site/app.js and site/style.css with the hash site/build.sh stamps (sha1, 10 hex)
+idx_now = (ROOT / "index.html").read_text()
+stale = [f for f in ("site/app.js", "site/style.css")
+         if f'{f}?v={hashlib.sha1((ROOT / f).read_bytes()).hexdigest()[:10]}"' not in idx_now]
+ok("index.html carries the current hash of site/app.js and site/style.css (run site/build.sh)", not stale, stale)
+
 if not keep:
     shutil.rmtree(tmp)
 print(f"\nFINDABILITY TESTS {'FAILED (' + str(fails) + ')' if fails else 'PASSED'}")
