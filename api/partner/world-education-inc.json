@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
   "1983": 36775000.0,
-  "1987": 13879000.0,
+  "1985": 10154000.0,
   "2001": 241173322.0,
   "2002": 42494429.0,
   "2003": 16797169.0,
@@ -22,23 +22,23 @@
   "2022": 42427173.0,
   "2024": 3000000.0
  },
- "amount_usd": 837917888.0,
+ "amount_usd": 834192888.0,
  "countries": {
   "680": 3,
+  "Asia Region": 3,
   "Cambodia": 4,
   "Ghana": 9,
-  "Indonesia": 6,
+  "Indonesia": 5,
   "Jordan": 5,
   "Kenya": 5,
   "Laos": 6,
   "Mali": 19,
-  "Nepal": 10,
-  "Philippines": 4,
+  "Nepal": 9,
   "Senegal": 6,
   "South Africa": 5,
-  "Tanzania": 5,
+  "Tanzania": 4,
   "World": 7,
-  "Zimbabwe": 7
+  "Zimbabwe": 6
  },
  "data_date": "2026-12-02",
  "first_fy": 1983,

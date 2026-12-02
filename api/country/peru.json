@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 2644408299.0,
+ "amount_single_country_usd": 2636389299.0,
  "country": "Peru",
  "data_date": "2026-12-02",
- "documents": 11809,
+ "documents": 11937,
  "first_year": 1963,
  "iso3": "PER",
  "largest_projects": [
@@ -78,7 +78,7 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1173,
+ "multi_country_projects": 1175,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/peru/",
  "projects": 3705,
  "single_country_amount_by_first_fy_usd": {
@@ -89,13 +89,13 @@
   "1979": 28800000.0,
   "1980": 32679000.0,
   "1981": 56509000.0,
-  "1982": 57039000.0,
+  "1982": 49409000.0,
   "1983": 59236000.0,
   "1984": 84505000.0,
   "1985": 27208000.0,
-  "1986": 32392000.0,
-  "1987": 22692000.0,
-  "1988": 13286000.0,
+  "1986": 34342000.0,
+  "1987": 21659000.0,
+  "1988": 11980000.0,
   "1989": 4704000.0,
   "1990": 219000.0,
   "1991": 58418000.0,

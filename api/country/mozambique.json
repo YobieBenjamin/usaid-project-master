@@ -2,7 +2,7 @@
  "amount_single_country_usd": 4524219111.0,
  "country": "Mozambique",
  "data_date": "2026-12-02",
- "documents": 1237,
+ "documents": 1230,
  "first_year": 1976,
  "iso3": "MOZ",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1537,
+ "multi_country_projects": 1536,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mozambique/",
- "projects": 3597,
+ "projects": 3596,
  "single_country_amount_by_first_fy_usd": {
   "1985": 26550000.0,
   "1986": 9570000.0,

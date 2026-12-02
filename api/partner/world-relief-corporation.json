@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
   "1997": 37437000.0,
-  "2001": 154964955.0,
+  "2001": 123667185.0,
   "2002": 4558023.0,
   "2003": 17503843.0,
   "2004": 124236076.0,
@@ -26,9 +26,10 @@
   "2024": 5500000.0,
   "2025": 767620.0
  },
- "amount_usd": 513930300.0,
+ "amount_usd": 482632530.0,
  "countries": {
   "122": 2,
+  "367": 2,
   "696": 3,
   "Burundi": 10,
   "Cambodia": 9,
@@ -37,7 +38,6 @@
   "Kenya": 3,
   "Malawi": 7,
   "Mozambique": 14,
-  "Nicaragua": 3,
   "Private and Development Cooperation": 3,
   "Rwanda": 12,
   "South Sudan": 6,
@@ -50,6 +50,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-relief-corporation/",
  "partner": "World Relief Corporation",
- "projects": 77,
+ "projects": 76,
  "see_also": []
 }

@@ -1,5 +1,5 @@
 {
- "amount_usd": 30405468704.0,
+ "amount_usd": 30405403207.0,
  "countries": {
   "Afghanistan": 86,
   "Cambodia": 91,
@@ -88,15 +88,15 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2020,
-   "title": "BRDG Task Order 2: SO4 Governance"
+   "title": "National Capacity Development Project (Tatweer)"
   }
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/rule-of-law-and-human-rights/",
- "projects": 1900,
+ "projects": 1899,
  "projects_by_first_fy": {
   "2001": 89,
-  "2002": 62,
+  "2002": 61,
   "2003": 43,
   "2004": 43,
   "2005": 51,

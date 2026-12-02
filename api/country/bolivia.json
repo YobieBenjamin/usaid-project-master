@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 1706337168.0,
+ "amount_single_country_usd": 1629145168.0,
  "country": "Bolivia",
  "data_date": "2026-12-02",
- "documents": 9819,
+ "documents": 9767,
  "first_year": 1962,
  "iso3": "BOL",
  "largest_projects": [
@@ -19,13 +19,6 @@
    "first_fy": 1987,
    "last_fy": 1991,
    "title": "MULTI-SECTOR AID"
-  },
-  {
-   "amount_usd": 52528000.0,
-   "basis": "AidData/OECD CRS commitments",
-   "first_fy": 1983,
-   "last_fy": 1985,
-   "title": "DISASTER RECOVERY"
   },
   {
    "amount_usd": 49962000.0,
@@ -75,12 +68,19 @@
    "first_fy": 1999,
    "last_fy": 1999,
    "title": "CHILD SURVIVAL & DISEASE FUND"
+  },
+  {
+   "amount_usd": 18276000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1994,
+   "last_fy": 1994,
+   "title": "5110617  COCHABAMBA REGIONAL DEVELOPMENT"
   }
  ],
  "last_year": 2026,
  "multi_country_projects": 408,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bolivia/",
- "projects": 2169,
+ "projects": 2170,
  "single_country_amount_by_first_fy_usd": {
   "1973": 26300000.0,
   "1974": 79103000.0,
@@ -88,15 +88,15 @@
   "1976": 8500000.0,
   "1977": 23200000.0,
   "1978": 28300000.0,
-  "1979": 24000000.0,
+  "1979": 10000000.0,
   "1981": 1546000.0,
   "1982": 24481000.0,
-  "1983": 59608000.0,
+  "1983": 9938000.0,
   "1984": 21736000.0,
   "1985": 8656000.0,
-  "1986": 77989000.0,
-  "1987": 83209000.0,
-  "1988": 58772000.0,
+  "1986": 82476000.0,
+  "1987": 84209000.0,
+  "1988": 39763000.0,
   "1989": 10319000.0,
   "1990": 2901000.0,
   "1991": 12531000.0,

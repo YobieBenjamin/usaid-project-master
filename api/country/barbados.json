@@ -36,17 +36,17 @@
   },
   {
    "amount_usd": 0.0,
-   "basis": null,
-   "first_fy": null,
-   "last_fy": null,
-   "title": "AID housing needs assessment model : user's manual"
-  },
-  {
-   "amount_usd": 0.0,
    "basis": "reference only: USAspending/IATI (not counted in totals)",
    "first_fy": 2012,
    "last_fy": 2012,
    "title": "Administration and Oversight"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Agency for International Development manual of housing needs assessment model : user's manual"
   },
   {
    "amount_usd": 0.0,

@@ -2,7 +2,7 @@
  "amount_single_country_usd": 778845709.0,
  "country": "Guinea",
  "data_date": "2026-12-02",
- "documents": 4608,
+ "documents": 4601,
  "first_year": 1963,
  "iso3": "GIN",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 958,
+ "multi_country_projects": 956,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guinea/",
- "projects": 1735,
+ "projects": 1733,
  "single_country_amount_by_first_fy_usd": {
   "1980": 5200000.0,
   "1981": 2800000.0,

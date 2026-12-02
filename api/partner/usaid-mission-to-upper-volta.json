@@ -1,14 +1,14 @@
 {
  "amount_by_first_fy": {
-  "1977": 1000000.0,
+  "1980": 8780000.0,
   "1981": 7737000.0,
   "1982": 4989000.0,
   "1983": 252380000.0,
-  "1985": 1240000.0,
+  "1985": 40000.0,
   "1986": 230000.0,
   "1988": 4000000.0
  },
- "amount_usd": 271576000.0,
+ "amount_usd": 278156000.0,
  "countries": {
   "Africa Regional": 8,
   "Area Development Office - Niamey": 1,
@@ -17,9 +17,9 @@
   "Burkina Faso": 28,
   "Cabo Verde": 1,
   "Development Support": 1,
+  "Ecuador": 1,
   "Egypt": 2,
   "Haiti": 2,
-  "Indonesia": 2,
   "Nepal": 3,
   "Niger": 2,
   "Sahel Regional": 6,
@@ -27,11 +27,11 @@
   "Technical Assistance": 8
  },
  "data_date": "2026-12-02",
- "first_fy": 1977,
+ "first_fy": 1980,
  "last_fy": 1991,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-upper-volta/",
  "partner": "USAID. Mission to Upper Volta",
- "projects": 39,
+ "projects": 38,
  "see_also": []
 }

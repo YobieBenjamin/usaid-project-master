@@ -12,11 +12,11 @@
   "2010": 53300628.0,
   "2011": 249749101.0,
   "2012": 11403216.0,
-  "2013": 41802849.0,
+  "2013": 38806127.0,
   "2014": 10548323.0,
   "2015": 0.0
  },
- "amount_usd": 1763628740.0,
+ "amount_usd": 1760632018.0,
  "countries": {
   "Bangladesh": 17,
   "Brazil": 12,
@@ -36,7 +36,7 @@
  },
  "data_date": "2026-12-02",
  "first_fy": 1996,
- "last_fy": 2024,
+ "last_fy": 2023,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/development-and-training-services-inc-dts/",
  "partner": "Development & Training Services, Inc. (dTS)",

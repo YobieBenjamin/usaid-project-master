@@ -1,17 +1,16 @@
 {
  "amount_by_first_fy": {
   "1973": 7600000.0,
-  "1977": 6630000.0,
-  "1978": 11000000.0,
-  "1980": 188351000.0,
-  "1981": 76919000.0,
-  "1982": 294073000.0,
-  "1983": 12100000.0,
-  "1984": 38475000.0,
-  "1985": 19660000.0,
-  "1986": 36538000.0
+  "1977": 11550000.0,
+  "1980": 173985000.0,
+  "1981": 102919000.0,
+  "1982": 290023000.0,
+  "1983": 14950000.0,
+  "1984": 31864000.0,
+  "1985": 33224000.0,
+  "1986": 5538000.0
  },
- "amount_usd": 691346000.0,
+ "amount_usd": 671653000.0,
  "countries": {
   "Africa Regional": 11,
   "Bangladesh": 9,
@@ -24,17 +23,17 @@
   "Nepal": 10,
   "Peru": 10,
   "Philippines": 9,
-  "Population and Humanitarian Assistance": 42,
+  "Population and Humanitarian Assistance": 40,
   "Senegal": 10,
   "Tanzania": 10,
-  "Thailand": 14
+  "Thailand": 12
  },
  "data_date": "2026-12-02",
  "first_fy": 1973,
- "last_fy": 1993,
+ "last_fy": 1991,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/american-public-health-association/",
  "partner": "American Public Health Association",
- "projects": 106,
+ "projects": 104,
  "see_also": []
 }

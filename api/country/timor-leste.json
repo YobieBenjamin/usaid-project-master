@@ -2,7 +2,7 @@
  "amount_single_country_usd": 306815644.0,
  "country": "Timor-Leste",
  "data_date": "2026-12-02",
- "documents": 268,
+ "documents": 272,
  "first_year": 1981,
  "iso3": "TLS",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 736,
+ "multi_country_projects": 735,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/timor-leste/",
- "projects": 1171,
+ "projects": 1170,
  "single_country_amount_by_first_fy_usd": {
   "2000": 6089200.0,
   "2001": 20668846.0,

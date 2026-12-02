@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 1679045719.0,
+ "amount_single_country_usd": 1682770719.0,
  "country": "Nepal",
  "data_date": "2026-12-02",
- "documents": 10113,
+ "documents": 10081,
  "first_year": 1963,
  "iso3": "NPL",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1195,
+ "multi_country_projects": 1193,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nepal/",
- "projects": 2204,
+ "projects": 2202,
  "single_country_amount_by_first_fy_usd": {
   "1973": 7000000.0,
   "1980": 23312000.0,
@@ -88,9 +88,9 @@
   "1982": 8187000.0,
   "1983": 4876000.0,
   "1984": 13945000.0,
-  "1985": 35643000.0,
+  "1985": 25489000.0,
   "1986": 29528000.0,
-  "1987": 6756000.0,
+  "1987": 20635000.0,
   "1988": 900000.0,
   "1989": 15667000.0,
   "1990": 5314000.0,

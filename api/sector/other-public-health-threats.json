@@ -1,5 +1,5 @@
 {
- "amount_usd": 46125013231.0,
+ "amount_usd": 46124747679.0,
  "countries": {
   "Cambodia": 112,
   "El Salvador": 140,
@@ -15,7 +15,7 @@
   "Sub-Saharan Africa Region": 168,
   "Tanzania": 119,
   "Uganda": 119,
-  "World": 529
+  "World": 531
  },
  "data_date": "2026-12-02",
  "first_fy": 2001,
@@ -32,7 +32,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "DELIVER Avian Influenza Task Order"
+   "title": "Deliver Project for Malaria"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,15 +93,15 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/other-public-health-threats/",
- "projects": 1968,
+ "projects": 1970,
  "projects_by_first_fy": {
-  "2001": 218,
+  "2001": 219,
   "2002": 168,
   "2003": 134,
   "2004": 134,
   "2005": 156,
   "2006": 171,
-  "2007": 139,
+  "2007": 140,
   "2008": 80,
   "2009": 56,
   "2010": 56,

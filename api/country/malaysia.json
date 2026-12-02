@@ -2,7 +2,7 @@
  "amount_single_country_usd": 1252709.0,
  "country": "Malaysia",
  "data_date": "2026-12-02",
- "documents": 4709,
+ "documents": 4715,
  "first_year": 1962,
  "iso3": "MYS",
  "largest_projects": [
@@ -64,17 +64,17 @@
   },
   {
    "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "Impact of improved water supplies and excreta disposal facilities on diarrheal morbidity, growth and mortality among children"
+  },
+  {
+   "amount_usd": 0.0,
    "basis": "reference only: USAspending/IATI (not counted in totals)",
    "first_fy": null,
    "last_fy": null,
    "title": "Protection, Assistance and Solutions"
-  },
-  {
-   "amount_usd": 0.0,
-   "basis": null,
-   "first_fy": null,
-   "last_fy": null,
-   "title": "Relationship between literacy and feeding patterns on infant mortality : the interaction with water and sanitation"
   }
  ],
  "last_year": 2026,

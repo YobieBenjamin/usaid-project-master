@@ -15,7 +15,7 @@
   "Tanzania": 80,
   "Ukraine": 84,
   "Uzbekistan": 77,
-  "World": 311
+  "World": 312
  },
  "data_date": "2026-12-02",
  "first_fy": 2001,
@@ -74,7 +74,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
   },
   {
    "amount_usd": 251498390.0,
@@ -93,19 +93,19 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/civil-society/",
- "projects": 2341,
+ "projects": 2343,
  "projects_by_first_fy": {
   "2001": 93,
   "2002": 91,
   "2003": 53,
   "2004": 50,
   "2005": 65,
-  "2006": 79,
+  "2006": 80,
   "2007": 171,
   "2008": 173,
   "2009": 111,
   "2010": 90,
-  "2011": 105,
+  "2011": 106,
   "2012": 91,
   "2013": 149,
   "2014": 104,

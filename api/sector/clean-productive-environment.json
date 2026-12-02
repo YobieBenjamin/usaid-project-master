@@ -1,21 +1,21 @@
 {
- "amount_usd": 21558102009.0,
+ "amount_usd": 21529189306.0,
  "countries": {
-  "Asia Region": 96,
+  "Asia Region": 100,
   "Eastern Asia Region": 76,
   "Eastern Europe Region": 73,
   "Eurasia Region": 75,
   "India": 96,
   "Indonesia": 117,
   "Kenya": 100,
-  "Latin America and Caribbean Region": 90,
-  "Middle East and North Africa Region": 71,
+  "Latin America and Caribbean Region": 89,
+  "Middle East and North Africa Region": 74,
   "Peru": 79,
   "Philippines": 105,
   "Sub-Saharan Africa Region": 155,
   "Tanzania": 83,
   "United States": 86,
-  "World": 396
+  "World": 397
  },
  "data_date": "2026-12-02",
  "first_fy": 2001,
@@ -53,7 +53,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2020,
-   "title": "BRDG Task Order 2: SO4 Governance"
+   "title": "National Capacity Development Project (Tatweer)"
   },
   {
    "amount_usd": 363141920.0,
@@ -74,7 +74,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2021,
-   "title": "GCC Training, Outreach and Communications (TOC) Task Order"
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
   },
   {
    "amount_usd": 287926608.0,
@@ -88,19 +88,19 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
   }
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/clean-productive-environment/",
- "projects": 1709,
+ "projects": 1712,
  "projects_by_first_fy": {
-  "2001": 172,
-  "2002": 122,
+  "2001": 175,
+  "2002": 121,
   "2003": 71,
   "2004": 81,
   "2005": 97,
-  "2006": 96,
+  "2006": 97,
   "2007": 69,
   "2008": 71,
   "2009": 55,

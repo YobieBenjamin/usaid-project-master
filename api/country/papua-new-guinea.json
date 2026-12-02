@@ -2,7 +2,7 @@
  "amount_single_country_usd": 72740142.0,
  "country": "Papua New Guinea",
  "data_date": "2026-12-02",
- "documents": 530,
+ "documents": 526,
  "first_year": 1980,
  "iso3": "PNG",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 399,
+ "multi_country_projects": 398,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/papua-new-guinea/",
- "projects": 465,
+ "projects": 464,
  "single_country_amount_by_first_fy_usd": {
   "2008": 0.0,
   "2011": 3066.0,

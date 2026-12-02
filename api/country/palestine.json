@@ -1,5 +1,5 @@
 {
- "amount_single_country_usd": 6330798101.0,
+ "amount_single_country_usd": 6323724101.0,
  "country": "Palestine",
  "data_date": "2026-12-02",
  "documents": 304,
@@ -78,11 +78,11 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 908,
+ "multi_country_projects": 907,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/palestine/",
- "projects": 1999,
+ "projects": 1997,
  "single_country_amount_by_first_fy_usd": {
-  "1992": 9252900.0,
+  "1992": 2178900.0,
   "1993": 31257900.0,
   "1994": 57687200.0,
   "1995": 80262000.0,

@@ -1,13 +1,14 @@
 {
  "amount_by_first_fy": {
-  "1982": 173585000.0,
+  "1982": 172835000.0,
   "1983": 4413000.0,
-  "1985": 5602000.0,
+  "1985": 6002000.0,
   "1986": 175000.0,
+  "1989": 6000000.0,
   "1991": 300000.0,
   "1996": 29999000.0
  },
- "amount_usd": 214074000.0,
+ "amount_usd": 219724000.0,
  "countries": {
   "Africa Regional": 5,
   "Botswana": 4,
@@ -31,6 +32,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-private-enterprise-ofc-of-housing-and-urban-programs/",
  "partner": "USAID. Bur. for Private Enterprise. Ofc. of Housing and Urban Programs",
- "projects": 51,
+ "projects": 52,
  "see_also": []
 }

@@ -2,7 +2,7 @@
  "amount_single_country_usd": 4416609715.0,
  "country": "India",
  "data_date": "2026-12-02",
- "documents": 11648,
+ "documents": 11632,
  "first_year": 1962,
  "iso3": "IND",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1232,
+ "multi_country_projects": 1227,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/india/",
- "projects": 2959,
+ "projects": 2954,
  "single_country_amount_by_first_fy_usd": {
   "1978": 68000000.0,
   "1979": 80000000.0,

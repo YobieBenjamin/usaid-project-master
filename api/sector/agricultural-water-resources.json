@@ -1,6 +1,7 @@
 {
  "amount_usd": 1298359000.0,
  "countries": {
+  "Africa Regional": 3,
   "Asia, Regional Programs, Regional Programs": 4,
   "Bilateral, unspecified": 3,
   "Dominican Republic": 4,
@@ -14,7 +15,6 @@
   "Philippines": 3,
   "Senegal": 10,
   "Sri Lanka": 4,
-  "Sudan": 3,
   "Thailand": 5
  },
  "data_date": "2026-12-02",

@@ -14,21 +14,21 @@
  },
  "amount_usd": 299874000.0,
  "countries": {
-  "Bolivia": 7,
+  "Bolivia": 8,
   "Brazil": 18,
-  "Chile": 9,
+  "Chile": 8,
   "Colombia": 11,
   "Costa Rica": 4,
-  "Ecuador": 4,
-  "El Salvador": 3,
+  "Ecuador": 3,
   "Guatemala": 6,
   "Guyana": 4,
   "Haiti": 4,
   "Honduras": 12,
-  "Jamaica": 4,
+  "Jamaica": 3,
+  "Nicaragua": 3,
   "Panama": 7,
   "Paraguay": 8,
-  "Peru": 15
+  "Peru": 14
  },
  "data_date": "2026-12-02",
  "first_fy": 1973,
@@ -36,6 +36,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-latin-america/",
  "partner": "USAID. Ofc. of the Auditor General. Area Auditor General. Latin America",
- "projects": 98,
+ "projects": 99,
  "see_also": []
 }

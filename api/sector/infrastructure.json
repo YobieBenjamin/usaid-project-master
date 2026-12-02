@@ -1,5 +1,5 @@
 {
- "amount_usd": 30507860102.0,
+ "amount_usd": 30507368605.0,
  "countries": {
   "Afghanistan": 144,
   "Eastern Europe Region": 83,
@@ -7,7 +7,7 @@
   "Eurasia Region": 87,
   "Georgia": 79,
   "Haiti": 72,
-  "India": 75,
+  "India": 74,
   "Indonesia": 57,
   "Liberia": 106,
   "Pakistan": 104,
@@ -15,7 +15,7 @@
   "Sub-Saharan Africa Region": 147,
   "Ukraine": 71,
   "West Africa Region": 59,
-  "World": 294
+  "World": 295
  },
  "data_date": "2026-12-02",
  "first_fy": 2001,
@@ -102,12 +102,12 @@
   "2005": 37,
   "2006": 32,
   "2007": 97,
-  "2008": 94,
+  "2008": 93,
   "2009": 51,
   "2010": 58,
   "2011": 50,
   "2012": 61,
-  "2013": 136,
+  "2013": 137,
   "2014": 69,
   "2015": 47,
   "2016": 53,

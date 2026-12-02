@@ -12,8 +12,8 @@
   "Haiti": 7,
   "Indonesia": 7,
   "Kenya": 7,
-  "Latin America and Caribbean Region": 80,
-  "Peru": 61,
+  "Latin America and Caribbean Region": 81,
+  "Peru": 62,
   "United States": 11,
   "World": 16
  },
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
+   "title": "Support Program for Economic and Enterprise Development (SPEED)"
   },
   {
    "amount_usd": 263439399.0,
@@ -60,7 +60,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2007,
    "last_fy": 2020,
-   "title": "Peru and Andean Trade Capacity Building (PATCB) Program"
+   "title": "Support for Trade Acceleration (STAR Plus)"
   },
   {
    "amount_usd": 196563481.0,
@@ -93,7 +93,7 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/counter-narcotics/",
- "projects": 259,
+ "projects": 260,
  "projects_by_first_fy": {
   "2001": 4,
   "2002": 8,
@@ -102,7 +102,7 @@
   "2005": 11,
   "2006": 14,
   "2007": 13,
-  "2008": 34,
+  "2008": 35,
   "2009": 26,
   "2010": 17,
   "2011": 14,

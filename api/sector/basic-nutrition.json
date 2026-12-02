@@ -3,15 +3,15 @@
  "countries": {
   "Africa, Regional Programs, Regional Programs": 6,
   "Africa, South of Sahara, Regional Programs": 5,
+  "America, Regional Programs, Regional Programs": 4,
   "Bilateral, unspecified": 45,
   "Bolivia": 6,
   "Cambodia": 5,
   "Development Support": 5,
-  "Guatemala": 8,
-  "Haiti": 7,
+  "Guatemala": 7,
+  "Haiti": 6,
   "India": 7,
   "Indonesia": 7,
-  "Mali": 5,
   "Mozambique": 5,
   "Nicaragua": 5,
   "Peru": 11,
@@ -81,7 +81,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1997,
    "last_fy": 1998,
-   "title": "MONITORING AND EVAULATION TO ACCESS AND USE RESULTS (MEASURE)"
+   "title": "MONITORING AND EVALUATION TO ACCCESS AND USE RESULTS (MEASURE)"
   },
   {
    "amount_usd": 22222000.0,

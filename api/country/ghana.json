@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 2080879826.0,
+ "amount_single_country_usd": 2089491826.0,
  "country": "Ghana",
  "data_date": "2026-12-02",
- "documents": 8731,
+ "documents": 8656,
  "first_year": 1963,
  "iso3": "GHA",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1415,
+ "multi_country_projects": 1409,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ghana/",
- "projects": 2997,
+ "projects": 2992,
  "single_country_amount_by_first_fy_usd": {
   "1973": 19000000.0,
   "1976": 10000000.0,
@@ -89,7 +89,7 @@
   "1982": 1368000.0,
   "1985": 15530000.0,
   "1988": 6020000.0,
-  "1989": 2820000.0,
+  "1989": 11432000.0,
   "1990": 13810000.0,
   "1991": 14340000.0,
   "1992": 73836300.0,

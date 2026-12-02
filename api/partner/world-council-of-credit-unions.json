@@ -1,10 +1,10 @@
 {
  "amount_by_first_fy": {
+  "1981": 15942000.0,
   "1983": 838000.0,
   "1985": 104000.0,
   "1986": 11850000.0,
-  "1988": 1000000.0,
-  "1992": 3000000.0,
+  "1992": 6300000.0,
   "2001": 206609080.0,
   "2002": 77221163.0,
   "2003": 1588579.0,
@@ -22,7 +22,7 @@
   "2020": 28000000.0,
   "2024": 5099650.0
  },
- "amount_usd": 443158323.0,
+ "amount_usd": 461400323.0,
  "countries": {
   "Bolivia": 9,
   "Ecuador": 6,
@@ -31,21 +31,21 @@
   "Honduras": 2,
   "Mexico": 5,
   "Nicaragua": 2,
+  "Niger": 2,
   "North Macedonia": 4,
   "Peru": 2,
   "Philippines": 4,
   "Romania": 4,
   "Sub-Saharan Africa Region": 6,
   "United States": 2,
-  "Uzbekistan": 2,
   "World": 22
  },
  "data_date": "2026-12-02",
- "first_fy": 1983,
+ "first_fy": 1981,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-council-of-credit-unions/",
  "partner": "World Council of Credit Unions",
- "projects": 79,
+ "projects": 80,
  "see_also": []
 }

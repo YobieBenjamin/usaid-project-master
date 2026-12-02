@@ -1,8 +1,8 @@
 {
- "amount_usd": 62332529182.0,
+ "amount_usd": 62326081512.0,
  "countries": {
   "Afghanistan": 201,
-  "Eastern Europe Region": 165,
+  "Eastern Europe Region": 167,
   "El Salvador": 180,
   "Ethiopia": 131,
   "Guatemala": 124,
@@ -13,7 +13,7 @@
   "Mali": 134,
   "Nigeria": 127,
   "Pakistan": 163,
-  "Sub-Saharan Africa Region": 172,
+  "Sub-Saharan Africa Region": 173,
   "Ukraine": 160,
   "World": 507
  },
@@ -32,7 +32,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "DELIVER Avian Influenza Task Order"
+   "title": "Deliver Project for Malaria"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,14 +93,14 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/good-governance/",
- "projects": 4099,
+ "projects": 4100,
  "projects_by_first_fy": {
-  "2001": 305,
-  "2002": 212,
-  "2003": 141,
+  "2001": 308,
+  "2002": 211,
+  "2003": 142,
   "2004": 167,
-  "2005": 228,
-  "2006": 246,
+  "2005": 227,
+  "2006": 245,
   "2007": 308,
   "2008": 272,
   "2009": 177,

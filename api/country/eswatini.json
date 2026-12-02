@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 363191828.0,
+ "amount_single_country_usd": 367276828.0,
  "country": "Eswatini",
  "data_date": "2026-12-02",
- "documents": 3321,
+ "documents": 3324,
  "first_year": 1969,
  "iso3": "SWZ",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 479,
+ "multi_country_projects": 477,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eswatini/",
- "projects": 695,
+ "projects": 693,
  "single_country_amount_by_first_fy_usd": {
   "1974": 750000.0,
   "1978": 5400000.0,
@@ -88,8 +88,8 @@
   "1980": 4400000.0,
   "1981": 9185000.0,
   "1982": 11452000.0,
-  "1983": 1089000.0,
-  "1984": 9483000.0,
+  "1983": 5629000.0,
+  "1984": 9028000.0,
   "1985": 17032000.0,
   "1986": 6325000.0,
   "1987": 1980000.0,

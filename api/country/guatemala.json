@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 2904813052.0,
+ "amount_single_country_usd": 2907593052.0,
  "country": "Guatemala",
  "data_date": "2026-12-02",
- "documents": 10754,
+ "documents": 10801,
  "first_year": 1960,
  "iso3": "GTM",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1245,
+ "multi_country_projects": 1244,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guatemala/",
- "projects": 3420,
+ "projects": 3419,
  "single_country_amount_by_first_fy_usd": {
   "1973": 4680000.0,
   "1975": 32500000.0,
@@ -94,9 +94,9 @@
   "1984": 16652000.0,
   "1985": 50327000.0,
   "1986": 313755000.0,
-  "1987": 56176000.0,
+  "1987": 75376000.0,
   "1988": 15387000.0,
-  "1989": 109661000.0,
+  "1989": 93241000.0,
   "1990": 20502000.0,
   "1991": 15538000.0,
   "1992": 54537500.0,

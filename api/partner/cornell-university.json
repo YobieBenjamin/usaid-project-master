@@ -1,11 +1,10 @@
 {
  "amount_by_first_fy": {
-  "1977": 13576000.0,
-  "1979": 2850000.0,
+  "1979": 15300000.0,
   "1980": 7300000.0,
   "1982": 1560000.0,
-  "1987": 6730000.0,
-  "1989": 1880000.0,
+  "1985": 9799000.0,
+  "1987": 1000000.0,
   "1996": 6264000.0,
   "2001": 52250412.0,
   "2002": 78212914.0,
@@ -27,7 +26,7 @@
   "2023": 7556.0,
   "2024": 1000000.0
  },
- "amount_usd": 589972810.0,
+ "amount_usd": 591035810.0,
  "countries": {
   "Africa Regional": 6,
   "Bangladesh": 8,
@@ -40,13 +39,13 @@
   "Nepal": 6,
   "Philippines": 11,
   "Sub-Saharan Africa Region": 5,
-  "Technical Assistance": 13,
+  "Technical Assistance": 14,
   "Thailand": 6,
   "Uganda": 9,
   "World": 19
  },
  "data_date": "2026-12-02",
- "first_fy": 1977,
+ "first_fy": 1979,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/cornell-university/",

@@ -1,9 +1,9 @@
 {
- "amount_usd": 114233032520.0,
+ "amount_usd": 114223852365.0,
  "countries": {
-  "Ethiopia": 399,
+  "Ethiopia": 400,
   "Ghana": 205,
-  "Haiti": 216,
+  "Haiti": 215,
   "Kenya": 475,
   "Malawi": 260,
   "Mozambique": 538,
@@ -11,10 +11,10 @@
   "Nigeria": 450,
   "Rwanda": 209,
   "South Africa": 495,
-  "Sub-Saharan Africa Region": 245,
+  "Sub-Saharan Africa Region": 246,
   "Tanzania": 377,
   "Uganda": 393,
-  "World": 812,
+  "World": 813,
   "Zambia": 317
  },
  "data_date": "2026-12-02",
@@ -53,7 +53,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "DELIVER Avian Influenza Task Order"
+   "title": "Deliver Project for Malaria"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,17 +93,17 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/hiv-aids/",
- "projects": 4658,
+ "projects": 4661,
  "projects_by_first_fy": {
   "2001": 178,
   "2002": 130,
   "2003": 119,
-  "2004": 125,
+  "2004": 126,
   "2005": 182,
   "2006": 200,
-  "2007": 385,
-  "2008": 374,
-  "2009": 275,
+  "2007": 387,
+  "2008": 373,
+  "2009": 276,
   "2010": 224,
   "2011": 263,
   "2012": 205,

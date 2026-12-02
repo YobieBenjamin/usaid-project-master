@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 370480276.0,
+ "amount_single_country_usd": 377980276.0,
  "country": "Thailand",
  "data_date": "2026-12-02",
- "documents": 12584,
+ "documents": 12627,
  "first_year": 1958,
  "iso3": "THA",
  "largest_projects": [
@@ -78,14 +78,15 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 716,
+ "multi_country_projects": 717,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/thailand/",
- "projects": 1421,
+ "projects": 1424,
  "single_country_amount_by_first_fy_usd": {
   "1973": 8325000.0,
   "1975": 3800000.0,
   "1976": 2600000.0,
   "1977": 7500000.0,
+  "1978": 7500000.0,
   "1979": 8000000.0,
   "1980": 28029000.0,
   "1981": 22880000.0,

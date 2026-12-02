@@ -2,7 +2,7 @@
  "amount_single_country_usd": 907392559.0,
  "country": "Morocco",
  "data_date": "2026-12-02",
- "documents": 7779,
+ "documents": 7777,
  "first_year": 1966,
  "iso3": "MAR",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 720,
+ "multi_country_projects": 721,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/morocco/",
- "projects": 1469,
+ "projects": 1470,
  "single_country_amount_by_first_fy_usd": {
   "1973": 10000000.0,
   "1976": 13000000.0,

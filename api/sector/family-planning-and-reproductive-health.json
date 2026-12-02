@@ -1,5 +1,5 @@
 {
- "amount_usd": 66132964232.0,
+ "amount_usd": 66130381679.0,
  "countries": {
   "Bangladesh": 127,
   "DR Congo": 134,
@@ -11,10 +11,10 @@
   "Mali": 147,
   "Mozambique": 171,
   "Nigeria": 177,
-  "Sub-Saharan Africa Region": 163,
+  "Sub-Saharan Africa Region": 162,
   "Tanzania": 187,
   "Uganda": 181,
-  "World": 452,
+  "World": 451,
   "Zambia": 132
  },
  "data_date": "2026-12-02",
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "DELIVER Avian Influenza Task Order"
+   "title": "Deliver Project for Malaria"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,10 +93,10 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/family-planning-and-reproductive-health/",
- "projects": 1903,
+ "projects": 1902,
  "projects_by_first_fy": {
   "2001": 87,
-  "2002": 57,
+  "2002": 56,
   "2003": 42,
   "2004": 36,
   "2005": 60,

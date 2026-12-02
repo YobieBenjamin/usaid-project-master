@@ -6,9 +6,9 @@
 
 ## Key figures (generated from the data)
 
-- Projects: 135,569; with a dollar amount: 74,929
+- Projects: 135,556; with a dollar amount: 74,943
 - Sum of project amounts (nominal U.S. dollars): $583B
-- Projects with a country: 129,058; documents: 74,350
+- Projects with a country: 129,045; documents: 74,350
 - Pages: 189 countries and regions, 133 sectors, 54 fiscal years, 440 implementing partners
 
 ## How to cite
@@ -342,7 +342,6 @@ Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-p
 - Embassy Products & Logistics (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/embassy-products-and-logistics/
 - EnCompass, LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/encompass-llc/
 - EngenderHealth (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/engenderhealth/
-- ePlus, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/eplus-inc/
 - Ernst & Young, LLP (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ernst-and-young-llp/
 - Eurasia Foundation (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/eurasia-foundation/
 - European Bank for Reconstruction and Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/european-bank-for-reconstruction-and-development/
@@ -477,6 +476,7 @@ Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-p
 - Norwegian People's Aid (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norwegian-people-s-aid/
 - Norwegian Refugee Council (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/norwegian-refugee-council/
 - Nova International, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/nova-international-inc/
+- Ohio State University (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ohio-state-university/
 - Open System Sciences, Inc. (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/open-system-sciences-inc/
 - Opportunities Industrialization Centers International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/opportunities-industrialization-centers-international/
 - Opportunity International (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/opportunity-international/
@@ -577,14 +577,13 @@ Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-p
 - University Research Co., LLC (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-research-co-llc/
 - University System of Maryland (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-system-of-maryland/
 - Urban Institute (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/urban-institute/
-- USAID. Bur. for Africa. Ofc. of Development Resources (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-ofc-of-development-resources/
-- USAID. Bur. for Africa. Regional Economic Development Services Ofc. (REDSO) West and Central Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-regional-economic-development-services-ofc-redso-west-and-c/
+- USAID. Bur. for Africa. Ofc. of Regional Affairs (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-ofc-of-regional-affairs/
 - USAID. Bur. for Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa/
 - USAID. Bur. for Asia and Near East (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-asia-and-near-east/
 - USAID. Bur. for Development Support. Ofc. of Agriculture (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-development-support-ofc-of-agriculture/
 - USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Food for Peace (FFP) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-food-for-peace-ffp/
+- USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Private and Voluntary Cooperation (PVC) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-private-and-volunta/
 - USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Program Policy and Management (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-program-policy-and/
-- USAID. Bur. for Food for Peace and Voluntary Assistance (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance/
 - USAID. Bur. for Latin America and the Caribbean. Ofc. of Development Resources (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-latin-america-and-the-caribbean-ofc-of-development-resources/
 - USAID. Bur. for Latin America and the Caribbean. Regional Ofc. for Central American Programs (ROCAP) (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-latin-america-and-the-caribbean-regional-ofc-for-central-american/
 - USAID. Bur. for Latin America and the Caribbean (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-latin-america-and-the-caribbean/
@@ -606,13 +605,13 @@ Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-p
 - USAID. Bur. for Science and Technology. Ofc. of Rural and Institutional Development (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-rural-and-institutional-development/
 - USAID. Mission to Bangladesh (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-bangladesh/
 - USAID. Mission to Bolivia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-bolivia/
-- USAID. Mission to Cameroon (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-cameroon/
 - USAID. Mission to Colombia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-colombia/
 - USAID. Mission to Costa Rica (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-costa-rica/
 - USAID. Mission to Dominican Republic (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-dominican-republic/
 - USAID. Mission to Ecuador (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-ecuador/
 - USAID. Mission to Egypt (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-egypt/
 - USAID. Mission to El Salvador (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-el-salvador/
+- USAID. Mission to Ghana (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-ghana/
 - USAID. Mission to Guatemala (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-guatemala/
 - USAID. Mission to Haiti (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-haiti/
 - USAID. Mission to Honduras (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-honduras/
@@ -637,6 +636,7 @@ Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-p
 - USAID. Mission to Vietnam (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-vietnam/
 - USAID. Mission to Zaire (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-zaire/
 - USAID. Mission to Zimbabwe (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-zimbabwe/
+- USAID. Ofc. of the Auditor General. Area Auditor General. East Africa (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-east-africa/
 - USAID. Ofc. of the Auditor General. Area Auditor General. East Asia (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-east-asia/
 - USAID. Ofc. of the Auditor General. Area Auditor General. Latin America (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-latin-america/
 - USAID. Ofc. of the Auditor General. Area Auditor General. Near East (USAID implementing partner): https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-near-east/

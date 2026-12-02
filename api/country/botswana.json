@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 275223868.0,
+ "amount_single_country_usd": 282420868.0,
  "country": "Botswana",
  "data_date": "2026-12-02",
- "documents": 6625,
+ "documents": 6627,
  "first_year": 1963,
  "iso3": "BWA",
  "largest_projects": [
@@ -63,24 +63,24 @@
    "title": "Preventing New HIV Infections"
   },
   {
+   "amount_usd": 9252000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1988,
+   "last_fy": 1990,
+   "title": "WORKFORCE & SKILLS TRAINING"
+  },
+  {
    "amount_usd": 9251152.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2020,
    "last_fy": 2026,
    "title": "QVC and Dreams Activity"
-  },
-  {
-   "amount_usd": 8674479.0,
-   "basis": "ForeignAssistance.gov obligations",
-   "first_fy": 2021,
-   "last_fy": 2024,
-   "title": "Humanitarian Health Assistance"
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 598,
+ "multi_country_projects": 595,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/botswana/",
- "projects": 813,
+ "projects": 810,
  "single_country_amount_by_first_fy_usd": {
   "1973": 4000000.0,
   "1974": 190000.0,
@@ -91,9 +91,9 @@
   "1983": 6382000.0,
   "1984": 11612000.0,
   "1985": 21400000.0,
-  "1986": 14597000.0,
+  "1986": 12542000.0,
   "1987": 433000.0,
-  "1988": 644000.0,
+  "1988": 9896000.0,
   "1989": 2020000.0,
   "1990": 830000.0,
   "1991": 2000000.0,

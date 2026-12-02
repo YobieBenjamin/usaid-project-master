@@ -37,13 +37,6 @@
   {
    "amount_usd": 0.0,
    "basis": "reference only: USAspending/IATI (not counted in totals)",
-   "first_fy": 2008,
-   "last_fy": 2012,
-   "title": "BASAR PROJECT BASE AWARD TAS::72 1037::TAS"
-  },
-  {
-   "amount_usd": 0.0,
-   "basis": "reference only: USAspending/IATI (not counted in totals)",
    "first_fy": 2011,
    "last_fy": 2011,
    "title": "BPA FOR ATTESTATION ENGAGEMENT FOR COOPERATIVE AGREEMENT WITH RJC."
@@ -58,13 +51,6 @@
   {
    "amount_usd": 0.0,
    "basis": "reference only: USAspending/IATI (not counted in totals)",
-   "first_fy": 2010,
-   "last_fy": 2011,
-   "title": "CONFLICT MANAGEMENT AND MITIGATION - FINANCIAL REVIEWSTAS::72 1037::TAS"
-  },
-  {
-   "amount_usd": 0.0,
-   "basis": "reference only: USAspending/IATI (not counted in totals)",
    "first_fy": 2008,
    "last_fy": 2008,
    "title": "CONTRACTORS SERVICSE"
@@ -74,7 +60,7 @@
    "basis": "reference only: USAspending/IATI (not counted in totals)",
    "first_fy": 2008,
    "last_fy": 2012,
-   "title": "DELIVERY ORDER FOR FS SHARE AGAINST THE BLANKET PURCHASE AGREEMENT."
+   "title": "FOREIGN ASSISTANCE PROGRAM"
   },
   {
    "amount_usd": 0.0,
@@ -89,6 +75,20 @@
    "first_fy": 2011,
    "last_fy": 2011,
    "title": "GEORGE JENKINS  ACTING CONTROLLERTAS::72 1000::TAS"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2011,
+   "last_fy": 2012,
+   "title": "IGF::OT::IGF \"OTHER FUNCTIONS\" PRE-AWARD SURVEY OF AEPC"
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "first_fy": 2008,
+   "last_fy": 2012,
+   "title": "MICROFINANCE CAPACITY BUILDING PROJECT (KEMCAP)"
   }
  ],
  "last_fy": 2016,

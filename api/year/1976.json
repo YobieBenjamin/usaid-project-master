@@ -1,6 +1,6 @@
 {
  "amount_by_country_usd": {
-  "Bangladesh": 9500000.0,
+  "Bangladesh": 14750000.0,
   "Bolivia": 8500000.0,
   "Chile": 14000000.0,
   "Colombia": 10000000.0,
@@ -15,7 +15,6 @@
   "Israel": 495000000.0,
   "Jordan": 25000000.0,
   "Morocco": 13000000.0,
-  "Nicaragua": 5000000.0,
   "Pakistan": 74500000.0,
   "Panama": 9500000.0,
   "Paraguay": 2500000.0,
@@ -26,7 +25,7 @@
   "Thailand": 2600000.0,
   "Zambia": 20000000.0
  },
- "amount_multi_country_usd": 73144000.0,
+ "amount_multi_country_usd": 72894000.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 14500000.0,
  "amount_usd": 1324814000.0,

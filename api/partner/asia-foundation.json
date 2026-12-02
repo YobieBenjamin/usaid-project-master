@@ -2,7 +2,7 @@
  "amount_by_first_fy": {
   "1981": 4700000.0,
   "1984": 1493000.0,
-  "2001": 282726331.0,
+  "2001": 282826441.0,
   "2002": 155006754.0,
   "2003": 176686653.0,
   "2004": 37071479.0,
@@ -25,7 +25,7 @@
   "2021": 41939434.0,
   "2022": 0.0
  },
- "amount_usd": 1289864039.0,
+ "amount_usd": 1289964149.0,
  "countries": {
   "Afghanistan": 15,
   "Asia": 7,
@@ -36,11 +36,11 @@
   "Indonesia": 20,
   "Middle East and North Africa Region": 7,
   "Mongolia": 9,
-  "Nepal": 17,
+  "Nepal": 16,
   "Philippines": 34,
   "Sri Lanka": 10,
   "Thailand": 15,
-  "Timor-Leste": 11,
+  "Timor-Leste": 12,
   "World": 23
  },
  "data_date": "2026-12-02",

@@ -1,16 +1,16 @@
 {
  "amount_by_first_fy": {
   "1973": 11000000.0,
-  "1980": 50200000.0,
-  "1981": 128371000.0,
+  "1980": 10200000.0,
+  "1981": 129371000.0,
   "1982": 5477000.0,
   "1983": 256850000.0,
-  "1984": 16921000.0,
+  "1984": 19221000.0,
   "1985": 4966000.0,
   "1987": 4000000.0,
   "1996": 5368000.0
  },
- "amount_usd": 483153000.0,
+ "amount_usd": 446453000.0,
  "countries": {
   "Africa Regional": 12,
   "Burkina Faso": 3,
@@ -24,7 +24,7 @@
   "Pakistan": 4,
   "Philippines": 6,
   "Senegal": 4,
-  "Sudan": 68,
+  "Sudan": 69,
   "Technical Assistance": 12,
   "Thailand": 4
  },
@@ -34,6 +34,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-sudan/",
  "partner": "USAID. Mission to Sudan",
- "projects": 81,
+ "projects": 82,
  "see_also": []
 }

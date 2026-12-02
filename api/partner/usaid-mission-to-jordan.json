@@ -1,21 +1,20 @@
 {
  "amount_by_first_fy": {
   "1973": 14500000.0,
-  "1975": 10150000.0,
   "1976": 4000000.0,
-  "1977": 5500000.0,
+  "1977": 1000000.0,
   "1978": 10000000.0,
   "1979": 51000000.0,
   "1980": 11180000.0,
   "1981": 9120000.0,
-  "1983": 25000000.0,
+  "1983": 8000000.0,
   "1984": 4930000.0,
   "1985": 3150000.0,
   "1986": 34023000.0,
   "1987": 4400000.0,
-  "1988": 24500000.0
+  "1988": 24680000.0
  },
- "amount_usd": 211453000.0,
+ "amount_usd": 179983000.0,
  "countries": {
   "Africa Regional": 4,
   "Belize": 3,
@@ -28,7 +27,7 @@
   "Guatemala": 3,
   "Honduras": 3,
   "Indonesia": 5,
-  "Jordan": 65,
+  "Jordan": 64,
   "Morocco": 4,
   "Private Enterprise": 4,
   "Senegal": 5
@@ -39,6 +38,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-jordan/",
  "partner": "USAID. Mission to Jordan",
- "projects": 68,
+ "projects": 67,
  "see_also": []
 }

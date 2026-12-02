@@ -1,21 +1,21 @@
 {
- "amount_usd": 20126451599.0,
+ "amount_usd": 20128674841.0,
  "countries": {
   "Afghanistan": 77,
-  "Asia": 69,
-  "Asia Region": 51,
-  "Eastern Europe Region": 72,
+  "Asia": 67,
+  "Asia Region": 50,
+  "Eastern Europe Region": 71,
   "Egypt": 51,
   "Ethiopia": 49,
   "Eurasia Region": 53,
   "Haiti": 53,
   "Jordan": 64,
-  "Latin America and Caribbean Region": 48,
-  "Middle East and North Africa Region": 75,
+  "Latin America and Caribbean Region": 50,
+  "Middle East and North Africa Region": 73,
   "Palestine": 47,
-  "Sub-Saharan Africa Region": 101,
-  "West Africa Region": 48,
-  "World": 228
+  "Sub-Saharan Africa Region": 100,
+  "West Africa Region": 49,
+  "World": 229
  },
  "data_date": "2026-12-02",
  "first_fy": 1997,
@@ -81,7 +81,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2021,
-   "title": "GCC Training, Outreach and Communications (TOC) Task Order"
+   "title": "Climate Change and Clean Energy (CEnergy) Project"
   },
   {
    "amount_usd": 294000000.0,
@@ -93,11 +93,11 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/social-assistance/",
- "projects": 1296,
+ "projects": 1295,
  "projects_by_first_fy": {
   "1997": 1,
-  "2001": 226,
-  "2002": 169,
+  "2001": 228,
+  "2002": 166,
   "2003": 119,
   "2004": 120,
   "2005": 108,

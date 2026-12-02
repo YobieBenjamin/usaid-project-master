@@ -2,7 +2,7 @@
  "amount_single_country_usd": 1205880734.0,
  "country": "Jamaica",
  "data_date": "2026-12-02",
- "documents": 7075,
+ "documents": 7011,
  "first_year": 1963,
  "iso3": "JAM",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 933,
+ "multi_country_projects": 929,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/jamaica/",
- "projects": 1745,
+ "projects": 1741,
  "single_country_amount_by_first_fy_usd": {
   "1973": 4400000.0,
   "1974": 11200000.0,

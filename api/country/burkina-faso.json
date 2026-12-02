@@ -1,5 +1,5 @@
 {
- "amount_single_country_usd": 1026412557.0,
+ "amount_single_country_usd": 1035192557.0,
  "country": "Burkina Faso",
  "data_date": "2026-12-02",
  "documents": 8074,
@@ -78,11 +78,11 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 842,
+ "multi_country_projects": 840,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/burkina-faso/",
- "projects": 1666,
+ "projects": 1665,
  "single_country_amount_by_first_fy_usd": {
-  "1980": 5480000.0,
+  "1980": 14260000.0,
   "1981": 10189000.0,
   "1982": 5600000.0,
   "1983": 80000.0,

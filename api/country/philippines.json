@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 4663160520.0,
+ "amount_single_country_usd": 4529660520.0,
  "country": "Philippines",
  "data_date": "2026-12-02",
- "documents": 14913,
+ "documents": 14854,
  "first_year": 1960,
  "iso3": "PHL",
  "largest_projects": [
@@ -33,13 +33,6 @@
    "first_fy": 2008,
    "last_fy": 2020,
    "title": "REBUILD following Typhoon Yolanda"
-  },
-  {
-   "amount_usd": 133500000.0,
-   "basis": "AidData/OECD CRS commitments",
-   "first_fy": 1985,
-   "last_fy": 1991,
-   "title": "COMMUNITY DEVELOPMENT"
   },
   {
    "amount_usd": 82478951.0,
@@ -75,12 +68,19 @@
    "first_fy": 1991,
    "last_fy": 1992,
    "title": "MINDANAO AREA DEVELOPMENT"
+  },
+  {
+   "amount_usd": 59504000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1990,
+   "last_fy": 1990,
+   "title": "COMMUNITY/SOCIAL SERVICES"
   }
  ],
  "last_year": 2026,
  "multi_country_projects": 1339,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/philippines/",
- "projects": 2774,
+ "projects": 2773,
  "single_country_amount_by_first_fy_usd": {
   "1973": 26200000.0,
   "1974": 80000000.0,
@@ -94,7 +94,7 @@
   "1982": 101828000.0,
   "1983": 109255000.0,
   "1984": 137520000.0,
-  "1985": 242011000.0,
+  "1985": 108511000.0,
   "1986": 481519000.0,
   "1987": 93455000.0,
   "1988": 24663000.0,

@@ -2,7 +2,7 @@
  "amount_single_country_usd": 125140443.0,
  "country": "Gambia",
  "data_date": "2026-12-02",
- "documents": 5965,
+ "documents": 5968,
  "first_year": 1970,
  "iso3": "GMB",
  "largest_projects": [
@@ -18,7 +18,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1992,
    "last_fy": 1993,
-   "title": "FINANCIAL & PRIVATE ENTERPRISE DEV."
+   "title": "FINANCIAL & PRIVATE ENTERPRISE DEV.("
   },
   {
    "amount_usd": 6050000.0,

@@ -7,7 +7,7 @@
   "Croatia": 5,
   "DR Congo": 15,
   "Eurasia Region": 7,
-  "Iraq": 9,
+  "Iraq": 8,
   "Jamaica": 12,
   "Latin America and Caribbean Region": 23,
   "Liberia": 8,
@@ -15,7 +15,7 @@
   "Sudan": 11,
   "Uganda": 6,
   "United States": 6,
-  "World": 16
+  "World": 15
  },
  "data_date": "2026-12-02",
  "first_fy": 1999,
@@ -93,7 +93,7 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/stabilization-operations-and-security-sector-reform/",
- "projects": 130,
+ "projects": 129,
  "projects_by_first_fy": {
   "1999": 3,
   "2001": 5,
@@ -102,7 +102,7 @@
   "2004": 3,
   "2005": 4,
   "2006": 9,
-  "2007": 26,
+  "2007": 25,
   "2008": 16,
   "2009": 17,
   "2010": 8,

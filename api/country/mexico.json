@@ -2,7 +2,7 @@
  "amount_single_country_usd": 814172289.0,
  "country": "Mexico",
  "data_date": "2026-12-02",
- "documents": 9700,
+ "documents": 9527,
  "first_year": 1963,
  "iso3": "MEX",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 813,
+ "multi_country_projects": 812,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/mexico/",
- "projects": 1395,
+ "projects": 1394,
  "single_country_amount_by_first_fy_usd": {
   "1985": 550000.0,
   "1988": 400000.0,

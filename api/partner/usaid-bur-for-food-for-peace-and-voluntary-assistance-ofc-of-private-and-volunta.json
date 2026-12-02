@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "1984": 6300000.0,
+  "1985": 1007000.0,
+  "1988": 1777000.0,
+  "1991": 276900000.0,
+  "1992": 9421000.0,
+  "1997": 51529000.0,
+  "1998": 550000.0
+ },
+ "amount_usd": 347484000.0,
+ "countries": {
+  "Bangladesh": 7,
+  "Bilateral, unspecified": 5,
+  "Bolivia": 10,
+  "Ecuador": 9,
+  "Guatemala": 12,
+  "Haiti": 10,
+  "Honduras": 18,
+  "India": 9,
+  "Indonesia": 7,
+  "Kenya": 10,
+  "Malawi": 6,
+  "Pakistan": 6,
+  "Philippines": 17,
+  "Population and Humanitarian Assistance": 16,
+  "Private and Development Cooperation": 98
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 1984,
+ "last_fy": 1998,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-private-and-volunta/",
+ "partner": "USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Private and Voluntary Cooperation (PVC)",
+ "projects": 167,
+ "see_also": []
+}

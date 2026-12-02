@@ -1,31 +1,29 @@
 {
  "amount_by_first_fy": {
   "1973": 266500000.0,
-  "1975": 23150000.0,
+  "1975": 13000000.0,
   "1976": 184900000.0,
-  "1977": 195543000.0,
+  "1977": 191043000.0,
   "1978": 38000000.0,
   "1980": 55600000.0,
-  "1981": 7120000.0,
-  "1983": 52850000.0,
-  "1984": 950000.0
+  "1981": 9820000.0,
+  "1986": 1200000.0
  },
- "amount_usd": 824613000.0,
+ "amount_usd": 760063000.0,
  "countries": {
-  "386": 1,
   "Asia Regional": 1,
-  "Bangladesh": 1,
+  "Bangladesh": 2,
   "Bolivia": 1,
   "Egypt": 2,
-  "India": 7,
-  "Jordan": 7,
-  "Kenya": 1,
+  "India": 6,
+  "Jordan": 6,
   "Near East Regional": 1,
   "Nepal": 4,
   "Pakistan": 14,
   "Sri Lanka": 2,
   "Syria": 4,
-  "Technical Assistance": 1
+  "Technical Assistance": 1,
+  "Thailand": 1
  },
  "data_date": "2026-12-02",
  "first_fy": 1973,
@@ -33,6 +31,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-ofc-of-the-auditor-general-area-auditor-general-near-east/",
  "partner": "USAID. Ofc. of the Auditor General. Area Auditor General. Near East",
- "projects": 41,
+ "projects": 40,
  "see_also": []
 }

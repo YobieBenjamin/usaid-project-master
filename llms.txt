@@ -6,9 +6,9 @@
 
 ## Key figures (generated from the data)
 
-- Projects: 135,569; with a dollar amount: 74,929
+- Projects: 135,556; with a dollar amount: 74,943
 - Sum of project amounts (nominal U.S. dollars): $583B
-- Projects with a country: 129,058; documents: 74,350
+- Projects with a country: 129,045; documents: 74,350
 - Pages: 189 countries and regions, 133 sectors, 54 fiscal years, 440 implementing partners
 
 ## How to cite

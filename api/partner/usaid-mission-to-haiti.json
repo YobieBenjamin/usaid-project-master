@@ -1,18 +1,20 @@
 {
  "amount_by_first_fy": {
-  "1980": 3942000.0,
+  "1980": 1000000.0,
   "1981": 27808000.0,
-  "1982": 14160000.0,
+  "1982": 11268000.0,
   "1983": 1453000.0,
-  "1984": 6541000.0,
-  "1985": 24040000.0,
-  "1986": 23400000.0,
+  "1984": 1220000.0,
+  "1985": 13688000.0,
+  "1986": 19910000.0,
   "1987": 21025000.0,
-  "1988": 3942000.0,
+  "1988": 486000.0,
+  "1990": 1630000.0,
+  "1991": 276900000.0,
   "1996": 79098000.0,
   "2005": 273112997.0
  },
- "amount_usd": 478521997.0,
+ "amount_usd": 728598997.0,
  "countries": {
   "Africa Regional": 5,
   "Bangladesh": 4,
@@ -20,12 +22,12 @@
   "Development Support": 9,
   "Ecuador": 6,
   "Guatemala": 5,
-  "Haiti": 93,
+  "Haiti": 91,
   "Honduras": 8,
   "Indonesia": 7,
   "Jamaica": 7,
   "Latin American Regional": 5,
-  "Peru": 8,
+  "Peru": 9,
   "Philippines": 6,
   "Tanzania": 5,
   "Thailand": 5
@@ -36,6 +38,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-haiti/",
  "partner": "USAID. Mission to Haiti",
- "projects": 98,
+ "projects": 96,
  "see_also": []
 }

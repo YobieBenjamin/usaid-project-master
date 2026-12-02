@@ -1,20 +1,20 @@
 {
  "amount_by_first_fy": {
   "1975": 17000000.0,
-  "1980": 29169000.0,
+  "1980": 33049000.0,
   "1981": 38680000.0,
   "1982": 2500000.0,
   "1983": 5561000.0,
-  "1984": 26275000.0,
-  "1985": 12574000.0,
+  "1984": 22630000.0,
+  "1985": 11334000.0,
   "1987": 28916000.0,
   "1988": 13500000.0,
   "1989": 800000.0,
-  "1990": 1764000.0,
-  "1992": 2555000.0,
+  "1990": 1811000.0,
+  "1992": 9155000.0,
   "1996": 40700000.0
  },
- "amount_usd": 219994000.0,
+ "amount_usd": 225636000.0,
  "countries": {
   "Africa Regional": 5,
   "Development Support": 5,
@@ -24,7 +24,7 @@
   "Indonesia": 6,
   "Jordan": 4,
   "Kenya": 4,
-  "Morocco": 64,
+  "Morocco": 65,
   "Panama": 4,
   "Philippines": 5,
   "Private Enterprise": 5,
@@ -38,6 +38,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-morocco/",
  "partner": "USAID. Mission to Morocco",
- "projects": 66,
+ "projects": 67,
  "see_also": []
 }

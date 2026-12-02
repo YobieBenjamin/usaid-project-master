@@ -11,10 +11,10 @@
   "Mali": 112,
   "Mozambique": 117,
   "Nigeria": 119,
-  "Sub-Saharan Africa Region": 105,
+  "Sub-Saharan Africa Region": 104,
   "Tanzania": 116,
   "Uganda": 140,
-  "World": 326,
+  "World": 325,
   "Zambia": 108
  },
  "data_date": "2026-12-02",
@@ -32,7 +32,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "DELIVER Avian Influenza Task Order"
+   "title": "Deliver Project for Malaria"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,9 +93,9 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/nutrition/",
- "projects": 986,
+ "projects": 985,
  "projects_by_first_fy": {
-  "2001": 18,
+  "2001": 17,
   "2002": 14,
   "2003": 25,
   "2004": 9,

@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 3207926809.0,
+ "amount_single_country_usd": 3251647809.0,
  "country": "Honduras",
  "data_date": "2026-12-02",
- "documents": 8519,
+ "documents": 8494,
  "first_year": 1960,
  "iso3": "HND",
  "largest_projects": [
@@ -33,6 +33,13 @@
    "first_fy": 1991,
    "last_fy": 1991,
    "title": "ECONOMIC SERVICES"
+  },
+  {
+   "amount_usd": 55688000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1991,
+   "title": "HEALTH, HEALTH SERVICES"
   },
   {
    "amount_usd": 52980351.0,
@@ -68,34 +75,27 @@
    "first_fy": 2021,
    "last_fy": 2025,
    "title": "Employment for Youth"
-  },
-  {
-   "amount_usd": 34000000.0,
-   "basis": "AidData/OECD CRS commitments",
-   "first_fy": 1984,
-   "last_fy": 1984,
-   "title": "ECONOMIC RECOVERY"
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1221,
+ "multi_country_projects": 1219,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/honduras/",
- "projects": 2771,
+ "projects": 2769,
  "single_country_amount_by_first_fy_usd": {
   "1974": 20350000.0,
   "1976": 19000000.0,
   "1978": 10000000.0,
   "1980": 56765000.0,
-  "1981": 9200000.0,
-  "1982": 126320000.0,
+  "1981": 64888000.0,
+  "1982": 112484000.0,
   "1983": 76798000.0,
   "1984": 61092000.0,
-  "1985": 553632000.0,
+  "1985": 575172000.0,
   "1986": 37876000.0,
-  "1987": 66233000.0,
-  "1988": 35317000.0,
+  "1987": 70933000.0,
+  "1988": 16970000.0,
   "1989": 20885000.0,
-  "1990": 32870000.0,
+  "1990": 26846000.0,
   "1991": 67556000.0,
   "1992": 81234200.0,
   "1993": 17789400.0,

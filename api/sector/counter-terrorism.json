@@ -13,8 +13,8 @@
   "Nigeria": 15,
   "Philippines": 14,
   "Somalia": 11,
-  "Sub-Saharan Africa Region": 21,
-  "West Africa Region": 74,
+  "Sub-Saharan Africa Region": 22,
+  "West Africa Region": 75,
   "World": 36
  },
  "data_date": "2026-12-02",
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2007,
    "last_fy": 2020,
-   "title": "Peru and Andean Trade Capacity Building (PATCB) Program"
+   "title": "Support for Trade Acceleration (STAR Plus)"
   },
   {
    "amount_usd": 192769930.0,
@@ -93,13 +93,13 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/counter-terrorism/",
- "projects": 222,
+ "projects": 223,
  "projects_by_first_fy": {
   "2003": 1,
   "2005": 3,
   "2006": 4,
   "2007": 12,
-  "2008": 23,
+  "2008": 24,
   "2009": 11,
   "2010": 11,
   "2011": 15,

@@ -2,7 +2,7 @@
  "amount_single_country_usd": 15154532683.0,
  "country": "Ethiopia",
  "data_date": "2026-12-02",
- "documents": 5636,
+ "documents": 5586,
  "first_year": 1960,
  "iso3": "ETH",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1872,
+ "multi_country_projects": 1873,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ethiopia/",
- "projects": 5483,
+ "projects": 5484,
  "single_country_amount_by_first_fy_usd": {
   "1974": 15000000.0,
   "1975": 7200000.0,

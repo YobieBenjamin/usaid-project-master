@@ -1,5 +1,6 @@
 {
  "amount_by_first_fy": {
+  "1981": 5500000.0,
   "1983": 36000000.0,
   "1987": 36799000.0,
   "1992": 2942000.0,
@@ -21,12 +22,12 @@
   "2023": 532865.0,
   "2024": 6696433.0
  },
- "amount_usd": 281972646.0,
+ "amount_usd": 287472646.0,
  "countries": {
   "Africa Regional": 2,
   "Ethiopia": 8,
   "Indonesia": 2,
-  "Kenya": 10,
+  "Kenya": 11,
   "Liberia": 2,
   "Mozambique": 10,
   "Myanmar": 2,
@@ -40,11 +41,11 @@
   "Zimbabwe": 2
  },
  "data_date": "2026-12-02",
- "first_fy": 1983,
+ "first_fy": 1981,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ernst-and-young-llp/",
  "partner": "Ernst & Young, LLP",
- "projects": 53,
+ "projects": 54,
  "see_also": []
 }

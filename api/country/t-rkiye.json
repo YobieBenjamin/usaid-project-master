@@ -2,7 +2,7 @@
  "amount_single_country_usd": 2763103966.0,
  "country": "Türkiye",
  "data_date": "2026-12-02",
- "documents": 5141,
+ "documents": 5102,
  "first_year": 1963,
  "iso3": "TUR",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 302,
+ "multi_country_projects": 297,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/t-rkiye/",
- "projects": 422,
+ "projects": 417,
  "single_country_amount_by_first_fy_usd": {
   "1973": 14000000.0,
   "1979": 894888000.0,

@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "1981": 3000000.0,
+  "1985": 15530000.0,
+  "1986": 4820000.0,
+  "1990": 5449000.0,
+  "1991": 276900000.0,
+  "1996": 11020000.0,
+  "2015": 9461640.0
+ },
+ "amount_usd": 326180640.0,
+ "countries": {
+  "641": 2,
+  "Africa Regional": 8,
+  "Bangladesh": 2,
+  "DR Congo": 4,
+  "Ghana": 43,
+  "Guinea": 4,
+  "Guinea-Bissau": 4,
+  "Honduras": 3,
+  "Kenya": 3,
+  "Liberia": 4,
+  "Madagascar": 3,
+  "Mali": 3,
+  "Mozambique": 3,
+  "Niger": 4,
+  "Tanzania": 3
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 1981,
+ "last_fy": 2022,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-ghana/",
+ "partner": "USAID. Mission to Ghana",
+ "projects": 49,
+ "see_also": []
+}

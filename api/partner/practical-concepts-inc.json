@@ -1,39 +1,39 @@
 {
  "amount_by_first_fy": {
+  "1975": 27224000.0,
   "1976": 8500000.0,
-  "1977": 18180000.0,
-  "1979": 2850000.0,
-  "1980": 19852000.0,
+  "1977": 11550000.0,
+  "1980": 52352000.0,
   "1981": 22394000.0,
-  "1982": 6500000.0,
+  "1982": 1500000.0,
   "1983": 52850000.0,
-  "1984": 16170000.0,
-  "1985": 13541000.0
+  "1985": 11334000.0,
+  "1987": 951000.0
  },
- "amount_usd": 160837000.0,
+ "amount_usd": 188655000.0,
  "countries": {
   "386": 1,
-  "Africa Regional": 7,
+  "Afghanistan": 1,
+  "Africa Regional": 6,
   "Bolivia": 4,
   "Burkina Faso": 2,
   "DR Congo": 2,
   "Development Support": 3,
-  "Ecuador": 2,
   "Egypt": 2,
-  "Honduras": 3,
+  "Honduras": 2,
   "India": 2,
   "Kenya": 3,
   "Program and Policy Coordination": 2,
   "Technical Assistance": 4,
   "Thailand": 3,
-  "Tunisia": 4
+  "Tunisia": 2
  },
  "data_date": "2026-12-02",
- "first_fy": 1976,
+ "first_fy": 1975,
  "last_fy": 1991,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/practical-concepts-inc/",
  "partner": "Practical Concepts Inc.",
- "projects": 31,
+ "projects": 29,
  "see_also": []
 }

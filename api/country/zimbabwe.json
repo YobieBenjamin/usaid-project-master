@@ -2,7 +2,7 @@
  "amount_single_country_usd": 3106428916.0,
  "country": "Zimbabwe",
  "data_date": "2026-12-02",
- "documents": 6627,
+ "documents": 6637,
  "first_year": 1963,
  "iso3": "ZWE",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1143,
+ "multi_country_projects": 1142,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/zimbabwe/",
- "projects": 2289,
+ "projects": 2288,
  "single_country_amount_by_first_fy_usd": {
   "1980": 22000000.0,
   "1981": 24280000.0,

@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 6878042958.0,
+ "amount_single_country_usd": 6865953958.0,
  "country": "DR Congo",
  "data_date": "2026-12-02",
- "documents": 9408,
+ "documents": 9323,
  "first_year": 1967,
  "iso3": "COD",
  "largest_projects": [
@@ -80,7 +80,7 @@
  "last_year": 2026,
  "multi_country_projects": 1688,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/dr-congo/",
- "projects": 3209,
+ "projects": 3208,
  "single_country_amount_by_first_fy_usd": {
   "1973": 2000000.0,
   "1974": 650000.0,
@@ -88,10 +88,10 @@
   "1977": 22000000.0,
   "1979": 7000000.0,
   "1980": 7400000.0,
-  "1981": 7689000.0,
-  "1982": 47637000.0,
+  "1981": 30243000.0,
+  "1982": 15794000.0,
   "1983": 4500000.0,
-  "1984": 27004000.0,
+  "1984": 24204000.0,
   "1985": 42279000.0,
   "1986": 38892000.0,
   "1987": 18724000.0,

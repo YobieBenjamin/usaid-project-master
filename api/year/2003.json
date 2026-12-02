@@ -128,12 +128,12 @@
   "Zambia": 2102393.0,
   "Zimbabwe": 7979398.0
  },
- "amount_multi_country_usd": 2052968216.0,
+ "amount_multi_country_usd": 2052449933.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 0,
- "amount_usd": 13397701931.0,
+ "amount_usd": 13397183648.0,
  "data_date": "2026-12-02",
  "fiscal_year": 2003,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2003/",
- "projects_starting": 2007
+ "projects_starting": 2008
 }

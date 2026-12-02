@@ -1,14 +1,13 @@
 {
  "amount_by_first_fy": {
-  "1976": 5250000.0,
-  "1980": 46000000.0,
   "1981": 1500000.0,
   "1985": 1007000.0,
+  "1992": 15192000.0,
   "1996": 5936000.0,
   "2001": 384986999.0,
   "2002": 137872782.0,
   "2003": 16137493.0,
-  "2004": 11875704.0,
+  "2004": 12577654.0,
   "2005": 37381168.0,
   "2007": 29168474.0,
   "2008": 0.0,
@@ -22,10 +21,10 @@
   "2018": 34441195.0,
   "2023": 8070105.0
  },
- "amount_usd": 1051951917.0,
+ "amount_usd": 1016595867.0,
  "countries": {
   "Albania": 5,
-  "Bangladesh": 8,
+  "Bangladesh": 7,
   "Burkina Faso": 3,
   "Colombia": 3,
   "Eastern Europe Region": 4,
@@ -41,11 +40,11 @@
   "World": 13
  },
  "data_date": "2026-12-02",
- "first_fy": 1976,
+ "first_fy": 1981,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/international-fertilizer-development-center/",
  "partner": "International Fertilizer Development Center",
- "projects": 70,
+ "projects": 69,
  "see_also": []
 }

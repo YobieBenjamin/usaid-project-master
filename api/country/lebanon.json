@@ -2,7 +2,7 @@
  "amount_single_country_usd": 2828462001.0,
  "country": "Lebanon",
  "data_date": "2026-12-02",
- "documents": 402,
+ "documents": 518,
  "first_year": 1970,
  "iso3": "LBN",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 553,
+ "multi_country_projects": 554,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lebanon/",
- "projects": 1039,
+ "projects": 1040,
  "single_country_amount_by_first_fy_usd": {
   "1981": 5949000.0,
   "1982": 14097000.0,

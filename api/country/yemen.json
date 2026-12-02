@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 5632511856.0,
+ "amount_single_country_usd": 5631712856.0,
  "country": "Yemen",
  "data_date": "2026-12-02",
- "documents": 3165,
+ "documents": 3197,
  "first_year": 1972,
  "iso3": "YEM",
  "largest_projects": [
@@ -78,18 +78,17 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 718,
+ "multi_country_projects": 715,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/yemen/",
- "projects": 1397,
+ "projects": 1394,
  "single_country_amount_by_first_fy_usd": {
   "1975": 1350000.0,
   "1980": 51101000.0,
   "1981": 36031000.0,
   "1982": 121727000.0,
   "1983": 5079000.0,
-  "1984": 3590000.0,
+  "1984": 9840000.0,
   "1985": 80000.0,
-  "1986": 7049000.0,
   "1987": 4410000.0,
   "1988": 1302000.0,
   "1989": 7800000.0,

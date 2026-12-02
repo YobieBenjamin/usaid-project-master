@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 809246594.0,
+ "amount_single_country_usd": 800325594.0,
  "country": "Ecuador",
  "data_date": "2026-12-02",
- "documents": 11064,
+ "documents": 11020,
  "first_year": 1960,
  "iso3": "ECU",
  "largest_projects": [
@@ -78,14 +78,14 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 592,
+ "multi_country_projects": 591,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ecuador/",
- "projects": 1387,
+ "projects": 1386,
  "single_country_amount_by_first_fy_usd": {
   "1981": 7900000.0,
   "1982": 45230000.0,
   "1983": 19372000.0,
-  "1984": 20787000.0,
+  "1984": 11866000.0,
   "1985": 98785000.0,
   "1986": 15169000.0,
   "1987": 16391000.0,

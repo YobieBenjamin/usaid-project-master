@@ -1,13 +1,12 @@
 {
  "amount_by_first_fy": {
   "1980": 28072000.0,
-  "1981": 1900000.0,
-  "1982": 19565000.0,
+  "1982": 8796000.0,
   "1983": 1300000.0,
-  "1984": 1098000.0,
-  "1985": 49717000.0,
+  "1984": 10858000.0,
+  "1985": 34072000.0,
   "1986": 330000.0,
-  "1987": 400000.0,
+  "1987": 2221000.0,
   "1988": 1100000.0,
   "1989": 640000.0,
   "1990": 800000.0,
@@ -15,12 +14,12 @@
   "1996": 35434000.0,
   "1997": 41459000.0
  },
- "amount_usd": 182650000.0,
+ "amount_usd": 165917000.0,
  "countries": {
   "Costa Rica": 9,
   "Development Support": 14,
   "Dominican Republic": 13,
-  "Ecuador": 118,
+  "Ecuador": 119,
   "Egypt": 9,
   "Guatemala": 10,
   "Honduras": 13,
@@ -39,6 +38,6 @@
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-ecuador/",
  "partner": "USAID. Mission to Ecuador",
- "projects": 125,
+ "projects": 126,
  "see_also": []
 }

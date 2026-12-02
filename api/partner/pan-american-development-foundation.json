@@ -1,8 +1,8 @@
 {
  "amount_by_first_fy": {
+  "1983": 7310000.0,
   "1984": 500000.0,
-  "1985": 400000.0,
-  "2001": 344972446.0,
+  "2001": 259262692.0,
   "2002": 49330642.0,
   "2003": 65258491.0,
   "2004": 91340944.0,
@@ -26,7 +26,7 @@
   "2024": 22504698.0,
   "2025": 399976.0
  },
- "amount_usd": 933894240.0,
+ "amount_usd": 855094486.0,
  "countries": {
   "Bolivia": 3,
   "Central America Region": 3,
@@ -45,7 +45,7 @@
   "World": 17
  },
  "data_date": "2026-12-02",
- "first_fy": 1984,
+ "first_fy": 1983,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pan-american-development-foundation/",

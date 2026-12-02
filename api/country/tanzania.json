@@ -2,7 +2,7 @@
  "amount_single_country_usd": 4086705373.0,
  "country": "Tanzania",
  "data_date": "2026-12-02",
- "documents": 7886,
+ "documents": 7888,
  "first_year": 1963,
  "iso3": "TZA",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1559,
+ "multi_country_projects": 1563,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tanzania/",
- "projects": 3105,
+ "projects": 3109,
  "single_country_amount_by_first_fy_usd": {
   "1976": 3870000.0,
   "1980": 13916000.0,

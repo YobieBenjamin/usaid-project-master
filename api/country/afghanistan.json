@@ -2,7 +2,7 @@
  "amount_single_country_usd": 22416132062.0,
  "country": "Afghanistan",
  "data_date": "2026-12-02",
- "documents": 967,
+ "documents": 969,
  "first_year": 1956,
  "iso3": "AFG",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1589,
+ "multi_country_projects": 1588,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/afghanistan/",
- "projects": 3192,
+ "projects": 3191,
  "single_country_amount_by_first_fy_usd": {
   "1974": 9500000.0,
   "1975": 8000000.0,

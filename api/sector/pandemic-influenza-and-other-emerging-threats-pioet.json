@@ -1,5 +1,5 @@
 {
- "amount_usd": 50565687945.0,
+ "amount_usd": 50565325170.0,
  "countries": {
   "Bangladesh": 102,
   "DR Congo": 103,
@@ -14,8 +14,8 @@
   "Tanzania": 106,
   "Uganda": 125,
   "Vietnam": 103,
-  "West Africa Region": 101,
-  "World": 293
+  "West Africa Region": 102,
+  "World": 294
  },
  "data_date": "2026-12-02",
  "first_fy": 2002,
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "DELIVER Avian Influenza Task Order"
+   "title": "Deliver Project for Malaria"
   },
   {
    "amount_usd": 2523863593.0,
@@ -93,7 +93,7 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/pandemic-influenza-and-other-emerging-threats-pioet/",
- "projects": 879,
+ "projects": 880,
  "projects_by_first_fy": {
   "2002": 1,
   "2003": 3,
@@ -103,7 +103,7 @@
   "2007": 37,
   "2008": 32,
   "2009": 22,
-  "2010": 17,
+  "2010": 18,
   "2011": 25,
   "2012": 26,
   "2013": 87,

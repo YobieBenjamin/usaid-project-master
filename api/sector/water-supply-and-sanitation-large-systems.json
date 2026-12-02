@@ -1,7 +1,6 @@
 {
  "amount_usd": 981068000.0,
  "countries": {
-  "Bolivia": 2,
   "Burkina Faso": 2,
   "Dominican Republic": 2,
   "Ecuador": 2,
@@ -14,6 +13,7 @@
   "Palestine": 4,
   "Panama": 2,
   "Peru": 3,
+  "Philippines": 2,
   "Togo": 3,
   "Yemen": 4
  },
@@ -46,7 +46,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "WATER RESOURCES (MUNICIPAL SERVICES)"
+   "title": "WATER RESOURCES (MUNICIPAL SERVICES"
   },
   {
    "amount_usd": 64290000.0,
