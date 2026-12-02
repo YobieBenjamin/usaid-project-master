@@ -5,3 +5,6 @@ __pycache__/
 *.part
 .DS_Store
 node_modules/
+findability-manifest.prev
+indexnow-urls.txt
+__pycache__/

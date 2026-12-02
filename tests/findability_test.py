@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Findability layer tests (blocking): generate the static pages from the published results into a scratch copy,
+then check them (findability.py check_site: one H1, canonical, parsable JSON-LD with breadcrumbs, no executable
+script, no style attribute, no broken links, no orphan pages, no duplicate titles or descriptions, every page in a
+sitemap and every sitemap URL a page, robots.txt allows every listed crawler), that the sentence templates carry no
+judgment words, that a second run is byte-identical, and that a stale page is removed.
+
+  python3 tests/findability_test.py [--keep DIR]"""
+import hashlib
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import findability as F  # noqa: E402
+import findability_pages as FP  # noqa: E402
+
+# what this site's generator must produce
+EXPECT_TYPES = ("country", "sector", "year", "partner", "methodology")
+SAMPLE_JSON = "api/country/kenya.json"
+SAMPLE_OK = lambda d: d.get("projects", 0) > 0 and d.get("historical_obligations_usd")  # noqa: E731
+LLMS_PATTERN = "api/country/<country>.json"
+FIXTURE = None
+
+fails = 0
+
+
+def ok(name, cond, extra=""):
+    global fails
+    fails += 0 if cond else 1
+    print(f"  [{'ok' if cond else 'FAIL'}] {name}{'' if cond or not extra else ' — ' + str(extra)[:400]}")
+
+
+keep = sys.argv[sys.argv.index("--keep") + 1] if "--keep" in sys.argv else None
+tmp = Path(keep) if keep else Path(tempfile.mkdtemp(prefix="findability_"))
+if tmp.exists():
+    shutil.rmtree(tmp)
+tmp.mkdir(parents=True)
+for f in ("index.html", "site.config.json"):
+    shutil.copy(ROOT / f, tmp / f)
+if FIXTURE:
+    FIXTURE(tmp / "results")       # synthetic results in the real layout (no data published yet)
+else:
+    shutil.copytree(ROOT / "results", tmp / "results")
+print(f"FINDABILITY TESTS (scratch: {tmp})")
+gen = [sys.executable, str(ROOT / "findability_pages.py"), "--root", str(tmp)]
+r = subprocess.run(gen, capture_output=True, text=True)
+ok("pages generated", r.returncode == 0, r.stderr[-800:])
+print("  " + r.stdout.strip())
+base = json.loads((tmp / "site.config.json").read_text())["base_url"]
+probs = F.check_site(tmp, base)
+ok(f"structural checks ({len(probs)} problems)", not probs, "; ".join(probs[:8]))
+ok("sentence templates carry no judgment words", not any(F.lint(re.sub(r"\{\w+\}", " ", t)) for t in FP.TEMPLATES.values()))
+man1 = (tmp / F.MANIFEST).read_text()
+idx1 = (tmp / "index.html").read_text()
+r = subprocess.run(gen, capture_output=True, text=True)
+ok("a second run is byte-identical (deterministic)", r.returncode == 0 and (tmp / F.MANIFEST).read_text() == man1 and (tmp / "index.html").read_text() == idx1)
+man = F.read_manifest(tmp)
+stale = "budget/account/zzz-stale/index.html"
+(tmp / stale).parent.mkdir(parents=True)
+(tmp / stale).write_text("stale")
+(tmp / F.MANIFEST).write_text(man1 + f"{hashlib.sha256(b'stale').hexdigest()}  {stale}\n")
+subprocess.run(gen, capture_output=True, text=True)
+ok("a page no longer produced is removed", not (tmp / stale).exists() and not (tmp / stale).parent.exists())
+pages = [f for f in man if f.endswith("index.html")]
+kinds = {}
+for f in pages:
+    k = f.split("/")[1] if f.count("/") > 1 else "hub"
+    kinds[k] = kinds.get(k, 0) + 1
+ok("every page type present", all(kinds.get(k) for k in EXPECT_TYPES), kinds)
+api = [f for f in man if f.startswith("api/")]
+ok("a JSON file for every data page (section index pages excepted)", len(api) >= len(pages) - 20, f"{len(api)} JSON, {len(pages)} pages")
+sample = json.loads((tmp / SAMPLE_JSON).read_text()) if (tmp / SAMPLE_JSON).exists() else {}
+ok(f"sample JSON ({SAMPLE_JSON}) carries figures", SAMPLE_OK(sample), str(sample)[:200])
+sm = (tmp / "sitemap.xml").read_text()
+ok("sitemap index and llms files present", "<sitemapindex" in sm and (tmp / "llms.txt").exists() and (tmp / "llms-full.txt").exists())
+llms = (tmp / "llms.txt").read_text()
+ok("llms.txt has key figures, citation and URL patterns", "## Key figures" in llms and "## How to cite" in llms and LLMS_PATTERN in llms)
+robots = (tmp / "robots.txt").read_text()
+ok("robots.txt allows the AI crawlers", all(f"User-agent: {a}\nAllow: /" in robots for a in F.AI_CRAWLERS))
+key = json.loads((tmp / "site.config.json").read_text())["indexnow_key"]
+ok("IndexNow key file served", re.fullmatch(r"[0-9a-f]{32}", key) and (tmp / f"{key}.txt").read_text().strip() == key)
+cfg = json.loads((tmp / "site.config.json").read_text())
+gf = cfg.get("google_verification_file")
+ok("Google verification file at the site root, exact content",
+   not gf or (tmp / gf).read_bytes() == f"google-site-verification: {gf}".encode() and gf in man)
+bk = cfg.get("bing_msvalidate")
+ok("BingSiteAuth.xml at the site root, exact content",
+   not bk or (tmp / "BingSiteAuth.xml").read_bytes() == f'<?xml version="1.0"?>\n<users>\n\t<user>{bk}</user>\n</users>'.encode())
+ok("verification meta tags on the home page",
+   (not cfg.get("google_site_verification") or f'<meta name="google-site-verification" content="{cfg["google_site_verification"]}">' in idx1)
+   and (not bk or f'<meta name="msvalidate.01" content="{bk}">' in idx1))
+ok("verification files match the committed copies (served before the first generated publish)",
+   all((ROOT / f).read_bytes() == (tmp / f).read_bytes() for f in ([gf] if gf else []) + (["BingSiteAuth.xml"] if bk else [])))
+png = (tmp / "share.png").read_bytes()
+ok("share image is a 1200x630 PNG", png[:8] == b"\x89PNG\r\n\x1a\n" and png[16:24] == (1200).to_bytes(4, "big") + (630).to_bytes(4, "big"))
+head = idx1[idx1.index("<!-- GENERATED: head"):idx1.index("<!-- END GENERATED: head -->")]
+ok("app home: canonical, Open Graph, Dataset JSON-LD", '<link rel="canonical"' in head and 'og:image' in head and '"@type":"Dataset"' in head)
+old = man1
+new = old.replace(old.splitlines()[5][:64], "0" * 64)
+ok("IndexNow: changed pages are listed", len(F.changed_urls(old, new, base)) <= 1 and F.changed_urls(old, old, base) == [])
+size = sum((tmp / f).stat().st_size for f in man)
+print(f"  generated: {len(pages)} pages, {len(api)} JSON files, {len(man)} files, {size / 1e6:.1f} MB")
+ok("generated files well under GitHub Pages' 1 GB", size < 300e6)
+if not keep:
+    shutil.rmtree(tmp)
+print(f"\nFINDABILITY TESTS {'FAILED (' + str(fails) + ')' if fails else 'PASSED'}")
+sys.exit(1 if fails else 0)

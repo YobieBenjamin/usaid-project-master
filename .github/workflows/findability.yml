@@ -1,0 +1,48 @@
+# Regenerates the static pages for search engines and AI assistants from the committed results/ (no rebuild of
+# the data), checks them, commits them, signs the manifest and pings IndexNow. Runs when the generator or the
+# results change, and on demand. Commits made with the workflow token do not trigger workflows (no loop).
+name: Static pages for search engines and AI assistants
+on:
+  push:
+    branches: [main]
+    paths: ["results/**", "findability.py", "findability_pages.py", "site.config.json", "tests/findability_test.py",
+            ".github/workflows/findability.yml"]
+  workflow_dispatch: {}
+permissions: { contents: write, id-token: write, attestations: write }
+concurrency: { group: build, cancel-in-progress: false }
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install duckdb (reads the parquet files)
+        run: python -m pip install -q "duckdb>=1.1"
+      - name: Structural tests on a scratch copy (block on any problem)
+        run: python tests/findability_test.py
+      - name: Generate, check and commit
+        run: |
+          cp findability-manifest.txt findability-manifest.prev 2>/dev/null || : > findability-manifest.prev
+          python findability_pages.py
+          python findability.py check .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html findability-manifest.txt
+          cut -c67- findability-manifest.txt | xargs -r git add --
+          git add -u -- usaid api 2>/dev/null || true
+          if git commit -q -m "Static pages regenerated from results/"; then
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin HEAD && echo "changed=1" >> "$GITHUB_ENV"
+          else echo "pages unchanged"; fi
+      - name: Attest the manifest of the generated files
+        if: env.changed == '1'
+        uses: actions/attest-build-provenance@v2
+        with: { subject-path: findability-manifest.txt }
+      - name: Tell search engines which pages changed (IndexNow; a failure only warns)
+        if: env.changed == '1'
+        continue-on-error: true
+        run: |
+          base="$(python3 -c 'import json; print(json.load(open("site.config.json"))["base_url"])')"
+          python3 findability.py changed findability-manifest.prev findability-manifest.txt "$base" > indexnow-urls.txt
+          python3 findability.py ping . indexnow-urls.txt

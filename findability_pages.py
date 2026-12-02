@@ -1,0 +1,409 @@
+#!/usr/bin/env python3
+"""Static pages for search engines and AI assistants, generated from the published, validated results.
+
+  python3 findability_pages.py [--root DIR]     DIR holds results/ and index.html (default: this repository)
+
+Pages (under usaid/): the hub, one per country or region (5 projects or more), sector (50 projects or more),
+fiscal year, top implementing partner (25 projects or more and $100M or more, generic and undisclosed names
+left out), and the methodology. Each page has a JSON twin under api/. Every sentence comes from the TEMPLATES
+below (the lint rejects judgment words). See findability.py for the shared renderer, sitemaps, robots.txt,
+llms.txt and IndexNow. Needs duckdb (in requirements.txt) to read the parquet files."""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+import findability as F  # noqa: E402
+
+DEFAULTS = {
+    "base_url": "https://yobiebenjamin.github.io/usaid-project-master/",
+    "name": "USAID Project Explorer",
+    "repo_url": "https://github.com/YobieBenjamin/usaid-project-master",
+    "byline": "Yobie Benjamin | yobie AT ieee DOT org | linkedin.com/in/yobie",
+    "disclaimer": "An independent research database, not an official source: check figures against the linked records.",
+    "license": "https://opensource.org/licenses/MIT",
+    "google_site_verification": "", "bing_msvalidate": "", "indexnow_key": "",
+}
+MIN_COUNTRY, MIN_SECTOR, MIN_PARTNER, MIN_PARTNER_USD, MAX_PARTNERS = 5, 50, 25, 100e6, 500
+NOISE = re.compile(r"^(US-GOV|U\.S\. Government|Inc\.?$|Ltd\.?$|LLC$|Co\.?$|Corp\.?$|MISCELLANEOUS|FOREIGN AWARDEES|"
+                   r"REDACTED|UNDISCLOSED|N/?A$|Unknown|Not applicable|Other$)", re.I)
+TEMPLATES = {
+    "hub": "The {name} lists {projects} USAID projects from {first} to {last}, {with_amount} of them with a dollar amount, and {docs} archived documents, merged from ForeignAssistance.gov, AidData, USAspending.gov, IATI and the Development Experience Clearinghouse.",
+    "country": "The database lists {n} USAID projects in {name} from {first} to {last}; projects in {name} alone add to {amount}. USAID's historical country summary records {hist} in obligations for {name} from FY{h0} to FY{h1}.",
+    "country_nohist": "The database lists {n} USAID projects in {name} from {first} to {last}; projects in {name} alone add to {amount}.",
+    "sector": "{n} USAID projects are classified under {name}; those with a dollar amount add to {amount}. They span {first} to {last}.",
+    "year": "USAID's historical country summary records {hist} in obligations for fiscal year {year}; {n} projects in the database start that year.",
+    "year_nohist": "{n} projects in the database start in fiscal year {year}.",
+    "partner": "{name} is listed as implementing partner on {n} USAID projects from {first} to {last}; those with a dollar amount add to {amount}.",
+    "method": "How the database is built: {sources} source records from {k} public sources are merged into {projects} projects, then checked before publishing.",
+    "country_index": "{n} countries and regions with five or more USAID projects in the database.",
+    "sector_index": "{n} sectors with fifty or more USAID projects in the database.",
+    "year_index": "USAID obligations by fiscal year from FY{h0} to FY{h1}, and projects by the year they start.",
+    "partner_index": "{n} implementing partners with twenty-five or more projects and at least {usd} in project amounts.",
+}
+
+
+def T(key, **kw):
+    return TEMPLATES[key].format(**kw)
+
+
+def build(root: Path):
+    import duckdb
+    site = F.load_config(root, DEFAULTS)
+    res = root / "results"
+    rep = (res / "REPORT.md").read_text() if (res / "REPORT.md").exists() else ""
+    m = re.search(r"Generated (\d{4}-\d{2}-\d{2})", rep)
+    updated = m.group(1) if m else "1970-01-01"
+    st = json.loads((res / "stats.json").read_text())
+    c = duckdb.connect()
+    P = f"read_parquet('{res / 'usaid_projects.parquet'}')"
+    C = f"read_parquet('{res / 'usaid_by_country.parquet'}')"
+    H = f"read_parquet('{res / 'usaid_historical_country_totals.parquet'}')"
+    q = lambda s, *a: c.execute(s, list(a)).fetchall()  # noqa: E731
+    # one row per project and country / sector / partner (no lambdas: works on every duckdb version in requirements)
+    c.execute(f"""CREATE TEMP TABLE p AS SELECT project_uid, project_title, countries, n_countries, project_amount_usd, amount_basis,
+                  first_fiscal_year, last_fiscal_year, sectors, implementing_partners FROM {P}""")
+    c.execute("CREATE TEMP TABLE pc AS SELECT project_uid, trim(unnest(string_split(countries, '|'))) AS k FROM p WHERE countries <> ''")
+    c.execute("CREATE TEMP TABLE ps AS SELECT DISTINCT project_uid, lower(trim(unnest(string_split(sectors, '|')))) AS k FROM p WHERE sectors <> ''")
+    # partner names sometimes carry a vendor number ("008414 - ME&A", or the number alone): the number is dropped
+    c.execute("""CREATE TEMP TABLE pp0 AS SELECT project_uid, n FROM (SELECT project_uid,
+                 trim(regexp_replace(trim(unnest(string_split(implementing_partners, '|'))), '^[0-9]{4,}\\s*(-\\s*)?', '')) AS n
+                 FROM p WHERE implementing_partners <> '') WHERE n <> ''""")
+    # one partner per case-insensitive name; the page shows the most frequent spelling
+    c.execute("CREATE TEMP TABLE pp AS SELECT DISTINCT project_uid, lower(n) AS k FROM pp0")
+    pname = dict(q("SELECT k, n FROM (SELECT lower(n) k, n, row_number() OVER (PARTITION BY lower(n) ORDER BY count(*) DESC, n) r FROM pp0 GROUP BY 1, 2) WHERE r = 1"))
+    P = "p"
+    TOP = """SELECT p.project_title, p.first_fiscal_year, p.last_fiscal_year, p.project_amount_usd, p.amount_basis FROM p JOIN {t} x USING (project_uid)
+             WHERE x.k = ? AND p.project_amount_usd IS NOT NULL {extra} ORDER BY p.project_amount_usd DESC, p.project_title, p.project_uid LIMIT 10"""
+    CNT = """SELECT y.k, count(*) FROM {t} x JOIN {u} y USING (project_uid) WHERE x.k = ? GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT {n}"""
+    site.update({
+        "css": "findability.css", "share_image": "share.png",
+        "share_lines": [("USAID Project Explorer", 10), ("Every USAID project since 1947", 4), ("Countries, amounts, partners, documents", 4)],
+        "nav": [("USAID data", "usaid/"), ("Countries", "usaid/country/"), ("Sectors", "usaid/sector/"), ("Years", "usaid/year/"),
+                ("Partners", "usaid/partner/"), ("Methodology", "usaid/methodology/"), ("Search app", "index.html")],
+        "creator": {"@type": "Person", "name": "Yobie Benjamin", "url": "https://www.linkedin.com/in/yobie"},
+        "based_on": [{"@type": "Dataset", "name": "ForeignAssistance.gov", "url": "https://foreignassistance.gov/"},
+                     {"@type": "Dataset", "name": "AidData Core Research Release 3.1", "url": "https://www.aiddata.org/data"},
+                     {"@type": "Dataset", "name": "USAspending.gov", "url": "https://www.usaspending.gov/"},
+                     {"@type": "Dataset", "name": "USAID IATI data", "url": "https://iatistandard.org/"},
+                     {"@type": "Dataset", "name": "USAID Development Experience Clearinghouse (archived)", "url": "https://web.archive.org/web/2025/https://dec.usaid.gov/"}],
+        "distributions": [("text/csv", "results/usaid_projects.csv.gz"), ("application/vnd.apache.parquet", "results/usaid_projects.parquet"),
+                          ("text/csv", "results/usaid_by_country.csv")],
+        "downloads": [("all projects (CSV)", "results/usaid_projects.csv.gz"), ("by country (CSV)", "results/usaid_by_country.csv"),
+                      ("historical country totals (CSV)", "results/usaid_historical_country_totals.csv")],
+    })
+    src = [("ForeignAssistance.gov", "https://foreignassistance.gov/"), ("AidData", "https://www.aiddata.org/data"),
+           ("USAspending.gov", "https://www.usaspending.gov/"), ("Build report (REPORT.md)", site["base_url"] + "results/REPORT.md")]
+
+    def cite(h1, path):
+        return (f"Yobie Benjamin, USAID Project Explorer, “{h1}” (data of {updated}), {site['base_url']}{path}. "
+                "Built from ForeignAssistance.gov, AidData, USAspending.gov, USAID IATI data and the Development Experience Clearinghouse.")
+
+    def ds(temporal, place=None, var=("Project amount (USD, nominal)", "Obligations (USD, nominal)")):
+        d = {"temporalCoverage": temporal, "variableMeasured": list(var), "keywords": ["USAID", "foreign aid", "development assistance"]}
+        if place:
+            d["spatialCoverage"] = {"@type": "Place", "name": place}
+        return d
+
+    def proj_table(rows, title):
+        return {"title": title, "columns": ["Project", "Years", "Amount (USD)", "Basis"], "numeric": False,
+                "rows": [[r[0][:140], f"{r[1] or '?'}–{r[2] or '?'}", F.money(r[3]), r[4] or ""] for r in rows]}
+
+    def hist_chart(name, series):
+        if len(series) < 2:
+            return ""
+        return F.svg_chart([{"label": "Obligations", "points": [(y, v) for y, v in series]}],
+                           f"{name}: USAID obligations by fiscal year, FY{series[0][0]}-FY{series[-1][0]} (historical country summary, nominal dollars)")
+
+    pages = []
+    # ---------------------------------------------------------------- partners (computed first: country pages link to them)
+    prt = q("""SELECT x.k, count(*), round(coalesce(sum(p.project_amount_usd), 0), 2) s, min(p.first_fiscal_year), max(p.last_fiscal_year)
+               FROM pp x JOIN p USING (project_uid) GROUP BY 1
+               HAVING count(*) >= ? AND round(coalesce(sum(p.project_amount_usd), 0), 2) >= ? ORDER BY s DESC, 1""", MIN_PARTNER, MIN_PARTNER_USD)
+    prt = [(pname[r[0]],) + tuple(r[1:]) + (r[0],) for r in prt]
+    prt = [r for r in prt if not NOISE.search(r[0]) and len(r[0]) > 4][:MAX_PARTNERS]
+    partner_path, used = {}, set()
+    for r in prt:
+        s = F.slug(r[0])
+        while s in used:
+            s += "-x"
+        used.add(s)
+        partner_path[r[5]] = f"usaid/partner/{s}/"
+    # ---------------------------------------------------------------- countries
+    hist = {}
+    for name, iso, fy, ob in q(f"SELECT country, iso3, fiscal_year, round(sum(obligations_usd), 2) FROM {H} GROUP BY 1, 2, 3 ORDER BY 3"):
+        hist.setdefault(iso or name, []).append((fy, ob or 0))
+    ctr = q(f"SELECT country, iso3, n_projects, amount_usd_single_country_projects, n_multi_country_projects, n_dec_documents, first_year, last_year, historical_summary_obligations_usd FROM {C} WHERE n_projects >= ? ORDER BY country", MIN_COUNTRY)
+    country_path, used = {}, set()
+    for r in ctr:
+        s = F.slug(r[0])
+        while s in used:
+            s += "-x"
+        used.add(s)
+        country_path[r[0]] = f"usaid/country/{s}/"
+    for name, iso, n, amt, multi, docs, y0, y1, hsum in ctr:
+        path = country_path[name]
+        h = hist.get(iso or name, [])
+        top = q(TOP.format(t="pc", extra="AND p.n_countries = 1"), name)
+        secs = q(CNT.format(t="pc", u="ps", n=10), name)
+        prts = q(CNT.format(t="pc", u="pp", n=30), name)
+        summ = T("country", n=F.count(n), name=name, first=y0, last=y1, amount=F.money(amt), hist=F.money(sum(v for _, v in h)), h0=h[0][0], h1=h[-1][0]) if h \
+            else T("country_nohist", n=F.count(n), name=name, first=y0, last=y1, amount=F.money(amt))
+        tables = [{"title": "Summary", "columns": ["Measure", "Value"], "numeric": False, "rows": [
+            ["Projects in the database", F.count(n)], ["of which also in other countries", F.count(multi or 0)],
+            ["Amount, projects in this country only (USD, nominal)", F.money(amt)], ["Documents (DEC)", F.count(docs or 0)],
+            ["Years covered", f"{y0}–{y1}"], ["Obligations in USAID's historical summary (USD, nominal)", F.money(hsum)]]}]
+        if h:
+            tables.append({"title": "Obligations by fiscal year (last 25 years with data)", "columns": ["Fiscal year", "Obligations (USD)"],
+                           "rows": [[f"FY{y}", F.money(v)] for y, v in reversed(h[-25:])],
+                           "caption": "USAID historical country summary (all programs), nominal dollars."})
+        if top:
+            tables.append(proj_table(top, "Largest single-country projects"))
+        pages.append({
+            "path": path, "title": f"USAID projects in {name}: amounts, years, partners", "h1": f"USAID in {name}",
+            "description": f"USAID in {name}: {F.count(n)} projects {y0}–{y1}, {F.money(amt)} in single-country projects, obligations by year, largest projects, partners and documents.",
+            "summary": summ, "updated": updated, "breadcrumbs": [("USAID data", "usaid/"), ("Countries", "usaid/country/")],
+            "tables": tables, "chart": hist_chart(name, h), "chart_caption": "Obligations by fiscal year, nominal dollars.",
+            "lists": [{"title": "Most frequent implementing partners with a page", "items": [(pname[p], partner_path[p], f"{k} projects here") for p, k in prts if p in partner_path][:10]}],
+            "_sectors": secs, "sources": src, "related": [("All countries", "usaid/country/")], "citation": cite(f"USAID in {name}", path),
+            "app": "index.html#tab=projects&country=" + name.replace(" ", "%20"),
+            "api": f"api/country/{path.split('/')[2]}.json",
+            "api_data": {"country": name, "iso3": iso, "projects": n, "multi_country_projects": multi, "amount_single_country_usd": amt,
+                         "documents": docs, "first_year": y0, "last_year": y1, "historical_obligations_usd": {str(y): v for y, v in h},
+                         "largest_projects": [{"title": t, "first_fy": a_, "last_fy": b_, "amount_usd": v, "basis": bs} for t, a_, b_, v, bs in top],
+                         "page": site["base_url"] + path, "data_date": updated},
+            "dataset": ds(f"{y0}/{y1}", name),
+        })
+    # ---------------------------------------------------------------- sectors
+    names = dict(q("SELECT lower(trim(s)), min(trim(s)) FROM (SELECT unnest(string_split(sectors, '|')) s FROM p WHERE sectors <> '') GROUP BY 1"))
+    sec = [(k, names[k], n, a, f, l_) for k, n, a, f, l_ in q("""SELECT x.k, count(*), round(coalesce(sum(p.project_amount_usd), 0), 2), min(p.first_fiscal_year), max(p.last_fiscal_year)
+               FROM ps x JOIN p USING (project_uid) GROUP BY 1 HAVING count(*) >= ? ORDER BY 1""", MIN_SECTOR)]
+    sector_path, used, sector_name = {}, set(), {}
+    for key, name, *_ in sec:
+        sector_name[key] = name
+        s = F.slug(name)
+        while s in used:
+            s += "-x"
+        used.add(s)
+        sector_path[key] = f"usaid/sector/{s}/"
+    for p in pages:      # sectors on country pages, now that sector pages are known
+        items = [(sector_name[s], sector_path[s], f"{k} projects") for s, k in p.pop("_sectors") if s in sector_path]
+        if items:
+            p["lists"].insert(0, {"title": "Most frequent sectors", "items": items})
+    for key, name, n, amt, y0, y1 in sec:
+        path = sector_path[key]
+        top = q(TOP.format(t="ps", extra=""), key)
+        byc = q(CNT.format(t="ps", u="pc", n=15), key)
+        byy = q("SELECT p.first_fiscal_year, count(*) FROM p JOIN ps x USING (project_uid) WHERE x.k = ? AND p.first_fiscal_year IS NOT NULL GROUP BY 1 ORDER BY 1", key)
+        pages.append({
+            "path": path, "title": f"USAID {name} projects: countries, amounts, years", "h1": f"USAID projects: {name}",
+            "description": f"{F.count(n)} USAID projects in the sector {name}, {y0 or '?'}–{y1 or '?'}: largest projects, countries and projects by year.",
+            "summary": T("sector", n=F.count(n), name=name, amount=F.money(amt), first=y0 or "?", last=y1 or "?"),
+            "updated": updated, "breadcrumbs": [("USAID data", "usaid/"), ("Sectors", "usaid/sector/")],
+            "tables": [proj_table(top, "Largest projects")] if top else [],
+            "chart": F.svg_chart([{"label": "Projects", "points": byy}], f"USAID {name}: projects by first fiscal year", unit="n") if len(byy) > 1 else "",
+            "chart_caption": "Number of projects by the fiscal year they start.",
+            "lists": [{"title": "Countries with the most projects in this sector", "items": [(cc, country_path[cc], f"{k} projects") for cc, k in byc if cc in country_path]}],
+            "sources": src, "related": [("All sectors", "usaid/sector/")], "citation": cite(f"USAID projects: {name}", path),
+            "app": "index.html#tab=projects&q=" + name.replace(" ", "%20")[:80], "api": f"api/sector/{path.split('/')[2]}.json",
+            "api_data": {"sector": name, "projects": n, "amount_usd": amt, "first_fy": y0, "last_fy": y1,
+                         "projects_by_first_fy": {str(y): k for y, k in byy}, "countries": {cc: k for cc, k in byc},
+                         "largest_projects": [{"title": t, "first_fy": a_, "last_fy": b_, "amount_usd": v, "basis": bs} for t, a_, b_, v, bs in top],
+                         "page": site["base_url"] + path, "data_date": updated},
+            "dataset": ds(f"{y0}/{y1}" if y0 and y1 else "1947/2025"),
+        })
+    # ---------------------------------------------------------------- partners
+    for name, n, amt, y0, y1, key in prt:
+        path = partner_path[key]
+        top = q(TOP.format(t="pp", extra=""), key)
+        byc = q(CNT.format(t="pp", u="pc", n=15), key)
+        byy = q("SELECT p.first_fiscal_year, round(coalesce(sum(p.project_amount_usd), 0), 2) FROM p JOIN pp x USING (project_uid) WHERE x.k = ? AND p.first_fiscal_year IS NOT NULL GROUP BY 1 ORDER BY 1", key)
+        pages.append({
+            "path": path, "title": f"{name}: USAID projects and amounts", "h1": f"{name} (USAID implementing partner)",
+            "description": f"{name} as a USAID implementing partner: {F.count(n)} projects, {F.money(amt)} in project amounts, {y0 or '?'}–{y1 or '?'}, by country and year.",
+            "summary": T("partner", name=name, n=F.count(n), first=y0 or "?", last=y1 or "?", amount=F.money(amt)),
+            "updated": updated, "breadcrumbs": [("USAID data", "usaid/"), ("Partners", "usaid/partner/")],
+            "tables": [proj_table(top, "Largest projects")] if top else [],
+            "chart": F.svg_chart([{"label": "Amount", "points": byy}], f"{name}: project amounts by first fiscal year") if len(byy) > 1 else "",
+            "chart_caption": "Project amounts by the fiscal year the project starts, nominal dollars.",
+            "lists": [{"title": "Countries", "items": [(cc, country_path[cc], f"{k} projects") for cc, k in byc if cc in country_path]}],
+            "sources": src, "related": [("All partners with a page", "usaid/partner/")], "citation": cite(name, path),
+            "app": "index.html#tab=projects&q=" + name.replace(" ", "%20")[:80], "api": f"api/partner/{path.split('/')[2]}.json",
+            "api_data": {"partner": name, "projects": n, "amount_usd": amt, "first_fy": y0, "last_fy": y1,
+                         "amount_by_first_fy": {str(y): v for y, v in byy}, "countries": {cc: k for cc, k in byc},
+                         "page": site["base_url"] + path, "data_date": updated},
+            "dataset": ds(f"{y0}/{y1}" if y0 and y1 else "1947/2025"),
+        })
+    # ---------------------------------------------------------------- years
+    tot = dict(q(f"SELECT fiscal_year, round(sum(obligations_usd), 2) FROM {H} GROUP BY 1"))
+    starts = dict(q(f"SELECT first_fiscal_year, count(*) FROM {P} WHERE first_fiscal_year IS NOT NULL GROUP BY 1"))
+    years = sorted(set(tot) | set(starts))
+    hser = sorted((y, v or 0) for y, v in tot.items())
+    for y in years:
+        path = f"usaid/year/{y}/"
+        topc = q(f"SELECT country, round(sum(obligations_usd), 2) s FROM {H} WHERE fiscal_year = ? AND country <> 'World' GROUP BY 1 ORDER BY s DESC, 1 LIMIT 15", y)
+        topp = q(f"""SELECT project_title, first_fiscal_year, last_fiscal_year, project_amount_usd, amount_basis FROM {P}
+                     WHERE first_fiscal_year = ? AND project_amount_usd IS NOT NULL ORDER BY project_amount_usd DESC, project_title, project_uid LIMIT 10""", y)
+        summ = T("year", hist=F.money(tot[y]), year=y, n=F.count(starts.get(y, 0))) if y in tot else T("year_nohist", n=F.count(starts.get(y, 0)), year=y)
+        tables = []
+        if topc:
+            tables.append({"title": f"Countries with the largest obligations, FY{y}", "columns": ["Country", "Obligations (USD)"],
+                           "rows": [[(cc, country_path[cc]) if cc in country_path else cc, F.money(v)] for cc, v in topc]})
+        if topp:
+            tables.append(proj_table(topp, f"Largest projects starting in FY{y}"))
+        nav = [(f"FY{x}", f"usaid/year/{x}/") for x in years if abs(x - y) == 1]
+        pages.append({
+            "path": path, "title": f"USAID in fiscal year {y}: obligations, countries, projects", "h1": f"USAID in fiscal year {y}",
+            "description": f"USAID in FY{y}: " + (f"{F.money(tot[y])} in obligations, " if y in tot else "") + f"{F.count(starts.get(y, 0))} projects starting, largest countries and projects.",
+            "summary": summ, "updated": updated, "breadcrumbs": [("USAID data", "usaid/"), ("Years", "usaid/year/")],
+            "tables": tables, "chart": F.svg_chart([{"label": "Obligations", "points": hser}], f"USAID obligations by fiscal year, FY{hser[0][0]}-FY{hser[-1][0]}") if len(hser) > 1 else "",
+            "chart_caption": f"All years for context; FY{y} is in the table above.", "sources": src,
+            "related": nav + [("All years", "usaid/year/")], "citation": cite(f"USAID in fiscal year {y}", path),
+            "app": f"index.html#tab=projects&y0={y}&y1={y}", "api": f"api/year/{y}.json",
+            "api_data": {"fiscal_year": y, "obligations_usd": tot.get(y), "projects_starting": starts.get(y, 0),
+                         "countries": {cc: v for cc, v in topc}, "page": site["base_url"] + path, "data_date": updated},
+            "dataset": ds(f"{y}/{y}"),
+        })
+    # ---------------------------------------------------------------- methodology, indexes, hub
+    nsrc = sum(1 for k in st if k.startswith("source_records_") and k != "source_records_total")
+    pages.append({
+        "path": "usaid/methodology/", "title": "How the USAID project database is built: sources, merging, checks", "h1": "Methodology",
+        "description": "Sources, record matching, amounts, documents and validation of the USAID Project Explorer database, with the figures of the current build.",
+        "summary": T("method", sources=F.count(st.get("source_records_total", 0)), k=nsrc, projects=F.count(st.get("projects", 0))),
+        "paragraphs": ["Projects are merged across sources by award and activity numbers, legacy project numbers and, where those are missing, by title, country and years; each project lists its sources and match method.",
+                       "Amounts are nominal U.S. dollars. A project's amount comes from one basis (shown with it): ForeignAssistance.gov obligations, USAspending.gov obligations, AidData commitments or IATI figures, in that order.",
+                       "Projects in several countries are counted at their full value in each; country pages show single-country amounts separately.",
+                       "Documents come from the Development Experience Clearinghouse metadata, with archived PDF locations from the Internet Archive.",
+                       "Every build is checked before publishing; REPORT.md lists the checks and the sources that were unavailable."],
+        "updated": updated, "breadcrumbs": [("USAID data", "usaid/")],
+        "tables": [{"title": "Current build", "columns": ["Measure", "Value"], "numeric": False,
+                    "rows": [[k.replace("_", " "), F.count(v) if isinstance(v, (int, float)) and not k.endswith("_usd") else F.money(v) if k.endswith("_usd") else v] for k, v in st.items()]}],
+        "sources": src, "citation": cite("Methodology", "usaid/methodology/"), "app": "index.html#tab=about",
+        "api": "api/methodology.json", "api_data": {"stats": st, "page": site["base_url"] + "usaid/methodology/", "data_date": updated},
+    })
+    pages.append({"path": "usaid/country/", "title": "USAID projects by country and region", "h1": "Countries and regions",
+                  "description": "Every country and region with five or more USAID projects: projects, amounts and years, each with its own page.",
+                  "summary": T("country_index", n=len(ctr)), "updated": updated, "breadcrumbs": [("USAID data", "usaid/")],
+                  "tables": [{"title": "Countries and regions", "columns": ["Country or region", "Projects", "Single-country amount (USD)", "Years"],
+                              "rows": [[(r[0], country_path[r[0]]), F.count(r[2]), F.money(r[3]), f"{r[6]}–{r[7]}"] for r in ctr]}],
+                  "citation": cite("Countries and regions", "usaid/country/"), "app": "index.html#tab=countries"})
+    pages.append({"path": "usaid/sector/", "title": "USAID projects by sector", "h1": "Sectors",
+                  "description": "Every sector with fifty or more USAID projects, as classified in the sources, with project counts and amounts.",
+                  "summary": T("sector_index", n=len(sec)), "updated": updated, "breadcrumbs": [("USAID data", "usaid/")],
+                  "tables": [{"title": "Sectors", "columns": ["Sector", "Projects", "Amount (USD)"],
+                              "rows": [[(name, sector_path[key]), F.count(n), F.money(a)] for key, name, n, a, *_ in sorted(sec, key=lambda r: -r[2])]}],
+                  "citation": cite("Sectors", "usaid/sector/"), "app": "index.html"})
+    pages.append({"path": "usaid/year/", "title": "USAID by fiscal year: obligations and projects", "h1": "Fiscal years",
+                  "description": "USAID obligations by fiscal year from the historical country summary, and projects by the year they start.",
+                  "summary": T("year_index", h0=hser[0][0] if hser else "?", h1=hser[-1][0] if hser else "?"), "updated": updated, "breadcrumbs": [("USAID data", "usaid/")],
+                  "tables": [{"title": "Fiscal years", "columns": ["Fiscal year", "Obligations (USD)", "Projects starting"],
+                              "rows": [[(f"FY{y}", f"usaid/year/{y}/"), F.money(tot.get(y)), F.count(starts.get(y, 0))] for y in reversed(years)]}],
+                  "chart": F.svg_chart([{"label": "Obligations", "points": hser}], "USAID obligations by fiscal year") if len(hser) > 1 else "",
+                  "citation": cite("Fiscal years", "usaid/year/"), "app": "index.html"})
+    pages.append({"path": "usaid/partner/", "title": "USAID implementing partners with the most projects", "h1": "Implementing partners",
+                  "description": "Implementing partners with twenty-five or more USAID projects and at least $100M in project amounts.",
+                  "summary": T("partner_index", n=len(prt), usd=F.money(MIN_PARTNER_USD)), "updated": updated, "breadcrumbs": [("USAID data", "usaid/")],
+                  "tables": [{"title": "Partners", "columns": ["Partner", "Projects", "Amount (USD)", "Years"],
+                              "rows": [[(r[0], partner_path[r[5]]), F.count(r[1]), F.money(r[2]), f"{r[3] or '?'}–{r[4] or '?'}"] for r in prt]}],
+                  "citation": cite("Implementing partners", "usaid/partner/"), "app": "index.html"})
+    yr = q(f"SELECT min(first_fiscal_year), max(last_fiscal_year) FROM {P}")[0]
+    top_c = sorted([r for r in ctr if r[1]], key=lambda r: -(r[3] or 0))[:12]
+    pages.append({
+        "path": "usaid/", "title": "USAID project database: every USAID project since 1947, by country, sector and year",
+        "h1": "USAID projects, country by country",
+        "description": f"Free, open database of {F.count(st.get('projects', 0))} USAID projects: countries, amounts, partners, sectors, years and archived documents, with sources.",
+        "summary": T("hub", name=site["name"], projects=F.count(st.get("projects", 0)), first=1947, last=yr[1],
+                     with_amount=F.count(st.get("projects_with_amount", 0)), docs=F.count(st.get("dec_documents", 0))),
+        "updated": updated, "breadcrumbs": [],
+        "tables": [{"title": "Key figures", "columns": ["Figure", "Value"], "numeric": False, "rows": [
+            ["Projects", F.count(st.get("projects", 0))], ["Projects with a dollar amount", F.count(st.get("projects_with_amount", 0))],
+            ["Sum of project amounts (USD, nominal)", F.money(st.get("total_project_amount_usd"))], ["Documents (DEC)", F.count(st.get("dec_documents", 0))]]},
+            {"title": "Countries with the largest single-country project amounts", "columns": ["Country", "Amount (USD)", "Projects"],
+             "rows": [[(r[0], country_path[r[0]]), F.money(r[3]), F.count(r[2])] for r in top_c]}],
+        "lists": [{"title": "Browse", "items": [("Countries and regions", "usaid/country/", f"{len(ctr)}"), ("Sectors", "usaid/sector/", f"{len(sec)}"),
+                                                ("Fiscal years", "usaid/year/", f"{len(years)}"), ("Implementing partners", "usaid/partner/", f"{len(prt)}"),
+                                                ("Methodology", "usaid/methodology/", "")]}],
+        "sources": src, "citation": cite("USAID project database", "usaid/"), "app": "index.html",
+        "api": "api/index.json", "api_data": {"data_date": updated, "base_url": site["base_url"], "patterns": API_PATTERNS, "stats": st},
+        "dataset": ds(f"1947/{yr[1]}"),
+    })
+    return site, pages, st, updated, (len(ctr), len(sec), len(years), len(prt))
+
+
+API_PATTERNS = {
+    "country": "usaid/country/<country>/  ·  api/country/<country>.json",
+    "sector": "usaid/sector/<sector>/  ·  api/sector/<sector>.json",
+    "year": "usaid/year/<fiscal-year>/  ·  api/year/<fiscal-year>.json",
+    "partner": "usaid/partner/<partner>/  ·  api/partner/<partner>.json",
+    "methodology": "usaid/methodology/  ·  api/methodology.json",
+}
+
+
+def llms_texts(site, st, updated, counts, pages):
+    base = site["base_url"]
+    head = f"""# {site['name']}
+
+> Free, open database of United States Agency for International Development (USAID) projects since 1947, merged
+> and deduplicated from ForeignAssistance.gov, AidData, USAspending.gov, USAID IATI data and the Development
+> Experience Clearinghouse, with archived document locations. Data of {updated}.
+
+## Key figures (generated from the data)
+
+- Projects: {F.count(st.get('projects', 0))}; with a dollar amount: {F.count(st.get('projects_with_amount', 0))}
+- Sum of project amounts (nominal U.S. dollars): {F.money(st.get('total_project_amount_usd'))}
+- Projects with a country: {F.count(st.get('projects_with_country', 0))}; documents: {F.count(st.get('dec_documents', 0))}
+- Pages: {counts[0]} countries and regions, {counts[1]} sectors, {counts[2]} fiscal years, {counts[3]} implementing partners
+
+## How to cite
+
+Yobie Benjamin, USAID Project Explorer (data of {updated}), {base}. Each page carries its own citation line.
+Cite the underlying sources as well (see {base}usaid/methodology/).
+
+## Read before quoting a number
+
+- Amounts are nominal U.S. dollars from one basis per project (obligations or commitments, shown with it).
+- Projects in several countries are counted at their full value in each country; do not add country totals.
+- The historical country summary (obligations by fiscal year) and project amounts are different measures.
+
+## Pages and JSON (static, no JavaScript needed)
+
+- Hub: {base}usaid/   ·  machine index: {base}api/index.json
+""" + "".join(f"- {k}: {base}{v.split('  ·  ')[0]}  ·  {base}{v.split('  ·  ')[1]}\n" for k, v in API_PATTERNS.items()) + f"""- Full data: {base}results/usaid_projects.csv.gz, {base}results/usaid_projects.parquet, {base}results/usaid_by_country.csv
+- Sitemap: {base}sitemap.xml
+- Interactive app (search, filters, SQL): {base}
+"""
+    full = head + "\n## All pages\n\n" + "".join(f"- {p['h1']}: {base}{p['path']}\n" for p in sorted(pages, key=lambda x: x["path"]))
+    return head, full
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", default=str(ROOT))
+    root = Path(ap.parse_args().root)
+    for k, t in TEMPLATES.items():
+        bad = F.lint(re.sub(r"\{\w+\}", " ", t))
+        if bad:
+            raise SystemExit(f"template {k}: judgment word(s) {bad}")
+    site, pages, st, updated, counts = build(root)
+    head, full = llms_texts(site, st, updated, counts, pages)
+    hub = next(p for p in pages if p["path"] == "usaid/")
+    F.update_marked(root / "index.html", "<!-- GENERATED: head (findability_pages.py) -->", "<!-- END GENERATED: head -->",
+                    F.home_head(site, "USAID Project Explorer: every USAID project since 1947, searchable and free",
+                                "Free, open, searchable database of USAID projects since 1947: countries, project names, dollar amounts, partners, "
+                                "beneficiaries and archived documents. Download any result as CSV.", {**hub, "path": ""}))
+    sums = F.write_site(root, site, pages, head, full)
+    kinds = {}
+    for p in pages:
+        parts = p["path"].split("/")
+        k = parts[1] if len(parts) > 2 and parts[1] else "hub"
+        kinds[k] = kinds.get(k, 0) + 1
+    print(f"findability: {len(pages)} pages, {len(sums)} files; by type: {json.dumps(kinds, sort_keys=True)}")
+
+
+if __name__ == "__main__":
+    main()

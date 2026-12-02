@@ -1,0 +1,8 @@
+{
+ "_about": "Findability settings (findability.py). base_url is the one place to change for a custom domain: canonical URLs, sitemaps, llms.txt and a CNAME file follow on the next build. google_site_verification (meta tag), google_verification_file (google<hex>.html, written at the site root) and bing_msvalidate (meta tag and BingSiteAuth.xml): the owner's public verification tokens for Google Search Console and Bing Webmaster Tools (README, 'Search engines and AI assistants'). indexnow_key: public by design (served as <key>.txt).",
+ "base_url": "https://yobiebenjamin.github.io/usaid-project-master/",
+ "google_site_verification": "KRT-7FP6Qz6htYLT1qXCXxuu1oAs7x5mjJsnX5-mTEY",
+ "google_verification_file": "google4b4aac9a83330270.html",
+ "bing_msvalidate": "5F2EC4CAA6B3BBF92830F53FD00F09BD",
+ "indexnow_key": "e512f8bcd3d85862b89adaf36039aaf8"
+}

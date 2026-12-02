@@ -23,7 +23,15 @@ ZIP="usaid_project_master_${TAG}.zip"
 
 git config user.name >/dev/null || git config user.name "github-actions[bot]"
 git config user.email >/dev/null || git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-git add results
+# static pages, JSON, sitemaps, robots.txt, llms.txt for search engines and AI assistants (deterministic)
+PY=python3; [[ -x .venv/bin/python ]] && PY=.venv/bin/python
+cp findability-manifest.txt findability-manifest.prev 2>/dev/null || : > findability-manifest.prev
+"$PY" findability_pages.py
+"$PY" findability.py check .
+
+git add results index.html findability-manifest.txt
+cut -c67- findability-manifest.txt | xargs -r git add --
+git add -u -- usaid api 2>/dev/null || true
 git commit -q -m "Publish results ${TAG}" || echo "results/ unchanged"
 git pull -q --rebase origin "$(git rev-parse --abbrev-ref HEAD)" || true
 git push -q origin HEAD

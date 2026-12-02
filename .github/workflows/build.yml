@@ -71,4 +71,13 @@ jobs:
         if: success() && inputs.publish
         uses: actions/attest-build-provenance@v2
         with:
-          subject-path: "results/*"
+          subject-path: |
+            results/*
+            findability-manifest.txt
+      - name: Tell search engines which pages changed (IndexNow; a failure only warns)
+        if: success() && inputs.publish
+        continue-on-error: true
+        run: |
+          base="$(python3 -c 'import json; print(json.load(open("site.config.json"))["base_url"])')"
+          python3 findability.py changed findability-manifest.prev findability-manifest.txt "$base" > indexnow-urls.txt
+          python3 findability.py ping . indexnow-urls.txt
