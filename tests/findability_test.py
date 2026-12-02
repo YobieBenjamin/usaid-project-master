@@ -124,6 +124,35 @@ ok("no page quotes the historical-summary residual as a country or year total",
 size = sum((tmp / f).stat().st_size for f in man)
 print(f"  generated: {len(pages)} pages, {len(api)} JSON files, {len(man)} files, {size / 1e6:.1f} MB")
 ok("generated files well under GitHub Pages' 1 GB", size < 300e6)
+# partner aliases: merged spellings give one key; renamed or separately registered names are cross-linked both ways
+MERGED = [("Catholic Relief Services", "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS"),
+          ("Save the Children (U.S.)", "Save the Children Federation, Inc."), ("FHI360", "FHI 360"),
+          ("Chemonics International, Inc.", "Chemonics International Consulting Div.")]
+bad = [f"{a} / {b}" for a, b in MERGED if FP.partner_key(a) != FP.partner_key(b)]
+LINKED = [("ABT GLOBAL LLC", "Abt Associates, Inc."), ("FHI 360", "FAMILY HEALTH INTERNATIONAL"), ("FHI 360", "FHI DEVELOPMENT 360 LLC")]
+pjs = {}
+for f in (tmp / "api" / "partner").glob("*.json"):
+    j = json.loads(f.read_text())
+    pjs[FP.partner_key(j["partner"])] = j
+for a, b in LINKED:
+    ka, kb = FP.partner_key(a), FP.partner_key(b)
+    if ka == kb:
+        bad.append(f"{a} / {b} merged, expected cross-links")
+        continue
+    for x, y in ((ka, kb), (kb, ka)):
+        if x in pjs:     # a partner with a page names the other, and links to it when it has a page
+            sa = [s_ for s_ in pjs[x]["see_also"] if FP.partner_key(s_["partner"]) == y]
+            if not sa or (y in pjs and sa[0]["page"] != pjs[y]["page"]):
+                bad.append(f"{x} -> {y} not cross-linked")
+seen = sum(1 for a, b in LINKED if FP.partner_key(a) in pjs and FP.partner_key(b) in pjs)
+ok(f"partner aliases: {len(MERGED)} merged pairs, {len(LINKED)} cross-linked pairs ({seen} with both pages)", not bad, bad)
+# number agreement in generated sentences ("1 year", "1 is currently funded")
+ok("number agreement helper", F.tfmt("{n} {n?year:years}; {m} {m?is:are}", n="1", m="3") == "1 year; 3 are")
+import random
+smp = pages
+txt = " ".join(re.sub(r"<[^>]+>", " ", (tmp / f).read_text()) for f in smp)
+plur = sorted(set(re.findall(r"(?<![\d.,$\u2212-])\b1 (?:are|years|components|editions|records|projects|accounts|lines|agencies|partners)\b(?! \()", txt)))
+ok(f"number agreement on {len(smp)} pages: no '1 are' / '1 years'", not plur, plur)
 if not keep:
     shutil.rmtree(tmp)
 print(f"\nFINDABILITY TESTS {'FAILED (' + str(fails) + ')' if fails else 'PASSED'}")

@@ -441,7 +441,7 @@ and AI assistants** whenever `results/` or the generator changes (no data rebuil
 | country or region (5 projects or more) | `usaid/country/<country>/` | `api/country/<country>.json` |
 | sector or category as reported by the sources (50 projects or more, with a dollar amount; USAspending product/service categories are labelled as such) | `usaid/sector/<sector>/` | `api/sector/<sector>.json` |
 | projects by the fiscal year they start (the country table adds up to the year's total) | `usaid/year/<year>/` | `api/year/<year>.json` |
-| implementing partner (25 projects or more and $100M or more; vendor numbers and generic or undisclosed names left out; spellings that differ in case, punctuation, a trailing acronym or a legal suffix such as Inc. or LLC merged) | `usaid/partner/<partner>/` | `api/partner/<partner>.json` |
+| implementing partner (25 projects or more and $100M or more; vendor numbers and generic or undisclosed names left out; spellings that differ in case, punctuation, a trailing acronym or a legal suffix such as Inc. or LLC merged; a short alias table in `findability_pages.py` merges a few more, e.g. a division or a full legal name, and cross-links renamed or separately registered names such as Abt Associates and Abt Global) | `usaid/partner/<partner>/` | `api/partner/<partner>.json` |
 | methodology | `usaid/methodology/` | `api/methodology.json` |
 
 Each page works without JavaScript and has one H1, a summary sentence from neutral templates (no judgment words),

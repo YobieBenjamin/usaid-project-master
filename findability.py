@@ -124,6 +124,15 @@ def count(n):
     return f"{int(n):,}"
 
 
+_PLURAL = re.compile(r"\{(\w+)\?([^:{}]*):([^{}]*)\}")
+
+
+def tfmt(template, **kw):
+    """str.format with number agreement: '{n?year:years}' becomes 'year' when n is 1 (as given), else 'years'."""
+    return _PLURAL.sub(lambda m: m.group(2) if str(kw.get(m.group(1), "")).strip() in ("1", "-1") else m.group(3),
+                       template).format(**kw)
+
+
 def lint(text):
     """Judgment words in generated text -> list of the words found."""
     low = " " + re.sub(r"\s+", " ", str(text).lower()) + " "
