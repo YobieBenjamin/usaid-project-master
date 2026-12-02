@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1030767503.0,
  "country": "Central America Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 204,
  "first_year": 1999,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 262,
+ "multi_country_projects": 260,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-region/",
- "projects": 384,
+ "projects": 382,
  "single_country_amount_by_first_fy_usd": {
   "1999": 625949000.0,
   "2000": 11350000.0,

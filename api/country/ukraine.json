@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 36082750089.56,
  "country": "Ukraine",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 344,
  "first_year": 1994,
  "iso3": "UKR",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1246,
+ "multi_country_projects": 1249,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/ukraine/",
- "projects": 2011,
+ "projects": 2014,
  "single_country_amount_by_first_fy_usd": {
   "1994": 137681000.0,
   "1995": 151500000.0,

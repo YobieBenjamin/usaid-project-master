@@ -1,22 +1,22 @@
 {
  "amount_by_first_fy": {
+  "1974": 28800000.0,
   "1975": 53000000.0,
   "1976": 14750000.0,
   "1977": 155343000.0,
-  "1980": 48000000.0,
-  "1981": 63400000.0,
+  "1980": 54780000.0,
+  "1981": 52400000.0,
   "1982": 245152000.0,
   "1983": 50866000.0,
-  "1984": 59830000.0,
-  "1986": 5000000.0,
-  "1987": 26400000.0,
+  "1984": 4330000.0,
+  "1986": 25000000.0,
   "1989": 1000000.0,
-  "1992": 12164000.0,
+  "1992": 7105000.0,
   "1996": 4481000.0
  },
- "amount_usd": 739386000.0,
+ "amount_usd": 697007000.0,
  "countries": {
-  "Bangladesh": 60,
+  "Bangladesh": 57,
   "Costa Rica": 8,
   "DR Congo": 7,
   "Development Support": 10,
@@ -32,12 +32,12 @@
   "Senegal": 8,
   "Thailand": 10
  },
- "data_date": "2026-11-29",
- "first_fy": 1975,
+ "data_date": "2026-12-02",
+ "first_fy": 1974,
  "last_fy": 1997,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-bangladesh/",
  "partner": "USAID. Mission to Bangladesh",
- "projects": 64,
+ "projects": 61,
  "see_also": []
 }

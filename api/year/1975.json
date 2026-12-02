@@ -4,6 +4,7 @@
   "Bangladesh": 71000000.0,
   "Bolivia": 13578000.0,
   "Botswana": 1000000.0,
+  "Cabo Verde": 3000000.0,
   "Chile": 5000000.0,
   "Colombia": 15600000.0,
   "Costa Rica": 66000000.0,
@@ -28,11 +29,11 @@
   "Uruguay": 11850000.0,
   "Yemen": 1350000.0
  },
- "amount_multi_country_usd": 151900000.0,
+ "amount_multi_country_usd": 115400000.0,
  "amount_no_country_usd": 0.0,
- "amount_unrecognized_location_usd": 0,
+ "amount_unrecognized_location_usd": 33500000.0,
  "amount_usd": 1306826000.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 1975,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1975/",
  "projects_starting": 58

@@ -1,23 +1,23 @@
 {
  "amount_usd": 2625760826.3,
  "countries": {
-  "Africa": 12,
+  "Africa, Regional Programs, Regional Programs": 11,
+  "America, Regional Programs, Regional Programs": 6,
   "Armenia": 7,
-  "Bilateral": 7,
+  "Bilateral, unspecified": 7,
   "Bolivia": 8,
   "Guatemala": 7,
   "Haiti": 10,
-  "Honduras": 10,
+  "Honduras": 11,
   "Kazakhstan": 7,
   "Moldova": 7,
-  "Peru": 15,
-  "Regional Programs": 33,
+  "Peru": 17,
   "Russia": 7,
   "Tajikistan": 7,
   "Ukraine": 8,
   "Uzbekistan": 8
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

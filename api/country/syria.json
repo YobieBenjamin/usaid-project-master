@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 7111317344.0,
  "country": "Syria",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 141,
  "first_year": 1962,
  "iso3": "SYR",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 607,
+ "multi_country_projects": 610,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/syria/",
- "projects": 1188,
+ "projects": 1191,
  "single_country_amount_by_first_fy_usd": {
   "1975": 93000000.0,
   "1976": 123500000.0,

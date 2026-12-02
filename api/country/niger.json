@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 1481320866.0,
+ "amount_single_country_usd": 1486763866.0,
  "country": "Niger",
- "data_date": "2026-11-29",
- "documents": 7568,
+ "data_date": "2026-12-02",
+ "documents": 7530,
  "first_year": 1967,
  "iso3": "NER",
  "largest_projects": [
@@ -78,13 +78,13 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 822,
+ "multi_country_projects": 824,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/niger/",
- "projects": 1559,
+ "projects": 1561,
  "single_country_amount_by_first_fy_usd": {
   "1980": 10699000.0,
-  "1981": 18647000.0,
-  "1982": 13580000.0,
+  "1981": 17197000.0,
+  "1982": 20473000.0,
   "1983": 14090000.0,
   "1984": 22367000.0,
   "1985": 3284000.0,

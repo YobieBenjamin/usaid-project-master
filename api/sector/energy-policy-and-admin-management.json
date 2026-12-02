@@ -1,23 +1,23 @@
 {
  "amount_usd": 735569155.0,
  "countries": {
-  "Africa": 2,
-  "Bilateral": 4,
+  "Bilateral, unspecified": 4,
   "Burundi": 2,
   "Costa Rica": 2,
   "Dominican Republic": 2,
   "Ecuador": 2,
   "Egypt": 3,
   "Georgia": 2,
+  "Indonesia": 2,
   "Kazakhstan": 3,
+  "Kyrgyzstan": 2,
   "Mongolia": 3,
   "Philippines": 3,
-  "Regional Programs": 6,
   "Romania": 3,
-  "Sudan": 3,
-  "unspecified": 4
+  "South & Central Asia, Regional Programs": 2,
+  "Sudan": 3
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {
@@ -32,7 +32,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "POWER SECTOR SUPPORT PGM"
+   "title": "POWER SECTOR SUPPORT PROGRAM"
   },
   {
    "amount_usd": 110000000.0,

@@ -1,23 +1,23 @@
 {
  "amount_usd": 705484675.11,
  "countries": {
-  "Africa": 8,
-  "Asia": 9,
-  "Bilateral": 7,
+  "Africa, Regional Programs, Regional Programs": 3,
+  "Africa, South of Sahara, Regional Programs": 5,
+  "Asia, Regional Programs, Regional Programs": 9,
+  "Bilateral, unspecified": 7,
+  "Colombia": 2,
   "Ecuador": 3,
   "El Salvador": 4,
   "Guatemala": 3,
   "Indonesia": 3,
   "Jamaica": 5,
   "Madagascar": 6,
-  "North & Central America": 3,
+  "North & Central America, regional, Regional Programs": 3,
+  "Panama": 3,
   "Peru": 5,
-  "Philippines": 5,
-  "Regional Programs": 28,
-  "South of Sahara": 5,
-  "unspecified": 7
+  "Philippines": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1984,
  "largest_projects": [
   {
@@ -39,7 +39,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "US-ASIA ENVIRONMENTAL PARTNERSHIP"
+   "title": "U.S.-ASIA ENVIRONMENTAL PARTNERSHIP"
   },
   {
    "amount_usd": 35385000.0,

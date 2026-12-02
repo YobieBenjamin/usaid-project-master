@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 426827915.0,
+ "amount_single_country_usd": 420068915.0,
  "country": "Lesotho",
- "data_date": "2026-11-29",
- "documents": 5759,
+ "data_date": "2026-12-02",
+ "documents": 5761,
  "first_year": 1970,
  "iso3": "LSO",
  "largest_projects": [
@@ -49,13 +49,6 @@
    "title": "HIV Prevention Initiative for Youth and Adults in Lesotho"
   },
   {
-   "amount_usd": 11643000.0,
-   "basis": "AidData/OECD CRS commitments",
-   "first_fy": 1985,
-   "last_fy": 1987,
-   "title": "NUTRITION"
-  },
-  {
    "amount_usd": 10983776.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2021,
@@ -75,19 +68,26 @@
    "first_fy": 2015,
    "last_fy": 2017,
    "title": "Comprehensive HIV/AIDS Service Expansion (CHASE) Project"
+  },
+  {
+   "amount_usd": 7692000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1981,
+   "last_fy": 1985,
+   "title": "RURAL WATER & SANITATION"
   }
  ],
  "last_year": 2026,
  "multi_country_projects": 496,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/lesotho/",
- "projects": 754,
+ "projects": 752,
  "single_country_amount_by_first_fy_usd": {
-  "1980": 5901000.0,
+  "1980": 12739000.0,
   "1981": 30494000.0,
-  "1982": 5284000.0,
+  "1982": 4560000.0,
   "1983": 6973000.0,
-  "1984": 8977000.0,
-  "1985": 30543000.0,
+  "1984": 7747000.0,
+  "1985": 18900000.0,
   "1988": 15750000.0,
   "1989": 11002000.0,
   "1990": 3000000.0,

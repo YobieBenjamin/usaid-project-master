@@ -17,7 +17,7 @@
   "Ukraine": 3,
   "United States": 112
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2005,
  "largest_projects": [
   {
@@ -32,7 +32,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2009,
    "last_fy": 2021,
-   "title": "Evaluation of USAID/CMMs People-to-People Reconciliation Fund"
+   "title": "Programatic Evaluation of Sustainable Tree Crop Program (STCP)"
   },
   {
    "amount_usd": 0.0,
@@ -86,9 +86,9 @@
   {
    "amount_usd": 0.0,
    "basis": "reference only: USAspending/IATI (not counted in totals)",
-   "first_fy": 2008,
+   "first_fy": 2010,
    "last_fy": 2012,
-   "title": "ASSISTANCE COURSE IN NEW DELHI INDIA ? JANUARY 12-16, 2009 AND ASSISTANCE COURSE IN WASHINGTON DC ? FEBRUARY 23-27, 2009."
+   "title": "ASSISTANCE COURSES FOR OCT, NOV, DEC, AND JAN"
   }
  ],
  "last_fy": 2021,

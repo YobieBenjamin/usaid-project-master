@@ -20,7 +20,6 @@
   "Bulgaria": 295804.0,
   "Burkina Faso": 7721951.0,
   "Burundi": 31168560.0,
-  "CENTRAL AFRICAN REPUBLIC": 0.0,
   "Cambodia": 40919764.0,
   "Cameroon": 4216600.0,
   "Canada": 0.0,
@@ -155,8 +154,8 @@
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 300000.0,
  "amount_usd": 11045319231.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 2009,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2009/",
- "projects_starting": 6976
+ "projects_starting": 6974
 }

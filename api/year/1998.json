@@ -52,6 +52,7 @@
   "Nicaragua": 29679000.0,
   "Niger": 3479200.0,
   "Nigeria": 1410000.0,
+  "North Korea": 72873900.0,
   "Pakistan": 16221500.0,
   "Palestine": 2935000.0,
   "Panama": 251000.0,
@@ -72,11 +73,11 @@
   "Zambia": 3867900.0,
   "Zimbabwe": 4065000.0
  },
- "amount_multi_country_usd": 627713900.0,
+ "amount_multi_country_usd": 366672000.0,
  "amount_no_country_usd": 0.0,
- "amount_unrecognized_location_usd": 0,
+ "amount_unrecognized_location_usd": 188168000.0,
  "amount_usd": 3535323955.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 1998,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/1998/",
  "projects_starting": 1705

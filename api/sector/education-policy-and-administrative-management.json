@@ -1,23 +1,23 @@
 {
  "amount_usd": 561688000.0,
  "countries": {
-  "Africa": 8,
-  "America": 2,
+  "Africa, Regional Programs, Regional Programs": 7,
+  "America, Regional Programs, Regional Programs": 2,
   "Armenia": 2,
-  "Asia": 2,
-  "Bilateral": 12,
+  "Asia, Regional Programs, Regional Programs": 2,
+  "Azerbaijan": 2,
+  "Belarus": 2,
+  "Bilateral, unspecified": 12,
   "Bolivia": 3,
   "El Salvador": 6,
   "Guatemala": 3,
   "Liberia": 3,
   "Nicaragua": 3,
   "Peru": 8,
-  "Regional Programs": 16,
   "South Africa": 6,
-  "West Indies": 3,
-  "unspecified": 12
+  "West Indies, Regional Programs, Regional Programs": 3
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1974,
  "largest_projects": [
   {
@@ -74,7 +74,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "GIRLS'AND WOMEN'S EDUCATION"
+   "title": "GIRLS' AND WOMEN'S EDUCATION"
   },
   {
    "amount_usd": 12440000.0,

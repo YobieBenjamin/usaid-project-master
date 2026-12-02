@@ -1,8 +1,8 @@
 {
  "amount_usd": 1298359000.0,
  "countries": {
-  "Asia": 4,
-  "Bilateral": 3,
+  "Asia, Regional Programs, Regional Programs": 4,
+  "Bilateral, unspecified": 3,
   "Dominican Republic": 4,
   "Egypt": 10,
   "Honduras": 4,
@@ -12,12 +12,12 @@
   "Nepal": 3,
   "Pakistan": 4,
   "Philippines": 3,
-  "Regional Programs": 7,
   "Senegal": 10,
   "Sri Lanka": 4,
+  "Sudan": 3,
   "Thailand": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

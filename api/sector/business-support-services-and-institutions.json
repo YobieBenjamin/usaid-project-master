@@ -5,7 +5,7 @@
   "Armenia": 9,
   "Azerbaijan": 7,
   "Belarus": 10,
-  "Bilateral": 10,
+  "Bilateral, unspecified": 10,
   "Bulgaria": 6,
   "Georgia": 10,
   "Kazakhstan": 9,
@@ -13,11 +13,11 @@
   "Moldova": 9,
   "Romania": 6,
   "Russia": 11,
+  "Tajikistan": 6,
   "Ukraine": 13,
-  "Uzbekistan": 7,
-  "unspecified": 10
+  "Uzbekistan": 7
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1994,
  "largest_projects": [
   {

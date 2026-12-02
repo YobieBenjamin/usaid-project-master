@@ -2,18 +2,18 @@
 
 > Free, open database of United States Agency for International Development (USAID) projects since 1947, merged
 > and deduplicated from ForeignAssistance.gov, AidData, USAspending.gov, USAID IATI data and the Development
-> Experience Clearinghouse, with archived document locations. Data of 2026-11-29.
+> Experience Clearinghouse, with archived document locations. Data of 2026-12-02.
 
 ## Key figures (generated from the data)
 
-- Projects: 135,601; with a dollar amount: 74,934
+- Projects: 135,569; with a dollar amount: 74,929
 - Sum of project amounts (nominal U.S. dollars): $583B
-- Projects with a country: 129,090; documents: 74,350
-- Pages: 186 countries and regions, 132 sectors, 54 fiscal years, 448 implementing partners
+- Projects with a country: 129,058; documents: 74,350
+- Pages: 189 countries and regions, 133 sectors, 54 fiscal years, 440 implementing partners
 
 ## How to cite
 
-Yobie Benjamin, USAID Project Explorer (data of 2026-11-29), https://yobiebenjamin.github.io/usaid-project-master/. Each page carries its own citation line.
+Yobie Benjamin, USAID Project Explorer (data of 2026-12-02), https://yobiebenjamin.github.io/usaid-project-master/. Each page carries its own citation line.
 Cite the underlying sources as well (see https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/).
 
 ## Read before quoting a number

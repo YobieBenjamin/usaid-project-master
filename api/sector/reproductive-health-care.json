@@ -1,8 +1,9 @@
 {
  "amount_usd": 2425677088.18,
  "countries": {
-  "Africa": 18,
-  "Bilateral": 33,
+  "Africa, Regional Programs, Regional Programs": 8,
+  "Africa, South of Sahara, Regional Programs": 10,
+  "Bilateral, unspecified": 33,
   "Bolivia": 13,
   "Egypt": 11,
   "El Salvador": 14,
@@ -10,14 +11,13 @@
   "Haiti": 12,
   "India": 11,
   "Indonesia": 7,
+  "Kazakhstan": 7,
+  "Mali": 7,
   "Morocco": 8,
   "Peru": 14,
-  "Regional Programs": 35,
-  "Senegal": 9,
-  "South of Sahara": 10,
-  "unspecified": 33
+  "Senegal": 9
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1980,
  "largest_projects": [
   {

@@ -1,10 +1,10 @@
 {
- "amount_usd": 26823676927.0,
+ "amount_usd": 26823612125.0,
  "countries": {
   "Afghanistan": 76,
   "Armenia": 75,
   "Cambodia": 85,
-  "Eastern Europe Region": 92,
+  "Eastern Europe Region": 93,
   "Egypt": 80,
   "Kazakhstan": 81,
   "Kenya": 76,
@@ -15,9 +15,9 @@
   "Tanzania": 80,
   "Ukraine": 84,
   "Uzbekistan": 77,
-  "World": 313
+  "World": 311
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -74,7 +74,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 251498390.0,
@@ -93,19 +93,19 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/civil-society/",
- "projects": 2343,
+ "projects": 2341,
  "projects_by_first_fy": {
   "2001": 93,
-  "2002": 90,
+  "2002": 91,
   "2003": 53,
   "2004": 50,
   "2005": 65,
-  "2006": 80,
+  "2006": 79,
   "2007": 171,
   "2008": 173,
   "2009": 111,
   "2010": 90,
-  "2011": 107,
+  "2011": 105,
   "2012": 91,
   "2013": 149,
   "2014": 104,

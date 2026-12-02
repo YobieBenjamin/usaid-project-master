@@ -1,5 +1,5 @@
 {
- "amount_usd": 45185731927.0,
+ "amount_usd": 45184507663.0,
  "countries": {
   "Afghanistan": 120,
   "Egypt": 116,
@@ -12,12 +12,12 @@
   "Mali": 148,
   "Nigeria": 114,
   "Pakistan": 132,
-  "Sub-Saharan Africa Region": 145,
+  "Sub-Saharan Africa Region": 146,
   "Tanzania": 111,
   "Uganda": 108,
-  "World": 285
+  "World": 287
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -25,7 +25,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "Deliver Project for Malaria"
+   "title": "DELIVER Avian Influenza Task Order"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,9 +93,9 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/basic-education/",
- "projects": 2372,
+ "projects": 2374,
  "projects_by_first_fy": {
-  "2001": 82,
+  "2001": 83,
   "2002": 72,
   "2003": 76,
   "2004": 89,
@@ -108,7 +108,7 @@
   "2011": 98,
   "2012": 104,
   "2013": 181,
-  "2014": 115,
+  "2014": 116,
   "2015": 126,
   "2016": 83,
   "2017": 69,

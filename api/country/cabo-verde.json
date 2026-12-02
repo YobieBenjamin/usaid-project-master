@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 98150407.0,
+ "amount_single_country_usd": 99539407.0,
  "country": "Cabo Verde",
- "data_date": "2026-11-29",
- "documents": 608,
+ "data_date": "2026-12-02",
+ "documents": 607,
  "first_year": 1972,
  "iso3": "CPV",
  "largest_projects": [
@@ -19,6 +19,13 @@
    "first_fy": 1982,
    "last_fy": 1983,
    "title": "FOOD CROP RESEARCH"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1975,
+   "last_fy": 1975,
+   "title": "AGRICULTURAL SUPPORT"
   },
   {
    "amount_usd": 2900000.0,
@@ -68,13 +75,6 @@
    "first_fy": 2001,
    "last_fy": 2001,
    "title": "Commodity Cost of USAID Title II Food Aid for 100% Monetization"
-  },
-  {
-   "amount_usd": 2088000.0,
-   "basis": "ForeignAssistance.gov obligations",
-   "first_fy": 1994,
-   "last_fy": 1994,
-   "title": "Commodity Value for  Corn, bulk w/bags, needles, & twine / Metric Tons: 18000."
   }
  ],
  "last_year": 2025,
@@ -82,9 +82,10 @@
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cabo-verde/",
  "projects": 217,
  "single_country_amount_by_first_fy_usd": {
+  "1975": 3000000.0,
   "1980": 8818000.0,
   "1982": 3899000.0,
-  "1984": 2000000.0,
+  "1984": 389000.0,
   "1986": 2887000.0,
   "1987": 1000000.0,
   "1988": 1900000.0,

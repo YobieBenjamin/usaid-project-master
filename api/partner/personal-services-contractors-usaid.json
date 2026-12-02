@@ -1,13 +1,13 @@
 {
  "amount_by_first_fy": {
-  "2001": 6921449487.0,
-  "2002": 2586275093.0,
-  "2003": 900670534.0,
-  "2004": 981619673.0,
-  "2005": 998210469.0,
-  "2006": 1049786772.0,
-  "2007": 260978655.0,
-  "2008": 47215884.0,
+  "2001": 6929272758.0,
+  "2002": 2585744249.0,
+  "2003": 912650857.0,
+  "2004": 971861018.0,
+  "2005": 990358743.0,
+  "2006": 1052230311.0,
+  "2007": 261450686.0,
+  "2008": 48135670.0,
   "2009": 15755491.0,
   "2010": 14160501.0,
   "2011": 2665384.0,
@@ -24,10 +24,10 @@
   "2022": 295460.0,
   "2025": 25000.0
  },
- "amount_usd": 13811563776.0,
+ "amount_usd": 13817061501.0,
  "countries": {
-  "Central and Eastern Europe Region": 90,
-  "Eastern Europe Region": 217,
+  "Central and Eastern Europe Region": 88,
+  "Eastern Europe Region": 215,
   "Egypt": 91,
   "Ethiopia": 94,
   "Eurasia Region": 175,
@@ -40,14 +40,14 @@
   "Russia": 63,
   "South Africa": 70,
   "Uganda": 55,
-  "World": 210
+  "World": 211
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/personal-services-contractors-usaid/",
  "partner": "Personal Services Contractors - USAID",
- "projects": 2169,
+ "projects": 2170,
  "see_also": []
 }

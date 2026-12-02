@@ -1,9 +1,10 @@
 {
  "amount_usd": 454315000.0,
  "countries": {
-  "Africa": 7,
-  "America": 3,
-  "Bilateral": 16,
+  "Africa, Regional Programs, Regional Programs": 5,
+  "Africa, South of Sahara, Regional Programs": 2,
+  "America, Regional Programs, Regional Programs": 3,
+  "Bilateral, unspecified": 16,
   "Burundi": 3,
   "Cameroon": 4,
   "Dominican Republic": 3,
@@ -12,12 +13,11 @@
   "Jamaica": 3,
   "Kenya": 3,
   "Mali": 5,
-  "Regional Programs": 17,
-  "South America": 4,
-  "Zambia": 5,
-  "unspecified": 16
+  "South America, Regional Programs": 4,
+  "Sri Lanka": 3,
+  "Zambia": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1976,
  "largest_projects": [
   {

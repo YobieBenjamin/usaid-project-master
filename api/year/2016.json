@@ -76,6 +76,7 @@
   "Marshall Islands": 2047433.0,
   "Mauritania": 4919442.0,
   "Mexico": 43771093.0,
+  "Micronesia, Fed. Sts.": 3760411.0,
   "Middle East and North Africa Region": 8517254.0,
   "Moldova": 32103099.0,
   "Mongolia": 7994109.0,
@@ -131,12 +132,12 @@
   "Zambia": 384116853.0,
   "Zimbabwe": 70414180.0
  },
- "amount_multi_country_usd": 4181139246.0,
+ "amount_multi_country_usd": 4177378835.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 0,
  "amount_usd": 15752990213.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 2016,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2016/",
- "projects_starting": 1640
+ "projects_starting": 1639
 }

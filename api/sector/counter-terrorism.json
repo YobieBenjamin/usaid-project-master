@@ -13,11 +13,11 @@
   "Nigeria": 15,
   "Philippines": 14,
   "Somalia": 11,
-  "Sub-Saharan Africa Region": 22,
-  "West Africa Region": 75,
+  "Sub-Saharan Africa Region": 21,
+  "West Africa Region": 74,
   "World": 36
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2003,
  "largest_projects": [
   {
@@ -53,14 +53,14 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2022,
-   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+   "title": "OFDA Institutional Support Contract IQC - OTI GIU and Mapping Team"
   },
   {
    "amount_usd": 125150673.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2008,
    "last_fy": 2024,
-   "title": "Encourage Global Anticorruption and Good Governance Efforts (ENGAGE) - Indefinite Quantity Contract (IQC)"
+   "title": "Millennium Challenge Corporation (MCC) Anticorruption Threshold Program"
   },
   {
    "amount_usd": 97374055.0,
@@ -93,13 +93,13 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/counter-terrorism/",
- "projects": 223,
+ "projects": 222,
  "projects_by_first_fy": {
   "2003": 1,
   "2005": 3,
   "2006": 4,
   "2007": 12,
-  "2008": 24,
+  "2008": 23,
   "2009": 11,
   "2010": 11,
   "2011": 15,

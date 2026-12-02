@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 7230752.0,
  "country": "Barbados",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 34,
  "first_year": 1983,
  "iso3": "BRB",
@@ -33,6 +33,13 @@
    "first_fy": 2016,
    "last_fy": 2016,
    "title": "Support the Caribbean Regional HIV Program."
+  },
+  {
+   "amount_usd": 0.0,
+   "basis": null,
+   "first_fy": null,
+   "last_fy": null,
+   "title": "AID housing needs assessment model : user's manual"
   },
   {
    "amount_usd": 0.0,
@@ -68,13 +75,6 @@
    "first_fy": 2008,
    "last_fy": 2008,
    "title": "FSNPSC AS ADMINISTRATIVE ASSISTANT - BARBADOS"
-  },
-  {
-   "amount_usd": 0.0,
-   "basis": "reference only: USAspending/IATI (not counted in totals)",
-   "first_fy": 2008,
-   "last_fy": 2008,
-   "title": "FSNPSC AS DEVELOPMENT PROGRAM ASSISTANT"
   }
  ],
  "last_year": 2025,

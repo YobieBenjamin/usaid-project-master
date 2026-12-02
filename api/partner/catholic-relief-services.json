@@ -1,15 +1,14 @@
 {
  "amount_by_first_fy": {
   "1980": 26500000.0,
-  "1981": 2500000.0,
+  "1981": 37331000.0,
   "1982": 639000.0,
-  "1983": 53836000.0,
-  "1984": 3190000.0,
-  "1988": 1777000.0,
-  "1989": 15000000.0,
+  "1983": 54336000.0,
+  "1984": 1800000.0,
+  "1985": 484000.0,
   "1997": 36381000.0,
-  "2001": 1695797427.0,
-  "2002": 514738774.0,
+  "2001": 1749443878.0,
+  "2002": 515254953.0,
   "2003": 584448997.0,
   "2004": 813560479.0,
   "2005": 657762798.0,
@@ -34,7 +33,7 @@
   "2024": 207842631.0,
   "2025": 2102227.0
  },
- "amount_usd": 13363782372.0,
+ "amount_usd": 13435593002.0,
  "countries": {
   "Benin": 65,
   "Burkina Faso": 213,
@@ -44,15 +43,15 @@
   "Guatemala": 117,
   "Haiti": 180,
   "India": 117,
-  "Kenya": 62,
   "Madagascar": 174,
   "Malawi": 182,
   "Mali": 74,
+  "Nicaragua": 63,
   "Niger": 71,
   "Rwanda": 117,
   "World": 64
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1980,
  "last_fy": 2026,
  "merged_spellings": [
@@ -60,6 +59,6 @@
  ],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/catholic-relief-services/",
  "partner": "Catholic Relief Services",
- "projects": 2590,
+ "projects": 2591,
  "see_also": []
 }

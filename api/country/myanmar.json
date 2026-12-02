@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1501024144.0,
  "country": "Myanmar",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 967,
  "first_year": 1962,
  "iso3": "MMR",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 911,
+ "multi_country_projects": 910,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/myanmar/",
- "projects": 1297,
+ "projects": 1296,
  "single_country_amount_by_first_fy_usd": {
   "1980": 14320000.0,
   "1982": 7649000.0,

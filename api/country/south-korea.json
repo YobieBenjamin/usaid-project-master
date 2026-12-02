@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 73500000.0,
+ "amount_single_country_usd": 76312322.0,
  "country": "South Korea",
- "data_date": "2026-11-29",
- "documents": 6137,
+ "data_date": "2026-12-02",
+ "documents": 6159,
  "first_year": 1963,
  "iso3": "KOR",
  "largest_projects": [
@@ -56,35 +56,38 @@
    "title": "SEWAGE TREATMENT"
   },
   {
+   "amount_usd": 2163959.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2014,
+   "last_fy": 2023,
+   "title": "OFDA-2014-South Korea-Grant-IOM"
+  },
+  {
+   "amount_usd": 648363.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Disaster Preparedness and Response Capacity"
+  },
+  {
    "amount_usd": 0.0,
    "basis": null,
    "first_fy": null,
    "last_fy": null,
    "title": "1980 evaluation requirements for the health demonstration project of the Korea Health Development Institute (KHDI), Seoul, Korea"
-  },
-  {
-   "amount_usd": 0.0,
-   "basis": null,
-   "first_fy": null,
-   "last_fy": null,
-   "title": "ADVANCED MANAGEMENT TRAINING"
-  },
-  {
-   "amount_usd": 0.0,
-   "basis": null,
-   "first_fy": null,
-   "last_fy": null,
-   "title": "AGRICULTURAL PLANNING"
   }
  ],
  "last_year": 2025,
- "multi_country_projects": 182,
+ "multi_country_projects": 67,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-korea/",
- "projects": 258,
+ "projects": 146,
  "single_country_amount_by_first_fy_usd": {
   "1973": 30000000.0,
   "1974": 28500000.0,
   "1975": 15000000.0,
+  "2008": 0.0,
+  "2014": 2163959.0,
+  "2023": 648363.0,
   "unknown": 0.0
  }
 }

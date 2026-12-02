@@ -2,7 +2,7 @@
  "amount_by_first_fy": {
   "1973": 14600000.0,
   "1982": 4490000.0,
-  "1985": 32510000.0,
+  "1985": 4210000.0,
   "1996": 27538000.0,
   "2002": 25823024.0,
   "2003": 3974264.0,
@@ -16,13 +16,13 @@
   "2022": 999977.0,
   "2024": 4465805.0
  },
- "amount_usd": 129575500.0,
+ "amount_usd": 101275500.0,
  "countries": {
   "Africa Regional": 2,
   "Asia": 2,
-  "Bilateral": 2,
+  "Bilateral, unspecified": 2,
   "Development Support": 2,
-  "Egypt": 3,
+  "Egypt": 2,
   "Gambia": 2,
   "India": 2,
   "Jordan": 3,
@@ -34,12 +34,12 @@
   "World": 5,
   "Yemen": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/university-of-arizona/",
  "partner": "University of Arizona",
- "projects": 27,
+ "projects": 26,
  "see_also": []
 }

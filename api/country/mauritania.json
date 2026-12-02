@@ -1,7 +1,7 @@
 {
- "amount_single_country_usd": 231349280.0,
+ "amount_single_country_usd": 227220280.0,
  "country": "Mauritania",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 2226,
  "first_year": 1971,
  "iso3": "MRT",
@@ -19,13 +19,6 @@
    "first_fy": 1985,
    "last_fy": 1985,
    "title": "RURAL ROADS"
-  },
-  {
-   "amount_usd": 5291000.0,
-   "basis": "AidData/OECD CRS commitments",
-   "first_fy": 1982,
-   "last_fy": 1984,
-   "title": "RURAL ROADS IMPROVEMENT"
   },
   {
    "amount_usd": 5000000.0,
@@ -75,6 +68,13 @@
    "first_fy": 2019,
    "last_fy": 2021,
    "title": "Humanitarian Assistance Activity"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2021,
+   "last_fy": 2025,
+   "title": "Tamkeen Activity"
   }
  ],
  "last_year": 2026,
@@ -84,7 +84,7 @@
  "single_country_amount_by_first_fy_usd": {
   "1980": 1417000.0,
   "1981": 8500000.0,
-  "1982": 5626000.0,
+  "1982": 1497000.0,
   "1983": 5186000.0,
   "1984": 6869000.0,
   "1985": 8378000.0,

@@ -1,23 +1,23 @@
 {
  "amount_usd": 318315000.0,
  "countries": {
-  "Africa": 2,
-  "Asia": 2,
+  "617": 1,
+  "Afghanistan": 1,
+  "Asia, Regional Programs, Regional Programs": 2,
   "Belize": 4,
-  "Bilateral": 4,
+  "Bilateral, unspecified": 4,
   "Bolivia": 2,
   "Cambodia": 2,
   "Ecuador": 4,
   "El Salvador": 2,
-  "Far East Asia": 2,
+  "Far East Asia, Regional Programs": 2,
   "Haiti": 3,
   "Jamaica": 2,
   "Mozambique": 2,
   "Peru": 4,
-  "Regional Programs": 10,
-  "unspecified": 4
+  "Uganda": 2
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1986,
  "largest_projects": [
   {
@@ -25,7 +25,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1999,
    "last_fy": 1999,
-   "title": "CHILD SURVIVAL & DISEASE FUND"
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
   },
   {
    "amount_usd": 48775000.0,
@@ -53,7 +53,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "DELIVERY OF IMPROVED SERVICES FOR HEALTH(DISH)"
+   "title": "DELIVERY OF IMPROVED SERVICES FOR HEALTH"
   },
   {
    "amount_usd": 15177000.0,

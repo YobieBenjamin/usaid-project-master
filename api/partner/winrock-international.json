@@ -1,12 +1,13 @@
 {
  "amount_by_first_fy": {
-  "1980": 55600000.0,
+  "1981": 4250000.0,
   "1984": 3750000.0,
   "1985": 6490000.0,
-  "1986": 6000000.0,
   "1987": 2900000.0,
+  "1989": 21000000.0,
+  "1990": 3080000.0,
   "1996": 9706000.0,
-  "2001": 611692663.0,
+  "2001": 618617663.0,
   "2002": 436356977.0,
   "2003": 39819191.0,
   "2004": 88122824.0,
@@ -31,7 +32,7 @@
   "2023": 46819204.0,
   "2024": 23736249.0
  },
- "amount_usd": 2283803676.0,
+ "amount_usd": 2257458676.0,
  "countries": {
   "Asia": 6,
   "Bangladesh": 10,
@@ -49,12 +50,12 @@
   "Ukraine": 8,
   "World": 30
  },
- "data_date": "2026-11-29",
- "first_fy": 1980,
+ "data_date": "2026-12-02",
+ "first_fy": 1981,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/winrock-international/",
  "partner": "Winrock International",
- "projects": 243,
+ "projects": 244,
  "see_also": []
 }

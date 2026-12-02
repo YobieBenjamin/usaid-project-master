@@ -1,23 +1,23 @@
 {
  "amount_usd": 1580329445.0,
  "countries": {
-  "Africa": 9,
-  "America": 6,
+  "Africa, Regional Programs, Regional Programs": 7,
+  "America, Regional Programs, Regional Programs": 6,
   "Benin": 10,
-  "Bilateral": 28,
+  "Bilateral, unspecified": 28,
+  "El Salvador": 6,
   "Ethiopia": 10,
   "Ghana": 7,
   "Guatemala": 14,
+  "Guinea": 6,
   "Haiti": 11,
   "Honduras": 8,
   "Mali": 9,
   "Namibia": 11,
   "Peru": 7,
-  "Regional Programs": 24,
-  "Uganda": 8,
-  "unspecified": 28
+  "Uganda": 8
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1977,
  "largest_projects": [
   {
@@ -39,7 +39,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1999,
    "last_fy": 1999,
-   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+   "title": "CHILD SURVIVAL & DISEASE FUND"
   },
   {
    "amount_usd": 46000000.0,
@@ -81,7 +81,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1997,
    "last_fy": 1998,
-   "title": "MACRO MEASURE/DHS"
+   "title": "MONITORING AND EVAULATION TO ACCESS AND USE RESULTS (MEASURE)"
   },
   {
    "amount_usd": 23000000.0,

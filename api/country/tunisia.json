@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 710997562.0,
+ "amount_single_country_usd": 716197562.0,
  "country": "Tunisia",
- "data_date": "2026-11-29",
- "documents": 7689,
+ "data_date": "2026-12-02",
+ "documents": 7688,
  "first_year": 1963,
  "iso3": "TUN",
  "largest_projects": [
@@ -80,11 +80,11 @@
  "last_year": 2026,
  "multi_country_projects": 466,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/tunisia/",
- "projects": 612,
+ "projects": 611,
  "single_country_amount_by_first_fy_usd": {
-  "1977": 6630000.0,
-  "1978": 9500000.0,
-  "1979": 4750000.0,
+  "1977": 18180000.0,
+  "1978": 6000000.0,
+  "1979": 1900000.0,
   "1980": 19717000.0,
   "1981": 16990000.0,
   "1982": 1500000.0,

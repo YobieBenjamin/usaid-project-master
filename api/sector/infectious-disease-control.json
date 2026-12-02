@@ -1,23 +1,23 @@
 {
  "amount_usd": 893274909.42,
  "countries": {
-  "Africa": 7,
-  "Bilateral": 6,
+  "Africa, Regional Programs, Regional Programs": 7,
+  "America, Regional Programs, Regional Programs": 2,
+  "Armenia": 2,
+  "Bilateral, unspecified": 6,
   "Ecuador": 3,
   "Haiti": 4,
   "Kazakhstan": 4,
   "Kyrgyzstan": 4,
   "Nigeria": 3,
   "Pakistan": 3,
-  "Regional Programs": 12,
   "Russia": 4,
   "Tajikistan": 3,
   "Turkmenistan": 5,
   "Ukraine": 4,
-  "Uzbekistan": 5,
-  "unspecified": 6
+  "Uzbekistan": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1975,
  "largest_projects": [
   {

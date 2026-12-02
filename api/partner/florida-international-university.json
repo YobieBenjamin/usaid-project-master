@@ -23,7 +23,7 @@
  "countries": {
   "Argentina Chile Colombia Congo Dr Costa Rica Ecuador El Salvador Guatemala Indonesia Mexico Nicaragua Peru Philippines Papua New Guinea Latin America": 1,
   "Burkina Faso": 1,
-  "CENTRAL AFRICAN REPUBLIC": 1,
+  "Central African Republic": 1,
   "Colombia": 2,
   "Cuba": 2,
   "Eastern Africa Region": 2,
@@ -37,7 +37,7 @@
   "United States": 5,
   "World": 9
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2026,
  "merged_spellings": [],

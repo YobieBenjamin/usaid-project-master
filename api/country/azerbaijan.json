@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 400231673.0,
  "country": "Azerbaijan",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 252,
  "first_year": 1994,
  "iso3": "AZE",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 541,
+ "multi_country_projects": 542,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/azerbaijan/",
- "projects": 839,
+ "projects": 840,
  "single_country_amount_by_first_fy_usd": {
   "1994": 21207000.0,
   "1995": 9850000.0,

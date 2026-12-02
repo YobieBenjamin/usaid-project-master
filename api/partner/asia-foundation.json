@@ -1,8 +1,7 @@
 {
  "amount_by_first_fy": {
-  "1980": 997000.0,
   "1981": 4700000.0,
-  "1992": 722000.0,
+  "1984": 1493000.0,
   "2001": 282726331.0,
   "2002": 155006754.0,
   "2003": 176686653.0,
@@ -26,7 +25,7 @@
   "2021": 41939434.0,
   "2022": 0.0
  },
- "amount_usd": 1290090039.0,
+ "amount_usd": 1289864039.0,
  "countries": {
   "Afghanistan": 15,
   "Asia": 7,
@@ -44,8 +43,8 @@
   "Timor-Leste": 11,
   "World": 23
  },
- "data_date": "2026-11-29",
- "first_fy": 1980,
+ "data_date": "2026-12-02",
+ "first_fy": 1981,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/asia-foundation/",

@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 29059143.0,
  "country": "Seychelles",
- "data_date": "2026-11-29",
- "documents": 125,
+ "data_date": "2026-12-02",
+ "documents": 123,
  "first_year": 1979,
  "iso3": "SYC",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2021,
- "multi_country_projects": 18,
+ "multi_country_projects": 17,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/seychelles/",
- "projects": 86,
+ "projects": 85,
  "single_country_amount_by_first_fy_usd": {
   "1982": 2000000.0,
   "1983": 2000000.0,

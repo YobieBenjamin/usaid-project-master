@@ -2,9 +2,9 @@
  "amount_usd": 6328873150.0,
  "countries": {
   "Afghanistan": 9,
+  "DR Congo": 10,
   "Egypt": 39,
   "Ethiopia": 10,
-  "Georgia": 8,
   "Ghana": 15,
   "Haiti": 19,
   "Kenya": 14,
@@ -17,7 +17,7 @@
   "United States": 77,
   "World": 22
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2004,
  "largest_projects": [
   {
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2020,
-   "title": "Sudan Infrastructure Services Project (SISP) - General Management and Administration"
+   "title": "Sudan Infrastructure Services Project (SISP) - Juba building improvements to the residential and office compounds:"
   },
   {
    "amount_usd": 222087396.0,
@@ -74,7 +74,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2007,
    "last_fy": 2022,
-   "title": "Business Environments for Agile Markets (BEAM)"
+   "title": "Improving Access to Employment"
   },
   {
    "amount_usd": 136196619.0,
@@ -88,7 +88,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2022,
-   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+   "title": "OFDA Institutional Support Contract IQC - OTI GIU and Mapping Team"
   }
  ],
  "last_fy": 2024,

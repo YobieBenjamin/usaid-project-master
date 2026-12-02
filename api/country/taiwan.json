@@ -1,9 +1,9 @@
 {
  "amount_single_country_usd": 6763358.0,
  "country": "Taiwan",
- "data_date": "2026-11-29",
- "documents": 0,
- "first_year": 2001,
+ "data_date": "2026-12-02",
+ "documents": 4156,
+ "first_year": 1960,
  "iso3": "TWN",
  "largest_projects": [
   {
@@ -64,23 +64,23 @@
   },
   {
    "amount_usd": 0.0,
-   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "basis": null,
    "first_fy": null,
    "last_fy": null,
-   "title": "Disaster Readiness"
+   "title": "Country economic program : China (Taiwan) telecommunications expansion"
   },
   {
    "amount_usd": 0.0,
-   "basis": "reference only: USAspending/IATI (not counted in totals)",
+   "basis": null,
    "first_fy": null,
    "last_fy": null,
-   "title": "Disaster Readiness"
+   "title": "Determinants of family planning attitudes and practices; report on study conducted in Taiwan, 1969-1972"
   }
  ],
  "last_year": 2025,
- "multi_country_projects": 16,
+ "multi_country_projects": 42,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/taiwan/",
- "projects": 28,
+ "projects": 61,
  "single_country_amount_by_first_fy_usd": {
   "2005": 1175000.0,
   "2007": 2596912.0,

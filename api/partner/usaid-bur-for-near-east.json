@@ -1,11 +1,10 @@
 {
  "amount_by_first_fy": {
   "1980": 291983000.0,
-  "1981": 12276000.0,
-  "1982": 10600000.0,
-  "1985": 28300000.0
+  "1982": 14100000.0,
+  "1987": 1300000.0
  },
- "amount_usd": 343159000.0,
+ "amount_usd": 307383000.0,
  "countries": {
   "Bolivia": 1,
   "Botswana": 1,
@@ -14,16 +13,16 @@
   "Cameroon": 1,
   "Côte d'Ivoire": 1,
   "DR Congo": 1,
-  "Egypt": 5,
+  "Egypt": 4,
   "Morocco": 4,
   "Near East Regional": 25,
   "Palestine": 2,
   "Private and Development Cooperation": 2,
-  "Tunisia": 2,
-  "Türkiye": 3,
+  "Tunisia": 3,
+  "Türkiye": 4,
   "Yemen": 3
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1980,
  "last_fy": 1991,
  "merged_spellings": [],

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 315597935.0,
  "country": "Eritrea",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 0,
  "first_year": 1993,
  "iso3": "ERI",
@@ -46,7 +46,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "RURAL ENTERPRISE INVESTMENT PARTNERSHIP"
+   "title": "RURAL ENTERPRISE DEVELOPMENT"
   },
   {
    "amount_usd": 10880000.0,

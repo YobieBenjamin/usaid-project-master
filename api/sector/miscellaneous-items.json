@@ -2,13 +2,13 @@
  "amount_usd": 7988988462.0,
  "countries": {
   "Bangladesh": 25,
+  "DR Congo": 15,
   "Egypt": 10,
   "Ethiopia": 12,
   "Georgia": 28,
   "Indonesia": 10,
   "Iraq": 11,
   "Kenya": 15,
-  "Nigeria": 10,
   "Paraguay": 57,
   "Peru": 19,
   "South Africa": 13,
@@ -17,7 +17,7 @@
   "World": 15,
   "Zambia": 11
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2003,
  "largest_projects": [
   {
@@ -32,14 +32,14 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "Deliver Project for Malaria"
+   "title": "DELIVER Avian Influenza Task Order"
   },
   {
    "amount_usd": 273112997.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 195376476.0,
@@ -60,14 +60,14 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2022,
-   "title": "OFDA Institutional Support Contract IQC - Task Order 14"
+   "title": "OFDA Institutional Support Contract IQC - OTI GIU and Mapping Team"
   },
   {
    "amount_usd": 128555657.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2007,
    "last_fy": 2025,
-   "title": "Partnerships for Integrated Social Marketing Program (PRISM)"
+   "title": "Social Marketing, Prevention, and Supportive Services in Vietnam"
   },
   {
    "amount_usd": 81758661.0,

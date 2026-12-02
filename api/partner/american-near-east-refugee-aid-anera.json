@@ -1,6 +1,6 @@
 {
  "amount_by_first_fy": {
-  "2001": 180581453.0,
+  "2001": 180457403.0,
   "2002": 29436910.0,
   "2004": 34883200.0,
   "2005": 34789304.0,
@@ -13,7 +13,7 @@
   "2017": 242701.0,
   "2024": 22825000.0
  },
- "amount_usd": 504870807.0,
+ "amount_usd": 504746757.0,
  "countries": {
   "294": 1,
   "Asia Region": 1,
@@ -24,11 +24,10 @@
   "Near East Regional": 4,
   "Palestine": 15,
   "Private and Development Cooperation": 1,
-  "STATE OF": 1,
   "United States": 1,
   "World": 8
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2025,
  "merged_spellings": [],

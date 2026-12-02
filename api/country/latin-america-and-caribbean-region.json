@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 950279697.0,
  "country": "Latin America and Caribbean Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 349,
  "first_year": 1999,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 565,
+ "multi_country_projects": 568,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/latin-america-and-caribbean-region/",
- "projects": 908,
+ "projects": 911,
  "single_country_amount_by_first_fy_usd": {
   "1999": 61289500.0,
   "2000": 44572000.0,

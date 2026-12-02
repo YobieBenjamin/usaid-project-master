@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1203667609.0,
  "country": "Serbia",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 812,
  "first_year": 1997,
  "iso3": "SRB",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 779,
+ "multi_country_projects": 780,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/serbia/",
- "projects": 1318,
+ "projects": 1319,
  "single_country_amount_by_first_fy_usd": {
   "1998": 9853600.0,
   "1999": 140168200.0,

@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1108830018.0,
+  "2002": 93682099.0,
+  "2004": 42766368.0,
+  "2005": 6875033.0,
+  "2006": 1041001.0,
+  "2007": 8889061.0,
+  "2008": 0.0,
+  "2013": 231564833.0,
+  "2014": 45569888.0,
+  "2019": 70000.0,
+  "2020": 8460000.0
+ },
+ "amount_usd": 1547748301.0,
+ "countries": {
+  "Albania": 2,
+  "Asia": 2,
+  "Cyprus": 3,
+  "Eastern Asia Region": 1,
+  "Egypt": 3,
+  "Georgia": 2,
+  "India": 3,
+  "Jamaica": 1,
+  "Laos": 1,
+  "Latin America and Caribbean Region": 1,
+  "Middle East and North Africa Region": 2,
+  "Mozambique": 1,
+  "Southern Africa Region": 1,
+  "United States": 3,
+  "World": 15
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/core-international-inc/",
+ "partner": "CORE International, Inc.",
+ "projects": 36,
+ "see_also": []
+}

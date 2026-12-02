@@ -17,7 +17,7 @@
   "World": 186,
   "Zambia": 32
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -67,7 +67,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 222087396.0,
@@ -81,7 +81,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2004,
    "last_fy": 2023,
-   "title": "SEGIR MACRO II - Task Order 3"
+   "title": "Fiscal Reform Program"
   },
   {
    "amount_usd": 206100000.0,
@@ -95,8 +95,8 @@
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/financial-sector/",
  "projects": 686,
  "projects_by_first_fy": {
-  "2001": 44,
-  "2002": 66,
+  "2001": 45,
+  "2002": 65,
   "2003": 16,
   "2004": 24,
   "2005": 26,

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 289419332.0,
  "country": "Eurasia Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 211,
  "first_year": 1999,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 465,
+ "multi_country_projects": 466,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eurasia-region/",
- "projects": 786,
+ "projects": 787,
  "single_country_amount_by_first_fy_usd": {
   "1999": 17769000.0,
   "2000": 19855900.0,

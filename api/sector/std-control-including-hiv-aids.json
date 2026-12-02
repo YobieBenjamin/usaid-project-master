@@ -1,23 +1,23 @@
 {
  "amount_usd": 1669863521.18,
  "countries": {
-  "Africa": 22,
-  "Bilateral": 26,
+  "Africa, Regional Programs, Regional Programs": 9,
+  "Africa, South of Sahara, Regional Programs": 13,
+  "Bilateral, unspecified": 26,
   "Bolivia": 10,
+  "Cambodia": 8,
   "Dominican Republic": 10,
   "Ghana": 10,
   "Jamaica": 13,
   "Kenya": 9,
   "Malawi": 11,
   "Philippines": 9,
-  "Regional Programs": 43,
   "South Africa": 9,
-  "South of Sahara": 13,
+  "Uganda": 9,
   "Zambia": 12,
-  "Zimbabwe": 12,
-  "unspecified": 26
+  "Zimbabwe": 12
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1986,
  "largest_projects": [
   {
@@ -46,7 +46,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1997,
    "last_fy": 1998,
-   "title": "AIDS PREVENTION AND CONTROL PROGRAM"
+   "title": "AIDS  PREVENTION AND CONTROL PROGRAM"
   },
   {
    "amount_usd": 51500000.0,
@@ -60,7 +60,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1999,
    "last_fy": 1999,
-   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
+   "title": "CHILD SURVIVAL & DISEASE FUND"
   },
   {
    "amount_usd": 40363000.0,

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 42956449.0,
  "country": "Hungary",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 2,
  "first_year": 1989,
  "iso3": "HUN",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 341,
+ "multi_country_projects": 344,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/hungary/",
- "projects": 539,
+ "projects": 542,
  "single_country_amount_by_first_fy_usd": {
   "1991": 10000000.0,
   "1995": 27235000.0,

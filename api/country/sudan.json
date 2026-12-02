@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 8664650638.0,
+ "amount_single_country_usd": 8650613638.0,
  "country": "Sudan",
- "data_date": "2026-11-29",
- "documents": 8218,
+ "data_date": "2026-12-02",
+ "documents": 8179,
  "first_year": 1963,
  "iso3": "SDN",
  "largest_projects": [
@@ -11,7 +11,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2021,
    "last_fy": 2022,
-   "title": "Title II Emergency Program"
+   "title": "School Feeding"
   },
   {
    "amount_usd": 221000000.0,
@@ -84,11 +84,11 @@
  "single_country_amount_by_first_fy_usd": {
   "1973": 11000000.0,
   "1980": 78805000.0,
-  "1981": 133969000.0,
+  "1981": 118788000.0,
   "1982": 238831000.0,
   "1983": 57035000.0,
   "1984": 144721000.0,
-  "1985": 26636000.0,
+  "1985": 27780000.0,
   "1986": 34240000.0,
   "1987": 16232000.0,
   "1988": 9820000.0,

@@ -1,23 +1,23 @@
 {
  "amount_usd": 227363000.0,
  "countries": {
-  "Africa": 4,
-  "America": 2,
+  "Africa, South of Sahara, Regional Programs": 4,
+  "America, Regional Programs, Regional Programs": 2,
   "Angola": 2,
-  "Asia": 2,
-  "Bilateral": 7,
+  "Asia, Regional Programs, Regional Programs": 2,
+  "Bilateral, unspecified": 7,
+  "Cyprus": 1,
   "Egypt": 6,
   "Guatemala": 5,
   "Lesotho": 2,
   "Namibia": 3,
   "Nepal": 2,
   "Nigeria": 4,
-  "Regional Programs": 10,
+  "Senegal": 2,
   "South Africa": 3,
-  "South of Sahara": 4,
-  "unspecified": 7
+  "Zimbabwe": 2
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1981,
  "largest_projects": [
   {

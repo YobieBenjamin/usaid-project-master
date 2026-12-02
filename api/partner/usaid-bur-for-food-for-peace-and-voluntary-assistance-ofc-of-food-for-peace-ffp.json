@@ -1,20 +1,20 @@
 {
  "amount_by_first_fy": {
   "1974": 15464000.0,
-  "1979": 14000000.0,
   "1982": 3380000.0,
   "1983": 52850000.0,
-  "1984": 21237000.0,
-  "1985": 1585000.0,
+  "1984": 16907000.0,
+  "1985": 2871000.0,
+  "1986": 5000000.0,
   "1987": 5165000.0,
   "1988": 600000.0,
   "1990": 12830000.0,
   "1991": 278900000.0,
   "1997": 37666000.0
  },
- "amount_usd": 443677000.0,
+ "amount_usd": 431633000.0,
  "countries": {
-  "Bolivia": 9,
+  "Bolivia": 8,
   "DR Congo": 4,
   "Dominican Republic": 5,
   "Ecuador": 4,
@@ -26,16 +26,16 @@
   "Jamaica": 4,
   "Kenya": 5,
   "Mali": 5,
-  "Peru": 6,
+  "Peru": 5,
   "Private and Development Cooperation": 8,
-  "Senegal": 5
+  "Senegal": 6
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1974,
  "last_fy": 1998,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-food-for-peace-and-voluntary-assistance-ofc-of-food-for-peace-ffp/",
  "partner": "USAID. Bur. for Food for Peace and Voluntary Assistance. Ofc. of Food for Peace (FFP)",
- "projects": 43,
+ "projects": 41,
  "see_also": []
 }

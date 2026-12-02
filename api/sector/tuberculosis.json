@@ -1,23 +1,23 @@
 {
- "amount_usd": 47097194182.0,
+ "amount_usd": 47060651333.0,
  "countries": {
-  "Bangladesh": 96,
+  "Bangladesh": 95,
   "DR Congo": 95,
-  "Ethiopia": 116,
+  "Ethiopia": 115,
   "India": 91,
   "Indonesia": 95,
-  "Kenya": 98,
+  "Kenya": 97,
   "Malawi": 97,
   "Mozambique": 110,
-  "Nigeria": 100,
-  "South Africa": 98,
-  "Sub-Saharan Africa Region": 106,
+  "Nigeria": 99,
+  "South Africa": 97,
+  "Sub-Saharan Africa Region": 105,
   "Tanzania": 123,
-  "Uganda": 142,
-  "World": 277,
+  "Uganda": 141,
+  "World": 276,
   "Zambia": 93
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2002,
  "largest_projects": [
   {
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "Deliver Project for Malaria"
+   "title": "DELIVER Avian Influenza Task Order"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,13 +93,13 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/tuberculosis/",
- "projects": 792,
+ "projects": 791,
  "projects_by_first_fy": {
   "2002": 2,
   "2003": 4,
   "2004": 1,
   "2005": 12,
-  "2006": 17,
+  "2006": 16,
   "2007": 66,
   "2008": 60,
   "2009": 43,

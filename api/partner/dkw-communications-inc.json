@@ -1,0 +1,32 @@
+{
+ "amount_by_first_fy": {
+  "2001": 46673229.0,
+  "2002": 12692299.0,
+  "2004": 35839469.0,
+  "2006": 399358.0,
+  "2007": 54837405.0,
+  "2008": 2289082.0,
+  "2009": 54925.0,
+  "2012": 0.0,
+  "2013": 234287006.0,
+  "2014": 47242322.0,
+  "2015": 1963100.0,
+  "2023": 5677552.0
+ },
+ "amount_usd": 441955747.0,
+ "countries": {
+  "Armenia": 1,
+  "Egypt": 2,
+  "Sub-Saharan Africa Region": 1,
+  "United States": 10,
+  "World": 11
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/dkw-communications-inc/",
+ "partner": "DKW Communications, Inc.",
+ "projects": 25,
+ "see_also": []
+}

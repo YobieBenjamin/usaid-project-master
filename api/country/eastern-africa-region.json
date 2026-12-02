@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 191091061.0,
  "country": "Eastern Africa Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 227,
  "first_year": 2001,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 363,
+ "multi_country_projects": 365,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-africa-region/",
- "projects": 519,
+ "projects": 521,
  "single_country_amount_by_first_fy_usd": {
   "2001": 1049351.0,
   "2002": 0.0,

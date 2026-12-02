@@ -1,23 +1,23 @@
 {
  "amount_usd": 2282499001.0,
  "countries": {
-  "Africa": 16,
-  "Bilateral": 29,
-  "Ecuador": 12,
+  "Africa Regional": 11,
+  "Africa, South of Sahara, Regional Programs": 10,
+  "Belize": 10,
+  "Bilateral, unspecified": 29,
+  "Ecuador": 13,
   "Guatemala": 18,
-  "Haiti": 15,
-  "Honduras": 18,
-  "Indonesia": 12,
+  "Haiti": 16,
+  "Honduras": 19,
+  "Indonesia": 13,
   "Mali": 16,
-  "Niger": 13,
+  "Niger": 12,
   "Peru": 13,
-  "Philippines": 13,
-  "Regional Programs": 34,
-  "Senegal": 18,
-  "Uganda": 14,
-  "unspecified": 29
+  "Philippines": 14,
+  "Senegal": 17,
+  "Uganda": 14
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {
@@ -32,7 +32,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1999,
    "last_fy": 1999,
-   "title": "CHILD SURVIVAL & DISEASE FUND"
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
   },
   {
    "amount_usd": 58454000.0,

@@ -1,10 +1,10 @@
 {
  "amount_usd": 165977000.0,
  "countries": {
-  "Africa": 2,
-  "Bilateral": 7,
+  "511": 1,
+  "Africa, Regional Programs, Regional Programs": 1,
+  "Bilateral, unspecified": 7,
   "Bolivia": 4,
-  "Congo Republic": 2,
   "Costa Rica": 7,
   "Guatemala": 2,
   "Haiti": 2,
@@ -12,12 +12,12 @@
   "Niger": 2,
   "Pakistan": 2,
   "Peru": 2,
-  "Regional Programs": 7,
+  "Philippines": 2,
   "Senegal": 3,
-  "South America": 3,
-  "unspecified": 7
+  "South America, Regional Programs": 3,
+  "Uganda": 2
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1980,
  "largest_projects": [
   {

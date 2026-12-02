@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 737933710.0,
+ "amount_single_country_usd": 758880710.0,
  "country": "Cameroon",
- "data_date": "2026-11-29",
- "documents": 7463,
+ "data_date": "2026-12-02",
+ "documents": 7462,
  "first_year": 1965,
  "iso3": "CMR",
  "largest_projects": [
@@ -33,6 +33,13 @@
    "first_fy": 1982,
    "last_fy": 1991,
    "title": "AGR.-RELATED EDUCATION"
+  },
+  {
+   "amount_usd": 26947000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1985,
+   "last_fy": 1989,
+   "title": "CEREALS"
   },
   {
    "amount_usd": 25862891.0,
@@ -68,19 +75,12 @@
    "first_fy": 2018,
    "last_fy": 2019,
    "title": "Title II Emergency Program"
-  },
-  {
-   "amount_usd": 15999799.0,
-   "basis": "ForeignAssistance.gov obligations",
-   "first_fy": 2022,
-   "last_fy": 2025,
-   "title": "Strengthening Civil Society and Community Resilience Program"
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 675,
+ "multi_country_projects": 678,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/cameroon/",
- "projects": 1082,
+ "projects": 1085,
  "single_country_amount_by_first_fy_usd": {
   "1974": 770000.0,
   "1978": 7500000.0,
@@ -89,11 +89,11 @@
   "1982": 44548000.0,
   "1983": 2571000.0,
   "1984": 49112000.0,
-  "1985": 6333000.0,
+  "1985": 33280000.0,
   "1986": 8082000.0,
   "1987": 22087000.0,
   "1988": 6973000.0,
-  "1989": 16134000.0,
+  "1989": 10134000.0,
   "1990": 18600000.0,
   "1991": 5243000.0,
   "1992": 23481600.0,

@@ -3,21 +3,21 @@
  "countries": {
   "Bangladesh": 2,
   "Brazil": 5,
-  "Congo Republic": 4,
-  "DEMOCRATIC REPUBLIC OF THE": 4,
-  "DR Congo": 2,
+  "DR Congo": 6,
   "Egypt": 10,
   "Ghana": 4,
   "Guinea": 2,
   "Iraq": 3,
+  "Israel": 2,
   "Kazakhstan": 7,
+  "Kenya": 2,
   "Madagascar": 3,
   "Peru": 4,
   "Rwanda": 3,
   "Thailand": 3,
   "United States": 17
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2006,
  "largest_projects": [
   {

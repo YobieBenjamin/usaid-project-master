@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
   "2001": 585172064.0,
-  "2002": 400994626.0,
+  "2002": 400716949.0,
   "2003": 399122198.0,
   "2004": 365455575.0,
   "2005": 272786540.0,
@@ -26,7 +26,7 @@
   "2024": 16203635.0,
   "2025": 15800000.0
  },
- "amount_usd": 3894298545.0,
+ "amount_usd": 3894020868.0,
  "countries": {
   "Bosnia and Herzegovina": 14,
   "Eastern Europe Region": 19,
@@ -44,7 +44,7 @@
   "United States": 14,
   "World": 20
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2026,
  "merged_spellings": [],

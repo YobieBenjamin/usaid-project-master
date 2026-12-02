@@ -1,23 +1,23 @@
 {
  "amount_usd": 321100000.0,
  "countries": {
-  "Africa": 2,
-  "America": 2,
+  "Africa Regional": 1,
+  "Africa, South of Sahara, Regional Programs": 2,
+  "America, Regional Programs, Regional Programs": 2,
   "Bangladesh": 1,
-  "Congo Republic": 2,
-  "Democratic Republic of": 2,
+  "DR Congo": 2,
   "Ecuador": 3,
   "Egypt": 3,
   "Haiti": 4,
+  "Honduras": 2,
   "India": 4,
   "Lesotho": 2,
   "Nepal": 4,
   "Nicaragua": 2,
-  "Population and Humanitarian Assistance": 2,
-  "Regional Programs": 5,
-  "South of Sahara": 2
+  "Peru": 2,
+  "Population and Humanitarian Assistance": 2
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1976,
  "largest_projects": [
   {

@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1082077409.0,
+  "2002": 160942853.0,
+  "2003": 1052163.0,
+  "2004": 29507965.0,
+  "2005": 117501783.0,
+  "2006": 1912606.0,
+  "2007": 12245440.0,
+  "2008": 4152963.0,
+  "2009": 1078908.0,
+  "2010": 1194988.0,
+  "2013": 507002.0
+ },
+ "amount_usd": 1412174080.0,
+ "countries": {
+  "497": 6,
+  "Djibouti": 3,
+  "Eastern Europe Region": 7,
+  "Egypt": 5,
+  "El Salvador": 3,
+  "Ethiopia": 6,
+  "Eurasia Region": 7,
+  "Indonesia": 4,
+  "Jamaica": 3,
+  "Kosovo": 4,
+  "Latin America and Caribbean Region": 6,
+  "Malawi": 4,
+  "Nicaragua": 4,
+  "United States": 4,
+  "World": 14
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/jbs-international-inc/",
+ "partner": "JBS International, Inc.",
+ "projects": 77,
+ "see_also": []
+}

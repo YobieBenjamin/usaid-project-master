@@ -30,7 +30,7 @@
  "countries": {
   "Asia": 4,
   "Brazil": 5,
-  "CENTRAL AFRICAN REPUBLIC": 6,
+  "Central African Republic": 6,
   "DR Congo": 5,
   "Indonesia": 7,
   "Latin America and Caribbean Region": 7,
@@ -44,7 +44,7 @@
   "Tanzania": 11,
   "World": 27
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2025,
  "merged_spellings": [],

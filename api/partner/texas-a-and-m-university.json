@@ -2,9 +2,8 @@
  "amount_by_first_fy": {
   "1979": 5000000.0,
   "1981": 9450000.0,
-  "1985": 11643000.0,
   "1991": 15000000.0,
-  "2001": 11959879.0,
+  "2001": 9738868.0,
   "2002": 21582501.0,
   "2003": 6982.0,
   "2004": 4924950.0,
@@ -16,7 +15,7 @@
   "2013": 86004264.0,
   "2014": 0.0
  },
- "amount_usd": 228583494.0,
+ "amount_usd": 214719483.0,
  "countries": {
   "Africa Regional": 2,
   "Argentina": 1,
@@ -34,12 +33,12 @@
   "Uruguay": 2,
   "World": 9
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1979,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/texas-a-and-m-university/",
  "partner": "Texas A&M University",
- "projects": 31,
+ "projects": 30,
  "see_also": []
 }

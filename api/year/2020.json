@@ -68,6 +68,7 @@
   "Mali": 181578469.0,
   "Mauritania": 4401194.0,
   "Mexico": 87040339.0,
+  "Micronesia, Fed. Sts.": 1174000.0,
   "Middle East and North Africa Region": 3785000.0,
   "Moldova": 2500955.0,
   "Mongolia": 18975444.0,
@@ -117,11 +118,11 @@
   "Zambia": 186885539.0,
   "Zimbabwe": 410711445.0
  },
- "amount_multi_country_usd": 3580124406.0,
+ "amount_multi_country_usd": 3578950406.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 0,
  "amount_usd": 17007875382.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 2020,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2020/",
  "projects_starting": 1566

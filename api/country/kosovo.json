@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 344440535.0,
  "country": "Kosovo",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 180,
  "first_year": 1999,
  "iso3": "XKX",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 630,
+ "multi_country_projects": 631,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kosovo/",
- "projects": 852,
+ "projects": 853,
  "single_country_amount_by_first_fy_usd": {
   "2001": 673639.0,
   "2008": 0.0,

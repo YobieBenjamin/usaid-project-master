@@ -1,23 +1,23 @@
 {
  "amount_usd": 3189585000.0,
  "countries": {
-  "Africa": 20,
-  "America": 7,
+  "Africa, Regional Programs, Regional Programs": 13,
+  "Africa, South of Sahara, Regional Programs": 8,
+  "America, Regional Programs, Regional Programs": 7,
   "Armenia": 8,
-  "Asia": 11,
-  "Bilateral": 22,
+  "Asia, Regional Programs, Regional Programs": 11,
+  "Bilateral, unspecified": 22,
   "Dominican Republic": 8,
   "Ecuador": 7,
   "El Salvador": 9,
+  "Guinea": 7,
+  "Honduras": 7,
   "Indonesia": 13,
   "Kazakhstan": 9,
   "Mali": 9,
-  "Philippines": 9,
-  "Regional Programs": 43,
-  "South of Sahara": 8,
-  "unspecified": 22
+  "Philippines": 9
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1977,
  "largest_projects": [
   {
@@ -39,7 +39,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "ECONOMIC RESTRUCTURING"
+   "title": "ECONOMIC RESTRUCTURING & FINANCIAL REFORM"
   },
   {
    "amount_usd": 162500000.0,

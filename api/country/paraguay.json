@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 233615892.0,
  "country": "Paraguay",
- "data_date": "2026-11-29",
- "documents": 2568,
+ "data_date": "2026-12-02",
+ "documents": 2572,
  "first_year": 1961,
  "iso3": "PRY",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 575,
+ "multi_country_projects": 574,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/paraguay/",
- "projects": 1020,
+ "projects": 1019,
  "single_country_amount_by_first_fy_usd": {
   "1973": 3000000.0,
   "1974": 7000000.0,

@@ -17,8 +17,8 @@
  "amount_usd": 286450518.0,
  "countries": {
   "Afghanistan": 1,
-  "Africa": 1,
   "Africa Regional": 1,
+  "Africa, Regional Programs, Regional Programs": 1,
   "Armenia": 1,
   "Guinea-Bissau": 1,
   "Haiti": 1,
@@ -28,11 +28,11 @@
   "Madagascar": 1,
   "Niger": 1,
   "Philippines": 1,
-  "Regional Programs": 1,
+  "Rwanda": 1,
   "Sub-Saharan Africa Region": 3,
   "World": 20
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1996,
  "last_fy": 2026,
  "merged_spellings": [],

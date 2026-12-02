@@ -1,23 +1,23 @@
 {
  "amount_usd": 1799473.0,
  "countries": {
-  "Congo Republic": 1,
-  "DEMOCRATIC REPUBLIC OF THE": 1,
   "DR Congo": 2,
   "Ethiopia": 1,
+  "Georgia": 1,
+  "Guinea": 1,
   "Haiti": 4,
+  "Iraq": 1,
   "Kazakhstan": 6,
   "Kenya": 4,
   "Morocco": 2,
   "Pakistan": 2,
   "Peru": 2,
   "Tanzania": 5,
-  "UNITED REPUBLIC OF": 2,
   "Uganda": 3,
   "United States": 14,
   "Zimbabwe": 2
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2008,
  "largest_projects": [
   {

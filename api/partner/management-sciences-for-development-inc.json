@@ -1,0 +1,41 @@
+{
+ "amount_by_first_fy": {
+  "2001": 51886535.0,
+  "2002": 4614608.0,
+  "2003": 21616365.0,
+  "2004": 38210092.0,
+  "2005": 14520073.0,
+  "2006": 23908825.0,
+  "2007": 81565583.0,
+  "2008": 23149356.0,
+  "2009": 3200100.0,
+  "2014": 0.0,
+  "2015": 0.0
+ },
+ "amount_usd": 262671537.0,
+ "countries": {
+  "Bolivia": 1,
+  "Central America Region": 1,
+  "Colombia": 5,
+  "Dominican Republic": 2,
+  "Ecuador": 3,
+  "Egypt": 3,
+  "El Salvador": 1,
+  "Guatemala": 4,
+  "Latin America and Caribbean Region": 7,
+  "Mexico": 5,
+  "Palestine": 1,
+  "Panama": 1,
+  "Timor-Leste": 4,
+  "Tokelau": 1,
+  "World": 5
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2018,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/management-sciences-for-development-inc/",
+ "partner": "Management Sciences for Development, Inc.",
+ "projects": 29,
+ "see_also": []
+}

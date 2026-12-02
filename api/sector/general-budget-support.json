@@ -1,8 +1,8 @@
 {
  "amount_usd": 34794738620.0,
  "countries": {
-  "Africa": 8,
-  "America": 6,
+  "Africa, Regional Programs, Regional Programs": 7,
+  "America, Regional Programs, Regional Programs": 6,
   "Belize": 6,
   "Bolivia": 5,
   "Costa Rica": 7,
@@ -13,11 +13,11 @@
   "Jamaica": 6,
   "Kenya": 11,
   "Liberia": 5,
-  "Regional Programs": 32,
+  "Mali": 5,
   "Türkiye": 9,
-  "West Indies": 13
+  "West Indies, Regional Programs, Regional Programs": 13
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

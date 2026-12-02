@@ -2,22 +2,22 @@
  "amount_usd": 1383425000.0,
  "countries": {
   "Afghanistan": 4,
-  "Africa": 12,
+  "Africa, Regional Programs, Regional Programs": 8,
+  "Africa, South of Sahara, Regional Programs": 4,
   "Bolivia": 3,
   "Cambodia": 5,
   "Ecuador": 6,
   "El Salvador": 5,
+  "Ethiopia": 3,
   "Guatemala": 5,
   "Honduras": 5,
   "Peru": 5,
-  "Regional Programs": 16,
   "Rwanda": 4,
   "Somalia": 4,
-  "South of Sahara": 4,
   "Sudan": 4,
   "Uganda": 4
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

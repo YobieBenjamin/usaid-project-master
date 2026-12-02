@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 333294331.0,
  "country": "Brazil",
- "data_date": "2026-11-29",
- "documents": 9310,
+ "data_date": "2026-12-02",
+ "documents": 9329,
  "first_year": 1957,
  "iso3": "BRA",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 518,
+ "multi_country_projects": 520,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/brazil/",
- "projects": 968,
+ "projects": 970,
  "single_country_amount_by_first_fy_usd": {
   "1973": 22600000.0,
   "1974": 31000.0,

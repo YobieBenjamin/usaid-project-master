@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1418775137.0,
  "country": "Bosnia and Herzegovina",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 44,
  "first_year": 1994,
  "iso3": "BIH",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 703,
+ "multi_country_projects": 704,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bosnia-and-herzegovina/",
- "projects": 1401,
+ "projects": 1402,
  "single_country_amount_by_first_fy_usd": {
   "1994": 86271300.0,
   "1995": 70604500.0,

@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 1681653168.0,
+ "amount_single_country_usd": 1706337168.0,
  "country": "Bolivia",
- "data_date": "2026-11-29",
- "documents": 9824,
+ "data_date": "2026-12-02",
+ "documents": 9819,
  "first_year": 1962,
  "iso3": "BOL",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 407,
+ "multi_country_projects": 408,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/bolivia/",
- "projects": 2166,
+ "projects": 2169,
  "single_country_amount_by_first_fy_usd": {
   "1973": 26300000.0,
   "1974": 79103000.0,
@@ -88,9 +88,9 @@
   "1976": 8500000.0,
   "1977": 23200000.0,
   "1978": 28300000.0,
-  "1979": 10000000.0,
+  "1979": 24000000.0,
   "1981": 1546000.0,
-  "1982": 13797000.0,
+  "1982": 24481000.0,
   "1983": 59608000.0,
   "1984": 21736000.0,
   "1985": 8656000.0,

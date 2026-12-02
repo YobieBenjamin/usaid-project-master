@@ -53,6 +53,7 @@
   "Jordan": 1026913366.0,
   "Kazakhstan": 2447628.0,
   "Kenya": 248785567.0,
+  "Kiribati": 1127000.0,
   "Kosovo": 89996.0,
   "Kyrgyzstan": 10856441.0,
   "Laos": 7200355.0,
@@ -118,11 +119,11 @@
   "Zambia": 25436524.0,
   "Zimbabwe": 55573628.0
  },
- "amount_multi_country_usd": 2361032298.0,
+ "amount_multi_country_usd": 2359905298.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 61129560.0,
  "amount_usd": 13647096274.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 2024,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2024/",
  "projects_starting": 1553

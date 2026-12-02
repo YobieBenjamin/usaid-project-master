@@ -2,7 +2,7 @@
  "amount_by_first_fy": {
   "2003": 892161.0,
   "2004": 94184474.0,
-  "2007": 41006459.0,
+  "2007": 46455072.0,
   "2008": 8791595.0,
   "2009": 600863.0,
   "2010": 0.0,
@@ -12,7 +12,7 @@
   "2018": 460754.0,
   "2019": 0.0
  },
- "amount_usd": 149509355.0,
+ "amount_usd": 154957968.0,
  "countries": {
   "Afghanistan": 2,
   "Algeria": 1,
@@ -21,7 +21,7 @@
   "Brazil": 1,
   "Cambodia": 1,
   "Caribbean Region": 2,
-  "DR Congo": 3,
+  "DR Congo": 4,
   "Haiti": 6,
   "Indonesia": 2,
   "Iraq": 3,
@@ -30,7 +30,7 @@
   "United States": 8,
   "World": 12
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2003,
  "last_fy": 2026,
  "merged_spellings": [],

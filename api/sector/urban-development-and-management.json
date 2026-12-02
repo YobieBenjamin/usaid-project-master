@@ -2,22 +2,22 @@
  "amount_usd": 1356409795.01,
  "countries": {
   "Armenia": 4,
-  "Asia": 7,
-  "Bilateral": 15,
+  "Asia, Regional Programs, Regional Programs": 7,
+  "Bilateral, unspecified": 15,
   "Ecuador": 3,
   "Egypt": 14,
   "El Salvador": 4,
+  "India": 3,
   "Indonesia": 7,
   "Jamaica": 5,
+  "Mexico": 3,
   "Morocco": 7,
   "Panama": 4,
   "Philippines": 4,
-  "Regional Programs": 16,
   "Russia": 4,
-  "South Africa": 7,
-  "unspecified": 15
+  "South Africa": 7
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

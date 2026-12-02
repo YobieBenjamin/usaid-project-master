@@ -1,23 +1,23 @@
 {
  "amount_usd": 1056349161.0,
  "countries": {
-  "Africa": 13,
+  "Africa, Regional Programs, Regional Programs": 7,
+  "Africa, South of Sahara, Regional Programs": 8,
+  "Asia, Regional Programs, Regional Programs": 3,
   "Bangladesh": 4,
   "Benin": 5,
-  "Bilateral": 17,
+  "Bilateral, unspecified": 17,
   "Bolivia": 4,
   "Development Support": 5,
+  "Dominican Republic": 3,
   "El Salvador": 4,
-  "Indonesia": 5,
+  "Indonesia": 6,
   "Morocco": 5,
   "Peru": 5,
-  "Regional Programs": 18,
   "Senegal": 6,
-  "South of Sahara": 8,
-  "Tanzania": 4,
-  "unspecified": 17
+  "Tanzania": 4
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1980,
  "largest_projects": [
   {

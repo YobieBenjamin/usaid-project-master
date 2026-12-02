@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 6135149059.0,
  "country": "Uganda",
- "data_date": "2026-11-29",
- "documents": 4685,
+ "data_date": "2026-12-02",
+ "documents": 4721,
  "first_year": 1961,
  "iso3": "UGA",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1647,
+ "multi_country_projects": 1649,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uganda/",
- "projects": 3517,
+ "projects": 3519,
  "single_country_amount_by_first_fy_usd": {
   "1981": 5000000.0,
   "1982": 6999000.0,

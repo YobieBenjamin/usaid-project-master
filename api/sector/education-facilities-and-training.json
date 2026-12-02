@@ -1,23 +1,23 @@
 {
  "amount_usd": 2440209000.0,
  "countries": {
-  "Africa": 19,
-  "America": 9,
-  "Asia": 7,
+  "Africa, Regional Programs, Regional Programs": 11,
+  "Africa, South of Sahara, Regional Programs": 8,
+  "America, Regional Programs, Regional Programs": 9,
+  "Asia, Regional Programs, Regional Programs": 7,
   "Bolivia": 10,
   "Botswana": 7,
-  "Congo Republic": 7,
-  "Dominican Republic": 10,
+  "Dominican Republic": 9,
+  "Ecuador": 6,
   "Egypt": 8,
   "El Salvador": 8,
   "Eswatini": 9,
-  "Indonesia": 18,
-  "North & Central America": 10,
-  "Regional Programs": 58,
-  "South of Sahara": 8,
-  "regional": 10
+  "Indonesia": 17,
+  "Jamaica": 6,
+  "Lesotho": 7,
+  "North & Central America, regional, Regional Programs": 10
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

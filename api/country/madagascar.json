@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 1680286169.0,
  "country": "Madagascar",
- "data_date": "2026-11-29",
- "documents": 4045,
+ "data_date": "2026-12-02",
+ "documents": 4033,
  "first_year": 1973,
  "iso3": "MDG",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1221,
+ "multi_country_projects": 1220,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/madagascar/",
- "projects": 2245,
+ "projects": 2244,
  "single_country_amount_by_first_fy_usd": {
   "1973": 1200000.0,
   "1974": 3000000.0,

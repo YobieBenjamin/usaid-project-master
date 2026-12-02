@@ -1,23 +1,23 @@
 {
- "amount_usd": 62326212654.0,
+ "amount_usd": 62332529182.0,
  "countries": {
   "Afghanistan": 201,
-  "Eastern Europe Region": 166,
+  "Eastern Europe Region": 165,
   "El Salvador": 180,
-  "Ethiopia": 132,
+  "Ethiopia": 131,
   "Guatemala": 124,
   "Haiti": 163,
   "Indonesia": 134,
   "Kenya": 153,
   "Liberia": 168,
-  "Mali": 135,
+  "Mali": 134,
   "Nigeria": 127,
   "Pakistan": 163,
   "Sub-Saharan Africa Region": 172,
   "Ukraine": 160,
   "World": 507
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -32,7 +32,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "Deliver Project for Malaria"
+   "title": "DELIVER Avian Influenza Task Order"
   },
   {
    "amount_usd": 2700000000.0,
@@ -100,9 +100,9 @@
   "2003": 141,
   "2004": 167,
   "2005": 228,
-  "2006": 245,
+  "2006": 246,
   "2007": 308,
-  "2008": 273,
+  "2008": 272,
   "2009": 177,
   "2010": 150,
   "2011": 138,

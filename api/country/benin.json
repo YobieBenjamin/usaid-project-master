@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 479172078.0,
  "country": "Benin",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 993,
  "first_year": 1974,
  "iso3": "BEN",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 783,
+ "multi_country_projects": 782,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/benin/",
- "projects": 1567,
+ "projects": 1566,
  "single_country_amount_by_first_fy_usd": {
   "1974": 14900000.0,
   "1980": 2550000.0,

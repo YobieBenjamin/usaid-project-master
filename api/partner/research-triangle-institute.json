@@ -1,9 +1,8 @@
 {
  "amount_by_first_fy": {
+  "1981": 20192000.0,
   "1983": 3770000.0,
-  "1985": 13564000.0,
-  "1986": 6000000.0,
-  "1992": 1669000.0,
+  "1984": 6611000.0,
   "1996": 17055000.0,
   "2004": 124911836.0,
   "2005": 269335354.0,
@@ -16,7 +15,7 @@
   "2012": 87446221.0,
   "2021": 22578195.0
  },
- "amount_usd": 1504714399.0,
+ "amount_usd": 1510284399.0,
  "countries": {
   "Benin": 5,
   "Ecuador": 5,
@@ -34,8 +33,8 @@
   "United States": 10,
   "World": 7
  },
- "data_date": "2026-11-29",
- "first_fy": 1983,
+ "data_date": "2026-12-02",
+ "first_fy": 1981,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/research-triangle-institute/",

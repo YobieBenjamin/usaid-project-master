@@ -1,6 +1,6 @@
 {
  "amount_by_first_fy": {
-  "2001": 76477698.0,
+  "2001": 75698514.0,
   "2002": 112135.0,
   "2005": 10715944.0,
   "2008": 11578818.0,
@@ -14,13 +14,13 @@
   "2018": 20276237.0,
   "2019": 8335304.0
  },
- "amount_usd": 142146620.0,
+ "amount_usd": 141367436.0,
  "countries": {
   "Central America and Caribbean Region": 1,
   "Costa Rica": 1,
   "Honduras": 30
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2025,
  "merged_spellings": [],

@@ -20,7 +20,6 @@
   "Bulgaria": 599174.0,
   "Burkina Faso": 8128600.0,
   "Burundi": 12096759.0,
-  "CENTRAL AFRICAN REPUBLIC": 0.0,
   "Cabo Verde": 4882.0,
   "Cambodia": 3595437.0,
   "Cameroon": 3016700.0,
@@ -97,9 +96,10 @@
   "Niger": 67163272.0,
   "Nigeria": 92570177.0,
   "Niue": 0.0,
+  "North Korea": 0.0,
   "North Macedonia": 6703870.0,
   "Pakistan": 981473787.0,
-  "Palestine": 261841614.0,
+  "Palestine": 300431938.0,
   "Panama": 250904.0,
   "Paraguay": 16759481.0,
   "Peru": 17940960.0,
@@ -141,12 +141,12 @@
   "Zambia": 85386067.0,
   "Zimbabwe": 255354074.0
  },
- "amount_multi_country_usd": 6018925776.0,
+ "amount_multi_country_usd": 5980335452.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 0,
  "amount_usd": 13641482040.0,
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "fiscal_year": 2010,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2010/",
- "projects_starting": 6957
+ "projects_starting": 6956
 }

@@ -1,5 +1,5 @@
 {
- "amount_usd": 11738006415.0,
+ "amount_usd": 11738646828.0,
  "countries": {
   "Asia Region": 64,
   "Brazil": 50,
@@ -17,7 +17,7 @@
   "United States": 61,
   "World": 230
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -46,7 +46,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 240754725.0,
@@ -74,7 +74,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2004,
    "last_fy": 2023,
-   "title": "SEGIR MACRO II - Task Order 3"
+   "title": "Fiscal Reform Program"
   },
   {
    "amount_usd": 204774738.0,

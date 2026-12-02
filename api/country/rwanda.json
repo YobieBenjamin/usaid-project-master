@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 2229668282.0,
+ "amount_single_country_usd": 2239813282.0,
  "country": "Rwanda",
- "data_date": "2026-11-29",
- "documents": 6654,
+ "data_date": "2026-12-02",
+ "documents": 6658,
  "first_year": 1970,
  "iso3": "RWA",
  "largest_projects": [
@@ -80,7 +80,7 @@
  "last_year": 2026,
  "multi_country_projects": 1239,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/rwanda/",
- "projects": 2586,
+ "projects": 2587,
  "single_country_amount_by_first_fy_usd": {
   "1980": 1938000.0,
   "1981": 4718000.0,
@@ -92,7 +92,7 @@
   "1987": 9300000.0,
   "1988": 4908000.0,
   "1989": 13255000.0,
-  "1990": 3700000.0,
+  "1990": 13845000.0,
   "1991": 26814000.0,
   "1992": 20447000.0,
   "1993": 18770100.0,

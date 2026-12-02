@@ -1,16 +1,17 @@
 {
  "amount_by_first_fy": {
+  "1978": 550000000.0,
   "1980": 765038000.0,
   "1982": 1000000.0,
   "1983": 3920000.0,
   "1984": 365000.0,
   "1985": 840000.0,
   "1986": 4820000.0,
-  "1988": 2138000.0,
+  "1988": 5594000.0,
   "1989": 10612000.0,
   "1992": 1750000.0
  },
- "amount_usd": 790483000.0,
+ "amount_usd": 1343939000.0,
  "countries": {
   "Africa Regional": 7,
   "Belize": 1,
@@ -18,7 +19,7 @@
   "Brazil": 1,
   "Caribbean Regional": 5,
   "Chad": 2,
-  "Egypt": 2,
+  "Egypt": 3,
   "Ghana": 2,
   "Honduras": 2,
   "Jordan": 2,
@@ -28,12 +29,12 @@
   "Private Enterprise": 3,
   "Senegal": 5
  },
- "data_date": "2026-11-29",
- "first_fy": 1980,
+ "data_date": "2026-12-02",
+ "first_fy": 1978,
  "last_fy": 1993,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/price-waterhouse/",
  "partner": "Price Waterhouse",
- "projects": 33,
+ "projects": 35,
  "see_also": []
 }

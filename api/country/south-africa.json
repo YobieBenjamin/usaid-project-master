@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 5202310808.0,
  "country": "South Africa",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 627,
  "first_year": 1977,
  "iso3": "ZAF",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1595,
+ "multi_country_projects": 1592,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/south-africa/",
- "projects": 3237,
+ "projects": 3234,
  "single_country_amount_by_first_fy_usd": {
   "1992": 124200000.0,
   "1993": 34100000.0,

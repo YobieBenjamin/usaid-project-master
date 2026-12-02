@@ -1,8 +1,8 @@
 {
- "amount_usd": 44749014121.0,
+ "amount_usd": 44747441269.0,
  "countries": {
   "Afghanistan": 150,
-  "Eastern Europe Region": 138,
+  "Eastern Europe Region": 139,
   "Egypt": 126,
   "Ethiopia": 135,
   "Eurasia Region": 110,
@@ -17,7 +17,7 @@
   "Ukraine": 107,
   "World": 542
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -25,7 +25,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "Deliver Project for Malaria"
+   "title": "DELIVER Avian Influenza Task Order"
   },
   {
    "amount_usd": 2700000000.0,
@@ -93,16 +93,16 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/private-sector-competitiveness/",
- "projects": 2758,
+ "projects": 2760,
  "projects_by_first_fy": {
   "2001": 176,
-  "2002": 139,
+  "2002": 140,
   "2003": 86,
   "2004": 94,
   "2005": 110,
   "2006": 79,
   "2007": 155,
-  "2008": 180,
+  "2008": 181,
   "2009": 138,
   "2010": 94,
   "2011": 113,

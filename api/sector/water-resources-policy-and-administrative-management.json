@@ -1,9 +1,11 @@
 {
  "amount_usd": 777407000.0,
  "countries": {
-  "Africa": 9,
-  "Asia": 5,
-  "Bilateral": 10,
+  "Africa, Regional Programs, Regional Programs": 2,
+  "Africa, South of Sahara, Regional Programs": 7,
+  "Asia, Regional Programs, Regional Programs": 5,
+  "Bilateral, unspecified": 10,
+  "Bolivia": 2,
   "Egypt": 3,
   "Indonesia": 4,
   "Jamaica": 3,
@@ -12,12 +14,10 @@
   "Morocco": 4,
   "Palestine": 3,
   "Philippines": 4,
-  "Regional Programs": 20,
-  "South of Sahara": 7,
-  "Sri Lanka": 6,
-  "unspecified": 10
+  "Senegal": 3,
+  "Sri Lanka": 6
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1974,
  "largest_projects": [
   {
@@ -25,7 +25,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "WATER QUALITY IMPROVEMENT AND CONSERVATI"
+   "title": "WATER QUALITY IMPROVEMENT AND CONSERVATION"
   },
   {
    "amount_usd": 81967000.0,

@@ -1,45 +1,42 @@
 {
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "locations_without_a_page": {
   "no_amount": {
    "examples": [
     "United States",
-    "Africa",
-    "Asia",
     "Africa Regional",
-    "Micronesia, Fed. Sts.",
+    "Asia",
     "Latin American Regional",
-    "West Indies",
     "Caribbean Regional",
     "Sahel Regional",
-    "Near East Regional"
+    "Near East Regional",
+    "Saint-Martin",
+    "Portugal",
+    "Southern Africa Regional"
    ],
-   "project_records": 9966,
-   "values": 77
+   "project_records": 8404,
+   "values": 67
   },
   "unrecognized": {
    "examples": [
-    "Regional Programs",
-    "Bilateral",
-    "unspecified",
+    "Bilateral, unspecified",
     "Technical Assistance",
     "1000",
-    "South of Sahara",
+    "Africa, South of Sahara, Regional Programs",
+    "Africa, Regional Programs, Regional Programs",
     "Development Support",
     "Population and Humanitarian Assistance",
-    "Fed. Sts.",
-    "Democratic Republic of"
+    "Asia, Regional Programs, Regional Programs",
+    "West Indies, Regional Programs, Regional Programs",
+    "America, Regional Programs, Regional Programs"
    ],
-   "project_records": 8151,
-   "values": 445
+   "project_records": 6207,
+   "values": 438
   },
   "variant": {
-   "examples": [
-    "CENTRAL AFRICAN REPUBLIC",
-    "China, Republic of (Taiwan)"
-   ],
-   "project_records": 73,
-   "values": 2
+   "examples": [],
+   "project_records": 0,
+   "values": 0
   }
  },
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/methodology/",
@@ -49,20 +46,20 @@
   "docs_with_pdf_located": 68647,
   "fa_source": "ForeignAssistance.gov official S3",
   "fa_transaction_rows": 3095568,
-  "fuzzy_links": 1700,
+  "fuzzy_links": 1728,
   "historical_summary_rows": 45692,
   "hub_identifiers_not_merged": 363,
-  "projects": 135601,
-  "projects_with_amount": 74934,
-  "projects_with_beneficiary_info": 34455,
-  "projects_with_country": 129090,
+  "projects": 135569,
+  "projects_with_amount": 74929,
+  "projects_with_beneficiary_info": 34449,
+  "projects_with_country": 129058,
   "source_records_aiddata31": 10389,
   "source_records_fa": 109491,
   "source_records_iati": 56574,
   "source_records_total": 204731,
   "source_records_usas": 28277,
-  "sources_unavailable_this_run": "USAspending partial (missing 1 files)",
-  "total_project_amount_usd": 582652758656.16,
+  "sources_unavailable_this_run": "USAspending partial (missing 13 files)",
+  "total_project_amount_usd": 582661295859.16,
   "wayback_pdfs_indexed": 234940
  }
 }

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 425769986.0,
  "country": "Côte d'Ivoire",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 814,
  "first_year": 1970,
  "iso3": "CIV",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 798,
+ "multi_country_projects": 797,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/c-te-d-ivoire/",
- "projects": 1045,
+ "projects": 1044,
  "single_country_amount_by_first_fy_usd": {
   "1989": 70000.0,
   "1990": 15520000.0,

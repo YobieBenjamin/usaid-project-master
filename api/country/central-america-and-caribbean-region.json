@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 11085155.0,
  "country": "Central America and Caribbean Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 0,
  "first_year": 2001,
  "iso3": null,
@@ -43,9 +43,9 @@
   }
  ],
  "last_year": 2014,
- "multi_country_projects": 25,
+ "multi_country_projects": 24,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/central-america-and-caribbean-region/",
- "projects": 30,
+ "projects": 29,
  "single_country_amount_by_first_fy_usd": {
   "2001": 11085155.0
  }

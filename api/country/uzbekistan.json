@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 304256525.0,
  "country": "Uzbekistan",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 196,
  "first_year": 1994,
  "iso3": "UZB",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 666,
+ "multi_country_projects": 667,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/uzbekistan/",
- "projects": 921,
+ "projects": 922,
  "single_country_amount_by_first_fy_usd": {
   "1994": 19438000.0,
   "1995": 10562000.0,

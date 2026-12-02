@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
   "1992": 1812000.0,
-  "2001": 905798905.0,
+  "2001": 929098663.0,
   "2002": 147086558.0,
   "2003": 390588541.0,
   "2004": 13427572.0,
@@ -27,11 +27,11 @@
   "2024": 477454333.0,
   "2025": 45000000.0
  },
- "amount_usd": 7054698493.0,
+ "amount_usd": 7077998251.0,
  "countries": {
   "Afghanistan": 30,
   "Burundi": 19,
-  "Central African Republic": 28,
+  "Central African Republic": 29,
   "Chad": 21,
   "DR Congo": 44,
   "Ethiopia": 34,
@@ -45,7 +45,7 @@
   "World": 56,
   "Yemen": 25
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1992,
  "last_fy": 2026,
  "merged_spellings": [],

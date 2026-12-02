@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 2721178424.0,
  "country": "Malawi",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 7446,
  "first_year": 1964,
  "iso3": "MWI",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1396,
+ "multi_country_projects": 1395,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/malawi/",
- "projects": 2762,
+ "projects": 2761,
  "single_country_amount_by_first_fy_usd": {
   "1973": 21700000.0,
   "1980": 1500000.0,

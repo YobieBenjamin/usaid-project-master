@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1207011918.0,
  "country": "Angola",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 191,
  "first_year": 1976,
  "iso3": "AGO",
@@ -18,7 +18,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "REHABILITING COMMUNITIES IN POST WAR ANGOLA"
+   "title": "REHABILITATING COMMUNITIES IN POST WAR A"
   },
   {
    "amount_usd": 33987329.0,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 706,
+ "multi_country_projects": 707,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/angola/",
- "projects": 1609,
+ "projects": 1610,
  "single_country_amount_by_first_fy_usd": {
   "1991": 596000.0,
   "1992": 33983600.0,

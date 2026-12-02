@@ -19,7 +19,7 @@
  "amount_usd": 236898249.0,
  "countries": {
   "Africa South Of Sahara Ghana Malawi": 1,
-  "Bilateral": 1,
+  "Bilateral, unspecified": 1,
   "Cameroon": 2,
   "Development Support": 2,
   "India": 1,
@@ -31,10 +31,9 @@
   "Sudan": 2,
   "Thailand": 1,
   "United States": 2,
-  "World": 21,
-  "unspecified": 1
+  "World": 21
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1996,
  "last_fy": 2025,
  "merged_spellings": [],

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 2433368683.1,
  "country": "Russia",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 315,
  "first_year": 1992,
  "iso3": "RUS",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 332,
+ "multi_country_projects": 330,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/russia/",
- "projects": 877,
+ "projects": 875,
  "single_country_amount_by_first_fy_usd": {
   "1992": 5000000.0,
   "1994": 902047000.0,

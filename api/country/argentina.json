@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 466000.0,
  "country": "Argentina",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 434,
  "first_year": 1963,
  "iso3": "ARG",
@@ -46,7 +46,7 @@
    "basis": null,
    "first_fy": null,
    "last_fy": null,
-   "title": "BALCARCE AGRICULTURAL COLLEGE"
+   "title": "NATIONAL AGRICULTURAL ECONOMICS SERVICE (NAES)"
   },
   {
    "amount_usd": 0.0,

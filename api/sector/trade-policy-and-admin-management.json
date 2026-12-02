@@ -2,22 +2,22 @@
  "amount_usd": 1078345000.0,
  "countries": {
   "Afghanistan": 3,
-  "America": 4,
+  "America, Regional Programs, Regional Programs": 4,
   "Armenia": 3,
   "Belarus": 3,
   "Georgia": 3,
+  "Jamaica": 3,
   "Kazakhstan": 4,
   "Kyrgyzstan": 4,
   "Moldova": 4,
-  "Regional Programs": 10,
   "Russia": 4,
   "Tajikistan": 4,
   "Turkmenistan": 4,
   "Ukraine": 4,
   "Uzbekistan": 4,
-  "West Indies": 4
+  "West Indies, Regional Programs, Regional Programs": 4
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1982,
  "largest_projects": [
   {

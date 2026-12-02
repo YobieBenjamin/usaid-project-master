@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 8934086474.0,
  "country": "Iraq",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 159,
  "first_year": 1967,
  "iso3": "IRQ",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 795,
+ "multi_country_projects": 796,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/iraq/",
- "projects": 1671,
+ "projects": 1672,
  "single_country_amount_by_first_fy_usd": {
   "1992": 9132400.0,
   "1996": 7212300.0,

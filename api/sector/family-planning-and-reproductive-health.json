@@ -1,5 +1,5 @@
 {
- "amount_usd": 66131957108.0,
+ "amount_usd": 66132964232.0,
  "countries": {
   "Bangladesh": 127,
   "DR Congo": 134,
@@ -17,7 +17,7 @@
   "World": 452,
   "Zambia": 132
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -39,7 +39,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2025,
-   "title": "Deliver Project for Malaria"
+   "title": "DELIVER Avian Influenza Task Order"
   },
   {
    "amount_usd": 2700000000.0,

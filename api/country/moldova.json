@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 821142209.0,
  "country": "Moldova",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 130,
  "first_year": 1994,
  "iso3": "MDA",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 649,
+ "multi_country_projects": 648,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/moldova/",
- "projects": 934,
+ "projects": 933,
  "single_country_amount_by_first_fy_usd": {
   "1994": 40837000.0,
   "1995": 10518000.0,

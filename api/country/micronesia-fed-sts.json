@@ -1,0 +1,97 @@
+{
+ "amount_single_country_usd": 39495546.0,
+ "country": "Micronesia, Fed. Sts.",
+ "data_date": "2026-12-02",
+ "documents": 2,
+ "first_year": 1992,
+ "iso3": "FSM",
+ "largest_projects": [
+  {
+   "amount_usd": 10000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "FISHERIES TREATY PROGRAM"
+  },
+  {
+   "amount_usd": 7106349.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2015,
+   "last_fy": 2018,
+   "title": "Typhoon Maysak Response"
+  },
+  {
+   "amount_usd": 4500000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2022,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 2897154.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2016,
+   "last_fy": 2024,
+   "title": "USAID/OFDA Grant for FSM and RMI"
+  },
+  {
+   "amount_usd": 2100000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2023,
+   "last_fy": 2025,
+   "title": "Humanitarian Assistance"
+  },
+  {
+   "amount_usd": 2050000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "PNG CHILD SURVIVAL SUPPORT"
+  },
+  {
+   "amount_usd": 1730000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "MARKET ACCESS & REG. COMPETITIVENESS"
+  },
+  {
+   "amount_usd": 1326682.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2019,
+   "last_fy": 2024,
+   "title": "Building resilience on affected islands"
+  },
+  {
+   "amount_usd": 1215000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1992,
+   "last_fy": 1992,
+   "title": "REGIONAL AIDS PREVENTION"
+  },
+  {
+   "amount_usd": 1174000.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2020,
+   "last_fy": 2024,
+   "title": "Micronesia Disaster Preparedness"
+  }
+ ],
+ "last_year": 2026,
+ "multi_country_projects": 201,
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/micronesia-fed-sts/",
+ "projects": 229,
+ "single_country_amount_by_first_fy_usd": {
+  "1992": 18366000.0,
+  "2012": 1800.0,
+  "2014": 10834.0,
+  "2015": 7106349.0,
+  "2016": 3760411.0,
+  "2018": 1149470.0,
+  "2019": 1326682.0,
+  "2020": 1174000.0,
+  "2022": 4500000.0,
+  "2023": 2100000.0,
+  "unknown": 0.0
+ }
+}

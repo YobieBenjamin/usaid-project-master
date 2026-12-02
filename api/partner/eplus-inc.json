@@ -1,0 +1,38 @@
+{
+ "amount_by_first_fy": {
+  "2001": 92048999.0,
+  "2006": 23394804.0,
+  "2009": 6110938.0,
+  "2010": 144930.0,
+  "2012": 1363.0,
+  "2013": 2584263.0,
+  "2014": 1274827.0,
+  "2016": 2490.0
+ },
+ "amount_usd": 125562614.0,
+ "countries": {
+  "Angola": 1,
+  "Bangladesh": 1,
+  "Benin": 6,
+  "Bosnia and Herzegovina": 1,
+  "DR Congo": 2,
+  "Ethiopia": 10,
+  "Europe and Eurasia Region": 1,
+  "India": 1,
+  "Latin America and Caribbean Region": 1,
+  "Madagascar": 6,
+  "Mali": 4,
+  "Nepal": 1,
+  "Philippines": 4,
+  "South Africa": 2,
+  "World": 5
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2020,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/eplus-inc/",
+ "partner": "ePlus, Inc.",
+ "projects": 38,
+ "see_also": []
+}

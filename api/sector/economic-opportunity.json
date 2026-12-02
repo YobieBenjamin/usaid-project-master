@@ -1,5 +1,5 @@
 {
- "amount_usd": 11925649665.0,
+ "amount_usd": 11926140752.0,
  "countries": {
   "Afghanistan": 52,
   "Eurasia Region": 43,
@@ -17,7 +17,7 @@
   "United States": 46,
   "World": 253
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -60,7 +60,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 251498390.0,
@@ -93,9 +93,9 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/economic-opportunity/",
- "projects": 829,
+ "projects": 830,
  "projects_by_first_fy": {
-  "2001": 59,
+  "2001": 60,
   "2002": 38,
   "2003": 21,
   "2004": 25,

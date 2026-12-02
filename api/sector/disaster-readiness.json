@@ -1,5 +1,5 @@
 {
- "amount_usd": 23846782415.0,
+ "amount_usd": 23844496976.0,
  "countries": {
   "Afghanistan": 61,
   "Asia Region": 60,
@@ -9,15 +9,15 @@
   "Ethiopia": 114,
   "Haiti": 151,
   "Indonesia": 86,
-  "Latin America and Caribbean Region": 90,
+  "Latin America and Caribbean Region": 89,
   "Mozambique": 63,
   "Nepal": 70,
   "Philippines": 85,
   "Sudan": 72,
   "West Africa Region": 75,
-  "World": 465
+  "World": 464
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -93,7 +93,7 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/disaster-readiness/",
- "projects": 1361,
+ "projects": 1360,
  "projects_by_first_fy": {
   "2001": 8,
   "2002": 2,
@@ -111,7 +111,7 @@
   "2014": 90,
   "2015": 69,
   "2016": 84,
-  "2017": 69,
+  "2017": 68,
   "2018": 87,
   "2019": 81,
   "2020": 74,

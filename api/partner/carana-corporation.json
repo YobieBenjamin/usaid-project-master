@@ -1,14 +1,15 @@
 {
  "amount_by_first_fy": {
+  "1974": 44926000.0,
   "1987": 4250000.0,
   "1989": 675000.0,
   "2001": 475846663.0,
   "2002": 191244875.0,
   "2003": 88047499.0,
-  "2004": 54192637.0,
+  "2004": 42669161.0,
   "2005": 51269595.0,
   "2006": 1902442.0,
-  "2007": 160258892.0,
+  "2007": 159018718.0,
   "2008": 2419688.0,
   "2009": 2124486.0,
   "2012": 6222843.0,
@@ -17,7 +18,7 @@
   "2015": 166550.0,
   "2016": 8762.0
  },
- "amount_usd": 1115594815.0,
+ "amount_usd": 1147757165.0,
  "countries": {
   "Caribbean Region": 6,
   "Eastern Europe Region": 9,
@@ -25,8 +26,8 @@
   "Eurasia Region": 10,
   "Ghana": 4,
   "Guyana": 9,
-  "Jamaica": 3,
   "Latin America and Caribbean Region": 6,
+  "Nicaragua": 4,
   "North Macedonia": 7,
   "Philippines": 4,
   "Russia": 4,
@@ -35,12 +36,12 @@
   "West Africa Region": 6,
   "World": 12
  },
- "data_date": "2026-11-29",
- "first_fy": 1987,
+ "data_date": "2026-12-02",
+ "first_fy": 1974,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/carana-corporation/",
  "partner": "CARANA Corporation",
- "projects": 115,
+ "projects": 116,
  "see_also": []
 }

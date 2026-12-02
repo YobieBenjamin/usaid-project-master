@@ -15,9 +15,9 @@
   "Uganda": 64,
   "United States": 50,
   "West Africa Region": 72,
-  "World": 198
+  "World": 197
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -67,7 +67,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 222087396.0,
@@ -93,14 +93,14 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/trade-and-investment/",
- "projects": 1044,
+ "projects": 1043,
  "projects_by_first_fy": {
   "2001": 42,
   "2002": 28,
   "2003": 25,
   "2004": 35,
   "2005": 48,
-  "2006": 46,
+  "2006": 45,
   "2007": 105,
   "2008": 125,
   "2009": 83,

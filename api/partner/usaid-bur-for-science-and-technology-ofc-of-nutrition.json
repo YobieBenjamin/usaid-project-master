@@ -1,18 +1,18 @@
 {
  "amount_by_first_fy": {
   "1974": 15464000.0,
-  "1981": 5500000.0,
   "1983": 52850000.0,
   "1984": 7900000.0,
-  "1985": 5573000.0,
+  "1985": 7634000.0,
   "1986": 3507000.0,
   "1996": 24972000.0,
   "1997": 320000.0
  },
- "amount_usd": 116086000.0,
+ "amount_usd": 112647000.0,
  "countries": {
   "Africa Regional": 6,
-  "Bilateral": 5,
+  "Bilateral, unspecified": 5,
+  "Bolivia": 5,
   "Development Support": 17,
   "Dominican Republic": 7,
   "Guatemala": 6,
@@ -20,19 +20,18 @@
   "Honduras": 10,
   "India": 6,
   "Indonesia": 10,
-  "Kenya": 6,
   "Peru": 7,
   "Philippines": 13,
   "Sri Lanka": 7,
   "Tanzania": 7,
-  "Technical Assistance": 22
+  "Technical Assistance": 21
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1974,
  "last_fy": 1998,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-science-and-technology-ofc-of-nutrition/",
  "partner": "USAID. Bur. for Science and Technology. Ofc. of Nutrition",
- "projects": 54,
+ "projects": 53,
  "see_also": []
 }

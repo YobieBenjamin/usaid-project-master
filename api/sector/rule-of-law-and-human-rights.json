@@ -1,12 +1,12 @@
 {
- "amount_usd": 30405384977.0,
+ "amount_usd": 30405468704.0,
  "countries": {
   "Afghanistan": 86,
   "Cambodia": 91,
   "Colombia": 109,
   "DR Congo": 75,
   "Dominican Republic": 74,
-  "Eastern Europe Region": 75,
+  "Eastern Europe Region": 76,
   "Ethiopia": 85,
   "Haiti": 80,
   "Kenya": 66,
@@ -17,7 +17,7 @@
   "Sub-Saharan Africa Region": 81,
   "World": 312
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -93,10 +93,10 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/rule-of-law-and-human-rights/",
- "projects": 1897,
+ "projects": 1900,
  "projects_by_first_fy": {
-  "2001": 87,
-  "2002": 61,
+  "2001": 89,
+  "2002": 62,
   "2003": 43,
   "2004": 43,
   "2005": 51,

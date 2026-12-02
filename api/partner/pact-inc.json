@@ -1,0 +1,40 @@
+{
+ "amount_by_first_fy": {
+  "2005": 42851830.0,
+  "2006": 44882952.0,
+  "2007": 277943796.0,
+  "2008": 24887247.0,
+  "2009": 47972108.0,
+  "2010": 49566189.0,
+  "2011": 218756203.0,
+  "2012": 0.0,
+  "2015": 11750230.0,
+  "2018": 19571116.0
+ },
+ "amount_usd": 738181671.0,
+ "countries": {
+  "Afghanistan": 2,
+  "Brazil": 2,
+  "Eastern Africa Region": 2,
+  "Eswatini": 2,
+  "Ethiopia": 7,
+  "Kenya": 2,
+  "Lesotho": 2,
+  "Madagascar": 6,
+  "Myanmar": 2,
+  "Nicaragua": 2,
+  "Nigeria": 2,
+  "San Marino": 2,
+  "South Africa": 6,
+  "Tanzania": 5,
+  "United States": 7
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2005,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/pact-inc/",
+ "partner": "PACT, INC.",
+ "projects": 65,
+ "see_also": []
+}

@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 764789545.0,
+ "amount_single_country_usd": 755939545.0,
  "country": "Panama",
- "data_date": "2026-11-29",
- "documents": 8949,
+ "data_date": "2026-12-02",
+ "documents": 8940,
  "first_year": 1960,
  "iso3": "PAN",
  "largest_projects": [
@@ -74,20 +74,20 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1978,
    "last_fy": 1978,
-   "title": "RURAL DEV. ADMIN. CENTRE"
+   "title": "RURAL ACCESS ROADS"
   }
  ],
  "last_year": 2025,
- "multi_country_projects": 186,
+ "multi_country_projects": 187,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/panama/",
  "projects": 607,
  "single_country_amount_by_first_fy_usd": {
   "1974": 8814000.0,
   "1975": 21200000.0,
   "1976": 9500000.0,
-  "1977": 16623000.0,
-  "1978": 10000000.0,
-  "1979": 16000000.0,
+  "1977": 6923000.0,
+  "1978": 20000000.0,
+  "1979": 6000000.0,
   "1980": 150000.0,
   "1981": 7380000.0,
   "1982": 14157000.0,
@@ -95,7 +95,8 @@
   "1984": 13230000.0,
   "1985": 77402000.0,
   "1986": 13492000.0,
-  "1987": 6800000.0,
+  "1987": 1200000.0,
+  "1988": 6450000.0,
   "1990": 294225000.0,
   "1991": 21910000.0,
   "1992": 28103200.0,

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 381220512.0,
  "country": "Eastern Europe Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 128,
  "first_year": 1992,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 565,
+ "multi_country_projects": 569,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/eastern-europe-region/",
- "projects": 997,
+ "projects": 1001,
  "single_country_amount_by_first_fy_usd": {
   "1992": 7128800.0,
   "1993": 92291900.0,

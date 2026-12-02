@@ -1,5 +1,5 @@
 {
- "amount_usd": 35518239789.0,
+ "amount_usd": 35461820876.0,
  "countries": {
   "DR Congo": 81,
   "Egypt": 90,
@@ -10,15 +10,15 @@
   "Kenya": 103,
   "Liberia": 85,
   "Palestine": 112,
-  "Senegal": 81,
+  "Senegal": 80,
   "Sub-Saharan Africa Region": 90,
   "Tanzania": 77,
   "Uganda": 89,
   "West Africa Region": 78,
   "World": 215
  },
- "data_date": "2026-11-29",
- "first_fy": 1987,
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
  "largest_projects": [
   {
    "amount_usd": 2523863593.0,
@@ -93,11 +93,8 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/water-supply-and-sanitation/",
- "projects": 1294,
+ "projects": 1291,
  "projects_by_first_fy": {
-  "1987": 1,
-  "1988": 1,
-  "1989": 1,
   "2001": 15,
   "2002": 26,
   "2003": 26,

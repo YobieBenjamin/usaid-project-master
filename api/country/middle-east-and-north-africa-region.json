@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 141299663.0,
  "country": "Middle East and North Africa Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 159,
  "first_year": 2001,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 466,
+ "multi_country_projects": 465,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/middle-east-and-north-africa-region/",
- "projects": 548,
+ "projects": 547,
  "single_country_amount_by_first_fy_usd": {
   "2001": 1264950.0,
   "2002": 161340.0,

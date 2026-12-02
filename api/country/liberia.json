@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 2916004408.0,
  "country": "Liberia",
- "data_date": "2026-11-29",
- "documents": 1791,
+ "data_date": "2026-12-02",
+ "documents": 1794,
  "first_year": 1961,
  "iso3": "LBR",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1191,
+ "multi_country_projects": 1190,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/liberia/",
- "projects": 2683,
+ "projects": 2682,
  "single_country_amount_by_first_fy_usd": {
   "1973": 12900000.0,
   "1975": 4000000.0,

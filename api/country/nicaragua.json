@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 1725804346.0,
  "country": "Nicaragua",
- "data_date": "2026-11-29",
- "documents": 1919,
+ "data_date": "2026-12-02",
+ "documents": 1924,
  "first_year": 1960,
  "iso3": "NIC",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 904,
+ "multi_country_projects": 905,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nicaragua/",
- "projects": 1940,
+ "projects": 1941,
  "single_country_amount_by_first_fy_usd": {
   "1973": 15000000.0,
   "1974": 45000000.0,

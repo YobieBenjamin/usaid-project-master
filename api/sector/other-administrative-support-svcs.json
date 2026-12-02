@@ -2,10 +2,10 @@
  "amount_usd": 497566783.0,
  "countries": {
   "Afghanistan": 5,
-  "Congo Republic": 4,
-  "DEMOCRATIC REPUBLIC OF THE": 4,
+  "DR Congo": 4,
   "Dominican Republic": 4,
   "Egypt": 99,
+  "El Salvador": 4,
   "Ghana": 16,
   "Indonesia": 6,
   "Israel": 10,
@@ -17,7 +17,7 @@
   "United States": 69,
   "World": 6
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2004,
  "largest_projects": [
   {
@@ -25,7 +25,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2023,
-   "title": "Support Program for Economic and Enterprise Development (SPEED)"
+   "title": "USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."
   },
   {
    "amount_usd": 65236075.0,
@@ -60,7 +60,7 @@
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2005,
    "last_fy": 2018,
-   "title": "Early Warning and Response Design Support (EWARDS)"
+   "title": "Bosnia and Herzegovina Tolerance Assessment program"
   },
   {
    "amount_usd": 8102120.0,

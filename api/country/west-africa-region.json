@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 589215926.0,
  "country": "West Africa Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 362,
  "first_year": 1999,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 664,
+ "multi_country_projects": 660,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/west-africa-region/",
- "projects": 985,
+ "projects": 981,
  "single_country_amount_by_first_fy_usd": {
   "1999": 15909244.0,
   "2000": 16621000.0,

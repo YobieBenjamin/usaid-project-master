@@ -1,0 +1,37 @@
+{
+ "amount_by_first_fy": {
+  "1980": 21915000.0,
+  "1981": 24076000.0,
+  "1982": 5264000.0,
+  "1983": 57000000.0,
+  "1984": 1611000.0,
+  "1985": 9905000.0,
+  "1989": 5000000.0
+ },
+ "amount_usd": 124771000.0,
+ "countries": {
+  "Africa Regional": 14,
+  "Burkina Faso": 6,
+  "Cabo Verde": 2,
+  "Cameroon": 6,
+  "Côte d'Ivoire": 2,
+  "DR Congo": 2,
+  "Mali": 7,
+  "Mauritania": 3,
+  "Niger": 2,
+  "Sahel Regional": 15,
+  "Senegal": 5,
+  "Sudan": 2,
+  "Tanzania": 3,
+  "Technical Assistance": 2,
+  "Zimbabwe": 3
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 1980,
+ "last_fy": 1991,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-bur-for-africa-ofc-of-development-resources/",
+ "partner": "USAID. Bur. for Africa. Ofc. of Development Resources",
+ "projects": 41,
+ "see_also": []
+}

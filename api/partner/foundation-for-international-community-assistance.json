@@ -1,8 +1,8 @@
 {
  "amount_by_first_fy": {
-  "1986": 4035000.0,
-  "2001": 146623022.0,
-  "2002": 71797476.0,
+  "1979": 14000000.0,
+  "2001": 126851933.0,
+  "2002": 72630530.0,
   "2003": 110763.0,
   "2004": 8559450.0,
   "2012": 471759.0,
@@ -11,7 +11,7 @@
   "2018": 7723800.0,
   "2024": 1300000.0
  },
- "amount_usd": 279346295.0,
+ "amount_usd": 270373260.0,
  "countries": {
   "Azerbaijan": 1,
   "Bolivia": 2,
@@ -29,8 +29,8 @@
   "Sub-Saharan Africa Region": 2,
   "World": 8
  },
- "data_date": "2026-11-29",
- "first_fy": 1986,
+ "data_date": "2026-12-02",
+ "first_fy": 1979,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/foundation-for-international-community-assistance/",

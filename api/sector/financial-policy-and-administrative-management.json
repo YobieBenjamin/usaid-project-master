@@ -1,23 +1,23 @@
 {
  "amount_usd": 1046929701.0,
  "countries": {
-  "Africa": 10,
-  "Asia": 4,
-  "Bilateral": 11,
+  "Africa, Regional Programs, Regional Programs": 7,
+  "Asia, Regional Programs, Regional Programs": 4,
+  "Bilateral, unspecified": 11,
   "Burundi": 5,
+  "Dominican Republic": 4,
   "Ecuador": 6,
   "Egypt": 6,
   "Haiti": 5,
   "Honduras": 7,
   "India": 7,
   "Indonesia": 5,
+  "Jamaica": 4,
   "Peru": 7,
   "Philippines": 6,
-  "Regional Programs": 34,
-  "West Indies": 9,
-  "unspecified": 11
+  "West Indies, Regional Programs, Regional Programs": 9
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1982,
  "largest_projects": [
   {

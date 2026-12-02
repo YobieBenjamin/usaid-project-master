@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
   "1996": 1455000.0,
-  "2001": 135988566.0,
+  "2001": 122890377.0,
   "2002": 73626747.0,
   "2003": 8355835.0,
   "2004": 1278829.0,
@@ -19,13 +19,13 @@
   "2024": 500000.0,
   "2025": 137606.0
  },
- "amount_usd": 295610326.0,
+ "amount_usd": 282512137.0,
  "countries": {
   "698": 1,
   "Afghanistan": 1,
   "Africa Regional": 1,
   "Asia": 1,
-  "Bilateral": 1,
+  "Bilateral, unspecified": 1,
   "Colombia": 2,
   "Eastern Europe Region": 3,
   "Eurasia Region": 3,
@@ -37,7 +37,7 @@
   "West Africa Region": 5,
   "World": 27
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1996,
  "last_fy": 2025,
  "merged_spellings": [],

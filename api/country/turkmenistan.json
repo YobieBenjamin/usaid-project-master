@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 83196518.0,
  "country": "Turkmenistan",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 134,
  "first_year": 1994,
  "iso3": "TKM",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 426,
+ "multi_country_projects": 428,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/turkmenistan/",
- "projects": 540,
+ "projects": 542,
  "single_country_amount_by_first_fy_usd": {
   "1994": 16602000.0,
   "1995": 4383000.0,

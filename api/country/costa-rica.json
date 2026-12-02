@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 1025288466.0,
  "country": "Costa Rica",
- "data_date": "2026-11-29",
- "documents": 9297,
+ "data_date": "2026-12-02",
+ "documents": 9300,
  "first_year": 1960,
  "iso3": "CRI",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 434,
+ "multi_country_projects": 432,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/costa-rica/",
- "projects": 746,
+ "projects": 744,
  "single_country_amount_by_first_fy_usd": {
   "1974": 7900000.0,
   "1975": 66000000.0,

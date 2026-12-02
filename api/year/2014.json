@@ -76,6 +76,7 @@
   "Marshall Islands": 500930.0,
   "Mauritania": 10298456.0,
   "Mexico": 3949660.0,
+  "Micronesia, Fed. Sts.": 10834.0,
   "Middle East Region": 0.0,
   "Middle East and North Africa Region": 10396418.0,
   "Moldova": 9947740.0,
@@ -107,6 +108,7 @@
   "Somalia": 116610247.0,
   "South Africa": 101040356.0,
   "South America Region": 124210.0,
+  "South Korea": 2163959.0,
   "South Sudan": 971462665.0,
   "Southern Africa Region": 2998191.0,
   "Southern Asia Region": 4737426.0,
@@ -131,12 +133,12 @@
   "Zambia": 112475433.0,
   "Zimbabwe": 24299862.0
  },
- "amount_multi_country_usd": 5316644138.0,
+ "amount_multi_country_usd": 5314892189.0,
  "amount_no_country_usd": 0.0,
  "amount_unrecognized_location_usd": 0,
- "amount_usd": 12897860101.0,
- "data_date": "2026-11-29",
+ "amount_usd": 12898282945.0,
+ "data_date": "2026-12-02",
  "fiscal_year": 2014,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/year/2014/",
- "projects_starting": 2411
+ "projects_starting": 2413
 }

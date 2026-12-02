@@ -19,8 +19,6 @@
   "Afghanistan": 7,
   "Asia": 1,
   "Chad": 3,
-  "Congo Republic": 1,
-  "DEMOCRATIC REPUBLIC OF THE": 1,
   "DR Congo": 23,
   "Haiti": 2,
   "Indonesia": 2,
@@ -31,7 +29,7 @@
   "Uganda": 3,
   "World": 3
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2021,
  "merged_spellings": [],

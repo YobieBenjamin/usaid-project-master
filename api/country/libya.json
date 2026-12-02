@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 437836034.0,
  "country": "Libya",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 55,
  "first_year": 1958,
  "iso3": "LBY",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 445,
+ "multi_country_projects": 444,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/libya/",
- "projects": 567,
+ "projects": 566,
  "single_country_amount_by_first_fy_usd": {
   "2011": 4644100.0,
   "2012": 35503553.0,

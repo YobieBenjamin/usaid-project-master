@@ -31,10 +31,10 @@
   "Eastern Asia Region": 9,
   "Eastern Europe Region": 11,
   "El Salvador": 10,
-  "Ethiopia": 10,
+  "Ethiopia": 9,
   "Eurasia Region": 10,
   "Ghana": 8,
-  "Haiti": 9,
+  "Haiti": 8,
   "Indonesia": 17,
   "Kenya": 11,
   "Mali": 9,
@@ -44,12 +44,12 @@
   "Tanzania": 19,
   "World": 52
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/rti-international/",
  "partner": "RTI International",
- "projects": 307,
+ "projects": 306,
  "see_also": []
 }

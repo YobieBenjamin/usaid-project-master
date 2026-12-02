@@ -1,6 +1,6 @@
 {
  "amount_by_first_fy": {
-  "2001": 39509360.0,
+  "2001": 39535960.0,
   "2002": 138165906.0,
   "2003": 49809709.0,
   "2005": 20541942.0,
@@ -18,7 +18,7 @@
   "2022": 0.0,
   "2024": 250000.0
  },
- "amount_usd": 317579075.0,
+ "amount_usd": 317605675.0,
  "countries": {
   "Albania": 4,
   "Bosnia and Herzegovina": 4,
@@ -36,7 +36,7 @@
   "Tajikistan": 3,
   "World": 3
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2025,
  "merged_spellings": [],

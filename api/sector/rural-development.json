@@ -1,23 +1,23 @@
 {
  "amount_usd": 1615661000.0,
  "countries": {
-  "Africa": 16,
+  "Africa, South of Sahara, Regional Programs": 11,
   "Bolivia": 13,
-  "Congo Republic": 6,
-  "Democratic Republic of": 6,
+  "DR Congo": 6,
   "Ecuador": 7,
-  "El Salvador": 14,
+  "El Salvador": 15,
   "Honduras": 12,
-  "Indonesia": 13,
+  "Indonesia": 14,
+  "Mauritania": 6,
   "Mozambique": 9,
-  "Nepal": 9,
+  "Nepal": 10,
+  "Niger": 6,
   "Peru": 8,
-  "Philippines": 7,
-  "Regional Programs": 31,
-  "South of Sahara": 11,
-  "Sri Lanka": 7
+  "Philippines": 8,
+  "Sri Lanka": 8,
+  "Tanzania": 6
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

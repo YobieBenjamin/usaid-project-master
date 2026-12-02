@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 4193854.0,
  "country": "Marshall Islands",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 0,
  "first_year": 2007,
  "iso3": "MHL",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 138,
+ "multi_country_projects": 137,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/marshall-islands/",
- "projects": 148,
+ "projects": 147,
  "single_country_amount_by_first_fy_usd": {
   "2009": 38535.0,
   "2010": 6956.0,

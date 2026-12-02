@@ -1,7 +1,7 @@
 {
- "amount_single_country_usd": 442152511.0,
+ "amount_single_country_usd": 568100012.0,
  "country": "North Macedonia",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 65,
  "first_year": 1992,
  "iso3": "MKD",
@@ -28,6 +28,13 @@
    "title": "MAC SO 3.4 SOCIAL TRANSITION"
   },
   {
+   "amount_usd": 24934000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
+  },
+  {
    "amount_usd": 22600000.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2001,
@@ -35,11 +42,25 @@
    "title": "Assistance for Eastern Europe and the Baltic States"
   },
   {
+   "amount_usd": 22000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 2000,
+   "last_fy": 2000,
+   "title": "CROSS-CUTTING"
+  },
+  {
    "amount_usd": 18220326.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2006,
    "last_fy": 2017,
    "title": "Primary Education Program"
+  },
+  {
+   "amount_usd": 14410464.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1999,
+   "last_fy": 1999,
+   "title": "SPECIAL ASSISTANCE INITIATIVE"
   },
   {
    "amount_usd": 10623982.0,
@@ -54,37 +75,19 @@
    "first_fy": 2012,
    "last_fy": 2023,
    "title": "Parliamentary Development and Improved Constituent Representation"
-  },
-  {
-   "amount_usd": 9402049.0,
-   "basis": "ForeignAssistance.gov obligations",
-   "first_fy": 2016,
-   "last_fy": 2025,
-   "title": "Activity for Civic Engagement (ACE)"
-  },
-  {
-   "amount_usd": 9289811.0,
-   "basis": "ForeignAssistance.gov disbursements",
-   "first_fy": 2001,
-   "last_fy": 2003,
-   "title": "Economic and Social Assistance Program for Macedonia"
-  },
-  {
-   "amount_usd": 8683641.0,
-   "basis": "ForeignAssistance.gov obligations",
-   "first_fy": 2007,
-   "last_fy": 2014,
-   "title": "Macedonia Competitiveness Project"
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 597,
+ "multi_country_projects": 565,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/north-macedonia/",
- "projects": 1006,
+ "projects": 1007,
  "single_country_amount_by_first_fy_usd": {
   "1992": 2960000.0,
   "1993": 3466100.0,
-  "2000": 3400800.0,
+  "1994": 5000000.0,
+  "1995": 13513000.0,
+  "1999": 52026501.0,
+  "2000": 58808800.0,
   "2001": 135027003.0,
   "2002": 106345198.0,
   "2003": 840000.0,

@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1069008840.0,
  "country": "Armenia",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 249,
  "first_year": 1994,
  "iso3": "ARM",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 697,
+ "multi_country_projects": 694,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/armenia/",
- "projects": 1236,
+ "projects": 1233,
  "single_country_amount_by_first_fy_usd": {
   "1994": 78730000.0,
   "1995": 51523000.0,

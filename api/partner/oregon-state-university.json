@@ -1,8 +1,7 @@
 {
  "amount_by_first_fy": {
-  "1977": 11550000.0,
-  "1982": 3000000.0,
-  "1990": 1800000.0,
+  "1979": 2850000.0,
+  "1982": 31335000.0,
   "1996": 945000.0,
   "2001": 5521215.0,
   "2002": 105857121.0,
@@ -15,12 +14,12 @@
   "2020": 1032066.0,
   "2022": 500000.0
  },
- "amount_usd": 236419657.0,
+ "amount_usd": 254254657.0,
  "countries": {
   "Africa Regional": 1,
   "Argentina": 1,
   "Belize": 1,
-  "Bilateral": 1,
+  "Bilateral, unspecified": 1,
   "Indonesia": 2,
   "Kenya": 2,
   "Mali": 4,
@@ -33,8 +32,8 @@
   "Türkiye": 3,
   "World": 8
  },
- "data_date": "2026-11-29",
- "first_fy": 1977,
+ "data_date": "2026-12-02",
+ "first_fy": 1979,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/oregon-state-university/",

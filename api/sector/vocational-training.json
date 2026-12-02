@@ -1,8 +1,9 @@
 {
  "amount_usd": 1292798599.0,
  "countries": {
-  "Africa": 8,
-  "Bilateral": 6,
+  "Africa Regional": 2,
+  "Africa, Regional Programs, Regional Programs": 6,
+  "Bilateral, unspecified": 6,
   "Botswana": 6,
   "Dominican Republic": 3,
   "Egypt": 11,
@@ -13,11 +14,10 @@
   "Indonesia": 3,
   "Jamaica": 3,
   "Lebanon": 4,
-  "Regional Programs": 16,
   "Senegal": 4,
-  "unspecified": 6
+  "West Indies, Regional Programs, Regional Programs": 3
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1978,
  "largest_projects": [
   {
@@ -81,7 +81,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "ADVANCED TRAINING FOR LEADERSHIP & SKILLS"
+   "title": "AFRICAN TRNG. FOR LEADERSHIP & SKILLS"
   },
   {
    "amount_usd": 20048000.0,

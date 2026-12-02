@@ -1,0 +1,43 @@
+{
+ "amount_by_first_fy": {
+  "1984": 31900000.0,
+  "1986": 3000000.0,
+  "2001": 152141348.0,
+  "2002": 44863122.0,
+  "2003": 17257611.0,
+  "2004": 48658.0,
+  "2005": 90509647.0,
+  "2006": 3798568.0,
+  "2007": 32671892.0,
+  "2008": 7989579.0,
+  "2011": 50000.0,
+  "2013": 2048988.0,
+  "2015": 701149.0
+ },
+ "amount_usd": 386980562.0,
+ "countries": {
+  "Afghanistan": 1,
+  "Asia Regional": 1,
+  "Bangladesh": 1,
+  "Central America and Caribbean Region": 1,
+  "Chad": 1,
+  "Development Support": 1,
+  "Egypt": 10,
+  "Eurasia Region": 3,
+  "Grenada": 1,
+  "Honduras": 1,
+  "India": 1,
+  "Palestine": 7,
+  "Russia": 2,
+  "Sri Lanka": 4,
+  "World": 2
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 1984,
+ "last_fy": 2024,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/ch2m-hill-inc/",
+ "partner": "CH2M HILL, Inc.",
+ "projects": 33,
+ "see_also": []
+}

@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
   "2001": 55921859.0,
-  "2002": 10475224.0,
+  "2002": 10599363.0,
   "2003": 4952249.0,
   "2004": 30943135.0,
   "2005": 19056140.0,
@@ -25,9 +25,9 @@
   "2023": 14225000.0,
   "2024": 17386902.0
  },
- "amount_usd": 891383176.0,
+ "amount_usd": 891507315.0,
  "countries": {
-  "Central African Republic": 9,
+  "Central African Republic": 10,
   "DR Congo": 13,
   "Ethiopia": 9,
   "Indonesia": 7,
@@ -43,7 +43,7 @@
   "World": 26,
   "Zimbabwe": 10
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "last_fy": 2026,
  "merged_spellings": [],

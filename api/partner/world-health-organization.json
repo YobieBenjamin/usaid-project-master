@@ -1,7 +1,7 @@
 {
  "amount_by_first_fy": {
-  "1982": 5500000.0,
-  "1991": 13360000.0,
+  "1986": 47500000.0,
+  "1991": 4360000.0,
   "2002": 287926608.0,
   "2007": 44818906.0,
   "2008": 85601995.0,
@@ -9,7 +9,7 @@
   "2010": 66117698.0,
   "2011": 250000.0
  },
- "amount_usd": 1237178818.0,
+ "amount_usd": 1270178818.0,
  "countries": {
   "Afghanistan": 4,
   "Africa Regional": 4,
@@ -27,8 +27,8 @@
   "Tanzania": 5,
   "Uganda": 5
  },
- "data_date": "2026-11-29",
- "first_fy": 1982,
+ "data_date": "2026-12-02",
+ "first_fy": 1986,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/world-health-organization/",

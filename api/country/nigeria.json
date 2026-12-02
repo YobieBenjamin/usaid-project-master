@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 5449910854.0,
+ "amount_single_country_usd": 5467910854.0,
  "country": "Nigeria",
- "data_date": "2026-11-29",
- "documents": 9566,
+ "data_date": "2026-12-02",
+ "documents": 9581,
  "first_year": 1963,
  "iso3": "NGA",
  "largest_projects": [
@@ -78,13 +78,14 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1729,
+ "multi_country_projects": 1731,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/nigeria/",
- "projects": 3461,
+ "projects": 3465,
  "single_country_amount_by_first_fy_usd": {
   "1973": 700000.0,
   "1988": 15000000.0,
-  "1989": 36000000.0,
+  "1989": 46000000.0,
+  "1990": 8000000.0,
   "1991": 2800000.0,
   "1992": 11605000.0,
   "1993": 7100000.0,

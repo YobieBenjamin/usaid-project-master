@@ -1,23 +1,23 @@
 {
  "amount_usd": 1150263927.3,
  "countries": {
-  "Africa": 11,
+  "Africa, Regional Programs, Regional Programs": 7,
   "Armenia": 4,
-  "Asia": 7,
-  "Bilateral": 4,
+  "Asia, Regional Programs, Regional Programs": 7,
+  "Bilateral, unspecified": 4,
   "Brazil": 5,
   "El Salvador": 10,
-  "Far East Asia": 4,
+  "Far East Asia, Regional Programs": 4,
   "Jamaica": 4,
   "Kenya": 4,
   "Liberia": 4,
   "Malawi": 6,
   "Mozambique": 4,
   "Peru": 4,
-  "Regional Programs": 37,
+  "Russia": 4,
   "Ukraine": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1982,
  "largest_projects": [
   {
@@ -32,7 +32,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1999,
    "last_fy": 1999,
-   "title": "CHILD SURVIVAL & DISEASE FUND"
+   "title": "DEV ASST - DEVELOPMENT ASSISTANCE"
   },
   {
    "amount_usd": 65000000.0,

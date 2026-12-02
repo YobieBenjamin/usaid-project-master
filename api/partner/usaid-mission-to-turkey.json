@@ -1,9 +1,8 @@
 {
  "amount_by_first_fy": {
-  "1979": 894888000.0,
-  "1989": 10000000.0
+  "1979": 894888000.0
  },
- "amount_usd": 904888000.0,
+ "amount_usd": 894888000.0,
  "countries": {
   "Botswana": 1,
   "Burkina Faso": 1,
@@ -21,7 +20,7 @@
   "Near East Regional": 2,
   "Türkiye": 26
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1979,
  "last_fy": 1991,
  "merged_spellings": [],

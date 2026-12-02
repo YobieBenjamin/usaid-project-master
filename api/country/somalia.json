@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 6187253888.0,
  "country": "Somalia",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 1709,
  "first_year": 1965,
  "iso3": "SOM",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 802,
+ "multi_country_projects": 797,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/somalia/",
- "projects": 1711,
+ "projects": 1706,
  "single_country_amount_by_first_fy_usd": {
   "1980": 38065000.0,
   "1981": 17002000.0,

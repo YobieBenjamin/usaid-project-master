@@ -1,11 +1,11 @@
 {
  "amount_by_first_fy": {
   "1981": 5650000.0,
-  "1982": 7482000.0,
+  "1982": 5817000.0,
   "1983": 5155000.0,
   "1984": 47000000.0,
-  "1985": 1240000.0,
-  "1988": 18347000.0,
+  "1985": 14561000.0,
+  "1987": 4700000.0,
   "1996": 6657000.0,
   "2001": 399596261.0,
   "2002": 71384169.0,
@@ -33,7 +33,7 @@
   "2024": 16586679.0,
   "2025": 3200000.0
  },
- "amount_usd": 3244142715.0,
+ "amount_usd": 3242151715.0,
  "countries": {
   "Afghanistan": 8,
   "El Salvador": 11,
@@ -51,12 +51,12 @@
   "West Africa Region": 9,
   "World": 35
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1981,
  "last_fy": 2026,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/creative-associates-international/",
  "partner": "Creative Associates International",
- "projects": 272,
+ "projects": 273,
  "see_also": []
 }

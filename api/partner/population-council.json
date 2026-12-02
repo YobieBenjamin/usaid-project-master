@@ -1,8 +1,7 @@
 {
  "amount_by_first_fy": {
-  "1980": 1211000.0,
-  "1981": 7800000.0,
-  "1982": 9449000.0,
+  "1981": 17910000.0,
+  "1984": 1000000.0,
   "1985": 13258000.0,
   "1996": 40758000.0,
   "2001": 718929998.0,
@@ -22,7 +21,7 @@
   "2017": 1800000.0,
   "2022": 1805772.0
  },
- "amount_usd": 2248509484.0,
+ "amount_usd": 2248959484.0,
  "countries": {
   "Development Support": 7,
   "Egypt": 11,
@@ -40,8 +39,8 @@
   "World": 24,
   "Zambia": 7
  },
- "data_date": "2026-11-29",
- "first_fy": 1980,
+ "data_date": "2026-12-02",
+ "first_fy": 1981,
  "last_fy": 2025,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/population-council/",

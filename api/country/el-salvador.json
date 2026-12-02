@@ -1,8 +1,8 @@
 {
  "amount_single_country_usd": 4428523657.0,
  "country": "El Salvador",
- "data_date": "2026-11-29",
- "documents": 8478,
+ "data_date": "2026-12-02",
+ "documents": 8504,
  "first_year": 1958,
  "iso3": "SLV",
  "largest_projects": [
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 1151,
+ "multi_country_projects": 1147,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/el-salvador/",
- "projects": 2380,
+ "projects": 2376,
  "single_country_amount_by_first_fy_usd": {
   "1973": 6500000.0,
   "1978": 5650000.0,

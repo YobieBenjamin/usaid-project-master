@@ -2,13 +2,14 @@
  "amount_by_first_fy": {
   "1974": 89926000.0,
   "1975": 14000000.0,
+  "1976": 5000000.0,
   "1978": 10500000.0,
   "1980": 1125000.0,
   "1982": 856000.0,
   "1990": 235000.0,
   "2012": 0.0
  },
- "amount_usd": 116642000.0,
+ "amount_usd": 121642000.0,
  "countries": {
   "Bolivia": 1,
   "Brazil": 1,
@@ -22,16 +23,16 @@
   "Kenya": 1,
   "Latin American Regional": 1,
   "Nepal": 9,
-  "Nicaragua": 61,
+  "Nicaragua": 62,
   "Panama": 3,
   "Peru": 2
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1974,
  "last_fy": 2012,
  "merged_spellings": [],
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/usaid-mission-to-nicaragua/",
  "partner": "USAID. Mission to Nicaragua",
- "projects": 69,
+ "projects": 70,
  "see_also": []
 }

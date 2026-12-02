@@ -1,8 +1,8 @@
 {
- "amount_usd": 27344539269.0,
+ "amount_usd": 27344533269.0,
  "countries": {
   "Afghanistan": 154,
-  "DR Congo": 102,
+  "DR Congo": 103,
   "Eastern Africa Region": 75,
   "Eastern Europe Region": 73,
   "Ethiopia": 73,
@@ -14,10 +14,10 @@
   "Sub-Saharan Africa Region": 107,
   "Sudan": 100,
   "Uganda": 85,
-  "West Africa Region": 101,
-  "World": 292
+  "West Africa Region": 97,
+  "World": 288
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 2001,
  "largest_projects": [
   {
@@ -93,15 +93,15 @@
  ],
  "last_fy": 2026,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/sector/conflict-mitigation-and-reconciliation/",
- "projects": 1855,
+ "projects": 1850,
  "projects_by_first_fy": {
-  "2001": 76,
+  "2001": 77,
   "2002": 57,
-  "2003": 71,
+  "2003": 69,
   "2004": 82,
-  "2005": 97,
-  "2006": 72,
-  "2007": 103,
+  "2005": 95,
+  "2006": 71,
+  "2007": 102,
   "2008": 108,
   "2009": 80,
   "2010": 86,

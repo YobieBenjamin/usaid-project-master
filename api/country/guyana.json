@@ -1,18 +1,11 @@
 {
- "amount_single_country_usd": 139767644.0,
+ "amount_single_country_usd": 124967644.0,
  "country": "Guyana",
- "data_date": "2026-11-29",
- "documents": 713,
+ "data_date": "2026-12-02",
+ "documents": 709,
  "first_year": 1965,
  "iso3": "GUY",
  "largest_projects": [
-  {
-   "amount_usd": 15000000.0,
-   "basis": "AidData/OECD CRS commitments",
-   "first_fy": 1978,
-   "last_fy": 1978,
-   "title": "RICE MODERNIZATION"
-  },
   {
    "amount_usd": 12092695.0,
    "basis": "ForeignAssistance.gov obligations",
@@ -75,18 +68,25 @@
    "first_fy": 2001,
    "last_fy": 2012,
    "title": "IMPROVED HIV/AIDS KNOWLEDGE AND PREVENTION - STRATEGIES"
+  },
+  {
+   "amount_usd": 4718031.0,
+   "basis": "ForeignAssistance.gov obligations",
+   "first_fy": 2004,
+   "last_fy": 2016,
+   "title": "SO: HIV Trans. Reduced & the Impact of AIDs Mitigated"
   }
  ],
  "last_year": 2025,
- "multi_country_projects": 338,
+ "multi_country_projects": 337,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/guyana/",
- "projects": 640,
+ "projects": 639,
  "single_country_amount_by_first_fy_usd": {
   "1975": 9000000.0,
-  "1978": 22500000.0,
+  "1978": 7500000.0,
   "1979": 2900000.0,
   "1980": 1000000.0,
-  "1982": 1574000.0,
+  "1982": 1774000.0,
   "1983": 40000.0,
   "1990": 2525000.0,
   "1991": 750000.0,

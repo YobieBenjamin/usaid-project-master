@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 4887442.0,
  "country": "Fiji",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 161,
  "first_year": 1970,
  "iso3": "FJI",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 164,
+ "multi_country_projects": 163,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/fiji/",
- "projects": 186,
+ "projects": 185,
  "single_country_amount_by_first_fy_usd": {
   "1986": 1397000.0,
   "1987": 75000.0,

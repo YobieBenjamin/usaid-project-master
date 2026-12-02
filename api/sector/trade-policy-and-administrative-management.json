@@ -1,23 +1,23 @@
 {
  "amount_usd": 382251000.0,
  "countries": {
-  "Africa": 7,
-  "America": 4,
-  "Asia": 3,
-  "Bilateral": 12,
+  "Africa, Regional Programs, Regional Programs": 4,
+  "Africa, South of Sahara, Regional Programs": 3,
+  "America, Regional Programs, Regional Programs": 4,
+  "Asia, Regional Programs, Regional Programs": 3,
+  "Bilateral, unspecified": 12,
   "Bolivia": 6,
   "Costa Rica": 3,
   "Dominican Republic": 5,
   "Egypt": 3,
   "Ghana": 3,
   "Guinea": 3,
+  "Guinea-Bissau": 3,
   "Honduras": 11,
   "Jamaica": 6,
-  "Regional Programs": 20,
-  "Uganda": 4,
-  "unspecified": 12
+  "Uganda": 4
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1983,
  "largest_projects": [
   {
@@ -46,7 +46,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "REGIONAL POLICY DIALOGUE"
+   "title": "REGIONAL ACTIVITY TO PROMOTE INTEGRATION THROUGH DIALOGUE & POLICY IMPLEMEN"
   },
   {
    "amount_usd": 10500000.0,
@@ -88,7 +88,7 @@
    "basis": "AidData/OECD CRS commitments",
    "first_fy": 1996,
    "last_fy": 1998,
-   "title": "REGIONAL NGO"
+   "title": "STRENGTHENING REGIONAL ECONOMIES THROUGH NGOS (STRENGTH)"
   }
  ],
  "last_fy": 1999,

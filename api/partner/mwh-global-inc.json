@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 1223397921.0,
+  "2002": 286892293.0,
+  "2003": 19174607.0,
+  "2006": 19226447.0,
+  "2007": 0.0,
+  "2008": 63399664.0,
+  "2009": 647878.0,
+  "2010": 10925366.0,
+  "2011": 224443.0,
+  "2012": 2605187.0,
+  "2013": 7292313.0,
+  "2014": 15000000.0,
+  "2015": 976603.0,
+  "2016": 24058.0,
+  "2019": 10000.0,
+  "2021": 10000.0
+ },
+ "amount_usd": 1649806780.0,
+ "countries": {
+  "Afghanistan": 9,
+  "Bulgaria": 1,
+  "Eastern Europe Region": 1,
+  "Egypt": 4,
+  "Ghana": 1,
+  "Haiti": 3,
+  "Jordan": 6,
+  "Pakistan": 3,
+  "Palestine": 6,
+  "Romania": 2,
+  "World": 8
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2026,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/mwh-global-inc/",
+ "partner": "MWH Global, Inc.",
+ "projects": 40,
+ "see_also": []
+}

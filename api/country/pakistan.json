@@ -1,8 +1,8 @@
 {
- "amount_single_country_usd": 10130719188.0,
+ "amount_single_country_usd": 10352419188.0,
  "country": "Pakistan",
- "data_date": "2026-11-29",
- "documents": 11156,
+ "data_date": "2026-12-02",
+ "documents": 11160,
  "first_year": 1960,
  "iso3": "PAK",
  "largest_projects": [
@@ -42,6 +42,13 @@
    "title": "FATA Infrastructure Project (FIP)"
   },
   {
+   "amount_usd": 252000000.0,
+   "basis": "AidData/OECD CRS commitments",
+   "first_fy": 1973,
+   "last_fy": 1990,
+   "title": "AGRICULTURE"
+  },
+  {
    "amount_usd": 200000000.0,
    "basis": "ForeignAssistance.gov obligations",
    "first_fy": 2007,
@@ -68,26 +75,19 @@
    "first_fy": 2008,
    "last_fy": 2020,
    "title": "PERSI II - IOM (Pakistan Transition Initiative)"
-  },
-  {
-   "amount_usd": 147049642.0,
-   "basis": "ForeignAssistance.gov obligations",
-   "first_fy": 2010,
-   "last_fy": 2013,
-   "title": "Pakistn Emergency Food and Shelter Program (EFSP) - Flooding"
   }
  ],
  "last_year": 2026,
  "multi_country_projects": 1408,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/pakistan/",
- "projects": 3263,
+ "projects": 3262,
  "single_country_amount_by_first_fy_usd": {
-  "1973": 88291000.0,
-  "1974": 145800000.0,
+  "1973": 340291000.0,
+  "1974": 117000000.0,
   "1975": 97699000.0,
-  "1976": 81500000.0,
+  "1976": 74500000.0,
   "1981": 1200000.0,
-  "1982": 426500000.0,
+  "1982": 432000000.0,
   "1983": 116300000.0,
   "1984": 280900000.0,
   "1985": 374761000.0,

@@ -1,0 +1,42 @@
+{
+ "amount_by_first_fy": {
+  "2001": 130874227.0,
+  "2003": 11207716.0,
+  "2004": 126017614.0,
+  "2005": 2701122.0,
+  "2006": 8985345.0,
+  "2007": 5914846.0,
+  "2009": 338848.0,
+  "2010": 455601.0,
+  "2013": 28748.0,
+  "2014": 17303.0,
+  "2015": 2625.0,
+  "2017": 11567.0
+ },
+ "amount_usd": 286555562.0,
+ "countries": {
+  "Asia Region": 4,
+  "Benin": 2,
+  "Ethiopia": 17,
+  "Ghana": 3,
+  "Guatemala": 2,
+  "Haiti": 4,
+  "Iraq": 3,
+  "Namibia": 5,
+  "Nigeria": 9,
+  "Pakistan": 3,
+  "Palestine": 9,
+  "South Africa": 4,
+  "Sudan": 3,
+  "Thailand": 5,
+  "Timor-Leste": 3
+ },
+ "data_date": "2026-12-02",
+ "first_fy": 2001,
+ "last_fy": 2025,
+ "merged_spellings": [],
+ "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/partner/scan-inc/",
+ "partner": "Scan, Inc.",
+ "projects": 58,
+ "see_also": []
+}

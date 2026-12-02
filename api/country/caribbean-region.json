@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 111936614.0,
  "country": "Caribbean Region",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 61,
  "first_year": 1999,
  "iso3": null,
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 292,
+ "multi_country_projects": 289,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/caribbean-region/",
- "projects": 401,
+ "projects": 398,
  "single_country_amount_by_first_fy_usd": {
   "1999": 1300000.0,
   "2000": 7642000.0,

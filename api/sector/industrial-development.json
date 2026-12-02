@@ -1,23 +1,23 @@
 {
  "amount_usd": 1266618000.0,
  "countries": {
-  "Africa": 6,
-  "America": 4,
+  "Africa, Regional Programs, Regional Programs": 6,
+  "America, Regional Programs, Regional Programs": 4,
   "Bangladesh": 5,
-  "Bilateral": 30,
+  "Bilateral, unspecified": 30,
   "Bolivia": 6,
   "Costa Rica": 4,
   "Dominican Republic": 6,
   "Egypt": 9,
   "El Salvador": 5,
-  "Jamaica": 5,
+  "Guinea": 4,
+  "Jamaica": 6,
   "Jordan": 5,
+  "Mali": 4,
   "Philippines": 5,
-  "Regional Programs": 18,
-  "Uganda": 5,
-  "unspecified": 30
+  "Uganda": 5
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

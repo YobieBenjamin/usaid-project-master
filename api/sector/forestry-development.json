@@ -1,10 +1,11 @@
 {
  "amount_usd": 210668000.0,
  "countries": {
-  "America": 2,
-  "Bilateral": 1,
+  "America, Regional Programs, Regional Programs": 2,
+  "Bilateral, unspecified": 1,
   "Brazil": 1,
   "Burkina Faso": 1,
+  "Dominican Republic": 1,
   "Ecuador": 4,
   "Haiti": 4,
   "Honduras": 2,
@@ -12,12 +13,11 @@
   "Mali": 2,
   "Pakistan": 3,
   "Peru": 6,
-  "Regional Programs": 2,
   "Senegal": 5,
   "Sri Lanka": 3,
   "Sudan": 4
  },
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "first_fy": 1973,
  "largest_projects": [
   {

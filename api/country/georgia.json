@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 1769472204.0,
  "country": "Georgia",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 524,
  "first_year": 1994,
  "iso3": "GEO",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 908,
+ "multi_country_projects": 909,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/georgia/",
- "projects": 1714,
+ "projects": 1715,
  "single_country_amount_by_first_fy_usd": {
   "1994": 36750000.0,
   "1995": 39273000.0,

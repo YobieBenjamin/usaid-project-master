@@ -1,7 +1,7 @@
 {
  "amount_single_country_usd": 651949371.0,
  "country": "Kyrgyzstan",
- "data_date": "2026-11-29",
+ "data_date": "2026-12-02",
  "documents": 239,
  "first_year": 1994,
  "iso3": "KGZ",
@@ -78,9 +78,9 @@
   }
  ],
  "last_year": 2026,
- "multi_country_projects": 953,
+ "multi_country_projects": 954,
  "page": "https://yobiebenjamin.github.io/usaid-project-master/usaid/country/kyrgyzstan/",
- "projects": 1330,
+ "projects": 1331,
  "single_country_amount_by_first_fy_usd": {
   "1994": 37101000.0,
   "1995": 23297000.0,
